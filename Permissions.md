@@ -16,6 +16,7 @@ For example in **/k visualize permanent** command, the `permanent` is a command 
 If your permission plugin supports wildcards `*` you can use that as well. For example **kingdoms.admin.***\
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
 
+___
 ### Admin Mode
 The plugin has an easy way to access everything in the plugin with just a single command.\
 `/k admin toggle` with toggle the admin mode and you'll be able to access all the kingdom permissions.\
