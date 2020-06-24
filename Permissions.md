@@ -26,7 +26,7 @@ This mode will also stay after logins. You can change this in `config.yml` -> `k
 
 # Other Permissions
 Permission | Description
---- | ---
+---- | ---- | ----
 `kingdoms.command.show.others` | View another kingdom's info.
 `kingdoms.command.show.admin` | View the full info of another kingdom.
 `kingdoms.command.nation.show.others` | View another nation's info.
