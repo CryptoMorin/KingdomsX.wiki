@@ -8,6 +8,8 @@ Aliases:
 You can also add your own aliases from Bukkits `commands.yml` found in the main server folder. However you cannot remove any aliases.\
 Command names are not translatable due to performance and stability reasons.
 
+You can read about command permissions on the [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) page.
+
 ### Basics
 #### Command Arguments (Parameters)
 Command arguments are either in **<>** or **[]**
