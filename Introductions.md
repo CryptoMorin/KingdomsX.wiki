@@ -57,4 +57,4 @@ Nation zones are not shown in the map.
 
 # Taxes
 This is a tree showing how the overall tax process works. Yes, the design isn't really appealing...
-![Kingdom Taxes](https://imgur.com/LGfcu2J.png)
+![Kingdom Taxes](https://imgur.com/3KsxBRx.png)
