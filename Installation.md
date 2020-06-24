@@ -18,7 +18,7 @@ Another reason I get is that, "1.8 is more stable". This is just an excuse. 1.12
 
 <br>
 
-### Getting Started
+### Setup
 Kingdoms default config and settings are designed in a way that most owners prefer. All the needed permissions are given by default that you can remove them too. The plugin is pretty much just Plug and Play.\
 Each config option is explained in its file, join the discord server if you have any questions.
 
@@ -40,3 +40,14 @@ Kingdoms plugin can be removed from your server safely, however the turret and s
 So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
 
 If you just want to do a simple reset for players to start over again, other than resetting world and inventories, you just need to remove the **Players**, **Kingdoms**, **Nations** and **Lands** folders in the plugin folder.
+
+### Compatibility
+Only compatible with the latest version of the plugins mentioned below (except WorldGuard).
+
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallow claiming in regions. Supports 16\*255*16 chunk cuboid check. It's also used for other minor stuff such as land indicators in a WorldGuard region.
+* **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to the main channel.
+* **[Citizens](https://www.spigotmc.org/resources/13811/):** Stop turrets from shooting NPCs.
+* **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turret from shooting friendly pets.
+* **Vault:** For taxes and economical commands. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
+* **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
+* **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/)& [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short** and **fancy** placeholders. I recommend PlaceholderAPI as it also supports relational placeholders.
