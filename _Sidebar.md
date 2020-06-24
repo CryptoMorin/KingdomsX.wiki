@@ -1,0 +1,36 @@
+* [Home](https://github.com/CryptoMorin/KingdomsX/wiki)
+* [Features](https://github.com/CryptoMorin/KingdomsX/wiki/Features)
+* [Installation](https://github.com/CryptoMorin/KingdomsX/wiki/Installation)
+  * [Setup](https://github.com/CryptoMorin/KingdomsX/wiki/Setup)
+  * [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Compatibility)
+
+# Basics
+* [Introductions](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions)
+* [Commands](https://github.com/CryptoMorin/KingdomsX/wiki/Commands)
+  * [Players](https://github.com/CryptoMorin/KingdomsX/wiki/Players)
+  * [Admins](https://github.com/CryptoMorin/KingdomsX/wiki/Admins)
+* [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions)
+* [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders)
+* [Config](https://github.com/CryptoMorin/KingdomsX/wiki/Config)
+  * [Main](https://github.com/CryptoMorin/KingdomsX/wiki/Main)
+  * [Language File](https://github.com/CryptoMorin/KingdomsX/wiki/Language_File)
+  * [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs)
+
+# Advanced
+* [Sign Protection](https://github.com/CryptoMorin/KingdomsX/Sign_Protection)
+* [Mechanics](https://github.com/CryptoMorin/KingdomsX/Mechanics)
+  * [Invasion](https://github.com/CryptoMorin/KingdomsX/Invasion)
+    * [Preparing](https://github.com/CryptoMorin/KingdomsX/Preparing)
+    * [Champion](https://github.com/CryptoMorin/KingdomsX/Champion)
+    * [Masswar](https://github.com/CryptoMorin/KingdomsX/Masswar)
+    * [Nations](https://github.com/CryptoMorin/KingdomsX/Nations)
+  * [Structures](https://github.com/CryptoMorin/KingdomsX/Structures)
+  * [Turrets](https://github.com/CryptoMorin/KingdomsX/Turrets)
+
+# Others
+* [Troubleshooting](https://github.com/CryptoMorin/KingdomsX/Troubleshooting)
+* [FAQ](https://github.com/CryptoMorin/KingdomsX/FAQ)
+* [API](https://github.com/CryptoMorin/KingdomsX/API)
+  * [Basics](https://github.com/CryptoMorin/KingdomsX/Basics)
+  * [Turrets & Structures](https://github.com/CryptoMorin/KingdomsX/Turrets_and_Structures)
+  * [Metadata](https://github.com/CryptoMorin/KingdomsX/Metadata)
