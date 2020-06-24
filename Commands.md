@@ -8,9 +8,20 @@ Aliases:
 You can also add your own aliases from Bukkits `commands.yml` found in the main server folder. However you cannot remove any aliases.\
 Command names are not translatable due to performance and stability reasons.
 
-# Other Permissions
+### Basics
+#### Command Arguments (Parameters)
+Command arguments are either in **<>** or **[]**
+**Arguments:**
+* `<required>` - You **must** to use this argument in the command.
+* `[optional]` - This argument **can** be used in the command.
 
-Permission | Description
---- | ---
-kingdoms.protection-signs.break | Break A 100022 B Two Five.
-kingdoms.1.2.3 | [`/1.2.3` init](http response)
+<br>
+
+
+# Commands
+
+### `/k create <name>`
+`description` - test test
+args:
+* <par>: 90
+* [para]: of 
