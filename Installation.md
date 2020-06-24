@@ -41,13 +41,15 @@ So if you're planning to remove Kingdoms, be prepared to reset your world and pl
 
 If you just want to do a simple reset for players to start over again, other than resetting world and inventories, you just need to remove the **Players**, **Kingdoms**, **Nations** and **Lands** folders in the plugin folder.
 
+<br>
+
 ### Compatibility
-Only compatible with the latest version of the plugins mentioned below (except WorldGuard).
+Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7):
 
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallow claiming in regions. Supports 16\*255*16 chunk cuboid check. It's also used for other minor stuff such as land indicators in a WorldGuard region.
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to the main channel.
 * **[Citizens](https://www.spigotmc.org/resources/13811/):** Stop turrets from shooting NPCs.
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turret from shooting friendly pets.
-* **Vault:** For taxes and economical commands. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
+* **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economical commands. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
 * **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
-* **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/)& [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short** and **fancy** placeholders. I recommend PlaceholderAPI as it also supports relational placeholders.
+* **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short** and **fancy** placeholders. I recommend PlaceholderAPI as it also supports relational placeholders.
