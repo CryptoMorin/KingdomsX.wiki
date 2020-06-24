@@ -35,10 +35,10 @@ There are also some options in **invasions.yml** that can change the invasion be
 # Nations
 A nation is a group of kingdoms that share the same relation attributes. Nations are quite similar to kingdoms except they don't have any upgrades.
 The kingdom that created the nation, is called the **capital**. The king of the capital is the king of the nation.\
-Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.\
+Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.
 
-Nations use the same options as kingdoms for almot 70% of the kingdom options in configs.\
-Benefits of a nation:\
+Nations use the same options as kingdoms for almost 70% of the kingdom options in configs.\
+Benefits of a nation:
 * Increased max lands.
 * Any kingdom invaded that is in a nation, will use the capitals champion.
 * Get notified when a kingdom that is the member of the nation gets invaded.
@@ -49,7 +49,7 @@ Benefits of a nation:\
 
 ### Nation Zones
 Nation zones are the lands around the capital lands. The default radius for zones are 1, meaning 3x3 chunks around the land.
-Thee zones are basically like powercell structure, but they cannot be invaded, claimed and used for building by a kingdom not in the nation)\
+Thee zones are basically like Powercell structure, but they cannot be invaded, claimed and used for building by a kingdom not in the nation)\
 In order to access these lands, you have the invade all the claimed nation lands around the land 3x3\
 Nation zones are not shown in the map.
 
