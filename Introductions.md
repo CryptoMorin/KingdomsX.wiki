@@ -58,8 +58,8 @@ Nation zones are not shown in the map.
 # Taxes
 This is a tree showing how the overall tax process works.
 
-          -----> `no kingdom` -> `no tax paid`
-`Player`                                                 -----> `cannot pay` -> `kicked`                         -----> `cannot pay` -> `disbanded`
-          -----> `has kingdom` -> `tax paid to kingdom`                   -----> `not in nation` -> `pay server taxes`
-                                                         -----> `can pay`                                        -----> `can pay` -> [x]
-                                                                          -----> `in nation`
+          -----> `no kingdom` -> `no tax paid`\
+`Player`                                                 -----> `cannot pay` -> `kicked`                        -----> `cannot pay` -> `disbanded`\
+          -----> `has kingdom` -> `tax paid to kingdom`                   -----> `not in nation` -> `pay server taxes`\
+                                                         -----> `can pay`                                       -----> `can pay` -> [x]\
+                                                                          -----> `in nation`\
