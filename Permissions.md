@@ -16,11 +16,24 @@ For example in **/k visualize permanent** command, the `permanent` is a command 
 If your permission plugin supports wildcards `*` you can use that as well. For example **kingdoms.admin.***\
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
 
+### Admin Mode
+The plugin has an easy way to access everything in the plugin with just a single command.\
+`/k admin toggle` with toggle the admin mode and you'll be able to access all the kingdom permissions.\
+This mode will also stay after logins. You can change this in `config.yml` -> `keep-admin-mode`
+
 <br>
 
 # Other Permissions
 
 Permission | Description
 --- | ---
-kingdoms.protection-signs.break | Break A 100022 B Two Five.
-kingdoms.1.2.3 | [`/1.2.3` init](http response)
+`kingdoms.command.show.others` | View another kingdom's info.
+`kingdoms.command.show.admin` | View the full info of another kingdom.
+`kingdoms.command.nation.show.others` | View another nation's info.
+`kingdoms.command.nation.show.admin` | View the full info of another nation.
+`kingdoms.command.teleport.bypass.timer` | Bypass the `/k tp` teleportation timer for not moving.
+`kingdoms.command.home.bypass.timer`  | Bypass the `/k home` teleportation timer for not moving.
+`kingdoms.protection-signs.open` | Open any protected blocks.
+`kingdoms.protection-signs.break` | Break any protected blocks or signs.
+`kingdoms.debug` | Permission to view debug messages. Debug messages are quite rare in the plugin.
+`kingdoms.creative.pickup` | Pickup structures and turrets in creative mode.
