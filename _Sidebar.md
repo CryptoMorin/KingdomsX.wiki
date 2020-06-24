@@ -7,14 +7,14 @@
 # Basics
 * [Introductions](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions)
 * [Commands](https://github.com/CryptoMorin/KingdomsX/wiki/Commands)
-  * [Players](https://github.com/CryptoMorin/KingdomsX/wiki/Players)
-  * [Admins](https://github.com/CryptoMorin/KingdomsX/wiki/Admins)
+  * [Players](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#players)
+  * [Admins](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#admins)
 * [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions)
 * [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders)
 * [Config](https://github.com/CryptoMorin/KingdomsX/wiki/Config)
-  * [Main](https://github.com/CryptoMorin/KingdomsX/wiki/Main)
-  * [Language File](https://github.com/CryptoMorin/KingdomsX/wiki/Language_File)
-  * [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs)
+  * [Main](https://github.com/CryptoMorin/KingdomsX/wiki/Config#main)
+  * [Language File](https://github.com/CryptoMorin/KingdomsX/wiki/Config#language-file)
+  * [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis)
 
 # Advanced
 * [Sign Protection](https://github.com/CryptoMorin/KingdomsX/Sign_Protection)
