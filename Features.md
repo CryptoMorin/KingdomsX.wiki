@@ -49,6 +49,12 @@ This also has a check for nearby enemies to be automatically disabled.
 Kingdoms uses the new advanced command auto completion features to make it easier for players to understand what they should be typing.\
 Most of the permissions (mostly commands) follow a specific pattern so you can even use them without looking at the wiki.
 
+# Chat Channels & Join Messages
+Chat channels for global, kingdom and ally. Chat formats support hover messages and DiscordSRV.\
+There are many conditioned formats for kingdoms such as whether the player has a kingdom/nation or not.
+
+The same for join and leave messages. These are to show different messages for kingdoms that are in the same kingdom.
+
 # Custom Ranks & Relations
 You can make your own ranks in your kingdom and nations! Edit their node, name, color, symbol and etc... for every rank.\
 Custom relation attributes can be changed via your nexus settings.
