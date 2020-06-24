@@ -37,6 +37,15 @@ GUI types, slot, sounds, messages, interactable slots, advanced item properties 
 When changing lands and claiming the plugin uses fake blocks to show the chunk borders. How blocks are shown for each kingdom relation and their design can be changed via the config.\
 There is also an option to disable this or make it permanent for per player.
 
+# Backups
+The plugin automatically takes a backup every day and saves them to the **Backups** folder inside Kingdoms folder.\
+Don't worry if your host doesn't allow automatic backups, the plugin automatically deletes old backups after a few weeks.\
+All the backup settings can be changed from the config.
+
+# Automatic Reloads
+The plugin will automatically reload when you change something in the config. Almost every option in the plugin, including messages, GUIs and other main configs support this method. However a few complicated options cannot be reloaded this way.\
+This is the most stable and convenient way of reloading options.
+
 # Nations
 Nations are another big aspect of Kingdoms that grant special powers to kingdoms that are in a nation.\
 Once you enter a nation the plugin will get a little more complicated to understand.
