@@ -6,16 +6,60 @@ Each kingdom has its own [resource points](https://github.com/CryptoMorin/Kingdo
 Kingdoms can create or join [nations](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#nations). They have their own tax equations that can be changed when collecting taxes from the members. If a kingdom doesn't have enough money in the bank to pay server taxes, it'll be disbanded.
 New kingdom don't need to pay taxes for a few days.\
 You can rename your kingdom and set a lore for it using [/k rename](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#rename) and [/k rename](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#lore) commands. This will be displayed when a player moves to your land as a title, which is called **land indicators**.
+Kingdom name and lore options can be modified in config.yml **kingdom-name** and **kingdom-lore** sections.
 
+### Pacifism & Shields
 Kingdoms can choose to be pacifist or not, they're not pacifist by default. A pacifist kingdom cannot invade and cannot be invaded.\
 Kingdoms cannot go in pacifist mode after a certain amount of time after their last invasion.\
-Whether you're pacifist or not, you can also purchase shields from the nexus settings to stop kingdoms from invading you. New purchased shields will add to your kingdom time shield if any is active.
+Whether you're pacifist or not, you can also purchase shields from the nexus settings to stop kingdoms from invading you. New purchased shields will add to your kingdom time shield if any is active.\
+Shields costs and duration can be modified from `guis -> structures -> nexus -> settings -> shields`
 
-# Nexus
+### Resource Points
+Resource points are kingdoms currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
+They can be produced from the **Resource Points Converter** in the Nexus. Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **back** button.\
+Some items are blacklisted from converting to avoid mistakes and cheating.\
+
+You can get one resource point for every 5 non-special items you put in the converter. Special items such as diamonds, emeralds, gold and etc... give a specific amount of resource points per item.
+
+All of these behaviours can be modified in config.yml **resource-points** section.
+
+
+### Nexus
 A nexus block is a [structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structure) that is the most important thing in your kingdom.\
 Almost everything in your kingdom can be accessed and modified from your nexus such as ranks, upgrades, turret and structure shops, member list and etc...\
 If another non-ally kingdom mines your nexus, it'll take a certain amount of resource points from your kingdom, so it's important to cover your nexus properly.
-There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.
+There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.\
+
+<br>
 
 # Nations
 A nation is a group of kingdoms that share the same relation attributes. Nations are quite similar to kingdoms except they don't have any upgrades.
+The kingdom that created the nation, is called the **capital**. The king of the capital is the king of the nation.\
+Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.\
+
+Nations use the same options as kingdoms for almot 70% of the kingdom options in configs.\
+Benefits of a nation:\
+* Increased max lands.
+* Any kingdom invaded that is in a nation, will use the capitals champion.
+* Get notified when a kingdom that is the member of the nation gets invaded.
+* Nation shield can be used for all the kingdoms.
+* Nation Chat
+* Nation Ranks
+* Nation Zones
+
+### Nation Zones
+Nation zones are the lands around the capital lands. The default radius for zones are 1, meaning 3x3 chunks around the land.
+Thee zones are basically like powercell structure, but they cannot be invaded, claimed and used for building by a kingdom not in the nation)\
+In order to access these lands, you have the invade all the claimed nation lands around the land 3x3\
+Nation zones are not shown in the map.
+
+<br>
+
+# Taxes
+This is a tree showing how the overall tax process works.
+
+          -----> `no kingdom` -> `no tax paid`
+`Player`                                                 -----> `cannot pay` -> `kicked`                         -----> `cannot pay` -> `disbanded`
+          -----> `has kingdom` -> `tax paid to kingdom`                   -----> `not in nation` -> `pay server taxes`
+                                                         -----> `can pay`                                        -----> `can pay` -> [x]
+                                                                          -----> `in nation`
