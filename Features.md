@@ -1,40 +1,77 @@
-Kingdoms aims to provide a lot more core features than other plugins such as Factions and Towny. Kingdoms is mostly for PvP servers, but you can still enjoy the plugin core features without the PvP mechanics. Although the most fun comes from the PvP part.\
+Kingdoms aims to provide a lot more core features than other plugins such as Factions and Towny. Kingdoms is mostly for PvP servers, but you can still enjoy the plugin core features without the PvP mechanics. Although the most fun comes from the PvP part.
 
 Here's a brief list of Kingdoms main features.\
 For specific details please refer to the main section for that specific topic in the wiki.
 
-### Invasion
-Kingdoms is mostly known for its PvP features such as the invasion and turrets system.\
+# Invasion
+Kingdoms is mostly known for its PvP features such as the invasion and turrets system.
 Invading a kingdom is a way to get another kingdom's land.
 Members of the kingdom need to strategize while invading another kingdom and prepare their base properly. These strategies are made easier using champions, turrets and structures.
 
-### Turrets & Structures
+# Turrets & Structures
 
-#### Turrets
+## Turrets
 Turrets are stationary blocks that protect your kingdom against invaders. These turrets also work on mobs.\
 They have levels and ammos, their behavior can be changed via kingdoms relation settings and Regulator structures.
+You can even add your own turrets with different settings and GUIs.
 
-#### Structures
+## Structures
 Structures are stationary blocks that can do different functions from protecting your lands to producing resource points and shops.
 
-### Interactive Help Pages & Map
+# Interactive Help Pages & Map
 This is one of the best core features of Kingdoms. The help pages for the `/k help` command is interactive in chat.
 These pages are designed based on Googles page layout.\
-Interactive means you can hover over messages to show a lore, just like items in your inventory.\
+Interactive means you can hover over messages to show a lore, just like items in your inventory.
 
 The kingdoms map is also interactive, meaning you don't have to use complicated symbols to show different things on the map. Just hovering on an element will tell you the information. Map sizes can also be changed per player with a limit.
 
-### Update Checkers
+# Update Checkers
 Kingdoms have an async update checker. Updating the plugin is quite easy and new options for language files will be automatically added.\
 Other config options that are missing from the config will use the default values to prevent errors.
 
-### GUIs
+# GUIs
 Plugin GUIs are 100% customizable with conditional JavaScript support which almost no plugin has.\
 GUI types, slot, sounds, messages, interactable slots, advanced item properties and etc... can be changed for each GUI.
 
-### Land Indicators
+# Land Indicators
 When changing lands and claiming the plugin uses fake blocks to show the chunk borders. How blocks are shown for each kingdom relation and their design can be changed via the config.\
 There is also an option to disable this or make it permanent for per player.
 
-### Nations
+# Nations
 Nations are another big aspect of Kingdoms that grant special powers to kingdoms that are in a nation.\
+Once you enter a nation the plugin will get a little more complicated to understand.
+
+# Kingdom Fly
+Players can fly in their land and in an ally's land (depending on their relation settings)\
+This also has a check for nearby enemies to be automatically disabled.
+
+# Advanced Commands & Permissions
+Kingdoms uses the new advanced command auto completion features to make it easier for players to understand what they should be typing.\
+Most of the permissions (mostly commands) follow a specific pattern so you can even use them without looking at the wiki.
+
+# Custom Ranks & Relations
+You can make your own ranks in your kingdom and nations! Edit their node, name, color, symbol and etc... for every rank.\
+Custom relation attributes can be changed via your nexus settings.
+
+# Nexus Settings
+Kingdoms nexus is the perfect center for changing your kingdom settings. A lot of things can be done from this GUI.
+
+- Kingdoms Shields
+- Pacifism Mode
+- Relation Attributes
+- Taxes
+
+# Taxes
+Kingdoms and nations support taxes from Vault. You can also make your own tax equation for your kingdom and nation.\
+There is also a rank permission for excluding people from paying taxes!
+
+# Protection Signs
+A way to protect your containers using signs. This is basically like Lockette Pro plugin but specially made for kingdoms.\
+You can quick lock chests and use various codes to protect a chest, just choose one that's easier for you!
+
+It also has the ability to change players who can access the chest, doesn't matter if they're in your kingdom or not. You can also use different **[everyone]** tags to give chest access to everyone in your kingdom or outside of your kingdom.
+
+# Others
+Kingdoms plugin is heavily optimized and provides different options to adjust its behaviour for big servers.\
+It has a really easy API to use that everyone with basic Java knowledge can use most of its features.\
+Support isn't really 24/7 but I can assure you that you can get a response quickly in the discord server.
