@@ -1,8 +1,8 @@
 * [Home](https://github.com/CryptoMorin/KingdomsX/wiki)
 * [Features](https://github.com/CryptoMorin/KingdomsX/wiki/Features)
 * [Installation](https://github.com/CryptoMorin/KingdomsX/wiki/Installation)
-  * [Setup](https://github.com/CryptoMorin/KingdomsX/wiki/Setup)
-  * [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Compatibility)
+  * [Setup](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#setup)
+  * [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
 
 # Basics
 * [Introductions](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions)
