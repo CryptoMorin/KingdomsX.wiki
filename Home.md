@@ -4,6 +4,7 @@ There's currently no video tutorial available for Kingdoms.
 
 Please read the wiki before asking questions. If you think somethings are still unclear\
 you can always join the [Discord](https://discord.gg/cKsSwtt) server.
+The wiki is simplified with common English words to make it easier to understand for users from other countries.
 
 You can report bugs both here and on the discord server. It's the same for feature requests.
 
