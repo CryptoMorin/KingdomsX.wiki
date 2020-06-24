@@ -7,27 +7,17 @@ Kingdoms has a very unique feature for showing number placeholders. These featur
 A short placeholder is a number placeholder that is shortened with number prefixes to fit big numbers.\
 To display a number placeholder as a short placeholder, you have to use `short` after `%kingdoms_` So the proper format would be **%kingdoms_short_<placeholder>%**
 
-#### Examples:
-
-Short Placeholder | Value | Output
---- | --- | ---
-`%kingdoms_short_members%` | 130 | 130
-`%kingdoms_short_bank%` | 12330.34 | 12.3K
-`%kingdoms_short_resource_points%` | 42345234 | 42.3M
-
-<br>
-
 ### Fancy Placeholders
 A fancy placeholder is a number placeholder that is formatted with the currency format `###.00`.\
 To display a number placeholder as a fancy placeholder, you have to use `fancy` after `%kingdoms_` So the proper format would be **%kingdoms_fancy_<placeholder>%**
 
 #### Examples:
 
-Fancy Placeholder | Value | Output
---- | --- | ---
-`%kingdoms_short_members%` | 130 | 130
-`%kingdoms_short_bank%` | 12330.34 | 12,330.34
-`%kingdoms_short_resource_points%` | 42345234 | 4,345,234
+Short Placeholder | Fancy Placeholder | Value | Short Output | Fancy Output
+--- | --- | --- | --- | ---
+`%kingdoms_short_members%` | `%kingdoms_fancy_members%` | 130 | 130 | 130
+`%kingdoms_short_bank%` | `%kingdoms_fancy_bank%` | 12330.34 | 12.3K | 12,330.34
+`%kingdoms_short_resource_points%` | `%kingdoms_fancy_resource_points%` | 42345234 | 42.3M | 42,345,234
 
 <br>
 
