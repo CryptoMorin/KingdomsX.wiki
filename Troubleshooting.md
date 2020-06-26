@@ -1,4 +1,4 @@
-You can report bugs in the [Spigot's Discussons](https://www.spigotmc.org/threads/435368/) or you can join the [Discord]() server.
+You can report bugs in the [Spigot's Discussons](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server.
 
 ### Before Reporting
 Before reporting bugs, let's make sure about a few things.
@@ -9,6 +9,7 @@ You don't need to do this all, but it's recommended.
 * You're using Spigot or Paper. Other forks might cause problems.
 * Check if other plugins might be causing this issue.
 * Check if your issue is related to a broken config file.
+* Some corrupted data errors automatically fix themselves after occurring once. They usually come with a message before the error.
 
 ### Reporting
 * Explain your issue, don't just leave the error.
