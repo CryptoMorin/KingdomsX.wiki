@@ -11,7 +11,7 @@ All the objects have optimized `equals` and `hashCode` methods that can be used.
 
 #### Getting Kingdom Player
 
-You can get a kingdom player by either using a `Player`, `OfflinePlayer` or `UUID` object.
+You can get a kingdom player by either using an `OfflinePlayer` or `UUID` object.
 ```java
 Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
