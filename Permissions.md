@@ -45,4 +45,4 @@ Permission | Description
 `kingdoms.flight.damage` | Player flight will not be disabled after taking damage.
 `kingdoms.flight.lands` | Player flight will not be disabled while entering lands other than the player's kingdom.
 `kingdoms.flight.nearby-enemies` | Player flight will not be disabled if an enemy is nearby.
-`kingdoms.lands.<amount>` | Players with this permission will give <amount> extra lands if they join a kingdom.
+`kingdoms.lands.<amount>` | Players with this permission will give `<amount>` extra lands if they join a kingdom.
