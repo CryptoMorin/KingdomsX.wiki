@@ -5,11 +5,11 @@ Kingdoms has a very unique feature for showing number placeholders. These featur
 
 ### Short Placeholders
 A short placeholder is a number placeholder that is shortened with number prefixes to fit big numbers.\
-To display a number placeholder as a short placeholder, you have to use `short` after `%kingdoms_` So the proper format would be **%kingdoms_short_<placeholder>%**
+To display a number placeholder as a short placeholder, you have to use `short` after `%kingdoms_` So the proper format would be `%kingdoms_short_<placeholder>%`
 
 ### Fancy Placeholders
 A fancy placeholder is a number placeholder that is formatted with the currency format `###.00`.\
-To display a number placeholder as a fancy placeholder, you have to use `fancy` after `%kingdoms_` So the proper format would be **%kingdoms_fancy_<placeholder>%**
+To display a number placeholder as a fancy placeholder, you have to use `fancy` after `%kingdoms_` So the proper format would be `%kingdoms_fancy_<placeholder>%`
 
 #### Examples:
 
@@ -52,3 +52,4 @@ Placeholder | Description
 `%kingdoms_server_nation_tax%` | The amount of money your nation has to pay to server for taxes.
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
+`kingdoms.lands.<amount>` | Players with this permission will give <amount> extra lands if they join a kingdom.
