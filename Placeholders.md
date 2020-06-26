@@ -73,8 +73,6 @@ Placeholder | Description
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
 
-    NATION, NATION_KINGDOMS, NATION_BANK, NATION_RESOURCE_POINTS, NATION_MIGHT, NATION_CAPITAL, NATION_TAX, NATION_MEMBERS,
-
 ___
 ### Nations
 Placeholder | Description
