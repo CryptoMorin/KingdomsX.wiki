@@ -8,16 +8,6 @@ However you have to have the basic requirements a Spigot plugin needs.
 
 <br>
 
-### Why is 1.8 not supported?
-Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's more than 7 years old.\
-Almost 40% of the plugin features will stop working on this version and it's incredibly hard to maintain.\
-The only reason 1.9 and versions above are supported are because they're easier to maintain. I always recommend using the latest Spigot version.\
-
-If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
-Another reason I get is that, "1.8 is more stable". This is just an excuse. 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses more resources is because of the newly added features which is completely normal.
-
-<br>
-
 ### Setup
 Kingdoms default config and settings are designed in a way that most owners prefer. All the needed permissions are given by default that you can remove them too. The plugin is pretty much just Plug and Play.\
 Each config option is explained in its file, join the discord server if you have any questions.
