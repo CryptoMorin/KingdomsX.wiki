@@ -86,3 +86,6 @@ Placeholder | Description
 `%kingdoms_nation_capital%` | Nation's capital kingdom name.
 `%kingdoms_nation_tax%` | Nation's tax for kingdoms.
 `%kingdoms_server_nation_tax%` | The amount of money your nation has to pay to server for taxes.
+`%kingdoms_nation_shield_since%` | Time that you activated your nation shield.
+`%kingdoms_nation_shield_time%` | Your nation shield duration.
+`%kingdoms_nation_shield_time_left%`| Nation shield time left.
