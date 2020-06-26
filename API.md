@@ -50,12 +50,12 @@ Top kingdoms and nations depend on their [might](https://github.com/CryptoMorin/
 
 ```java
 // Kingdoms
-List<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get).collect(Collectors.toList());
-List<Kingdom> top = kingdoms.stream().sorted(Kingdom.getTopComparator().reversed()).collect(Collectors.toList());
+List<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get)
+                    .sorted(Kingdom.getTopComparator().reversed()).collect(Collectors.toList());
 
 // Nations
-List<Nation> nations = DataHandler.get().getNationManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get).collect(Collectors.toList());
-List<Nation> top = nations.stream().sorted(Nation.getTopComparator()).collect(Collectors.toList());
+List<Nation> nations = DataHandler.get().getNationManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get)
+                    .sorted(Nation.getTopComparator()).collect(Collectors.toList());
 ```
 
 ___
