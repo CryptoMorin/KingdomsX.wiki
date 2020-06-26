@@ -22,8 +22,10 @@ Command arguments are either in **<>** or **[]**
 
 # Commands
 
-### `/k create <name>`
-`description` - test test
-args:
-* <par>: 90
-* [para]: of 
+#### `/k create <name>`
+`description` - Create a new kingdom with the specified name. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`
+
+#### `/k rename <name>`
+`description` - Rename your kingdom. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`
+
+#### aaaa too lazy to write the rest
