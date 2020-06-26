@@ -17,32 +17,52 @@ Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
 ```
 
-#### Getting Kingdoms
-You can get a kingdom either by its UUID or name. It's always recommended to use the UUID.
+#### Getting Kingdoms & Nations
+You can get a kingdom/nation either by its UUID or name. It's always recommended to use the UUID.
 ```java
 Kingdom kingdom = Kingdom.getKingdom(name/id);
+Nation nation = Nation.getNation(name/id);
 ```
 
 90% of the time you don't even need to get a kingdom this way, most of the kingdom objects have a way to get to the kingdom object. They're all named `getKingdom()`\
 Notice that some objects have `getKingdomId()` method, this method is highly recommended instead of `getKingdom()` for performance reasons.
-For example instead of doing `KingdomPlayer#getKingdom().equals(Kingdom)` do `Kingdom#isMember(Player)` or `KingdomPlayer#getKingdomId().equals(kingdomId)`
+For example instead of doing `KingdomPlayer#getKingdom().equals(Kingdom)` do `Kingdom#isMember(Player)` or `KingdomPlayer#getKingdomId().equals(kingdomId)`\
+`Kingdom` objects are cached for `KingdomPlayer` and `Land`.
+
+```java
+KingdomPlayer kp = ...;
+if (kp.hasKingdom()) { // A better way is to use kp.getKingdom() and check if it's null. Same for nations.
+  Kingdom kingdom = kp.getKingdom();
+  if (kingdom.hasNation()) {
+     Nation nation = kingdom.getNation();
+     // ...
+  }
+}
+```
 
 #### Getting Lands, Structures & Turrets
 Kingdoms save locations (other than kingdom and nation home locations) in `SimpleLocation` and `SimpleChunkLocation` objects for memory performance.
 * **SimpleLocation** is the simplified version of `Location`
 * **SimpleChunkLocation** is the simplified version of `Chunk`
 
-These two objects have most of the useful methods (even more) of `Location` and `Chunk`
+These two objects have most of the useful methods (even more) of `Location` and `Chunk`\
+A land that's `null` is a land that has absolutely no data attached to it.\
+A land that's `not null` but is not claimed `!isClaimed()` doesn't have a kingdom, but might have protected chests, turrets, structures or other data.
 ```java
 Player player = ...;
 SimpleChunkLocation chunk = new SimpleChunkLocation(player.getLocation());
 Land land = chunk.getLand();
 // or simply
 Land land = Land.getLand(player.getLocation());
+if (land == null) return;
 
 Structure structure = land.getStructure();
 SimpleLocation = simpLocation = new SimpleLocation(player.getLocation());
 Turret turret = land.getTurrets().get(simpLocation);
+if (land.isClaimed()) {
+  Kingdom kingdom = land.getKingdom();
+  // ...
+}
 ```
 
 ### Getting Top Kingdoms & Nations
