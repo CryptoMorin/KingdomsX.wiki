@@ -24,6 +24,11 @@ You can get one resource point for every 5 non-special items you put in the conv
 All of these behaviours can be modified in config.yml **resource-points** section.
 
 
+### Might
+Kingdom and nation ranks are determined by their might. Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations`\
+The default equation has resource points and the member count as its main factors. It's recommended to use `+` operators to keep this number low.\
+Currently, there are no daily rewards for top kingdoms.
+
 ### Nexus
 A nexus block is a [structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structure) that is the most important thing in your kingdom.\
 Almost everything in your kingdom can be accessed and modified from your nexus such as ranks, upgrades, turret and structure shops, member list and etc...\
