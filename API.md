@@ -105,6 +105,13 @@ public class TurretGhasterBlaster extends RangedTurret { // RangedTurret extend 
 
 ```java
 public class TurretGhasterBlaster extends TurretTypeRanged { // TurretTypeRanged extend TurretType
+    public TurretGhasterBlaster () {
+        super("ghasterblaster", false, true);
+    }
+
+    @Override
+    public boolean activate(TurretActivateEvent event) { ... }
+
     @Override
     public void serialize(JsonObject json, Turret turret, Type type, JsonSerializationContext context) {
         GhasterBlaster rangedTurret = (GhasterBlaster) turret;
