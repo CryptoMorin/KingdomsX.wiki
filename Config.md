@@ -2,6 +2,8 @@ Most of the config options are explained in their file. Please read those explan
 There are some useful methods you can use in the config files.
 * Setting a message option to `~` or `null` will not send that message, if you set it to `""` it'll still send an empty line.
 * You can use `\n` line break to break lines for messages.
+* All the Minecraft materials that can be used can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+* All the Minecraft sounds that can be used can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
 * All the config options in the config that represent a time, support time suffixes. The default time suffix is seconds. Some time suffixes:
   * `s`, `sec`, `secs`, `seconds`
   * `m`, `min`, `mins`, `minutes`
