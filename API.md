@@ -82,10 +82,10 @@ Now you might ask why extractors have their own kingdom item object but not powe
 ### Example
 Now let's make a complicated turret.
 ```java
-public class GhasterBlaster extends RangedTurret { // RangedTurret extend Turret
+public class TurretGhasterBlaster extends RangedTurret { // RangedTurret extend Turret
     private int blasts = 0;
     private int durability = 1000;
-    public GhasterBlaster (KingdomItemStyle type, SimpleLocation location) {
+    public GhasterBlasterTurret(KingdomItemStyle type, SimpleLocation location) {
           super(type, location);
     }
 
@@ -102,8 +102,9 @@ public class GhasterBlaster extends RangedTurret { // RangedTurret extend Turret
     public void setBlasts(int blasts) { this.blasts = blasts; }
 }
 ```
-public class GhasterBlasterType extends TurretTypeRanged { // TurretTypeRanged extend TurretType
+
 ```java
+public class TurretGhasterBlaster extends TurretTypeRanged { // TurretTypeRanged extend TurretType
     @Override
     public void serialize(JsonObject json, Turret turret, Type type, JsonSerializationContext context) {
         GhasterBlaster rangedTurret = (GhasterBlaster) turret;
@@ -129,6 +130,66 @@ public class GhasterBlasterType extends TurretTypeRanged { // TurretTypeRanged e
         if (tag != null) turret.setData(tag);
         return turret;
     }
+```
+
+Now let's register our turret type now.
+```java
+register(new TurretGhasterBlaster());
+```
+Our style is automatically registered.
+
+Now in our Turrets folder let's add `blaster.yml` file
+```yml
+name: "&0Ghaster&cBlaster"
+type: arrow
+cost: 300
+max-level: 3
+hologram:
+  1:
+    lines:
+      - "&8-=[ &0Ghaster&cBlaster &8]=-"
+    height: 1
+placing:
+  whitelist: true
+  blocks:
+    - CONTAINS:FENCE
+    - CONTAINS:WALL
+range: 7 + lvl
+cooldown: 8 - lvl
+max-targets: min(2, 1 + (lvl + 1))
+max-ammo: lvl * 2000
+upgrade-cost: lvl * 80
+fire: 1
+particle: ~
+effects:
+  1: []
+projectile:
+  1: FIREBALL
+speed: 1 + (lvl * 0.8)
+damage: lvl * 4
+
+block:
+  1: PLAYER_HEAD
+skull:
+  1: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmNlZGVjMDRkMjM4MGNkNzcwMjdmOWQ0NDQ1NWM5OGI3ZWRjNWY2NjRjYTBkZDMwYTYxMDY5MDM5MTUzOTFkYiJ9fX0="
+  2: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmQzNzI4NTc5MzEzMWVkNzU1ZjFiMDA5OGYyOWRkNDEzZDY3NjU2YjYyMDg3Mjg5MzU0OTJiNDliMWQwZDRiYSJ9fX0="
+item:
+  1:
+    name: "&0Ghaster&cBlaster Turret"
+    material: FIRE_CHARGE
+    lore:
+      - "&6A similar turret as flame"
+      - "turret but really fast with multiple targets."
+      - ""
+      - "&9Attributes&8:"
+      - "&7⚫ &2Level&8: &6%level_roman%"
+      - "&7⚫ &2Ammo&8: &6%ammo%"
+      - "&7⚫ &2Range&8: &6%range%"
+      - "&7⚫ &2Max Targets&8: &6%max_targets%"
+      - "&7⚫ &2Max Ammo&8: &6%max_ammo%"
+      - "&7⚫ &2Cooldown&8: &6%cooldown%"
+      - "&7⚫ &2Speed&8: &6%speed%"
+      - "&7⚫ &2Damage&8: &6%damage%"
 ```
 ___
 <br>
