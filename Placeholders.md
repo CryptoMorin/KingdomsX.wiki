@@ -25,10 +25,20 @@ ___
 # Placeholders
 If you don't have a kingdom, all the text (string) placeholder will output an empty text (no spaces) and all the number placeholders will give 0 with a few exceptions.
 
+RANK_NODE, RANK_NAME, RANK_COLOR, RANK_SYMBOL, RANK_PRIORITY, RANK_MAX_CLAIMS
+### Players
 Placeholder | Description
 --- | ---
 `%kingdoms_chat_channel%` | Your current chat channel name.
 `%kingdoms_tax%` | The amount of money you have to pay to your kingdom.
+`%kingdoms_rank_node%` | Your kingdom's rank node.
+`%kingdoms_rank_name%` | Your kingdom's rank name.
+`%kingdoms_rank_color%` | Your kingdom's rank color.
+
+___
+### Kingdoms
+Placeholder | Description
+--- | ---
 `%kingdoms_name%` | Your kingdom name.
 `%kingdom_lore%` | Your kingdom lore that can be set from `/k lore`
 `%kingdoms_members%` | Your kingdom members count.
@@ -49,7 +59,11 @@ Placeholder | Description
 `%kingdoms_pacifist%` | `true` if pacifism mode is enabled for this kingdom, otherwise `false`.
 `%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins.
 `%kingdoms_server_kingdom_tax%` | The amount of money your kingdom has to pay to server for taxes.
-`%kingdoms_server_nation_tax%` | The amount of money your nation has to pay to server for taxes.
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
-`kingdoms.lands.<amount>` | Players with this permission will give <amount> extra lands if they join a kingdom.
+
+___
+### Nations
+Placeholder | Description
+--- | ---
+`%kingdoms_server_nation_tax%` | The amount of money your nation has to pay to server for taxes.
