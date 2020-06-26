@@ -16,4 +16,4 @@ Unfortunately protecting doesn't work for doors.
 ### [Everyone]
 There are two types of [Everyone] tags that you can use to protect your chest. The protection process is the same, except you have to write a different thing in the first line:
 * `[everyone]` Everyone in your kingdom can access this chest, but cannot break it.
-* `[everyone*]` Everyone can access this chest, whether their in your kingdom or not, but they cannot break it.
+* `[everyone*]` Everyone can access this chest, whether they're in your kingdom or not, but they cannot break it.
