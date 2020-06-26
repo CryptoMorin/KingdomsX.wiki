@@ -44,7 +44,7 @@ Structure structure = land.getStructure();
 SimpleLocation = simpLocation = new SimpleLocation(player.getLocation());
 Turret turret = land.getTurrets().get(simpLocation);
 ```
-
+___
 <br>
 
 # Turrets & Structures
@@ -79,6 +79,67 @@ but for an `Extractor`
 
 Now you might ask why extractors have their own kingdom item object but not powercells? Because extractors save data such as the last collected time milliseconds, but powercells don't need to store any information.
 
+### Example
+Now let's make a complicated turret.
+```java
+public class GhasterBlaster extends RangedTurret { // RangedTurret extend Turret
+    private int blasts = 0;
+    private int durability = 1000;
+    public GhasterBlaster (KingdomItemStyle type, SimpleLocation location) {
+          super(type, location);
+    }
+
+    @Override
+    public void activate(LivingEntity target, Kingdom kingdom) {
+        super.activate(target, kingdom);
+        target.setVelocity(new Vector(0, blasts, 0));
+        blasts++;
+        durability--;
+        if (durability == 0) remove(getLand());
+    }
+
+    public int getBlasts() { return blasts; }
+    public void setBlasts(int blasts) { this.blasts = blasts; }
+}
+```
+public class GhasterBlasterType extends TurretTypeRanged { // TurretTypeRanged extend TurretType
+```java
+    @Override
+    public void serialize(JsonObject json, Turret turret, Type type, JsonSerializationContext context) {
+        GhasterBlaster rangedTurret = (GhasterBlaster) turret;
+        super.serialize(json, turret, type, context);
+        json.addProperty("ammo", rangedTurret.getAmmo());
+        json.addProperty("blasts", rangedTurret.getBlasts());        
+    }
+
+    @Override
+    public Turret deserialize(KingdomItemStyle style, JsonObject json, Type type, JsonDeserializationContext context) throws JsonParseException {
+        GhasterBlaster turret = new GhasterBlaster(style, null);
+        turret.setLevel(json.get("level").getAsInt());
+        turret.setAmmo(json.get("ammo").getAsInt());
+        turret.setBlasts(json.get("blasts").getAsInt());
+        turret.setHolograms(context.deserialize(json.get("holograms"), new TypeToken<List<UUID>>() {
+        }.getType()));
+        return turret;
+    }
+
+    @Override
+    public Turret build(KingdomItemStyle style, SimpleLocation location, KingdomPlayer kp, NBTWrappers.NBTTagCompound tag) {
+        Turret turret = new GhasterBlaster(style, location);
+        if (tag != null) turret.setData(tag);
+        return turret;
+    }
+```
+___
 <br>
 
 # Metadata
+It's similar to Bukkit's metadata except it's specifically made for kingdoms and **stays** after restarts.\
+All the main kingdom objects support metadata:
+* KingdomPlayer
+* Land
+* Kingdom
+* Nation
+
+Metadata is simply a map with the key as the string and the value as an object.\
+To modify this list, use `getMetadata()` method.
