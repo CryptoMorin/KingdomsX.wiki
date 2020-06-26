@@ -28,7 +28,7 @@ Notice that some objects have `getKingdomId()` method, this method is highly rec
 For example instead of doing `KingdomPlayer#getKingdom().equals(Kingdom)` do `Kingdom#isMember(Player)` or `KingdomPlayer#getKingdomId().equals(kingdomId)`
 
 #### Getting Lands, Structures & Turrets
-Kingdoms save locations (other than kingdom and nation home locations) in `SimpleLocation` and `SimpleChunkLocation` objects for memory performance.\
+Kingdoms save locations (other than kingdom and nation home locations) in `SimpleLocation` and `SimpleChunkLocation` objects for memory performance.
 * **SimpleLocation** is the simplified version of `Location`
 * **SimpleChunkLocation** is the simplified version of `Chunk`
 
