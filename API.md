@@ -2,10 +2,10 @@ Kingdoms API is one of the things that was reconsidered a lot when it was being 
 Anyone with basic Java knowledge can use the API.\
 The API will definitely change if needed without hesitation, so some plugins might break after API updates.
 
-Currently Kingdoms has no maven repo, the best thing to do is to just import the JAR directly.\
-Add `Kingdoms` to your `plugin.yml` -> `softdepend`
+Currently, Kingdoms has no Maven repository. The best thing to do is to just import the JAR directly.\
+Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 
-All the objects have optimized `equals` and `hashCode` method that can be used.
+All the objects have optimized `equals` and `hashCode` methods that can be used.
 
 # Basics
 
@@ -44,6 +44,20 @@ Structure structure = land.getStructure();
 SimpleLocation = simpLocation = new SimpleLocation(player.getLocation());
 Turret turret = land.getTurrets().get(simpLocation);
 ```
+
+### Getting Top Kingdoms & Nations
+Top kingdoms and nations depend on their [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#might).
+
+```java
+// Kingdoms
+List<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get).collect(Collectors.toList());
+List<Kingdom> top = kingdoms.stream().sorted(Kingdom.getTopComparator().reversed()).collect(Collectors.toList());
+
+// Nations
+List<Nation> nations = DataHandler.get().getNationManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get).collect(Collectors.toList());
+List<Nation> top = nations.stream().sorted(Nation.getTopComparator()).collect(Collectors.toList());
+```
+
 ___
 <br>
 
