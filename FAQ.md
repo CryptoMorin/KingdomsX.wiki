@@ -1,0 +1,21 @@
+### Why is Kingdoms Premium?
+Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
+
+### Support for 1.8 and lower versions
+Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's more than 7 years old.\
+Almost 40% of the plugin features will stop working on this version and it's incredibly hard to maintain.\
+The only reason 1.9 and versions above are supported are because they're easier to maintain. I always recommend using the latest Spigot version.\
+
+If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
+Another reason I get is that, "1.8 is more stable". This is just an excuse. 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses more resources is because of the newly added features which is completely normal.
+
+### Why players can't pickup turrets and structure items?
+Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
+If you like an admin to bypass this, give them `kingdoms.creative.pickup` permission.
+
+### Why my turrets aren't shooting?
+Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
+
+### Duplicated Chat
+If you want to use another chat plugin other than kingdom's built-in system, you have to go to `config.yml` -> `chat` -> `global-channel` -> `format` -> `false`\
+Most people use another plugin because the support hovering on messages. Kingdoms also support that too if you want to use it.
