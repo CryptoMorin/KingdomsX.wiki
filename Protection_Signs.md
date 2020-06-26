@@ -4,7 +4,7 @@ You can protect your containers with a single from others, add groups or use eve
 You can protect any container such as chests, furnaces, hoppers and etc... (except ender chests since there is no reason to protect them)\
 All the blocks and protection mechanics can be changed in `config.yml` -> `protection-signs`
 
-#### Protecting
+### Protecting
 To protect a chest, put any sign on it and type `[protect]`, `[protected]`, `[private]` or `private` in the first line. If the chest is successfully protected, the sign will change.\
 The easiest way to protect your chest is to sneak and left-click a chest with any sign in your hand. This method even works in creative and is quite quick.
 
@@ -13,7 +13,7 @@ You can add other players to your chest group by right-clicking on the sign. Aft
 
 Unfortunately protecting doesn't work for doors.
 
-#### [Everyone]
+### [Everyone]
 There are two types of [Everyone] tags that you can use to protect your chest. The protection process is the same, except you have to write a different thing in the first line:
 * `[everyone]` Everyone in your kingdom can access this chest, but cannot break it.
 * `[everyone*]` Everyone can access this chest, whether their in your kingdom or not, but they cannot break it.
