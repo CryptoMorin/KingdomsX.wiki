@@ -78,6 +78,18 @@ List<Nation> nations = DataHandler.get().getNationManager().getCache().getOrigin
                     .sorted(Nation.getTopComparator()).collect(Collectors.toList());
 ```
 
+### Useful Methods
+```java
+// Kingdom (& usually Nations)
+public CompletableFuture<List<Structure>> getAllStructures(): Gets all the structures in the kingdom lands.
+public @NonNull Land claim(KingdomPlayer claimer, @NonNull SimpleChunkLocation loc): Claims a land.
+public Pair<Long, Set<ItemStack>> addToResourcePoints(Collection<ItemStack> donations): Converts items to resource points.
+public List<Kingdom> getKingdomsWithRelation(KingdomRelation relation): Gets all the kingdoms with a particular relation with the current kingdom. For example getting all the allies.
+
+// KingdomPlayer
+public boolean hasPermission(KingdomPermission permission): Checks if the kingdom rank of this player has a specific permission.
+```
+
 ___
 <br>
 
