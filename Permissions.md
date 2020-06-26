@@ -40,3 +40,8 @@ Permission | Description
 `kingdoms.protection-signs.break` | Break any protected blocks or signs.
 `kingdoms.debug` | Permission to view debug messages. Debug messages are quite rare in the plugin.
 `kingdoms.creative.pickup` | Pickup structures and turrets in creative mode.
+`kingdoms.silent.leave` | Leave the server without the leave message.
+`kingdoms.silent.join` | Join the server without the join message.
+`kingdoms.flight.damage` | Player flight will not be disabled after taking damage.
+`kingdoms.flight.lands` | Player flight will not be disabled while entering lands other than the player's kingdom.
+`kingdoms.flight.nearby-enemies` | Player flight will not be disabled if an enemy is nearby.
