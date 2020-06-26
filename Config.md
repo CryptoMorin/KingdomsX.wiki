@@ -46,4 +46,16 @@ Standard way of naming this is to follow IETF language tags from [IETF](https://
 All the language files are made by the community, they're not guaranteed to be 100% accurate and complete. If you translated the plugin, you can contact me and I'll add it to the plugin.
 
 # GUIs
-GUIs are the same a language files except they don't automatically add new options since their 100% customizable.
+GUIs are the same a language files except they don't automatically add new options since their 100% customizable.\
+
+#### Main Options
+* `title:` The title of the GUI.
+* `rows:` The rows of the GUI, it can be from `1` to `9`
+* `type:` If no rows is specified, a type will be used. You can see all the types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html).
+* `sound:` Sound when the GUI opens. Format is `sound: <type>, [volume], [pitch]`
+* `message:` Message when the GUI opens.
+* `commands:` Commands executed when the GUI opens.
+* `interactable:` Interactable slots of this GUI. If it only contains one slot and that number is lower than zero, then the list will act as a blacklist.
+
+#### Item Options
+Coming soon...
