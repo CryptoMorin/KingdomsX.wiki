@@ -9,11 +9,11 @@ The only reason 1.9 and versions above are supported are because they're easier 
 If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
 Another reason I get is that, "1.8 is more stable". This is just an excuse. 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses more resources is because of the newly added features which is completely normal.
 
-### Why players can't pickup turrets and structure items?
+### Why players can't pickup turret and structure items?
 Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
 If you like an admin to bypass this, give them `kingdoms.creative.pickup` permission.
 
-### Why my turrets aren't shooting?
+### Why aren't my turrets shooting?
 Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
 
 ### Duplicated Chat
