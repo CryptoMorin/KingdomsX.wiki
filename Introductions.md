@@ -17,7 +17,7 @@ Shields costs and duration can be modified from `guis -> structures -> nexus -> 
 ### Resource Points
 Resource points are kingdoms currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
 They can be produced from the **Resource Points Converter** in the Nexus. Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **back** button.\
-Some items are blacklisted from converting to avoid mistakes and cheating.\
+Some items are blacklisted from converting to avoid mistakes and cheating.
 
 You can get one resource point for every 5 non-special items you put in the converter. Special items such as diamonds, emeralds, gold and etc... give a specific amount of resource points per item.
 
@@ -33,7 +33,7 @@ Currently, there are no daily rewards for top kingdoms.
 A nexus block is a [structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structure) that is the most important thing in your kingdom.\
 Almost everything in your kingdom can be accessed and modified from your nexus such as ranks, upgrades, turret and structure shops, member list and etc...\
 If another non-ally kingdom mines your nexus, it'll take a certain amount of resource points from your kingdom, so it's important to cover your nexus properly.
-There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.\
+There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.
 
 <br>
 
