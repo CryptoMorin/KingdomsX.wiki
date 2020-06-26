@@ -24,16 +24,27 @@ Short Placeholder | Fancy Placeholder | Value | Short Output | Fancy Output
 ___
 # Placeholders
 If you don't have a kingdom, all the text (string) placeholder will output an empty text (no spaces) and all the number placeholders will give 0 with a few exceptions.
-
-RANK_NODE, RANK_NAME, RANK_COLOR, RANK_SYMBOL, RANK_PRIORITY, RANK_MAX_CLAIMS
+ 
 ### Players
 Placeholder | Description
 --- | ---
 `%kingdoms_chat_channel%` | Your current chat channel name.
+`%kingdoms_joined%` | The time that you joined your kingdom.
+`%kingdoms_last_donation_time%` | Last time you donated resource points to your kingdom.
+`%kingdoms_total_donations%` | Your total resource points donations to your kingdom.
 `%kingdoms_tax%` | The amount of money you have to pay to your kingdom.
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
 `%kingdoms_rank_color%` | Your kingdom's rank color.
+`%kingdoms_rank_symbol%` | Your kingdom's rank symbol.
+`%kingdoms_rank_priority%` | Your kingdom's rank priority. 0 is king and the maximum number is the member rank.
+`%kingdoms_rank_max_claims%` | Maximum amount of lands your rank can claim in your kingdom.
+`%kingdoms_nation_rank_node%` | Your nation's rank node.
+`%kingdoms_nation_rank_name%` | Your nation's rank name.
+`%kingdoms_nation_rank_color%` | Your nation's rank color.
+`%kingdoms_nation_rank_symbol%` | Your nation's rank symbol.
+`%kingdoms_nation_rank_priority%` | Your nation's rank priority. 0 is king and the maximum number is the member rank.
+
 
 ___
 ### Kingdoms
@@ -62,8 +73,18 @@ Placeholder | Description
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
 
+    NATION, NATION_KINGDOMS, NATION_BANK, NATION_RESOURCE_POINTS, NATION_MIGHT, NATION_CAPITAL, NATION_TAX, NATION_MEMBERS,
+
 ___
 ### Nations
 Placeholder | Description
 --- | ---
+`%kingdoms_nation%` | Your kingdom's nation name.
+`%kingdoms_nation_kingdoms%` | The amount of kingdoms that are in your nation.
+`%kingdoms_nation_spawn%` | Your kingdom's nation spawn location.
+`%kingdoms_nation_bank%` | Kingdom bank money balance.
+`%kingdoms_nation_resource_points%` | Nation resource points.
+`%kingdoms_nation_might%` | Nation might rank.
+`%kingdoms_nation_capital%` | Nation's capital kingdom name.
+`%kingdoms_nation_tax%` | Nation's tax for kingdoms.
 `%kingdoms_server_nation_tax%` | The amount of money your nation has to pay to server for taxes.
