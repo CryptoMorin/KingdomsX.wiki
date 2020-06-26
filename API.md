@@ -103,6 +103,8 @@ public class TurretGhasterBlaster extends RangedTurret { // RangedTurret extend 
 }
 ```
 
+<br>
+
 ```java
 public class TurretGhasterBlaster extends TurretTypeRanged { // TurretTypeRanged extend TurretType
     public TurretGhasterBlaster () {
@@ -139,16 +141,18 @@ public class TurretGhasterBlaster extends TurretTypeRanged { // TurretTypeRanged
     }
 ```
 
-Now let's register our turret type now.
+Now let's register our turret type.
 ```java
 register(new TurretGhasterBlaster());
 ```
 Our style is automatically registered.
 
+<br>
+
 Now in our Turrets folder let's add `blaster.yml` file
 ```yml
 name: "&0Ghaster&cBlaster"
-type: arrow
+type: ghasterblaster
 cost: 300
 max-level: 3
 hologram:
