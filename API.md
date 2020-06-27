@@ -259,5 +259,5 @@ All the main kingdom objects support metadata:
 * Kingdom
 * Nation
 
-Metadata is simply a map with the key as the string and the value as an object.\
-To modify this list, use `getMetadata()` method.
+Metadata is simply a map with the key as a string and the value as an object.\
+To modify this map, use `getMetadata()` method. Some custom data objects might not be stored correctly. Please check your data once to see if the data is stored the way you expected or it might lead to some data corruptions.
