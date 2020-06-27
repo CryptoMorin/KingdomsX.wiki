@@ -1,4 +1,4 @@
-### Why is Kingdoms Premium?
+### Can I get the plugin for free?
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
 
 ### Support for 1.8 and lower versions
