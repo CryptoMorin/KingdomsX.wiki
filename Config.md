@@ -44,7 +44,7 @@ You can change the colors if you want.
 After translating your language file, place your translated file in the plugin's folder.
 The file's name should be the same as the option below without the .yml file extension.
 Some of these language files are outdated.
-Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use (ISO-639-1)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes] codes.
+Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes.
 All the language files are made by the community, they're not guaranteed to be 100% accurate and complete. If you translated the plugin, you can contact me and I'll add it to the plugin.
 
 # GUIs
