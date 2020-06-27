@@ -21,8 +21,8 @@ An ideal permission plugin suitable for any server is [LuckPerms](https://www.sp
 ___
 ### Admin Mode
 The plugin has an easy way to access everything in the plugin with just a single command.\
-`/k admin toggle` with toggle the admin mode and you'll be able to access all the kingdom permissions.\
-This mode will also stay after logins. You can change this in `config.yml` -> `keep-admin-mode`
+`/k admin toggle` will toggle admin mode and you'll be able to access all the kingdom permissions.\
+This mode will not stay after logins. You can change this in `config.yml` -> `keep-admin-mode`
 
 <br>
 
