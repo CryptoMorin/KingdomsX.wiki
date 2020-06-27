@@ -18,7 +18,7 @@ For example in **/k visualize permanent** command, the `permanent` is a command 
 If your permission plugin supports wildcards `*` you can use that as well. For example **kingdoms.command.admin.***\
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
 
-To take away the default permissions given to player, you have to give them a negative permission. Different permission plugins have different ways of doing these, it's always recommended to use the plugin's command to do these.\
+To take away the default permissions given to players, you have to give them a negative permission. Different permission plugins have different ways of doing this. It's always recommended to use the plugin's commands to do these.\
 For example, to take **kingdoms.command.home** permission using LuckPerms, you need to do **/lp group <group> permission unset kingdoms.command.home**
 
 ___
