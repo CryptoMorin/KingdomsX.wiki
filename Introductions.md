@@ -21,7 +21,7 @@ Some items are blacklisted from converting to avoid mistakes and cheating.
 
 You can get one resource point for every 5 non-special items you put in the converter. Special items such as diamonds, emeralds, gold and etc... give a specific amount of resource points per item.
 
-All of these behaviours can be modified in config.yml **resource-points** section.
+All of these behaviours can be modified in `config.yml` -> `resource-points` section.
 
 
 ### Might
@@ -38,7 +38,7 @@ There are also some options in **invasions.yml** that can change the invasion be
 <br>
 
 # Nations
-A nation is a group of kingdoms that share the same relation attributes. Nations are quite similar to kingdoms except they don't have any upgrades.
+A nation is a group of kingdoms that share the same relation attributes. They're made as a replacement for kingdom relations, however having a relation with another kingdom outside of the nation is still possible. Nations are quite similar to kingdoms except they don't have any upgrades.
 The kingdom that created the nation, is called the **capital**. The king of the capital is the king of the nation.\
 Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.
 
@@ -61,5 +61,6 @@ Nation zones are not shown in the map.
 <br>
 
 # Taxes
-This is a tree showing how the overall tax process works. Yes, the design isn't really appealing...
+This is a tree showing how the overall tax collection process works. Yes, the design isn't really appealing...
+
 ![Kingdom Taxes](https://imgur.com/3KsxBRx.png)
