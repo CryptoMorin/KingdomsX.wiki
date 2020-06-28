@@ -4,6 +4,7 @@ There are some useful methods you can use in the config files.
 * You can use `\n` line break to break lines for messages.
 * All the Minecraft materials that can be used can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 * All the Minecraft sounds that can be used can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volumes start from `0.0` to `1.0` Any number higher than that will just increase the radius the player can hear the sound from, normal is `1.0`. Pitch starts from `0.5` to `2.0` normal is `1.0`
+* Surprisingly one thing that some people don't know, is that you can use **Ctrl + F** to search for something in a file. This is useful for searching for config options or language entries. If you didn't know this, Google **Ctrl + Z** and **Ctrl + R** as well.
 * All the config options in the config that represent a time, support time suffixes. The default time suffix is seconds. Some time suffixes:
   * `s`, `sec`, `secs`, `seconds`
   * `m`, `min`, `mins`, `minutes`
