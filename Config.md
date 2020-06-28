@@ -43,7 +43,14 @@ Config files don't automatically add new options for outdated configs, they use 
 
 # Language File
 The default language file is `en.yml` which is not saved in the plugin, it's generated automatically.\
-Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead.
+Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead.\
+
+All the language entries support:
+* Chat Colors
+* Line Breaks **\n** (it also keeps the color for the next line)
+* Complex Messages
+* Internal & External Placeholders
+* Removal (by setting it to an empty text string '' or "")
 
 When translating language files, you shouldn't translate placeholders of course. And you should not change how the sentence is worded (except if it makes it easier in that particular language)\
 You can change the colors if you want.
