@@ -2,7 +2,7 @@ Installing the plugin is quite easy. It's the same as any other plugins.
 The plugin doesn't need internet access or any other dependencies.
 
 However you have to have the basic requirements a Spigot plugin needs.
-- **Java 8 or 11** - It'd be better if you use the JDK. If your host uses the JRE instead of JDK, conditional GUIs will not work.
+- **Java 8 or 11** - It'd be better if you use the JDK. If your host uses the JRE instead of JDK, conditional GUIs will not work. If you use Java 11 you're definitely using the JDK, because there is no JRE for Java 11
 - **Minecraft Version** - The plugin is compatible for 1.9-1.15 note that you'll get all the plugin features only on the latest Minecraft version.
 - **Spigot** - Your server must be a **Spigot** server. The plugin will not work on Bukkit. However it *should* work on Paper or any other Spigot forks.
 
