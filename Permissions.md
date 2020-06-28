@@ -8,6 +8,7 @@ Command | Permission
 **/k fly** | kingdoms.command.fly
 **/k show** | kingdoms.command.show
 **/k info** | kingdoms.command.show
+**/k nation spawn** | kingdoms.command.nation.spawn
 **/k admin disband** | kingdoms.command.admin.disband
 **/k admin unclaim** | kingdoms.command.admin.unclaim
 **/k admin nation disband** | kingdoms.command.admin.nation.disband
