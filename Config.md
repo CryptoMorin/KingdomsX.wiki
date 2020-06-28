@@ -55,6 +55,7 @@ All the language files are made by the community, they're not guaranteed to be 1
 
 # GUIs
 GUIs are the same a language files except they don't automatically add new options since their 100% customizable.\
+If your GUI options is not working that means your Java version is JRE instead of JDK.
 
 #### Main Options
 * `title:` The title of the GUI.
