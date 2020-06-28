@@ -5,7 +5,7 @@ The API will definitely change if needed without hesitation, so some plugins mig
 Currently, Kingdoms has no Maven repository. The best thing to do is to just import the JAR directly.\
 Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 
-All the objects have optimized `equals` and `hashCode` methods that can be used.
+All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just be following your IDE's auto completion. Take a look at some examples at the end of the page.
 
 # Basics
 
@@ -261,3 +261,66 @@ All the main kingdom objects support metadata:
 
 Metadata is simply a map with the key as a string and the value as an object.\
 To modify this map, use `getMetadata()` method. Some custom data objects might not be stored correctly. Please check your data once to see if the data is stored the way you expected or it might lead to some data corruptions.
+
+___
+<br>
+
+# Examples
+We're going to take a look at some examples that are only a little harder to find for developers.
+
+#### Opening Map
+This method is completely async.
+```java
+Player player = ...;
+new MapDisplay(player, 10, 10);
+```
+
+#### Claiming a Land
+```java
+Player player = ...;
+Location location = player.getLocation();
+KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+if (!kp.hasKingdom()) return;
+
+// WorldGuard Support
+if (ServiceHandler.isLocationInRegion(loc)) return;
+SimpleChunkLocation simpLocation = new SimpleChunkLocation(loc);
+Land land = Land.getLand(location);
+if (land != null && !land.isClaimed()) kp.getKingdom().claim(kp, simpLocation);
+```
+
+#### Resource Points Donation
+```java
+Player player = ...;
+KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+
+Pair<Long, Set<ItemStack>> result = kingdom.addToResourcePoints(rp.getInteractableItems());
+Map<Integer, ItemStack> drop = player.getInventory().addItem(result.getValue().toArray(new ItemStack[0]));
+
+drop.forEach((x, z) -> player.getWorld().dropItemNaturally(player.getLocation(), z));
+kp.setLastDoantionTime(System.currentTimeMillis());
+```
+
+#### Taxes
+```java
+OfflinePlayer player = ...;
+KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+Kingdom kingdom = kp.getKingdom();
+
+Pair<Boolean, Double> result = kingdom.payTaxes(player);
+result.getKey(); // Could pay?
+result.getValue(); // Tax amount the player paid.
+
+if (!kingdom.hasNation()) return;
+Nation nation = kingdom.getNation();
+nation.payTaxes(kingdom);
+```
+
+### Placing Turrets
+```java
+// You can leave the kp and nbt data as null if you don't have it.
+Land land = ...;
+Turret turret = type.getType().build(type, location, kp, nbt);
+land.getTurrets().put(location, turret);
+turret.spawnHologram(land.getKingdom());
+```
