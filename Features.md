@@ -10,12 +10,10 @@ Members of the kingdom need to strategize while invading another kingdom and pre
 
 # Turrets & Structures
 
-## Turrets
 Turrets are stationary blocks that protect your kingdom against invaders. These turrets also work on mobs.\
 They have levels and ammos, their behavior can be changed via kingdoms relation settings and Regulator structures.
 You can even add your own turrets with different settings and GUIs.
 
-## Structures
 Structures are stationary blocks that can do different functions from protecting your lands to producing resource points and shops.
 
 # Interactive Help Pages & Map
