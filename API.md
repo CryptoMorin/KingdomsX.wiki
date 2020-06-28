@@ -392,6 +392,8 @@ public class ChampionAbilityBoom extends ChampionAbility implements Listener {
 
         Entity champion = event.getEntity();
         Player player = event.getInvasion().getInvader().getPlayer();
+        // A much better way of getting the player is:
+        player = (Player) event.getDamager();
         player.getWorld().createExplosion(player.getLocation(), 3f);
     }
 }
