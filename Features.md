@@ -1,7 +1,7 @@
 Kingdoms aims to provide a lot more core features than other plugins such as Factions and Towny. Kingdoms is mostly for PvP servers, but you can still enjoy the plugin core features without the PvP mechanics. Although the most fun comes from the PvP part.
 
 Here's a brief list of Kingdoms main features.\
-For specific details please refer to the main section for that specific topic in the wiki.
+This is just an overview of the main features, for specific details please refer to the main section for that specific topic in the wiki.
 
 # Invasion
 Kingdoms is mostly known for its PvP features such as the invasion and turrets system.
@@ -63,6 +63,10 @@ Chat channels for global, kingdom and ally. Chat formats support hover messages 
 There are many conditioned formats for kingdoms such as whether the player has a kingdom/nation or not.
 
 The same for join and leave messages. These are to show different messages for kingdoms that are in the same kingdom.
+
+# Customization
+Kingdoms is extremely customizable in different aspects, allowing server owners to make unique mechanics and provide plugin developers with an easy API to implement their own features.\
+The plugin even provides different ways to make it easier for server owners to use these features.
 
 # Custom Ranks & Relations
 You can make your own ranks in your kingdom and nations! Edit their node, name, color, symbol and etc... for every rank.\
