@@ -47,10 +47,10 @@ Language files automatically add new entries to their list, however they don't r
 
 All the language entries support:
 * Chat Colors
-* Line Breaks **\n** (it also keeps the color for the next line)
+* Line Breaks **\n** (It also keeps the color for the next line.)
 * Complex Messages
 * Internal & External Placeholders
-* Removal (by setting it to an empty text string '' or "")
+* Complete Removal (by setting it to an empty text string **''** or **""**)
 
 When translating language files, you shouldn't translate placeholders of course. And you should not change how the sentence is worded (except if it makes it easier in that particular language)\
 You can change the colors if you want.
