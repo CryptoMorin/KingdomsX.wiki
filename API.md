@@ -316,7 +316,7 @@ Nation nation = kingdom.getNation();
 nation.payTaxes(kingdom);
 ```
 
-### Placing Turrets
+#### Placing Turrets
 Same process for structures.
 ```java
 Block block = ...;
@@ -345,4 +345,55 @@ if (tag != null) return;
 tag = nbt.get(TurretType.METADATA, NBTType.STRING);
 if (tag != null) return;// It's a turret.
 // If it ever passed the above check then I don't know what the hell you did to the item.
+```
+
+#### Invasions
+Checking if a player is invading or an entity is a champion.
+```java
+Entity entity = ...;
+if (entity.hasMetadata(Invasion.METADATA)) {
+   if (entity instanceof Player) // invader
+   else // champion
+}
+```
+
+Getting the land under attack.
+```java
+// From players:
+Player player = ...;
+KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+Land land = kp.getInvading();
+
+// From entity (champions):
+Entity entity = ...;
+Land land = Invasion.getLandFromSession(entity);
+```
+
+Getting invasion stuff from land.
+```java
+Land land = ...;
+Invasion invasion = land.getInvasion();
+if (invasion.getChampion().isValid()) invasion.end(KingdomInvadeEndEvent.InvasionResult.TIMES_UP);
+```
+
+#### Champion Abilities
+```java
+public class ChampionAbilityBoom extends ChampionAbility implements Listener {
+    public ChampionAbilityResistance() {
+        super(ChampionUpgrade.THOR);
+    }
+
+    @EventHandler
+    public void onDamage(KingdomInvadeAttackEvent event) {
+        if (cantUse(event.getInvasion().getDefender().getKingdom())) return;
+        if (event.isAttackerChampion()) return;
+        if (!MathUtils.hasChance(10) return;
+        if (callEvent(event.getInvasion())) return;
+
+        Entity champion = event.getEntity();
+        Player player = event.getInvasion().getInvader().getPlayer();
+        player.getWorld().createExplosion(player.getLocation(), 3f);
+    }
+}
+new ChampionAbilityBoom();
 ```
