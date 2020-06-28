@@ -317,10 +317,32 @@ nation.payTaxes(kingdom);
 ```
 
 ### Placing Turrets
+Same process for structures.
 ```java
+Block block = ...;
+SimpleLocation location = new SimpleLocation(block);
+
 // You can leave the kp and nbt data as null if you don't have it.
-Land land = ...;
+Land land = location.toSimpleChunkLocation().getLand();
 Turret turret = type.getType().build(type, location, kp, nbt);
+
 land.getTurrets().put(location, turret);
 turret.spawnHologram(land.getKingdom());
+```
+
+#### Kingdom Items
+```java
+ItemStack item = ...;
+NBTWrappers.NBTTagCompound nbt = ItemNBT.getTag(item);
+nbt = nbt.getCompound(Kingdoms.NBT);
+
+// It's not a kingdom item!
+if (nbt == null) return;
+String tag = nbt.get(StructureType.METADATA, NBTType.STRING);
+// It's a structure.
+if (tag != null) return;
+
+tag = nbt.get(TurretType.METADATA, NBTType.STRING);
+if (tag != null) return;// It's a turret.
+// If it ever passed the above check then I don't know what the hell you did to the item.
 ```
