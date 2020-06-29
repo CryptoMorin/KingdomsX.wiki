@@ -265,8 +265,20 @@ ___
 
 Event | Description
 --- | ---
-`KingdomCreateEvent` | Called when a kingdom is created via test
-`test2` | test3
+`KingdomCreateEvent` | Called when a kingdom is created via test /k create (`Kingdom(UUID id, UUID king)` constructor)
+`KingdomDisbandEvent` | Called when a kingdom is disbanded either from /k disband, taxes or inactivities. (`Kingdom#disband()`)
+`KingdomRelationshipChangeEvent` | Called when a kingdom relationship changes from commands. (`Kingdom#acceptRelationShipRequest(...)`
+`KingdomSetHomeEvent` | Called when a player sets/changes their kingdom home (`Kingdom#setHome()`)
+`OpenProtectedBlockEvent` | Called when a player opens a protected block using protection signs.
+`ChampionAbilityEvent` | Called when a champion uses an ability.
+`KingdomInvadeAttackEvent` | Called when either the champion or the player attack each other.
+`KingdomInvadeEndEvent` | Called when an invasion ends with the invasion results and reason.
+`KingdomPreInvadeEvent` | Called before the cooldown of /k invade starts.
+`KingdomInvadeEvent` | Called after the cooldown of /k invade command.
+`KingdomJoinEvent` | Called when someone join a kingdom.
+`KingdomLeaveEvent` | Called when someone leaves a kingdom.
+`LandChangeEvent` | Called when someone goes from a land to another land. This is basically a chunk change event but with kingdoms data. (for performance reason.
+`more...` | ...
 
 # Examples
 We're going to take a look at some examples that are only a little harder to find for developers.
