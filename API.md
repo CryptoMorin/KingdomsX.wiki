@@ -278,7 +278,18 @@ Event | Description
 `KingdomJoinEvent` | Called when someone join a kingdom.
 `KingdomLeaveEvent` | Called when someone leaves a kingdom.
 `LandChangeEvent` | Called when someone goes from a land to another land. This is basically a chunk change event but with kingdoms data. (for performance reason.
-`more...` | ...
+`LandLoadEvent` | When a kingdom land data loads. (When chunks load)
+`LandUnloadEvent` | When a kingdom land data unloads. (When chunks unload)
+`ClaimLandEvent` | When someone claims a land for a kingdom.
+`UnclaimLandEvent` | When someone unclaims a land for a kingdom. Called even for /k unclaimall
+`NexusMoveEvent` | After someone used /k nexus to move their nexus.
+`StructureBreakEvent` | When someone breaks a structure block either from the GUI or manually.
+`StructurePlaceEvent` | When someone places a structure block.
+`StructureInteractEvent` | When someone interacts with a structure block.
+`TurretBreakEvent` | When someone breaks a turret block either from the GUI or manually.
+`TurretPlaceEvent` | When someone places a turret block.
+`TurretInteractEvent` | When someone interacts with a turret block.
+`TurretActivateEvent` | When a turret wants to target an entity.
 
 # Examples
 We're going to take a look at some examples that are only a little harder to find for developers.
