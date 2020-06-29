@@ -268,6 +268,38 @@ ___
 # Examples
 We're going to take a look at some examples that are only a little harder to find for developers.
 
+#### Basic
+
+Checking if two players can fight each other.
+```java
+Player damager = ...;
+Player victim = ...;
+
+KingdomPlayer damagerKp = KingdomPlayer.getKingdomPlayer(damager);
+if (!damagerKp.hasKingdom()) return true;
+KingdomPlayer victimKp = KingdomPlayer.getKingdomPlayer(victim);
+if (!victimKp.hasKingdom()) return true;
+
+if (damagerKp.isPvp() && victimKp.isPvp()) return true;
+Kingdom damagerKingdom = damagerKp.getKingdom();
+Kingdom victimKingdom = victimKp.getKingdom();
+
+return !damagerKingdom.hasAttribute(victimKingdom, KingdomRelation.Attribute.CEASEFIRE);
+```
+
+Getting all the kingdom allies.
+```java
+List<Kingdom> allies = damagerKingdom.getKingdomsWithRelation(KingdomRelation.ALLY);
+```
+
+Joining a kingdom.
+```java
+Player player = ...;
+KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+Kingdom kingdom = Kingdom.getKingdom(...);
+kp.joinKingdom(kingdom);
+```
+
 #### Opening Map
 This method is completely async.
 ```java
