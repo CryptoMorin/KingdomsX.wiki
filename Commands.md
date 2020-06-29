@@ -40,12 +40,26 @@ You need to have `LORE` kingdom permission to use this command.
 
 ___
 ### `/k sethome [center/centerAxis/centerDirection]`
-Sets your kingdom home at your location. You need to have `SET_HOME` kingdom permission to use this command.
+Sets your kingdom home at your location. You need to have `SET_HOME` kingdom permission to use this command. Your kingdom home is probably already set after you create your kingdom.
 **Options:**
 * `[Safe Options]`
   * `centerDirection` Center the player pitch and yaw.
   * `centerAxis` Centers the player xyz block axis.
   * `center` Centers both player xyz block axis and player yaw and pitch (direction).
+
+___
+### `/k unsethome`
+Removes your kingdom home. You need to have `SET_HOME` kingdom permission to use this command.
+
+___
+### `/k nexus [open]`
+Changes your kingdom nexus location. You need to have `NEXUS` kingdom permission to use this command.
+**Options:**
+* `[open]` If you have the permission, you can open your nexus remotely.
+
+___
+###
+More information coming soon..
 
 ___
 ## Admins
