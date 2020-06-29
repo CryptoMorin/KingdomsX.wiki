@@ -78,18 +78,14 @@ List<Nation> nations = DataHandler.get().getNationManager().getCache().getOrigin
                     .sorted(Nation.getTopComparator()).collect(Collectors.toList());
 ```
 
-### Useful Methods
+### Accessing Protection Signs
 ```java
-// Kingdom (& usually Nations)
-public CompletableFuture<List<Structure>> getAllStructures(): Gets all the structures in the kingdom lands.
-public @NonNull Land claim(KingdomPlayer claimer, @NonNull SimpleChunkLocation loc): Claims a land.
-public Pair<Long, Set<ItemStack>> addToResourcePoints(Collection<ItemStack> donations): Converts items to resource points.
-public List<Kingdom> getKingdomsWithRelation(KingdomRelation relation): Gets all the kingdoms with a particular relation with the current kingdom. For example getting all the allies.
-
-// KingdomPlayer
-public boolean hasPermission(KingdomPermission permission): Checks if the kingdom rank of this player has a specific permission.
+Block block = ...;
+Optional<ProtectionSign> protectionSign = getProtection(block);
+if (!protectionSign.isPresent()) return;
+ProtectionSign protection = protectionSign.get();
+List<UUID> group = protection.getGroup();
 ```
-
 ___
 <br>
 
@@ -270,7 +266,27 @@ We're going to take a look at some examples that are only a little harder to fin
 
 #### Basic
 
-Checking if two players can fight each other. If you're using `EntityDamageByEntityEvent` event, simply check if the event is cancelled. Kingdoms uses `LOW` priority event to it easier for other plugins.
+Getting all the kingdom allies.
+```java
+List<Kingdom> allies = damagerKingdom.getKingdomsWithRelation(KingdomRelation.ALLY);
+```
+
+Joining a kingdom.
+```java
+Player player = ...;
+KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+Kingdom kingdom = Kingdom.getKingdom(...);
+kp.joinKingdom(kingdom);
+```
+
+Opening /k map for players. This method is completely async.
+```java
+Player player = ...;
+new MapDisplay(player, 10, 10);
+```
+
+#### Checking if two players can fight
+If you're using `EntityDamageByEntityEvent` event, simply check if the event is cancelled. Kingdoms uses `LOW` priority event to it easier for other plugins.
 ```java
 Player damager = ...;
 Player victim = ...;
@@ -285,26 +301,6 @@ Kingdom damagerKingdom = damagerKp.getKingdom();
 Kingdom victimKingdom = victimKp.getKingdom();
 
 return !damagerKingdom.hasAttribute(victimKingdom, KingdomRelation.Attribute.CEASEFIRE);
-```
-
-Getting all the kingdom allies.
-```java
-List<Kingdom> allies = damagerKingdom.getKingdomsWithRelation(KingdomRelation.ALLY);
-```
-
-Joining a kingdom.
-```java
-Player player = ...;
-KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
-Kingdom kingdom = Kingdom.getKingdom(...);
-kp.joinKingdom(kingdom);
-```
-
-#### Opening Map
-This method is completely async.
-```java
-Player player = ...;
-new MapDisplay(player, 10, 10);
 ```
 
 #### Claiming a Land
