@@ -291,6 +291,9 @@ Event | Description
 `TurretInteractEvent` | When someone interacts with a turret block.
 `TurretActivateEvent` | When a turret wants to target an entity.
 
+___
+<br>
+
 # Examples
 We're going to take a look at some examples that are only a little harder to find for developers.
 
