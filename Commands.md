@@ -25,13 +25,16 @@ Create a new kingdom with the specified name. Duplicated and blacklisted names d
 **Options:**
 * `<name>` The name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
 
+___
 #### `/k rename <name>`
 Rename your kingdom. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`
 **Options:**
 * `<name>` The new name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
 
+___
 #### `/k lore <description/remove>`
 Set your kingdom lore. This lore will display when players come from another land to your land. It might not display the lore depending if you came from the same land type. (Wilderness -> Wilderness, Another Kingdom -> Your Kingdom, etc...)
 **Options:**
 * `<description>` - The description of the lore. Supports color codes and must follow the rules specified in `config.yml` -> `kingdoms-lore` There also some special keyword such as `remove` to completely remove this lore.
 
+___
