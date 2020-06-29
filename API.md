@@ -270,7 +270,7 @@ We're going to take a look at some examples that are only a little harder to fin
 
 #### Basic
 
-Checking if two players can fight each other.
+Checking if two players can fight each other. If you're using `EntityDamageByEntityEvent` event, simply check if the event is cancelled. Kingdoms uses `LOW` priority event to it easier for other plugins.
 ```java
 Player damager = ...;
 Player victim = ...;
