@@ -38,3 +38,5 @@
   * [Basics](https://github.com/CryptoMorin/KingdomsX/wiki/API#basics)
   * [Turrets & Structures](https://github.com/CryptoMorin/KingdomsX/wiki/API#turrets--structures)
   * [Metadata](https://github.com/CryptoMorin/KingdomsX/wiki/API#metadata)
+  * [Events](https://github.com/CryptoMorin/KingdomsX/wiki/API#events)
+  * [Examples](https://github.com/CryptoMorin/KingdomsX/wiki/API#examples)
