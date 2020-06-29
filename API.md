@@ -261,6 +261,13 @@ To modify this map, use `getMetadata()` method. Some custom data objects might n
 ___
 <br>
 
+# Events
+
+Event | Description
+--- | ---
+`KingdomCreateEvent` | Called when a kingdom is created via test
+`test2` | test3
+
 # Examples
 We're going to take a look at some examples that are only a little harder to find for developers.
 
@@ -415,6 +422,7 @@ if (invasion.getChampion().isValid()) invasion.end(KingdomInvadeEndEvent.Invasio
 ```
 
 #### Champion Abilities
+Replacing an ability for champions (you cannot create a new one)
 ```java
 public class ChampionAbilityBoom extends ChampionAbility implements Listener {
     public ChampionAbilityResistance() {
