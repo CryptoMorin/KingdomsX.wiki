@@ -81,7 +81,7 @@ List<Nation> nations = DataHandler.get().getNationManager().getCache().getOrigin
 ### Accessing Protection Signs
 ```java
 Block block = ...;
-Optional<ProtectionSign> protectionSign = getProtection(block);
+Optional<ProtectionSign> protectionSign = ProtectionSign.getProtection(block);
 if (!protectionSign.isPresent()) return;
 ProtectionSign protection = protectionSign.get();
 List<UUID> group = protection.getGroup();
@@ -269,6 +269,16 @@ We're going to take a look at some examples that are only a little harder to fin
 Getting all the kingdom allies.
 ```java
 List<Kingdom> allies = damagerKingdom.getKingdomsWithRelation(KingdomRelation.ALLY);
+```
+
+Checking if player has permission in kingdom or nation.
+```java
+Player player = ...;
+KingdomPlayer kp = new KingdomPlayer(player);
+if (kp.hasKingdom()) {
+    kp.hasPermission(KingdomPermission.HOME);
+    if (kp.getKingdom().hasNation()) kp.hasNationPermission(KingdomPermission.HOME); // Spawn
+}
 ```
 
 Joining a kingdom.
