@@ -17,3 +17,10 @@ You don't need to do this all, but it's recommended.
 * When sending errors use [Pastebin](https://pastebin.com/), don't send me text files or another pasting website.
 * Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in /ver command)
 * Reproduction steps are always a plus.
+
+#### Timings
+If you're experiencing lag in your server, you need to get a timings report. I do not accept Spigot timings as it's not really helpful. Using [Paper](https://papermc.io/) timings is a better way.
+
+Now, to start timings, you have to turn it on by using `/timings on` command, then you'll have to wait **at least 10 minutes** for it to gather accurate information. Once the 10 minutes is done, get a report using `/timings paste` command. Now you'll get a link. Report that link to the developer.
+
+Note that the only part of the plugin is known to be laggy is turrets. The rest of the plugin is completely optimized using the latest techniques (unless it's a bug) If you increased your turret limit per land, or changed their settings in Turrets folder unreasonably, I cannot help you.
