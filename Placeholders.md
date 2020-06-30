@@ -17,7 +17,7 @@ Short Placeholder | Fancy Placeholder | Value | Short Output | Fancy Output
 --- | --- | --- | --- | ---
 `%kingdoms_short_members%` | `%kingdoms_fancy_members%` | 130 | 130 | 130
 `%kingdoms_short_bank%` | `%kingdoms_fancy_bank%` | 12330.34 | 12.3K | 12,330.34
-`%kingdoms_short_resource_points%` | `%kingdoms_fancy_resource_points%` | 42345234 | 42.3M | 42,345,234
+`%kingdoms_short_nation_resource_points%` | `%kingdoms_fancy_nation_resource_points%` | 42345234 | 42.3M | 42,345,234
 
 <br>
 
