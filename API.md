@@ -480,7 +480,7 @@ Kingdom attacker = ...;
 boolean hasAttribute = defender.hasAttribute(attacker, ...);
 ```
 
-This code will check the relation attributes for `attacker`, so for example if `defender` disabled `CEASEFIRE` attribute for allies and `attacker` is allies with `defender`, `hasAttribute` will return false. Since the attributes are checked from `attacker` and only `defender` changed that attribute. Now it'll return true the other way around. If defender is the attacker, and the attacker is the defender.
+This code will check the relation attributes for `attacker`, so for example if `defender` disabled `CEASEFIRE` attribute for allies and `attacker` is allies with `defender`, `hasAttribute` will return false. Since the attributes are checked from `attacker` and only `defender` changed that attribute. Now it'll return true the other way around. If defender is the attacker, and the attacker is the defender. (it doesn't mean that defender and attacker instances switch, we just switch the order that we check their attribute):
 ```java
 boolean hasAttribute = attacker.hasAttribute(defender, ...);
 ```
