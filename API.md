@@ -471,3 +471,16 @@ public class ChampionAbilityBoom extends ChampionAbility implements Listener {
 }
 new ChampionAbilityBoom();
 ```
+
+#### Checking Relation Attributes
+Checking relation attributes between two kingdoms needs to follow an order.
+```java
+Kingdom defender = ...;
+Kingdom attacker = ...;
+boolean hasAttribute = defender.hasAttribute(attacker, ...);
+```
+
+This code will check the relation attributes for `attacker`, so for example if `defender` disabled `CEASEFIRE` attribute for allies and `attacker` is allies with `defender`, `hasAttribute` will return false. Since the attributes are checked from `attacker` and only `defender` changed that attribute. Now it'll return true the other way around. If defender is the attacker, and the attacker is the defender.
+```java
+boolean hasAttribute = attacker.hasAttribute(defender, ...);
+```
