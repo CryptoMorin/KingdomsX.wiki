@@ -4,7 +4,7 @@ Kingdoms supports its own placeholders without needing a placeholder plugin. It 
 Kingdoms has a very unique feature for showing number placeholders. These features can also be used via PlaceholderAPI.
 
 ### Short Placeholders
-A short placeholder is a number placeholder that is shortened with number prefixes to fit big numbers.\
+A short placeholder is a number placeholder that is shortened with number suffixes for big numbers to fix in small messages.\
 To display a number placeholder as a short placeholder, you have to use `short` after `%kingdoms_` So the proper format would be `%kingdoms_short_<placeholder>%`
 
 ### Fancy Placeholders
