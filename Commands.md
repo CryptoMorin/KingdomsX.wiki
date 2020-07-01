@@ -2,6 +2,7 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 **Aliases:**
 * /kingdomx
 * /kingdomsx
+* /kingdom
 * /k
 
 You can also add your own aliases from Bukkits `commands.yml` found in the main server folder. However you cannot remove any aliases.\
