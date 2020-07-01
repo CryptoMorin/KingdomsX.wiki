@@ -1,7 +1,7 @@
-Kingdoms supports placeholders without needing a placeholder plugin. It supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/). You don't need to download the expansion from Papi ecloud, they're internally implemented into the plugin.
+Kingdoms supports its own placeholders without needing a placeholder plugin. It supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/). You don't need to download the expansion from Papi ecloud, they're internally implemented into the plugin.
 
 ## Short & Fancy Placeholders
-Kingdoms has a very unique feature for showing number placeholders. These feature can also be used via PlaceholderAPI.
+Kingdoms has a very unique feature for showing number placeholders. These features can also be used via PlaceholderAPI.
 
 ### Short Placeholders
 A short placeholder is a number placeholder that is shortened with number prefixes to fit big numbers.\
