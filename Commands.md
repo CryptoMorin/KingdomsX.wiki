@@ -40,7 +40,7 @@ You need to have `LORE` kingdom permission to use this command.
 * `<description>` The description of the lore. Supports color codes and must follow the rules specified in `config.yml` -> `kingdoms-lore` There also some special keyword such as `remove` to completely remove this lore.
 
 ___
-### `/k sethome [center/centerAxis/centerDirection]`
+#### `/k sethome [center/centerAxis/centerDirection]`
 Sets your kingdom home at your location. You need to have `SET_HOME` kingdom permission to use this command. Your kingdom home is probably already set after you create your kingdom.
 **Options:**
 * `[Safe Options]`
@@ -49,18 +49,67 @@ Sets your kingdom home at your location. You need to have `SET_HOME` kingdom per
   * `center` Centers both player xyz block axis and player yaw and pitch (direction).
 
 ___
-### `/k unsethome`
+#### `/k unsethome`
 Removes your kingdom home. You need to have `SET_HOME` kingdom permission to use this command.
 
 ___
-### `/k nexus [open]`
+#### `/k nexus [open]`
 Changes your kingdom nexus location. You need to have `NEXUS` kingdom permission to use this command.
 **Options:**
 * `[open]` If you have the permission, you can open your nexus remotely.
 
 ___
-###
-More information coming soon..
+#### `/k bank <deposit/withdraw> <amount>`
+Put or take money from your kingdom. Kingdom banks are used for taxes.
+You need to have `WITHDRAW` permission to take money from your kingdom's bank.
+**Options:**
+* `<deposit/withdraw>` Whether you want to put or take money.
+* `<amount>` The amount of money to take from or put to your account.
+
+___
+#### `/k resourcepoints <deposit/withdraw/transfer> [kingdom/nation] <amount`
+Put, take or transfer resource points from your kingdom.
+You need to have `WITHDRAW` permission to take or transfer resource points
+**Options:**
+* `<deposit/withdraw/transfer>`
+  * `deposit` Convert your money to resource points.
+  * `withdraw` Convert your kingdom's resource points to money.
+  * `transfer` Transfer your kingdom's resource points to your nation's and vice versa.
+* `[kingdom/nation]`
+  * `kingdom` Transfer resource points to your kingdom from your nation.
+  * `nation` Transfer resource points to your nation from your kingdom.
+* `<amount>` The amount of resource points.
+
+___
+#### `/k sell`
+Sell a kingdom item with the price specified in the config for resource points.
+
+___
+#### `/k pvp`
+Toggle PvP to fight with someone else. You'll be able to attack people who are your allies, or even your kingdom member.
+Both players need to have this enabled for it work.
+
+___
+#### `/k top`
+View the top ranking kingdoms with the highest mights.
+
+___
+#### `/k teleport`
+If you're under attack by another kingdom, use this command to teleport to the champion.
+
+___
+#### `/k map [auto/reset/height] [width]`
+Show the map for your current location or change its settings. You can also claim lands from the map.
+
+**Options:**
+* `[auto/reset/height]`
+  * `auto` When you go from a land to another land, the map will automatically update.
+  * `reset` Reset your map's height and width to the default size.
+  * `height` Set your map's height.
+* `[width]` Set your map's width.
+
+___
+#### More information coming soon..
 
 ___
 ## Admins
