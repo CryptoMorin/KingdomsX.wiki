@@ -19,3 +19,4 @@ Make sure your turrets have enough ammo. You can buy ammo for your turret by rig
 ### Duplicated Chat
 If you want to use another chat plugin other than kingdom's built-in system, you have to go to `config.yml` -> `chat` -> `global-channel` -> `format` -> `false`\
 Most people use another plugin because the support hovering on messages. Kingdoms also support that too if you want to use it.
+Another thing you can do is to parse kingdom chat formats as placeholders to use in other chat plugins (if they support the use of normal chat channel `AsyncPlayerChatEvent`) by going to `config.yml` -> `chat` -> `parse-as-placeholder` -> `true`
