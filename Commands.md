@@ -8,6 +8,10 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 You can also add your own aliases from Bukkits `commands.yml` found in the main server folder. However you cannot remove any aliases.\
 Command names are not translatable due to performance and stability reasons.
 
+If you want to disable a command entirely, it's recommended that you disable it via config instead of removing the permission.\
+You can disable all the commands from `config.yml` -> `disabled-commands`. It's explained how to do it there. This can improve performance in some cases.
+Also, it's possible to disable commands per WorldGuard region, for example if you don't want players to use `/k fly` in certain regions, do `/rg flag <region> blocked-cmds k_fly`
+
 You can read about command permissions on the [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) page.\
 Command arguments are either in **<>** or **[]**
 **Arguments:**
