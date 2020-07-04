@@ -142,7 +142,7 @@ ___
 Toggle kingdoms fly. You need to have `FLY` kingdom permission to use this.
 
 ___
-#### `/k invade
+#### `/k invade`
 Invade another kingdom's land. You need to have `INVADE` kingdom permission to use this.
 
 ___
