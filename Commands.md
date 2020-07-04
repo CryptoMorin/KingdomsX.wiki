@@ -113,6 +113,61 @@ Show the map for your current location or change its settings. You can also clai
 * `[width]` Set your map's width.
 
 ___
+#### `/k broadcast <message>`
+Broadcast a message to all your kingdom members. You need to have `BROADCAST` kingdom permission to use this.
+This broadcast will also play a sound to the members.
+
+**Options:**
+* `<message>` The message to broadcast. Supports color codes.
+
+___
+#### `/k chat <channel>`
+Change your current chat channel.
+**Options:**
+* `<channel>` The channel to switch to. Can be `Nation (n)`, `Kingdom (k)`, `Ally (a)` and `Global (g)`
+
+___
+#### `/k disband`
+Disbands your kingdom and all the lands and members will be lost. Only the kingdom king can do this.
+
+___
+#### `/k donate <kingdom> <amount>`
+Donate resource points to another kingdom. You need to have `WITHDRAW` kingdom permission to use this.
+**Options:**
+* `<kingdom>` The kingdom that you want to donate resource points to.
+* `<amount>` The amount of resource points you want to donate.
+
+___
+#### `/k fly`
+Toggle kingdoms fly. You need to have `FLY` kingdom permission to use this.
+
+___
+#### `/k invade
+Invade another kingdom's land. You need to have `INVADE` kingdom permission to use this.
+
+___
+#### `/k kick <member>`
+Kicks a member out of your kingdom. You need to have `KICK` kingdom permission to use this.
+**Options:**
+* `<member>` The member in your kingdom that you want to kick.
+
+___
+#### `/k show [#KINGDOM/#PLAYER/kingdom/player] [kingdom/player]`
+Shows detail about a kingdom. These details can be different whether you're an admin, a member of the kingdom, or an outsider.
+**Options:**
+* `[#KINGDOM/#PLAYER/kingdom/player]`
+  * `#KINGDOM` It's a special parameter used to indicate that the 2nd parameter that's going to be used, is referring to a kingdom name.
+  * `#PLAYER` It's a special parameter used to indicate that the 2nd parameter that's going to be used, is referring to a player name.
+  * `kingdom/player` If the 1st parameter is not one of above, it'll first look for a kingdom named after the 1st parameter, if it couldn't find it, it'll look for a player name.
+* `[kingdom/player]` Only works if the 1st parameter is `#KINGDOM` or `#PLAYER` It'll look for the specific element based on the first parameter.
+
+___
+#### `/k surrender`
+Surrender during an invasion. If you're invading a kingdom and you surrender, the champion will despawn and the land owner will not change. If you're under attack and surrender, the champion will despawn and the attackers will get the land. You need to have `SURRENDER` kingdom permission for this to work.
+
+
+
+___
 #### More information coming soon..
 
 ___
