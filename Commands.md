@@ -165,11 +165,103 @@ ___
 #### `/k surrender`
 Surrender during an invasion. If you're invading a kingdom and you surrender, the champion will despawn and the land owner will not change. If you're under attack and surrender, the champion will despawn and the attackers will get the land. You need to have `SURRENDER` kingdom permission for this to work.
 
-
+___
+#### `/k tradable`
+Shows a list of special items that can give you a specific amount of resource points for each item.
 
 ___
-#### More information coming soon..
+#### `/k visualize [toggle/permanent]`
+If no argument is specified, this will show the land indicators and the title of the kingdom.
+**Options:**
+* `[toggle/permanent]`
+  * `toggle` Toggle land indicators when you go from a land to another.
+  * `permanent` Permanently keep the land indicators. (The titles will stay go away)
+
+
+
+
+**Nation commands are pretty much the same as kingdom's.**
+
 
 ___
 ## Admins
-Information coming soon...
+
+#### `/k reload`
+Reloads the plugin completely. Please read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading) as well.
+
+___
+#### `/k updates`
+Check for available updates on the Spigot page.
+
+___
+#### `/k admin claim <kingdom>`
+Claim a land forcefully for a specific kingdom.
+**Options:**
+* `<kingdom>` The kingdom to claim the land for.
+
+___
+#### `/k admin disband <kingdom>`
+Disbands a kingdom.
+**Options:**
+* `<kingdom>` The kingdom to disband.
+
+___
+#### `/k admin join <player> <kingdom>`
+Forcefully make a player join a specific kingdom.
+**Options:**
+* `<player>` The player to join the kingdom.
+* `<kingdom>` The kingdom to make the player join.
+
+___
+#### `/k admin maxLandModifier <kingdom> <amount>`
+Gives a kingdom extra lands to claim to exceed their default max claims.
+**Options:**
+* `<kingdom>` The kingdom to give extra lands to.
+* `<amount>` The amount of extra lands to give to the kingdom.
+
+___
+#### `/k admin nexus <kingdom>`
+Open another kingdom's nexus. This uses the kingdom's king instance for a few things. So you might see some things such as taxes differently.
+**Options:**
+* `<kingdom>` The kingdom to open their nexus.
+
+___
+#### `/k admin rank <player> <rank>`
+Change a player's rank in a kingdom.
+**Options:**
+* `<player>` The player to change their kingdom rank.
+* `<rank>` Their new kingdom rank. It has to be a rank name from their kingdom. Auto tab completion will make this easier.
+
+___
+#### `/k admin resourcepoints <kingdom> [add/set/remove] <amount>`
+Gives, sets or takes a kingdom's resource points.
+
+**Options:**
+* `<kingdom>` The kingdom to modify their resource points.
+* `[add/set/remove]`
+  * `add` Add x amount of resource points.
+  * `set` Set the kingdom's resource points value to x.
+  * `remove` Remove x amount of resource points.
+* `<amount>` The amount of resource points to modify.
+
+___
+#### `/k admin spy`
+Toggle chat spy.
+
+___
+#### `/k admin testSound <sound> [volume] [pitch]`
+Test sound names before using them in the config.
+You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about how Minecraft sounds work.
+
+**Options:**
+* `<sound>` The sound to play. It has to be one of the names from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
+* `[volume]` The volume of the sound.
+* `[pitch]` The pitch of the sound.
+
+___
+#### `/k admin unclaim`
+Forcefully unclaim a land.
+
+___
+#### `/k admin toggle`
+Toggles [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode).
