@@ -78,7 +78,7 @@ If your conditional GUI options are not changing that means your Java version is
 * `interactable:` Interactable slots of this GUI. If it only contains one slot and that number is lower than zero, then the list will act as a blacklist.
 
 #### Item Options
-These options are used under the item names which is under `options` entry of GUIs. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it has no effect when clicked on. This is where conditional GUIs come to use.\
+These options are used under the item names which is under `options` entry of GUIs. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it'll not do anything when clicked on. This is where conditional GUIs come to use.\
 All the text options in items support color codes and placeholders.
 * `name:` The name of the item.
 * `lore:` The lore of the item. You can use this differently. Either using yaml names or using strings and `\n`. You can also use `\n` if you're using a list.
