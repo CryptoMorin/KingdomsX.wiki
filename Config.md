@@ -81,7 +81,7 @@ If your conditional GUI options are not changing that means your Java version is
 These options are used under the item names which is under `options` entry of GUIs. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it'll not do anything when clicked on. This is where conditional GUIs come to use.\
 All the text options in items support color codes and placeholders.
 * `name:` The name of the item.
-* `lore:` The lore of the item. You can use this differently. Either using yaml names or using strings and `\n`. You can also use `\n` if you're using a list.
+* `lore:` The lore of the item. You can use this differently. Either by using yaml lists or using strings and `\n`. You can also use `\n` if you're using a list.
 * `material:` The [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) if the item.
 * `amount:` The item amount.
 * `damage:` The item's damage (durability).
