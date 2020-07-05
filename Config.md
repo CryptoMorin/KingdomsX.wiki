@@ -102,7 +102,7 @@ flags: [HIDE_ATTRIBUTES, HIDE_POTION_EFFECTS]
 Format:
 ```yml
 attributes:
-  [Attribute](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html):
+  Attribute: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html
     name: https://minecraft.gamepedia.com/Attribute
     amount: The modifier's number.
     operation: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
