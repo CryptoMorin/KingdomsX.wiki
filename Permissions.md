@@ -24,7 +24,7 @@ For example, to take **kingdoms.command.home** permission using LuckPerms, you n
 
 ___
 ### Admin Mode
-The plugin has an easy way to access everything in the plugin with just a single command.\
+The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements such as the resource points or money needed for something, or the blacklisted/whitelisted names.\
 `/k admin toggle` will toggle admin mode and you'll be able to access all the kingdom permissions.\
 This mode will not stay after logins. You can change this in `config.yml` -> `keep-admin-mode`
 
