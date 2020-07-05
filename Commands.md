@@ -265,3 +265,15 @@ Forcefully unclaim a land.
 ___
 #### `/k admin toggle`
 Toggles [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode).
+
+___
+#### `/k admin shield <kingdom> [add/set/remove] <time>`
+Changes a kingdom's shield duration.
+
+**Options:**
+* `<kingdom>` The kingdom to modify their shield.
+* `[add/set/remove]`
+  * `add` Add x amount of time to shield.
+  * `set` Set the kingdom's shield duration to x.
+  * `remove` Remove x amount of shield from the kingdom.
+* `<amount>` The shield duration time for the kingdom. This supports time suffixes and uses hours by default.
