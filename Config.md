@@ -2,8 +2,8 @@ Most of the config options are explained in their file. Please read those explan
 There are some useful methods you can use in the config files.
 * Setting a message option to `~` or `null` will not send that message, if you set it to `""` it'll still send an empty line.
 * You can use `\n` line break to break lines for messages.
-* All the Minecraft materials that can be used can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
-* All the Minecraft sounds that can be used can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volumes start from `0.0` to `1.0` Any number higher than that will just increase the radius the player can hear the sound from, normal is `1.0`. Pitch starts from `0.5` to `2.0` normal is `1.0`
+* All the Minecraft materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+* All the Minecraft sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volumes start from `0.0` to `1.0` Any number higher than that will just increase the radius the player can hear the sound from, normal is `1.0`. Pitch starts from `0.5` to `2.0` normal is `1.0`
 * Surprisingly one thing that some people don't know, is that you can use **Ctrl + F** to search for something in a file. This is useful for searching for config options or language entries. If you didn't know this, Google **Ctrl + Z** and **Ctrl + R** as well.
 * All the config options in the config that represent a time, support time suffixes. The default time suffix is seconds. Some time suffixes:
   * `s`, `sec`, `secs`, `second`, `seconds`
@@ -43,7 +43,9 @@ Config files don't automatically add new options for outdated configs, they use 
 
 # Language File
 The default language file is `en.yml` which is not saved in the plugin, it's generated automatically.\
-Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead.\
+Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead. Language entries don't have any explanation, they're mostly easy to understand. If you couldn't find the usage for an entry, you can always ask.
+
+The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section.
 
 All the language entries support:
 * Chat Colors
@@ -62,7 +64,8 @@ Standard way of naming this is to follow IETF language tags from [IETF](https://
 All the language files are made by the community, they're not guaranteed to be 100% accurate and complete. If you translated the plugin, you can contact me and I'll add it to the plugin.
 
 # GUIs
-GUIs are the same a language files except they don't automatically add new options since their 100% customizable.\
+Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
+Unlike language files, they don't automatically add new options since their 100% customizable.\
 If your conditional GUI options are not changing that means your Java version is JRE instead of JDK.
 
 #### Main Options
@@ -75,4 +78,33 @@ If your conditional GUI options are not changing that means your Java version is
 * `interactable:` Interactable slots of this GUI. If it only contains one slot and that number is lower than zero, then the list will act as a blacklist.
 
 #### Item Options
-Coming soon...
+These options are used under the `options` entry of an item. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it has no effect when clicked on. This is where conditional GUIs come to use.\
+All the text options in items support color codes and placeholders.
+* `name:` The name of the item.
+* `lore:` The lore of the item. You can use this differently. Either using yaml names or using strings and `\n`. You can also use `\n` if you're using a list.
+* `material:` The [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) if the item.
+* `amount:` The item amount.
+* `damage:` The item's damage (durability).
+* `skull:` The item's skull texture. This can be a player's name, UUID, a textures.minecraft.com link or a Base64. The recommended value is always Base64 as it doesn't require encoding and connections. A good website to get skull textures from that also supports Base64 is [minecraft-heads.com](https://minecraft-heads.com/custom-heads). The value preference for this option from best to worst is as follows: `base64` -> `textures link` -> `UUID` -> `Name` Note that you need to set the material to `PLAYER_HEAD` for this to work.
+* `unbreakable:` **true** or **false**. Whether this item should have an unbreakable attribute.
+* `model-data:` The 1.14 custom data models feature.
+* `enchants:` Item's [enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html). It's a yaml entry with entry keys as the enchantment name and the entry value as the enchantment level. Example:
+```yml
+enchants:
+  ARROW_FIRE: 2
+  DURABILITY: 3
+```
+* `flags:` The item [flags](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html). Item flags in Minecraft are badly named, so it might not do the exact thing you're looking for. In this case, you might want to try other flags. Example:
+```yml
+flags: [HIDE_ATTRIBUTES, HIDE_POTION_EFFECTS]
+```
+* `attributes:` Item attributes are the numbers shown in the bottom of the item's description under the item's lore. You can hide these with item flags but you can also change them with attributes.\
+Format:
+```yml
+attributes:
+  [Attribute](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html):
+    name: https://minecraft.gamepedia.com/Attribute
+    amount: The modifier's number.
+    operation: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
+    slot: `HEAD` - `CHEST` - `LEGS` - `FEET` - `HAND` - `OFF_HAND`
+```
