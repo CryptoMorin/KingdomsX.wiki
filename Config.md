@@ -82,7 +82,7 @@ These options are used under the item names which is under `options` entry of GU
 All the text options in items support color codes and placeholders.
 * `name:` The name of the item.
 * `lore:` The lore of the item. You can use this differently. Either by using yaml lists or using strings and `\n`. You can also use `\n` if you're using a list.
-* `material:` The [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) if the item.
+* `material:` The [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) of the item.
 * `amount:` The item amount.
 * `damage:` The item's damage (durability).
 * `skull:` The item's skull texture. This can be a player's name, UUID, a textures.minecraft.com link or a Base64. The recommended value is always Base64 as it doesn't require encoding and connections. A good website to get skull textures from that also supports Base64 is [minecraft-heads.com](https://minecraft-heads.com/custom-heads). The value preference for this option from best to worst is as follows: `base64` -> `textures link` -> `UUID` -> `Name` Note that you need to set the material to `PLAYER_HEAD` for this to work.
