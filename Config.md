@@ -76,6 +76,7 @@ If your conditional GUI options are not changing that means your Java version is
 * `message:` Message when the GUI opens.
 * `commands:` Commands executed when the GUI opens.
 * `interactable:` Interactable slots of this GUI. If it only contains one slot and that number is lower than zero, then the list will act as a blacklist.
+`disallow-creative:` **true** or **false**. Whether this GUI can be opened in creative mode or not.
 
 #### Item Options
 These options are used under the item names which is under `options` entry of GUIs. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it'll not do anything when clicked on. This is where conditional GUIs come to use.\
@@ -107,4 +108,28 @@ attributes:
     amount: The modifier's number.
     operation: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
     slot: HEAD - CHEST - LEGS - FEET` - HAND - OFF_HAND
+```
+`sound:` The sound played when this item is clicked.
+`commands:` The commands executed when this item is clicked.
+`message:` The message sent to the player when this item is clicked.
+`slots/posx,posy/slot:` The position(s) of the item. When using `slot`, you need to count the slots of the GUI from top to bottom and left to right and then subtract that number by one. When using `posx` and `posy` You just need to know the exact position in the GUI. When using `slots` it's the same as `slot`, but you can put the item in multiple slots with the same properties and actions. `slots: [34, 35, 36, 37]`
+
+#### Conditional
+GUI items use a JavaScript engine to evaluate conditions. That's why the plugin needs JDK instead of JRE.
+You can change the entire item property by using `condition` option and putting each under a custom condition name. You can also use conditions for sounds, slots and messages. Example:
+```yml
+options:
+  hello:
+    activated:
+      condition: "%kingdoms_members% > 10"
+      name: "&2Activated"
+      material: GREEN_WOOL
+    else:
+      # We use true here because if the previous condition wasn't met, there is no need for us to use "%kingdoms_members% <= 10" here.
+      condition: true
+      name: "&4Disabled"
+      material: RED_WOOL
+      sound:
+        "%kingdoms_members% <= 5": BLOCK_ANVIL_FALL
+        "true": BLOCK_ANVIL_BREAK
 ```
