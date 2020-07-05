@@ -20,3 +20,6 @@ Make sure your turrets have enough ammo. You can buy ammo for your turret by rig
 If you want to use another chat plugin other than kingdom's built-in system, you have to go to `config.yml` -> `chat` -> `global-channel` -> `format` -> `false`\
 Another thing you can do is to parse kingdom chat formats as placeholders to use in other chat plugins (if they support the use of normal chat channel `AsyncPlayerChatEvent`) by going to `config.yml` -> `chat` -> `parse-as-placeholder` -> `true`\
 Most people use another plugin because the support hovering on messages. Kingdoms also support that too if you want to use it.
+
+### When breaking the block underneath turrets, they still work.
+This is not a bug. That block is not required for the turret to continue working. It's just a practice to encourage players to put their turret on specific blocks. You cannot force them to stay on a certain block because it can lead to server lag when used excessively.
