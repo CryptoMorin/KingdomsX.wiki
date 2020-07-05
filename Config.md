@@ -88,7 +88,7 @@ All the text options in items support color codes and placeholders.
 * `skull:` The item's skull texture. This can be a player's name, UUID, a textures.minecraft.com link or a Base64. The recommended value is always Base64 as it doesn't require encoding and connections. A good website to get skull textures from that also supports Base64 is [minecraft-heads.com](https://minecraft-heads.com/custom-heads). The value preference for this option from best to worst is as follows: `base64` -> `textures link` -> `UUID` -> `Name` Note that you need to set the material to `PLAYER_HEAD` for this to work.
 * `unbreakable:` **true** or **false**. Whether this item should have an unbreakable attribute.
 * `model-data:` The 1.14 custom data models feature.
-* `enchants:` Item's [enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html). It's a yaml entry with entry keys as the enchantment name and the entry value as the enchantment level. Example:
+* `enchants:` Item's [enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html). It's a yaml entry with the entry keys as the enchantment name and the entry values as the enchantment level. Example:
 ```yml
 enchants:
   ARROW_FIRE: 2
@@ -106,5 +106,5 @@ attributes:
     name: https://minecraft.gamepedia.com/Attribute
     amount: The modifier's number.
     operation: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
-    slot: `HEAD` - `CHEST` - `LEGS` - `FEET` - `HAND` - `OFF_HAND`
+    slot: HEAD - CHEST - LEGS - FEET` - HAND - OFF_HAND
 ```
