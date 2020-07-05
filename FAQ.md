@@ -22,4 +22,4 @@ Another thing you can do is to parse kingdom chat formats as placeholders to use
 Most people use another plugin because the support hovering on messages. Kingdoms also support that too if you want to use it.
 
 ### When breaking the block underneath turrets, they still work.
-This is not a bug. That block is not required for the turret to continue working. It's just a practice to encourage players to put their turret on specific blocks. You cannot force them to stay on a certain block because it can lead to server lag when used excessively.
+This is not a bug. Those block is not required for the turret to continue working. It's just a practice to encourage players to put their turrets on specific blocks. You cannot force the turrets to stop working after the block is broken, because it can lead to server lag when used excessively.
