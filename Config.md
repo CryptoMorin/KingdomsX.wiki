@@ -125,7 +125,8 @@ options:
       name: "&2Activated"
       material: GREEN_WOOL
     else:
-      # We use true here because if the previous condition wasn't met, there is no need for us to use "%kingdoms_members% <= 10" here.
+      # We use true here because if the previous condition wasn't met,
+      # there is no need for us to use "%kingdoms_members% <= 10" here.
       condition: true
       name: "&4Disabled"
       material: RED_WOOL
