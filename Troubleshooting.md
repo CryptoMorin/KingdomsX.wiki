@@ -17,7 +17,7 @@ You don't need to do this all, but it's recommended.
 * When you're reporting a bug, please make sure to include the whole error, DO NOT cut the error. Some errors also have a message before them, make sure to include those as well when reporting.
 * When sending errors use [Pastebin](https://pastebin.com/), don't send me text files or another pasting website.
 * Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in /ver command)
-* Reproduction steps are always a plus.
+* If something is not working without a console error, I need the reproduction steps right after when the server starts, not when it happens all of the sudden.
 
 #### Timings
 If you're experiencing lag in your server, you need to get a timings report. I do not accept Spigot timings as it's not really helpful. Using [Paper](https://papermc.io/) timings is a better way.
