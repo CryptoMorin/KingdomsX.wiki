@@ -10,9 +10,9 @@ You can report bugs both here and on the discord server. It's the same for featu
 
 ### Premium
 Kingdoms plugin is technically free. You can get a free copy from the Discord server.\
-The only reason it's not free on Spigot is to avoid people that leave misleading reviews blindly without asking for support or asking for unreasonable features. You can consider this as a way of donating to me.\
+The only reason it's not free on Spigot is to avoid people that leave misleading reviews blindly without asking for support or asking for unreasonable features. You can consider this as a way of donating to me. The discord versions and the spigot versions have no difference.\
 Some people might say it deserves to be premium because of its quality, however I'm having some issues with PayPal, so even the money that comes from you buying the plugin on Spigot, doesn't go to my wallet.
 
 ### Credits
-Kingdoms plugin is an independent plugin made by just a single developer. I code kingdoms in my free time, I'll fix all the bugs but I'm not confident that'll be able to add all of your features.\
+Kingdoms plugin is an independent plugin made by just a single developer. I code kingdoms in my free time, I'll fix all the bugs (that are possible to fix), but I'm not confident that'll be able to add all of your features.\
 Unfortunately if you're a developer and want to help, the plugin is not open source right now.
