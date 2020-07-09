@@ -27,7 +27,6 @@
     * [Preparing](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Preparing)
     * [Champion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Champion)
     * [Masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Masswar)
-    * [Nations](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Nations)
   * [Structures](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Structures)
   * [Turrets](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Turrets)
 
