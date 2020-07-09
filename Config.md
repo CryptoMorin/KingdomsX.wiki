@@ -80,7 +80,9 @@ If your conditional GUI options are not changing that means your Java version is
 
 #### Item Options
 These options are used under the item names which are under `options` entry of GUIs. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it'll not do anything when clicked on. This is where conditional GUIs come to use.\
-All the text options in items support color codes and placeholders.
+All the text options in items support color codes and placeholders.\
+Some people might find the following information hard to understand. If you have a quetion for any options below, ask me.
+
 * `name:` The name of the item.
 * `lore:` The lore of the item. You can use this differently. Either by using yaml lists or using strings and `\n`. You can also use `\n` if you're using a list.
 * `material:` The [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) of the item.
@@ -112,7 +114,21 @@ attributes:
 * `sound:` The sound played when this item is clicked.
 * `commands:` The commands executed when this item is clicked.
 * `message:` The message sent to the player when this item is clicked.
+* `can-take:` **true** or **false**. If this item can be taken out of the GUI by the player.
 * `slots/posx,posy/slot:` The position(s) of the item. When using `slot`, you need to count the slots of the GUI from top to bottom and left to right and then subtract that number by one. When using `posx` and `posy` You just need to know the exact position in the GUI. When using `slots` it's the same as `slot`, but you can put the item in multiple slots with the same properties and actions. `slots: [34, 35, 36, 37]`
+* `patterns:` Only works if the item is a banner. It's a section list with format: [Pattern](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html) as the key and [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) as the value.
+* `color` RGB color used for leather armor colors. Format: `r, g, b`
+* `spawner` [Entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) used for spawner blocks.
+* `projectiles` A list of items for charged projectiles of a crossbow. The serialization for these items follow the same rules as these.
+* `effects` The effects used for suspicious stew. A config list.
+* `color` and `pattern-color` [Dye Color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html) used for tropical fish and [pattern](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/TropicalFish.Pattern.html) used for the pattern.
+* `power` The power of a firework.
+* `firework`
+  * `flicker` **true** or **false** of the firework should have flicker.
+  * `trial` **true** or **false** of the firework should have trial.
+  * `colors` The RGB colors that this firework can have.
+  * `fade-colors` The fading colors of this firework.
+  * `type` The firework [type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html).
 
 #### Conditional
 GUI items use a JavaScript engine to evaluate conditions. That's why the plugin needs JDK instead of JRE.
