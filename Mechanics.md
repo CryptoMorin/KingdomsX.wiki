@@ -21,7 +21,7 @@ MassWar happens every 12 hours, invasion will be free. Currently other special f
 
 ## Nations
 Joining a nation also has a major benefit for defenders. When you join a nation, the capital kingdom champion will spawn instead of your own champion, so even weak kingdoms can get the strongest champion. Another major benefit is for the capital kingdom. You have to invade all the nexus lands of the kingdoms in the nation, before invading any land from the capital kingdom.\
-All the nation members will also get notified if a kingdom gets invaded.
+All the nation members will also get notified if a kingdom gets invaded. Your kingdom will also get extra lands to claim which is a placeholder used in the `max-claims` equation in `claims.yml`
 ___
 <br>
 
