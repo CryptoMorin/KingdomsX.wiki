@@ -13,8 +13,8 @@ You can disable all the commands from `config.yml` -> `disabled-commands`. It's 
 Also, it's possible to disable commands per WorldGuard region, for example if you don't want players to use `/k fly` in certain regions, do `/rg flag <region> blocked-cmds k_fly`
 
 You can read about command permissions on the [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) page.\
-Command arguments are either in **<>** or **[]**
-**Arguments:**
+Command options (arguments) are either in **<>** or **[]**
+**Options:**
 * `<required>` - You **must** to use this argument in the command.
 * `[optional]` - This argument **can** be used in the command.
 
@@ -26,31 +26,31 @@ Command arguments are either in **<>** or **[]**
 
 ## Players
 #### `/k help [page]`
-Opens the interactive kingdoms help pages for the players. Only the commands that players have permission to are displayed in this list. So if you're op, you can see all the commands, or... can you?
+Opens the interactive kingdoms help pages for the players. Only the commands that players have permission to are displayed in this list. So if you're op, you can see all the commands, or... can you?\
 **Options:**
 * `[page]` The page number.
 
 #### `/k create <name>`
-Create a new kingdom with the specified name. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`
+Create a new kingdom with the specified name. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`\
 **Options:**
 * `<name>` The name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
 
 ___
 #### `/k rename <name>`
-Rename your kingdom. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`
+Rename your kingdom. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`\
 **Options:**
 * `<name>` The new name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
 
 ___
 #### `/k lore <description/remove>`
 Set your kingdom lore. This lore will display when players come from another land to your land. It might not display the lore depending if you came from the same land type. (Wilderness -> Wilderness, Another Kingdom -> Your Kingdom, etc...)\
-You need to have `LORE` kingdom permission to use this command.
+You need to have `LORE` kingdom permission to use this command.\
 **Options:**
 * `<description>` The description of the lore. Supports color codes and must follow the rules specified in `config.yml` -> `kingdoms-lore` There also some special keyword such as `remove` to completely remove this lore.
 
 ___
 #### `/k sethome [center/centerAxis/centerDirection]`
-Sets your kingdom home at your location. You need to have `SET_HOME` kingdom permission to use this command. Your kingdom home is probably already set after you create your kingdom.
+Sets your kingdom home at your location. You need to have `SET_HOME` kingdom permission to use this command. Your kingdom home is probably already set after you create your kingdom.\
 **Options:**
 * `[Safe Options]`
   * `centerDirection` Center the player pitch and yaw.
@@ -63,22 +63,22 @@ Removes your kingdom home. You need to have `SET_HOME` kingdom permission to use
 
 ___
 #### `/k nexus [open]`
-Changes your kingdom nexus location. You need to have `NEXUS` kingdom permission to use this command.
+Changes your kingdom nexus location. You need to have `NEXUS` kingdom permission to use this command.\
 **Options:**
 * `[open]` If you have the permission, you can open your nexus remotely.
 
 ___
 #### `/k bank <deposit/withdraw> <amount>`
 Put or take money from your kingdom. Kingdom banks are used for taxes.
-You need to have `WITHDRAW` permission to take money from your kingdom's bank.
+You need to have `WITHDRAW` permission to take money from your kingdom's bank.\
 **Options:**
 * `<deposit/withdraw>` Whether you want to put or take money.
 * `<amount>` The amount of money to take from or put to your account.
 
 ___
-#### `/k resourcepoints <deposit/withdraw/transfer> [kingdom/nation] <amount`
+#### `/k resourcepoints <deposit/withdraw/transfer> [kingdom/nation] <amount>`
 Put, take or transfer resource points from your kingdom.
-You need to have `WITHDRAW` permission to take or transfer resource points
+You need to have `WITHDRAW` permission to take or transfer resource points.\
 **Options:**
 * `<deposit/withdraw/transfer>`
   * `deposit` Convert your money to resource points.
@@ -108,8 +108,7 @@ If you're under attack by another kingdom, use this command to teleport to the c
 
 ___
 #### `/k map [auto/reset/height] [width]`
-Show the map for your current location or change its settings. You can also claim lands from the map.
-
+Show the map for your current location or change its settings. You can also claim lands from the map.\
 **Options:**
 * `[auto/reset/height]`
   * `auto` When you go from a land to another land, the map will automatically update.
@@ -127,7 +126,7 @@ This broadcast will also play a sound to the members.
 
 ___
 #### `/k chat <channel>`
-Change your current chat channel.
+Change your current chat channel.\
 **Options:**
 * `<channel>` The channel to switch to. Can be `Nation (n)`, `Kingdom (k)`, `Ally (a)` and `Global (g)`
 
@@ -137,7 +136,7 @@ Disbands your kingdom and all the lands and members will be lost. Only the kingd
 
 ___
 #### `/k donate <kingdom> <amount>`
-Donate resource points to another kingdom. You need to have `WITHDRAW` kingdom permission to use this.
+Donate resource points to another kingdom. You need to have `WITHDRAW` kingdom permission to use this.\
 **Options:**
 * `<kingdom>` The kingdom that you want to donate resource points to.
 * `<amount>` The amount of resource points you want to donate.
@@ -152,13 +151,13 @@ Invade another kingdom's land. You need to have `INVADE` kingdom permission to u
 
 ___
 #### `/k kick <member>`
-Kicks a member out of your kingdom. You need to have `KICK` kingdom permission to use this.
+Kicks a member out of your kingdom. You need to have `KICK` kingdom permission to use this.\
 **Options:**
 * `<member>` The member in your kingdom that you want to kick.
 
 ___
 #### `/k show [#KINGDOM/#PLAYER/kingdom/player] [kingdom/player]`
-Shows detail about a kingdom. These details can be different whether you're an admin, a member of the kingdom, or an outsider.
+Shows detail about a kingdom. These details can be different whether you're an admin, a member of the kingdom, or an outsider.\
 **Options:**
 * `[#KINGDOM/#PLAYER/kingdom/player]`
   * `#KINGDOM` It's a special parameter used to indicate that the 2nd parameter that's going to be used, is referring to a kingdom name.
@@ -176,7 +175,7 @@ Shows a list of special items that can give you a specific amount of resource po
 
 ___
 #### `/k visualize [toggle/permanent]`
-If no argument is specified, this will show the land indicators and the title of the kingdom.
+If no argument is specified, this will show the land indicators and the title of the kingdom.\
 **Options:**
 * `[toggle/permanent]`
   * `toggle` Toggle land indicators when you go from a land to another.
@@ -200,47 +199,46 @@ Check for available updates on the Spigot page.
 
 ___
 #### `/k admin claim <kingdom>`
-Claim a land forcefully for a specific kingdom.
+Claim a land forcefully for a specific kingdom.\
 **Options:**
 * `<kingdom>` The kingdom to claim the land for.
 
 ___
 #### `/k admin disband <kingdom>`
-Disbands a kingdom.
+Disbands a kingdom.\
 **Options:**
 * `<kingdom>` The kingdom to disband.
 
 ___
 #### `/k admin join <player> <kingdom>`
-Forcefully make a player join a specific kingdom.
+Forcefully make a player join a specific kingdom.\
 **Options:**
 * `<player>` The player to join the kingdom.
 * `<kingdom>` The kingdom to make the player join.
 
 ___
 #### `/k admin maxLandModifier <kingdom> <amount>`
-Gives a kingdom extra lands to claim to exceed their default max claims.
+Gives a kingdom extra lands to claim to exceed their default max claims.\
 **Options:**
 * `<kingdom>` The kingdom to give extra lands to.
 * `<amount>` The amount of extra lands to give to the kingdom.
 
 ___
 #### `/k admin nexus <kingdom>`
-Open another kingdom's nexus. This uses the kingdom's king instance for a few things. So you might see some things such as taxes differently.
+Open another kingdom's nexus. This uses the kingdom's king instance for a few things. So you might see some things such as taxes differently.\
 **Options:**
 * `<kingdom>` The kingdom to open their nexus.
 
 ___
 #### `/k admin rank <player> <rank>`
-Change a player's rank in a kingdom.
+Change a player's rank in a kingdom.\
 **Options:**
 * `<player>` The player to change their kingdom rank.
 * `<rank>` Their new kingdom rank. It has to be a rank name from their kingdom. Auto tab completion will make this easier.
 
 ___
 #### `/k admin resourcepoints <kingdom> [add/set/remove] <amount>`
-Gives, sets or takes a kingdom's resource points.
-
+Gives, sets or takes a kingdom's resource points.\
 **Options:**
 * `<kingdom>` The kingdom to modify their resource points.
 * `[add/set/remove]`
@@ -256,8 +254,7 @@ Toggle chat spy.
 ___
 #### `/k admin testSound <sound> [volume] [pitch]`
 Test sound names before using them in the config.
-You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about how Minecraft sounds work.
-
+You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about how Minecraft sounds work.\
 **Options:**
 * `<sound>` The sound to play. It has to be one of the names from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 * `[volume]` The volume of the sound.
@@ -272,9 +269,16 @@ ___
 Toggles [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode).
 
 ___
-#### `/k admin shield <kingdom> [add/set/remove] <time>`
-Changes a kingdom's shield duration.
+#### `/k admin masswar <start/end>`
+Manage [masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Masswar) event.\
+**Options:**
+* `<start/end>`
+  * `start` Starts the masswar event if it's not running already.
+  * `end` Ends the masswar event if it's running.
 
+___
+#### `/k admin shield <kingdom> [add/set/remove] <time>`
+Changes a kingdom's shield duration.\
 **Options:**
 * `<kingdom>` The kingdom to modify their shield.
 * `[add/set/remove]`
