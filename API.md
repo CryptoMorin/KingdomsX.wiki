@@ -67,15 +67,23 @@ if (land.isClaimed()) {
 
 ### Getting Top Kingdoms & Nations
 Top kingdoms and nations depend on their [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#might).
+In this example we get the top 10 kingdoms.
 
 ```java
 // Kingdoms
-List<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get)
-                    .sorted(Kingdom.getTopComparator().reversed()).collect(Collectors.toList());
+List<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getTopKingdoms(0, 10);
 
 // Nations
-List<Nation> nations = DataHandler.get().getNationManager().getCache().getOriginalMap().values().stream().map(SoftCacheValue::get)
-                    .sorted(Nation.getTopComparator()).collect(Collectors.toList());
+List<Nation> kingdoms = DataHandler.get().getNationManager().getTopNations(0, 10);
+```
+
+Note if you just want to get all the kingdoms, use this instead:
+```java
+// Kingdoms
+Collection<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getKingdoms();
+
+// Nations
+Collection<Nation> nations= DataHandler.get().getNationManager().getNations();
 ```
 
 ### Accessing Protection Signs
