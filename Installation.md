@@ -42,4 +42,6 @@ Only compatible with the latest version of the plugins mentioned below (except W
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turret from shooting friendly pets.
 * **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economical commands. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
 * **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
+* **[LuckPerms](https://www.spigotmc.org/resources/8140/):** Context support for current land territory. Self, allies, truces, enemies and nations. The context name is `territory`
+* **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Support for kingdoms champion.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short** and **fancy** placeholders. I recommend PlaceholderAPI as it also supports relational placeholders.
