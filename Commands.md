@@ -25,6 +25,11 @@ Command arguments are either in **<>** or **[]**
 
 
 ## Players
+#### `/k help [page]`
+Opens the interactive kingdoms help pages for the players. Only the commands that players have permission to are displayed in this list. So if you're op, you can see all the commands, or... can you?
+**Options:**
+* `[page]` The page number.
+
 #### `/k create <name>`
 Create a new kingdom with the specified name. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`
 **Options:**
