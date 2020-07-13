@@ -63,7 +63,7 @@ Removes your kingdom home. You need to have `SET_HOME` kingdom permission to use
 
 ___
 #### `/k nexus [open]`
-Changes your kingdom nexus location. You need to have `NEXUS` kingdom permission to use this command.\
+Changes your kingdom [nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#nexus) location. You need to have `NEXUS` kingdom permission to use this command.\
 **Options:**
 * `[open]` If you have the permission, you can open your nexus remotely.
 
