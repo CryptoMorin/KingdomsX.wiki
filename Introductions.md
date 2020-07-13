@@ -40,13 +40,13 @@ Nexus settings can be changed from `config.yml` -> `nexus`. There are also some 
 # Nations
 A nation is a group of kingdoms that share the same relation attributes. They're made as a replacement for kingdom relations, however having a relation with another kingdom outside of the nation is still possible. Nations are quite similar to kingdoms except they don't have any upgrades.
 The kingdom that created the nation, is called the **capital**. The king of the capital is the king of the nation.\
-Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.
+Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.\
+Nations use the same options as kingdoms for almost 70% of the kingdom options in configs.
 
-Nations use the same options as kingdoms for almost 70% of the kingdom options in configs.\
-Benefits of a nation:
+Benefits of joining a nation:
 * Increased max lands.
-* Any kingdom invaded that is in a nation, will use the capitals champion.
-* Get notified when a kingdom that is the member of the nation gets invaded.
+* When a kingdom that is in a nation gets invaded, the capital kingdom champion will spawn.
+* Get notified when a kingdom that is a member of your nation gets invaded.
 * Nation shield can be used for all the kingdoms.
 * Nation Chat
 * Nation Ranks
@@ -54,9 +54,8 @@ Benefits of a nation:
 
 ### Nation Zones
 Nation zones are the lands around the capital lands. The default radius for zones are 1, meaning 3x3 chunks around the land.
-Thee zones are basically like Powercell structure, but they cannot be invaded, claimed and used for building by a kingdom not in the nation)\
-In order to access these lands, you have the invade all the claimed nation lands around the land 3x3\
-Nation zones are not shown in the map.
+These zones are basically like Powercell structure, but they cannot be invaded, claimed or used for building by a kingdom that is not in the nation.\
+In order to access these lands, you have the invade all the claimed nation lands around the land (3x3). Nation zones are not shown in the map.
 
 <br>
 
