@@ -13,7 +13,7 @@ There are some useful methods you can use in the config files.
   * **Example:** `time-limit: 10days`
 * Math Equations
   * All the math equations support all the math operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
-  * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions.
+  * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions. Ignore the header description, just scroll down to read the method names. You'll see somethings like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, `float` and `double` are number with and without decimals.
 
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes). It's quite easy but can be messy sometimes. Some formats such as bold and italic formats might not work correctly if you use them before these codes.\
