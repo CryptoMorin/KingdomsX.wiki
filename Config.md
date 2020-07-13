@@ -55,6 +55,7 @@ All the language entries support:
 * Complete Removal (by setting it to an empty text string **''** or **""**)
 
 Here are some rules when translating the plugin. These rules apply to GUI translations as well. Configs are not translatable.
+* Obviously don't just drop them in Google Translate and paste them back to the file. Translate them manually.
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
 * You can change the colors, but do not use 1.16 hex color codes.
 * You shouldn't change the plugin prefix. Anywhere that the name `Kingdoms` is used that is referring to the plugin and not the name itself, shouldn't be translated.
@@ -65,7 +66,7 @@ Here are some rules when translating the plugin. These rules apply to GUI transl
 After translating your language file, place your translated file in the plugin's folder.
 The file's name should be the same as the option below without the .yml file extension.
 Some of these language files are outdated.
-Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.
+Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.\
 All the language files are made by the community, they're not guaranteed to be 100% accurate and complete. If you translated the plugin, you can contact me and I'll add it to the plugin.
 
 # GUIs
