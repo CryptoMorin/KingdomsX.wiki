@@ -27,11 +27,9 @@ Now you can use `hover:{}` anywhere in the message. The default format for hover
 * **Chat Message:** The message shown in the chat like the normal messages.
 * **Hover Message:** The message shown when you hover on `Chat Message` in the chat using your cursor.
 * **Action:** The action performed when you click on `Chat Message` in the chat.
-
-#### Actions:
-* **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead.
-* **Suggestions:** Put a text in player's chat box. Instead of `/` you have to use `|`
-* **URL:** Open an URL in player's browser. Instead of `/` you have to use `url:`
+  * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead.
+  * **Suggestions:** Put a text in player's chat box. Instead of `/` you have to use `|`
+  * **URL:** Open an URL in player's browser. Instead of `/` you have to use `url:`
 
 **Example:** `COMPLEX:&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet;/tp Jeff} &2me here.\nHere, copy my hover:{&lphone number;&2Click to copy;|911} &2or just go to my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
 
