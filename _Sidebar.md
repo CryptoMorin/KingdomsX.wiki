@@ -21,7 +21,7 @@
   * [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis)
 
 # Advanced
-* [Protection Signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection_Signs)
+* [Protection Signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection-Signs)
 * [Mechanics](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics)
   * [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
     * [Preparing](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Preparing)
