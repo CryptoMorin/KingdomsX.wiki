@@ -25,4 +25,4 @@ Most people use another plugin because the support hovering on messages. Kingdom
 This is not a bug. Those block is not required for the turret to continue working. It's just a practice to encourage players to put their turrets on specific blocks. You cannot force the turrets to stop working after the block is broken, because it can lead to server lag when used excessively.
 
 ### /k disband doesn't work (error)
-This is a 1.16 Spigot bug. You'll have to update your server either by running [BuildTools](https://www.spigotmc.org/wiki/buildtools/) or getting a direct download from [Paper](https://papermc.io/downloads). Please avoid any other websites or forks. These are mostly outdated as well and won't fix the issue.
+This is a 1.16 Spigot bug. You'll have to update your server either by running [BuildTools](https://www.spigotmc.org/wiki/buildtools/) or getting a direct download from [Paper](https://papermc.io/downloads). Please avoid any other websites or forks. They're mostly outdated as well and won't fix the issue.
