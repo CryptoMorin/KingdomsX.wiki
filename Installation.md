@@ -34,13 +34,13 @@ If you just want to do a simple reset for players to start over again, other tha
 <br>
 
 ### Compatibility
-Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7):
+Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallow claiming in regions. Supports 16\*255*16 chunk cuboid check. It's also used for other minor stuff such as land indicators in a WorldGuard region.
-* **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to the main channel.
-* **[Citizens](https://www.spigotmc.org/resources/13811/):** Stop turrets from shooting NPCs.
-* **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turret from shooting friendly pets.
-* **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economical commands. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
+* **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel.
+* **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs.
+* **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets.
+* **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economy like Kingdoms and Nations bank. It's also used for some prices like claiming a land. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
 * **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
 * **[LuckPerms](https://www.spigotmc.org/resources/8140/):** Context support for current land territory. Self, allies, truces, enemies and nations. The context name is `territory`
 * **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Support for kingdoms champion.
