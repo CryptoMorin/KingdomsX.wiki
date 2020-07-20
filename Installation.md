@@ -15,10 +15,11 @@ Each config option is explained in its file, join the discord server if you have
 ### Reloading
 **NEVER use /reload command or PlugMan**\
 For 90% of the changes in the configs, you do not need to do anything. Yes, you heard that right. The plugin will automatically reload the specific file that you made changes too.\
-However some complicated changes might need a reload or even a server restart.\
+However some complicated changes might need a plugin reload (/k reload) or even a server restart.\
 Almost 99% of the features can be reloaded properly using **/k reload** command.\
 Please note that the automatic reload performance is much better than the command as the command reloads everything. There is no reason to use the command unless the changes aren't applied.\
-These automatic reloads can take up to **5 seconds** until it detects the changes.
+These automatic reloads can take up to **5 seconds** until it detects the changes.\
+If an option requires a restart to change, it's commented above them.
 
 ### Updating
 If you're upgrading Minecraft versions, that's totally fine, however you can't downgrade Minecraft versions, it'll corrupt your world.
