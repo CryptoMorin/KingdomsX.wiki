@@ -17,7 +17,7 @@ There are some useful methods you can use in the config files.
 
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes). It's quite easy but can be messy sometimes. Some formats such as bold and italic formats might not work correctly if you use them before these codes.\
-The format to do this is `&<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
+The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
 **Example:** `&2The &#6bffa5quick &l&#754646brown &#c48d20fox &rjumped over the lazy &kdog`
 
 ### Complex Messages (Hover Messages)
