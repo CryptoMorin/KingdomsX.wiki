@@ -58,6 +58,7 @@ Here are some rules when translating the plugin. These rules apply to GUI transl
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
 * You can change the colors, but do not use 1.16 hex color codes.
 * You shouldn't change the plugin prefix. Anywhere that the name `Kingdoms` is used that is referring to the plugin and not the name itself, shouldn't be translated.
+* Make sure to [validate](https://codebeautify.org/yaml-validator) your files.
 * You can change the GUI design as long as it has all the functional options used.
 * You can give credits, but only at the beginning of the file. No IPs are allowed unless you have a domain that redirects to an appropriate website with SSL certificate (HTTPS).
 * You can add explanations anywhere in the file if you want.
