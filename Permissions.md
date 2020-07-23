@@ -38,8 +38,9 @@ Permission | Description
 `kingdoms.command.nation.show.others` | View another nation's info.
 `kingdoms.command.nation.show.admin` | View the full info of another nation.
 `kingdoms.command.teleport.bypass.timer` | Bypass the `/k tp` teleportation timer for not moving.
-`kingdoms.command.home.bypass.timer`  | Bypass the `/k home` teleportation timer for not moving.
-`kingdoms.command.nation.home.bypass.timer`  | Bypass the `/k nation spawn` teleportation timer for not moving.
+`kingdoms.command.home.bypass.timer` | Bypass the `/k home` teleportation timer for not moving.
+`kingdoms.command.nation.home.bypass.timer` | Bypass the `/k nation spawn` teleportation timer for not moving.
+`kingdoms.nexus.remove` | Permission to remove nexus structure even if
 `kingdoms.protection-signs.open` | Open any protected blocks.
 `kingdoms.protection-signs.break` | Break any protected blocks or signs.
 `kingdoms.debug` | Permission to view debug messages. Debug messages are quite rare in the plugin.
