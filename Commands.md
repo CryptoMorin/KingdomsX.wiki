@@ -288,13 +288,13 @@ You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about 
 * `[pitch]` The pitch of the sound.
 
 ___
-#### `/k admin test <message>
+#### `/k admin test <message>`
 Test the unique features of the plugin [message system](https://github.com/CryptoMorin/KingdomsX/wiki/Config) before using it in the config.\
 **Options:**
 * `<message>` The message to display. Supports line breaks, complex messages, hex color codes and etc...
 
 ___
-#### `/k admin hologram <radius>
+#### `/k admin hologram <radius>`
 Remove bugged structure and turret holograms for any reason (such as server crashes) in a radius.
 This won't affect armorstands or holograms that are not markers (you don't really need to understand what a marker hologram is).\
 **Options:**
