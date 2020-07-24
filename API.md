@@ -8,6 +8,21 @@ If you're using maven to compile, you can use the following command:
 ```xml
 mvn install:install-file "-Dfile=Path to kingdoms jar" -DgroupId=org.kingdoms -DartifactId=kingdoms -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
 ```
+Then you'll be able to use:
+```xml
+<dependency>
+    <groupId>org.kingdoms</groupId>
+    <artifactId>kingdoms</artifactId>
+    <version>1.0.0</version>
+    <scope>provided</scope>
+    <exclusions>
+        <exclusion>
+            <groupId>*</groupId>
+            <artifactId>*</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+```
 
 All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just be following your IDE's auto completion. Take a look at some examples at the end of the page.\
 90% of the API is thread-safe unless the method is dealing with bukkit related operations.
