@@ -46,7 +46,7 @@ In Kingdoms you can have the following relationship with another kingdom:
 If you're in the same nation with a kingdom, you can still have an individual relationship with them. You can change this behaviour by changing `prioritize-kingdom-relations` and `allow-relations-between-nation-kingdoms` in relations.yml
 
 Kingdoms can also have custom relation attributes. You can manage your kingdom's relation attribute by going to your nexus settings.\
-One important thing to know is that the relation settings only apply to the kingdom itself, it won't change for other kingdoms that have a relationship with the kingdom. For example if you have `PvP` attribute on for allies, but your allies have it off, you can attack any of your ally members, but they cannot fight back until they enable the attribute for allies as well.
+One important thing to know is that the relation settings only apply to the kingdom itself, it won't change for other kingdoms that have a relationship with the kingdom. For example if you have `ceasefire` attribute off for allies, but your allies have it on, you can attack any of your ally members, but they cannot fight back until they disable that attribute for allies as well.
 
 <br>
 
