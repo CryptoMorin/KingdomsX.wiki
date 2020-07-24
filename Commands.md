@@ -62,10 +62,12 @@ ___
 Removes your kingdom home. You need to have `SET_HOME` kingdom permission to use this command.
 
 ___
-#### `/k nexus [open]`
+#### `/k nexus [open/remove]`
 Changes your kingdom [nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#nexus) location. You need to have `NEXUS` kingdom permission to use this command.\
 **Options:**
-* `[open]` If you have the permission, you can open your nexus remotely.
+* `[open/remove]`
+  * `open` If you have the permission, you can open your nexus remotely.
+  * `remove` Remove your kingdom's nexus remotely.
 
 ___
 #### `/k bank <deposit/withdraw> <amount>`
@@ -125,10 +127,11 @@ This broadcast will also play a sound to the members.
 * `<message>` The message to broadcast. Supports color codes.
 
 ___
-#### `/k chat <channel>`
+#### `/k chat <channel> [message]`
 Change your current chat channel.\
 **Options:**
 * `<channel>` The channel to switch to. Can be `Nation (n)`, `Kingdom (k)`, `Ally (a)` and `Global (g)`
+* `[message]` Send a message to this channel without switching your main channel.
 
 ___
 #### `/k disband`
@@ -204,6 +207,12 @@ Claim a land forcefully for a specific kingdom.\
 * `<kingdom>` The kingdom to claim the land for.
 
 ___
+#### `/k admin kick <player>`
+Forcefully kick a player out of their kingdom.\
+**Options:**
+* `<player>` The player to kick.
+
+___
 #### `/k admin disband <kingdom>`
 Disbands a kingdom.\
 **Options:**
@@ -224,10 +233,17 @@ Gives a kingdom extra lands to claim to exceed their default max claims.\
 * `<amount>` The amount of extra lands to give to the kingdom.
 
 ___
-#### `/k admin nexus <kingdom>`
+#### `/k admin nexus <kingdom> [tp]`
 Open another kingdom's nexus. This uses the kingdom's king instance for a few things. So you might see some things such as taxes differently.\
 **Options:**
 * `<kingdom>` The kingdom to open their nexus.
+* `[tp]` Teleport to this kingdom's nexus.
+
+___
+#### `/k admin home <kingdom>`
+Teleport to a kingdom's home.\
+**Options:**
+* `<kingdom>` The kingdom to teleport to their home.
 
 ___
 #### `/k admin rank <player> <rank>`
@@ -248,6 +264,17 @@ Gives, sets or takes a kingdom's resource points.\
 * `<amount>` The amount of resource points to modify.
 
 ___
+#### `/k admin bank <kingdom> [add/set/remove] <amount>`
+Change a kingdom's bank.\
+**Options:**
+* `<kingdom>` The kingdom to modify their bank.
+* `[add/set/remove]`
+  * `add` Add x amount of money to bank.
+  * `set` Set the kingdom's bank value to x.
+  * `remove` Remove x amount of money from bank.
+* `<amount>` The amount of money to modify.
+
+___
 #### `/k admin spy`
 Toggle chat spy.
 
@@ -259,6 +286,19 @@ You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about 
 * `<sound>` The sound to play. It has to be one of the names from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 * `[volume]` The volume of the sound.
 * `[pitch]` The pitch of the sound.
+
+___
+#### `/k admin test <message>
+Test the unique features of the plugin [message system](https://github.com/CryptoMorin/KingdomsX/wiki/Config) before using it in the config.\
+**Options:**
+* `<message>` The message to display. Supports line breaks, complex messages, hex color codes and etc...
+
+___
+#### `/k admin hologram <radius>
+Remove bugged structure and turret holograms for any reason (such as server crashes) in a radius.
+This won't affect armorstands or holograms that are not markers (you don't really need to understand what a marker hologram is).\
+**Options:**
+* `<radius>` The block radius to delete the holograms.
 
 ___
 #### `/k admin unclaim`
