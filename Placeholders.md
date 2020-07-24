@@ -1,5 +1,8 @@
 Kingdoms supports its own placeholders without needing a placeholder plugin. It supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/). You don't need to download the expansion from Papi ecloud, they're internally implemented into the plugin. The plugin's internal placeholder system is much more optimized than any other placeholder plugin, so it's technically better if you don't install these plugins when you don't need to use them.
 
+Some of these placeholders have a default value in special cases which is accessed from `config.yml` -> `default-placeholders`\
+For example `%kingdoms_name%` will return the default value of the player is not in a kingdom. Or `%kingdoms_territory%` will return the default value if the land is not owned by any kingdom.
+
 ## Short & Fancy Placeholders
 Kingdoms has a very unique feature for showing number placeholders. These features can also be used via PlaceholderAPI.
 
@@ -33,7 +36,7 @@ Placeholder | Description
 `%kingdoms_last_donation_time%` | Last time you donated resource points to your kingdom.
 `%kingdoms_total_donations%` | Your total resource points donations to your kingdom.
 `%kingdoms_tax%` | The amount of money you have to pay to your kingdom.
-`%kingdoms_territory%` | The kingdom name of the current player land, otherwise "wilderness"
+`%kingdoms_territory%` | The kingdom name of the current player land, otherwise the default value.
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
 `%kingdoms_rank_color%` | Your kingdom's rank color.
