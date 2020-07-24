@@ -35,6 +35,18 @@ Almost everything in your kingdom can be accessed and modified from your nexus s
 If another non-ally kingdom mines your nexus, it'll take a certain amount of resource points from your kingdom, so it's important to cover your nexus properly.
 Nexus settings can be changed from `config.yml` -> `nexus`. There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.
 
+### Relations
+In Kingdoms you can have the following relationship with another kingdom:
+* **Self:** You won't see this in-game. It's for config and API purposes. It's basically indicating that the target kingdom is yours.
+* **Neutral:** You have no special relationship with this kingdom, or the target land or player doesn't belong to a kingdom.
+* **Nation:** You're in the same nation with this kingdom without an individual relationship.
+* **Ally:** You're allies with this kingdom.
+* **Enemy:** You're enemies with this kingdom.
+
+If you're in the same nation with a kingdom, you can still have an individual relationship with them. You can change this behaviour by changing `prioritize-kingdom-relations` and `allow-relations-between-nation-kingdoms` in relations.yml
+
+Kingdoms can also have custom relation attributes. You can manage your kingdom's relation attribute by going to your nexus 
+
 <br>
 
 # Nations
