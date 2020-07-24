@@ -1,9 +1,13 @@
 Kingdoms API is one of the things that was reconsidered a lot when it was being coded. It's quite stable and easy to learn.\
 Anyone with basic Java knowledge can use the API.\
 The API will definitely change if needed without hesitation, so some plugins might break after API updates.
+Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 
 Currently, Kingdoms has no Maven repository. The best thing to do is to just import the JAR directly.\
-Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
+If you're using maven to compile, you can use the following command:
+```xml
+mvn install:install-file "-Dfile=Path to kingdoms jar" -DgroupId=org.kingdoms -DartifactId=kingdoms -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
+```
 
 All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just be following your IDE's auto completion. Take a look at some examples at the end of the page.\
 90% of the API is thread-safe unless the method is dealing with bukkit related operations.
