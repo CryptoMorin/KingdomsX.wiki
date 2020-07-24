@@ -16,9 +16,9 @@ There are some useful methods you can use in the config files.
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions. Ignore the header description, just scroll down to read the method names. You'll see somethings like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, `float` and `double` are number with and without decimals.
 
 ### 1.16 Hex Colors
-You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes). It's quite easy but can be messy sometimes. Some formats such as bold and italic formats might not work correctly if you use them before these codes.\
+You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes).
 The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
-**Example:** `&2The &#6bffa5quick &l&#754646brown &#c48d20fox &rjumped over the lazy &kdog`
+**Example:** `&2The &#6bffa5quick &#754646&lbrown &#c48d20&ofox &#549c1a&mjumped &#658b9e&nover &r&#531b52the &#62231alazy &#404040&kdog`
 
 ### Complex Messages (Hover Messages)
 The feature that doesn't work on Bukkit servers (it works on Spigot, Paper and etc...)\
@@ -31,7 +31,9 @@ Now you can use `hover:{}` anywhere in the message. The default format for hover
   * **Suggestions:** Put a text in player's chat box. Instead of `/` you have to use `|`
   * **URL:** Open an URL in player's browser. Instead of `/` you have to use `url:`
 
-**Example:** `COMPLEX:&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet;/tp Jeff} &2me here.\nHere, copy my hover:{&lphone number;&2Click to copy;|911} &2or just go to my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
+**Example:** `COMPLEX:&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
+
+You can test all the chat features using the 
 
 # Main
 Plugin configuration files are split into separate files to organize options. The main config is `config.yml` for sure.\
