@@ -33,6 +33,7 @@ Placeholder | Description
 `%kingdoms_last_donation_time%` | Last time you donated resource points to your kingdom.
 `%kingdoms_total_donations%` | Your total resource points donations to your kingdom.
 `%kingdoms_tax%` | The amount of money you have to pay to your kingdom.
+`%kingdoms_territory%` | The kingdom name of the current player land, otherwise "wilderness"
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
 `%kingdoms_rank_color%` | Your kingdom's rank color.
