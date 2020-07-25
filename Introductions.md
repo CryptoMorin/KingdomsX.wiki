@@ -26,8 +26,8 @@ All of these behaviours can be modified in `config.yml` -> `resource-points` sec
 
 ### Might
 Kingdom and nation ranks are determined by their might (/k top and /k nation top). Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations`\
-The default equation has resource points and the member count as its main factors. It's recommended to use `+` operators to keep this number low.\
-When taxes are being collected, the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amount in `config.yml`
+The default equation has resource points and the member count as its main factors. It's recommended to use `+` operator to keep this number low.\
+When taxes are being collected, the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amounts in `config.yml`
 
 ### Nexus
 A nexus block is a [structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structure) that is the most important thing in your kingdom. These are some kind of "virtual" structures, meaning they don't have an item, they won't drop an item when broken, can be placed as many times as you want using [/k nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus-open) command and they will be removed automatically once a land is unclaimed or invaded.\
