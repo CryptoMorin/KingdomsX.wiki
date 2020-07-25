@@ -25,7 +25,7 @@ All of these behaviours can be modified in `config.yml` -> `resource-points` sec
 
 
 ### Might
-Kingdom and nation ranks are determined by their might. Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations`\
+Kingdom and nation ranks are determined by their might (/k top and /k nation top). Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations`\
 The default equation has resource points and the member count as its main factors. It's recommended to use `+` operators to keep this number low.\
 When taxes are being collected, the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amount in `config.yml`
 
