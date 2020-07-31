@@ -357,9 +357,9 @@ new MapDisplay(player, 10, 10);
 ```
 
 #### Checking if two players can fight
-If you're using `EntityDamageByEntityEvent` event, simply check if the event is cancelled. Kingdoms uses `LOW` priority event to it easier for other plugins.
+If you're using `EntityDamageByEntityEvent` event, simply check if the event is cancelled. Kingdoms uses `LOW` event priority to make it easier for other plugins.
 
-To check if two players can PvP each other in any circumstances you can use:\
+To check if two players can PvP each other in any circumstances you can use the following code. This will consider all the kingdom features and configured options.\
 **Note:** It's important that which player is the damager and which is the victim.
 ```java
 Player damager = ...;
