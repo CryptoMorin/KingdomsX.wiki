@@ -358,12 +358,22 @@ new MapDisplay(player, 10, 10);
 
 #### Checking if two players can fight
 If you're using `EntityDamageByEntityEvent` event, simply check if the event is cancelled. Kingdoms uses `LOW` priority event to it easier for other plugins.
+
+To check if two players can PvP each other in any circumstances you can use:\
+**Note:** It's important that which player is the damager and which is the victim.
+```java
+Player damager = ...;
+Player victim = ...;
+boolean canFight = PvPManager.canFight(damager, victim);
+```
+
+A manual way to do this, and get to know how canFight method works.
 ```java
 Player damager = ...;
 Player victim = ...;
 
 KingdomPlayer damagerKp = KingdomPlayer.getKingdomPlayer(damager);
-if (!damagerKp.hasKingdom()) return true;
+if (damagerKp.isAdmin() || !damagerKp.hasKingdom()) return true;
 KingdomPlayer victimKp = KingdomPlayer.getKingdomPlayer(victim);
 if (!victimKp.hasKingdom()) return true;
 
@@ -371,7 +381,13 @@ if (damagerKp.isPvp() && victimKp.isPvp()) return true;
 Kingdom damagerKingdom = damagerKp.getKingdom();
 Kingdom victimKingdom = victimKp.getKingdom();
 
-return !damagerKingdom.hasAttribute(victimKingdom, KingdomRelation.Attribute.CEASEFIRE);
+return !victimKingdom.hasAttribute(damagerKingdom, KingdomRelation.Attribute.CEASEFIRE);
+```
+
+Checking if an entity is a kingdom spawned mob:
+```java
+LivingEntity entity = ...;
+boolean isKingdomMob = PvPManager.isKingdomMob(entity);
 ```
 
 #### Claiming a Land
