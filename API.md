@@ -86,14 +86,18 @@ if (land.isClaimed()) {
 ```
 
 ### Getting All/Top Kingdoms & Nations
-Top kingdoms and nations depend on their [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#might).
+Top kingdoms and nations depend on their [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#might).\
+Make sure to use these methods properly and use them asynchronous when possible.
 
 ```java
 // Kingdoms
 Collection<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getKingdoms();
 
 // Nations
-Collection<Nation> nations= DataHandler.get().getNationManager().getNations();
+Collection<Nation> nations = DataHandler.get().getNationManager().getNations();
+
+// Lands
+Collection<Land> lands = DataHandler.get().getLandManager().getLands();
 ```
 
 In this example we get the top 10 kingdoms/nations.
@@ -527,4 +531,10 @@ boolean hasAttribute = defender.hasAttribute(attacker, ...);
 This code will check the relation attributes for `attacker`, so for example if `defender` disabled `CEASEFIRE` attribute for allies and `attacker` is allies with `defender`, `hasAttribute` will return false. Since the attributes are checked from `attacker` and only `defender` changed that attribute. Now it'll return true the other way around. If defender is the attacker, and the attacker is the defender. (it doesn't mean that defender and attacker instances switch, we just switch the order that we check their attribute):
 ```java
 boolean hasAttribute = attacker.hasAttribute(defender, ...);
+```
+
+Since the order matters, sometimes you'll have to do a few extra checks before using the kingdom objects. To make it easier and safer, you can use the following method:
+```java
+KingdomRelation.Attribute attribute = ...;
+boolean hasAttribute = attribute.hasAttribute(kingdom, otherKingdom);
 ```
