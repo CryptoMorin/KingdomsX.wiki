@@ -5,7 +5,7 @@
   * [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
 
 # Basics
-* [Introductions](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions)
+* [Introductions](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction)
 * [Commands](https://github.com/CryptoMorin/KingdomsX/wiki/Commands)
   * [Players](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#players)
   * [Admins](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#admins)
