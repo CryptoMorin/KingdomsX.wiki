@@ -289,7 +289,7 @@ You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about 
 
 ___
 #### `/k admin test <message>`
-Test the unique features of the plugin [message system](https://github.com/CryptoMorin/KingdomsX/wiki/Config) before using it in the config. Note that some of these features will not work for normal chat formatting. This command is special and will format the message in a way to make some special features such as the line breaks to work.
+Test the unique features of the plugin [message system](https://github.com/CryptoMorin/KingdomsX/wiki/Config) before using it in the config. Note that some of these features will not work for normal chat formatting. This command is special and will format the message in a way to make some special features such as the line breaks to work.\
 **Options:**
 * `<message>` The message to display. Supports line breaks, complex messages, hex color codes and etc...
 
