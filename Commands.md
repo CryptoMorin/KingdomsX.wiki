@@ -5,7 +5,7 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 * /kingdom
 * /k
 
-The kingdom main command name and its aliases are customizable in config.yml However the sub-commands are not translatable.
+The kingdom main command name and its aliases are customizable in config.yml However, you can't change the name for sub-commands.
 
 If you want to disable a command entirely, it's recommended that you disable it via config instead of removing the permission.\
 You can disable all the commands from `config.yml` -> `disabled-commands`. It's explained how to do it there. This can improve performance in some cases.
