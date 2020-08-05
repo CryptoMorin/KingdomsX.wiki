@@ -24,14 +24,14 @@ All the masswar settings can be changed from `invasions.yml`
 
 # Structures
 Structures are stationary blocks that are used for different functions in kingdoms.\
-Each land can only have one single structure. Kingdom and nation nexus is also considered a structure.
+Each land can only have one single structure. Kingdom and nation nexus is also considered a structure. Having multiple structures is a planned feature.
 
-* **Nexus:** The most important thing in your kingdom that must be protected.
+* **Nexus:** The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using (/k nexus)[https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus-openremove] command. Related config settings for nexus can be found in `config.yml` -> `nexus`
 * **Powercell:** Protects 3x3 lands around the land, invaders will have to invade powercell lands before invading the 3x3 lands around them.
 * **Extractor:** Produces resource points over time with a maximum capacity.
-* **Outpost:** Buy different stuff and access your nexus remotely.
-* **Warp Pad:** Teleport to all the different structures in your kingdom. Each warp pad also has a name.
-* **Regulator:** Manage various things in your land, such as mob and animal spawning, explosions, turret ammo auto refill and etc...
+* **Outpost:** Buy different items using resource points and access your nexus remotely.
+* **Warp Pad:** Teleport to all the different structures in your kingdom. Each warp pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram.
+* **Regulator:** Manage various things in your land, such as mob and animal spawning, explosions, turret ammo auto refill, which players can interact with what type of block and etc...
 
 ___
 <br>
