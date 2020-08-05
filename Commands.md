@@ -5,8 +5,7 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 * /kingdom
 * /k
 
-You can also add your own aliases from Bukkits `commands.yml` found in the main server folder. However you cannot remove any aliases.\
-Command names are not translatable due to performance and stability reasons.
+The kingdom main command name and its aliases are customizable in config.yml However the sub-commands are not translatable.
 
 If you want to disable a command entirely, it's recommended that you disable it via config instead of removing the permission.\
 You can disable all the commands from `config.yml` -> `disabled-commands`. It's explained how to do it there. This can improve performance in some cases.
