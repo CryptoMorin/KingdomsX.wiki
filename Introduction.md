@@ -12,7 +12,8 @@ Kingdom name and lore options can be modified in config.yml **kingdom-name** and
 Kingdoms can choose to be pacifist or not, they're not pacifist by default. A pacifist kingdom cannot invade and cannot be invaded.\
 Kingdoms cannot go in pacifist mode after a certain amount of time after their last invasion.\
 Whether you're pacifist or not, you can also purchase shields from the nexus settings to stop kingdoms from invading you. New purchased shields will add to your kingdom time shield if any is active.\
-Shields costs and duration can be modified from `guis -> structures -> nexus -> settings -> shields`
+Shields costs and duration can be modified from `guis -> structures -> nexus -> settings -> shields`\
+It's preferred to remove the pacifism (by removing the option for the GUI) and use shields only. This will encourage and motivate player to earn more resource points to keep their kingdom safe. New kingdoms will get a free shield for few days to prepare.
 
 ### Resource Points
 Resource points are kingdoms currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
@@ -25,7 +26,7 @@ All of these behaviours can be modified in `config.yml` -> `resource-points` sec
 
 
 ### Might
-Kingdom and nation ranks are determined by their might (/k top and /k nation top). Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations`\
+Kingdom and nation ranks are determined by their might (/k top and /k nation top). Might equations can be found in s`config.yml` -> `top-kingdoms` or `top-nations`\
 The default equation has resource points and the member count as its main factors. It's recommended to use `+` operator to keep this number low.\
 When taxes are being collected, the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amounts in `config.yml`
 
@@ -68,7 +69,7 @@ Benefits of joining a nation:
 ### Nation Zones
 Nation zones are the lands around the capital lands. The default radius for zones are 1, meaning 3x3 chunks around the land.
 These zones are basically like Powercell structure, but they cannot be invaded, claimed or used for building by a kingdom that is not in the nation.\
-In order to access these lands, you have the invade all the claimed nation lands around the land (3x3). Nation zones are not shown in the map.
+In order to access these lands, you have the invade all the claimed nation lands around the land (3x3). Nation zones are not shown in the map. If the capital claims a land next to a claimed land from another kingdom that is not in the nation, the claimed land will not be affected by nation zones if it's inside of the 3x3 zone range.
 
 <br>
 
