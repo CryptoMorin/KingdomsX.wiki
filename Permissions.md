@@ -19,15 +19,19 @@ For example in **/k visualize permanent** command, the `permanent` is a command 
 If your permission plugin supports wildcards `*` you can use that as well. For example **kingdoms.command.admin.***\
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
 
+
+### Removing Default Permissions
 To take away the default permissions given to players, you have to give them a negative permission. Different permission plugins have different ways of doing this. It's always recommended to use the plugin's commands to do these.\
 For example, to take **kingdoms.command.home** permission using LuckPerms, you need to do **/lp group <group> permission unset kingdoms.command.home**
 Please only use this if you want to disable the command for a certain group. If you want to completely remove a command go to `config.yml` -> `disabled-commands`
-___
+
 ### Admin Mode
 The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements such as the resource points or money needed for something, or the blacklisted/whitelisted names.\
 `/k admin toggle` will toggle admin mode and you'll be able to access all the kingdom permissions.\
-This mode will not stay after logins. You can change this in `config.yml` -> `keep-admin-mode`
+This mode will not stay after logins. You can change this in `config.yml` -> `keep-admin-mode`\
+Remember to always check your admin mode is turned off before reporting bugs as it removes almost 99% of the restrictions.
 
+___
 <br>
 
 # Other Permissions
