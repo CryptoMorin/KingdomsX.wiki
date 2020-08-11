@@ -14,12 +14,14 @@ There are some useful methods you can use in the config files.
 
 ### Math Equations
   * All the math equations support all the math operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
+  * Placeholder support.
+  * You can test your math equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate-expression) command.
   * They support integers, decimals and hexadecimal.
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). Ignore the header description, just scroll down to read the method names. You'll see somethings like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, `float` and `double` are number with and without decimals.
   * **Special Functions:**
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
     * **randint(min, max)** Get a random integer number between the given minimum and the maximum numbers.
-  * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [this](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character.
+  * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [this](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character. They might conflict if used in conditional GUIs.
     * `&` Bitwise AND operator
     * `|` Bitwise OR operator
     * `!` Bitwise XOR operator `^`
