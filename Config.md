@@ -21,7 +21,9 @@ There are some useful methods you can use in the config files.
   * **Special Functions:**
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
     * **randint(min, max)** Get a random integer number between the given minimum and the maximum numbers.
-  * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [this](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character. They might conflict if used in conditional GUIs.
+    * **whatPercentOf(x, y)** Finds X is What % of Y which is equivalent to `(x / 100) * y`
+    * **percentOf(x, y)** Gets X percent of Y which is equivalent to `(x / y) * 100`
+  * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [This](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character. They might conflict if used in conditional GUIs.
     * `&` Bitwise AND operator
     * `|` Bitwise OR operator
     * `!` Bitwise XOR operator `^`
