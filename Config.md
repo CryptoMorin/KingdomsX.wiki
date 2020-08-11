@@ -13,7 +13,15 @@ There are some useful methods you can use in the config files.
   * **Example:** `time-limit: 10days`
 * Math Equations
   * All the math equations support all the math operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
-  * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions. Ignore the header description, just scroll down to read the method names. You'll see somethings like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, `float` and `double` are number with and without decimals.
+  * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). Ignore the header description, just scroll down to read the method names. You'll see somethings like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, `float` and `double` are number with and without decimals.
+  * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [this](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character.
+    * **&** Bitwise AND operator
+    * **|** Bitwise OR operator
+    * **!** Bitwise XOR operator `^`
+    * **~** Bitwise Compliment Operator
+    * **>** Bitwise Binary Right Shift Operator
+    * **<** Bitwise Binary Left Shift Operator
+    * **$** Bitwise Shift Right Zero Fill Operator
 
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes).
