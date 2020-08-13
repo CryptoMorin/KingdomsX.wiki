@@ -308,6 +308,12 @@ ___
 Toggles [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode).
 
 ___
+#### `/k admin evaluate <expression>`
+Evaluates an expression using the math engine. You can read about how the math engine works [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math-equations).
+**Options:**
+* `<expression>` The expression to evaluate.
+
+___
 #### `/k admin masswar <start/end>`
 Manage [masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Masswar) event.\
 **Options:**
