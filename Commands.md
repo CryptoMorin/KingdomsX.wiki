@@ -309,7 +309,7 @@ Toggles [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#a
 
 ___
 #### `/k admin evaluate <expression>`
-Evaluates an expression using the math engine. You can read about how the math engine works [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math-equations).
+Evaluates an expression using the math engine. You can read about how the math engine works [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math-equations).\
 **Options:**
 * `<expression>` The expression to evaluate.
 
