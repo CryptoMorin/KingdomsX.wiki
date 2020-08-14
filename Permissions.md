@@ -22,7 +22,7 @@ An ideal permission plugin suitable for any server is [LuckPerms](https://www.sp
 
 ### Removing Default Permissions
 To take away the default permissions given to players, you have to give them a negative permission. Different permission plugins have different ways of doing this. It's always recommended to use the plugin's commands to do these.\
-For example, to take **kingdoms.command.home** permission using LuckPerms, you need to do **/lp group \<group> permission unset kingdoms.command.home**
+For example, to take **kingdoms.command.home** permission using LuckPerms, you need to do **/lp group \<group> permission set kingdoms.command.home false**
 Please only use this if you want to disable the command for a certain group. If you want to completely remove a command go to `config.yml` -> `command` -> `disabled`
 
 ### Admin Mode
