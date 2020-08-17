@@ -314,6 +314,13 @@ Evaluates an expression using the math engine. You can read about how the math e
 * `<expression>` The expression to evaluate.
 
 ___
+#### `/k admin dynmap <fullrender/remove>`
+Performs different async actions regarding to Dynmap.\
+**Options:**
+* `<fullrender>` Perform a manual render for the whole map.
+* `<remove>` Remove the markers, icons and everything else related to Kingdoms from the map.
+
+___
 #### `/k admin masswar <start/end>`
 Manage [masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Masswar) event.\
 **Options:**
