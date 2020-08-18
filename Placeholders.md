@@ -94,3 +94,13 @@ Placeholder | Description
 `%kingdoms_nation_shield_since%` | Time that you activated your nation shield.
 `%kingdoms_nation_shield_time%` | Your nation shield duration.
 `%kingdoms_nation_shield_time_left%`| Nation shield time left.
+
+
+___
+### Relational Placeholders
+Not many plugins support relational placeholders. They can only be used if you have PlaceholderAPI plugin installed. Relational placeholders are placeholders that require two players. This will check the kingdom relation between them to make new special placeholders.
+
+Placeholder | Description
+--- | ---
+`%kingdoms_relation_name%` | The relation name defined in `relations.yml` between your kingdoms.
+`%kingdoms_relation_color%` | The relation color defined in `relations.yml` between your kingdoms.
