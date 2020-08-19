@@ -56,7 +56,7 @@ ___
 Placeholder | Description
 --- | ---
 `%kingdoms_name%` | Your kingdom name.
-`%kingdom_lore%` | Your kingdom lore that can be set from `/k lore`
+`%kingdoms_lore%` | Your kingdom lore that can be set and removed from `/k lore`
 `%kingdoms_members%` | Your kingdom members count.
 `%kingdoms_max_members%` | Your kingdom max members count.
 `%kingdoms_online_members%` | Your kingdom online members count.
