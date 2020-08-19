@@ -61,7 +61,7 @@ if (kp.hasKingdom()) { // A better way is to use kp.getKingdom() and check if it
 ```
 
 #### Getting Lands, Structures & Turrets
-Kingdoms save locations (other than kingdom and nation home locations) in `SimpleLocation` and `SimpleChunkLocation` objects for memory performance.
+Kingdoms save locations (other than kingdom and nation home locations) in `SimpleLocation` and `SimpleChunkLocation` objects for memory performance. You can use the Object#of() method of these objects to get the location for your right object. Using the correct one can improve performance.
 * **SimpleLocation** is the simplified version of `Location`
 * **SimpleChunkLocation** is the simplified version of `Chunk`
 
@@ -70,7 +70,7 @@ A land that's `null` is a land that has absolutely no data attached to it.\
 A land that's `not null` but is not claimed `!isClaimed()` doesn't have a kingdom, but might have protected chests, turrets, structures or other data.
 ```java
 Player player = ...;
-SimpleChunkLocation chunk = new SimpleChunkLocation(player.getLocation());
+SimpleChunkLocation chunk = SimpleChunkLocation.of(player.getLocation());
 Land land = chunk.getLand();
 // or simply
 Land land = Land.getLand(player.getLocation());
