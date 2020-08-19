@@ -61,7 +61,7 @@ if (kp.hasKingdom()) { // A better way is to use kp.getKingdom() and check if it
 ```
 
 #### Getting Lands, Structures & Turrets
-Kingdoms save locations (other than kingdom and nation home locations) in `SimpleLocation` and `SimpleChunkLocation` objects for memory performance. You can use the Object#of() method of these objects to get the location for your right object. Using the correct one can improve performance.
+Kingdoms save locations (other than kingdom and nation home locations) in `SimpleLocation` and `SimpleChunkLocation` objects for memory performance. You can use the `Object#of()` method of these objects to get the location for your right object. Using the correct one can improve performance.
 * **SimpleLocation** is the simplified version of `Location`
 * **SimpleChunkLocation** is the simplified version of `Chunk`
 
@@ -77,7 +77,7 @@ Land land = Land.getLand(player.getLocation());
 if (land == null) return;
 
 Structure structure = land.getStructure();
-SimpleLocation = simpLocation = new SimpleLocation(player.getLocation());
+SimpleLocation = simpLocation = SimpleLocation.of(player.getLocation());
 Turret turret = land.getTurrets().get(simpLocation);
 if (land.isClaimed()) {
   Kingdom kingdom = land.getKingdom();
