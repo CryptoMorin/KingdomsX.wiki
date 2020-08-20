@@ -74,7 +74,7 @@ In order to access these lands, you have the invade all the claimed nation lands
 <br>
 
 # Taxes
-Taxes are collected every 24hrs (real world time) by default. This can be changed in `config.yml` -> `daily-checks-interval`
+Taxes are collected every 24hrs (real world time) by default from kingdom/nation bank. This can be changed in `config.yml` -> `daily-checks-interval` You cannot use resource points as the tax since players can't save resource points.
 This is a tree showing how the overall tax collection process works. Yes, the design isn't really appealing...
 
 ![Kingdom Taxes](https://imgur.com/3KsxBRx.png)
