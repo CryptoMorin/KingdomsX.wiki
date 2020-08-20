@@ -37,7 +37,7 @@ If you just want to do a simple reset for players to start over again, other tha
 ### Compatibility
 Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
-* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallow claiming in regions. Supports 16\*255*16 chunk cuboid check. It's also used for other minor stuff such as land indicators in a WorldGuard region.
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallow claiming in regions. Supports 16\*255*16 chunk cuboid check. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions.
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel.
 * **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs.
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets.
