@@ -61,6 +61,8 @@ Placeholder | Description
 `%kingdoms_max_members%` | Your kingdom max members count.
 `%kingdoms_online_members%` | Your kingdom online members count.
 `%kingdoms_offline_members%` | Your kingdom offline members count.
+`%kingdoms_flag%` | Kingdom flag URL for Dynmap.
+`%kingdoms_color%` | Kingdom HTML hex color code.
 `%kingdoms_king%` | Your kingdom king name.
 `%kingdoms_might%` | Your kingdom might count.
 `%kingdoms_home%` | Your kingdom home location.
