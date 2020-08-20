@@ -3,20 +3,19 @@ Kingdoms aims to provide a lot more core features than other plugins such as Fac
 Here's a brief list of Kingdoms main features.\
 This is just an overview of the main features, for specific details please refer to the main section for that specific topic in the wiki.
 
-# Invasion
+# [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
 Kingdoms is mostly known for its PvP features such as the invasion and turrets system.
 Invading a kingdom is a way to get another kingdom's land.
 Members of the kingdom need to strategize while invading another kingdom and prepare their base properly. These strategies are made easier using champions, turrets and structures.
 
-# Turrets & Structures
-
+# [Turrets & Structures](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Structures)
 Turrets are stationary blocks that protect your kingdom against invaders. These turrets also work on mobs.\
 They have levels and ammos, their behavior can be changed via kingdoms relation settings and Regulator structures.
 You can even add your own turrets with different settings and GUIs.
 
 Structures are stationary blocks that can do different functions from protecting your lands to producing resource points and shops.
 
-# Interactive Help Pages & Map
+# [Interactive Help Pages & Map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands)
 This is one of the best core features of Kingdoms. The help pages for the `/k help` command is interactive in chat.
 These pages are designed based on Googles page layout.\
 Interactive means you can hover over messages to show a lore, just like items in your inventory.
@@ -27,11 +26,11 @@ The kingdoms map is also interactive, meaning you don't have to use complicated 
 Kingdoms have an async update checker. Updating the plugin is quite easy and new options for language files will be automatically added.\
 Other config options that are missing from the config will use the default values to prevent errors.
 
-# GUIs
+# [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis)
 Plugin GUIs are 100% customizable with conditional JavaScript support which almost no plugin has.\
 GUI types, slot, sounds, messages, interactable slots, advanced item properties and etc... can be changed for each GUI.
 
-# Land Indicators
+# [Land Indicators](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-togglepermanent)
 When changing lands and claiming the plugin uses fake blocks to show the chunk borders. How blocks are shown for each kingdom relation and their design can be changed via the config.\
 There is also an option to disable this or make it permanent for per player.
 
@@ -40,19 +39,19 @@ The plugin automatically takes a backup every day and saves them to the **Backup
 Don't worry if your host doesn't allow automatic backups, the plugin automatically deletes old backups after a few weeks.\
 All the backup settings can be changed from the config.
 
-# Automatic Reloads
+# [Automatic Reloads](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading)
 The plugin will automatically reload when you change something in the config. Almost every option in the plugin, including messages, GUIs and other main configs support this method. However a few complicated options cannot be reloaded this way.\
 This is the most stable and convenient way of reloading options.
 
-# Nations
+# [Nations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations)
 Nations are another big aspect of Kingdoms that grant special powers to kingdoms that are in a nation.\
 Once you enter a nation the plugin will get a little more complicated to understand.
 
-# Kingdom Fly
+# [Kingdom Fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly)
 Players can fly in their land and in an ally's land (depending on their relation settings)\
 This also has a check for nearby enemies to be automatically disabled.
 
-# Advanced Commands & Permissions
+# Advanced [Commands](https://github.com/CryptoMorin/KingdomsX/wiki/Commands) & [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions)
 Kingdoms uses the new advanced command auto completion features to make it easier for players to understand what they should be typing.\
 Most of the permissions (mostly commands) follow a specific pattern so you can even use them without looking at the wiki.
 
@@ -62,7 +61,7 @@ There are many conditioned formats for kingdoms such as whether the player has a
 
 The same for join and leave messages. These are to show different messages for kingdoms that are in the same kingdom.
 
-# Customization
+# [Customization](https://github.com/CryptoMorin/KingdomsX/wiki/Config)
 Kingdoms is extremely customizable in different aspects, allowing server owners to make unique mechanics and provide plugin developers with an easy API to implement their own features.\
 The plugin even provides different ways to make it easier for server owners to use these features.
 
@@ -70,7 +69,7 @@ The plugin even provides different ways to make it easier for server owners to u
 You can make your own ranks in your kingdom and nations! Edit their node, name, color, symbol and etc... for every rank.\
 Custom relation attributes can be changed via your nexus settings.
 
-# Nexus Settings
+# [Nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus) Settings
 Kingdoms nexus is the perfect center for changing your kingdom settings. A lot of things can be done from this GUI.
 
 - Kingdoms Shields
@@ -78,11 +77,11 @@ Kingdoms nexus is the perfect center for changing your kingdom settings. A lot o
 - Relation Attributes
 - Taxes
 
-# Taxes
+# [Taxes](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#taxes)
 Kingdoms and nations support taxes from Vault. You can also make your own tax equation for your kingdom and nation.\
 There is also a rank permission for excluding people from paying taxes!
 
-# Protection Signs
+# [Protection Signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection-Signs)
 A way to protect your containers using signs. This is basically like Lockette Pro plugin but specially made for kingdoms.\
 You can quick lock chests and use various codes to protect a chest, just choose one that's easier for you!
 
