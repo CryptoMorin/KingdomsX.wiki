@@ -65,6 +65,7 @@ Placeholder | Description
 `%kingdoms_color%` | Kingdom HTML hex color code.
 `%kingdoms_king%` | Your kingdom king name.
 `%kingdoms_might%` | Your kingdom might count.
+`%kingdoms_since%` | The date your kingdom was created in `year-month-day` format.
 `%kingdoms_home%` | Your kingdom home location.
 `%kingdoms_nexus%` | Your kingdom nexus location.
 `%kingdoms_lands%` | Your kingdom land count.
@@ -88,6 +89,7 @@ Placeholder | Description
 `%kingdoms_nation_kingdoms%` | The amount of kingdoms that are in your nation.
 `%kingdoms_nation_spawn%` | Your kingdom's nation spawn location.
 `%kingdoms_nation_bank%` | Kingdom bank money balance.
+`%kingdoms_nation_since%` | The date your nation was created in `year-month-day` format.
 `%kingdoms_nation_resource_points%` | Nation resource points.
 `%kingdoms_nation_might%` | Nation might rank.
 `%kingdoms_nation_capital%` | Nation's capital kingdom name.
