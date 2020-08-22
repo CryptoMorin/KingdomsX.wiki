@@ -245,7 +245,7 @@ Teleport to a kingdom's home.\
 * `<kingdom>` The kingdom to teleport to their home.
 
 ___
-#### `/k admin dailycheck
+#### `/k admin dailycheck`
 Performs a manual daily check for taxes, rewards and everything else related to daily checks and restarts the current daily timer.
 
 ___
