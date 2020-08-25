@@ -17,7 +17,7 @@ The champion is your kingdom main guardian. By default it's a zombie that can be
 You can successfully capture a land after you kill the champion. Note that multiple people can invade a single land, so whoever kills the champion faster will get the land.
 
 ## MassWar
-Masswars are global server events that happen every 12 hours. Currently, they only allow you to invade other kingdoms for free as many times as you want. Masswars start with a title announcement and a bossbar showing the progress of the event. They also end with the bossbar progress disappearing and a title announcement. You can manually start or stop a masswar by using [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) command.
+Masswars are global server events that happen every 12 hours. Currently, they only allow you to invade other kingdoms for free as many times as you want. Masswars start with a title announcement and a bossbar showing the progress of the event. They also end with the bossbar progress disappearing and a title announcement. You can manually start or stop a masswar by using [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) command.\
 All the masswar settings can be changed from `invasions.yml`
 
 <br>
