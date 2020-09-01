@@ -25,6 +25,11 @@ You can get one resource point for every 5 non-special items you put in the conv
 All of these behaviours can be modified in `config.yml` -> `resource-points` section.
 
 
+### Powerups
+Powerups are common boosters (such as damage boost, damage reduction, arrow damage boost and regeneration boost) that only work when you're standing in your land. It doesn't matter where your target is standing or where your arrow landed.\
+Regeneration boost only works for eating regeneration, not any other regeneration such as the natural regeneration.
+
+
 ### Might
 Kingdom and nation ranks are determined by their might (/k top and /k nation top). Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations` -> `might`\
 The default equation has resource points and the member count as its main factors. It's recommended to use `+` operator to keep this number low.\
