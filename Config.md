@@ -20,7 +20,7 @@ There are some useful methods you can use in the config files.
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). Ignore the header description, just scroll down to read the method names. You'll see somethings like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, `float` and `double` are number with and without decimals. If a function requires an integer, it'll automatically convert into an integer if it's a decimal by rounding it.
   * **Special Functions:**
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
-    * **randint(min, max)** Get a random integer number between the given minimum and the maximum numbers.
+    * **randInt(min, max)** Get a random integer number between the given minimum and the maximum numbers.
     * **whatPercentOf(x, y)** Finds X is What % of Y which is equivalent to `(x / 100) * y`
     * **percentOf(x, y)** Gets X percent of Y which is equivalent to `(x / y) * 100`
   * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [This](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character. They might conflict if used in conditional GUIs.
