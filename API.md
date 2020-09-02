@@ -554,7 +554,7 @@ public void onPlace(KingdomItemPlaceEvent<?> event) {
 // Listening to only one type of kingdom item. In this example, structures.
 @EventHandler
 public void onPlace(KingdomItemPlaceEvent<Structure> event) {
-    if (!(event.getKingdomItem() instanceof Structure)) return;
+    if (!(event.getKingdomItem() instanceof Structure)) return; // Yes, this line is still necessary.
     Structure structure = event.getKingdomItem();
 }
 ```
