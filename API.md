@@ -315,12 +315,9 @@ Event | Description
 `ClaimLandEvent` | When someone claims a land for a kingdom.
 `UnclaimLandEvent` | When someone unclaims a land for a kingdom. Called even for /k unclaimall
 `NexusMoveEvent` | After someone used /k nexus to move their nexus.
-`StructureBreakEvent` | When someone breaks a structure block either from the GUI or manually.
-`StructurePlaceEvent` | When someone places a structure block.
-`StructureInteractEvent` | When someone interacts with a structure block.
-`TurretBreakEvent` | When someone breaks a turret block either from the GUI or manually.
-`TurretPlaceEvent` | When someone places a turret block.
-`TurretInteractEvent` | When someone interacts with a turret block.
+`KingdomItemBreakEvent<? extends KingdomItem<?>>` | When someone breaks a structure or a turret block either from the GUI or manually.
+`KingdomItemPlaceEvent<? extends KingdomItem<?>>` | When someone places a structure or a turret.
+`KingdomItemInteractEvent<? extends KingdomItem<?>>` | When someone interacts with a structure or a turret.
 `TurretActivateEvent` | When a turret wants to target an entity.
 
 ___
@@ -537,4 +534,27 @@ Since the order matters, sometimes you'll have to do a few extra checks before u
 ```java
 KingdomRelation.Attribute attribute = ...;
 boolean hasAttribute = attribute.hasAttribute(kingdom, otherKingdom);
+```
+
+#### KingdomItemEvent
+Listening to `KingdomItemEvent`s is a little special since they use generic types.\
+In this example, we're going to use `KingdomItemPlaceEvent`
+```java
+// If you want to listen to either structures or turrets.
+@EventHandler
+public void onPlace(KingdomItemPlaceEvent<?> event) {
+    if (event.getKingdomItem() instanceof Structure) {
+        Structure structure = (Structure) event.getKingdomItem(); 
+    }
+    if (event.getKingdomItem() instanceof Turret) {
+        Turret structure = (Turret) event.getKingdomItem();
+    }
+}
+
+// Listening to only one type of kingdom item. In this example, structures.
+@EventHandler
+public void onPlace(KingdomItemPlaceEvent<Structure> event) {
+    if (!(event.getKingdomItem() instanceof Structure)) return;
+    Structure structure = event.getKingdomItem();
+}
 ```
