@@ -15,17 +15,11 @@ Then you'll be able to use:
     <artifactId>kingdoms</artifactId>
     <version>1.0.0</version>
     <scope>provided</scope>
-    <exclusions>
-        <exclusion>
-            <groupId>*</groupId>
-            <artifactId>*</artifactId>
-        </exclusion>
-    </exclusions>
 </dependency>
 ```
 
-All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just be following your IDE's auto completion. Take a look at some examples at the end of the page.\
-90% of the API is thread-safe unless the method is dealing with bukkit related operations.
+All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
+90% of the API is thread-safe unless the method is dealing with Bukkit related operations.
 
 # Basics
 
