@@ -97,7 +97,8 @@ Sell a kingdom item with the price specified in the config for resource points.
 ___
 #### `/k pvp`
 Toggle PvP to fight with someone else. You'll be able to attack people who are your allies, or even your kingdom member.
-Both players need to have this enabled for it work.
+Both players need to have this enabled for it work.\
+This mostly depends on kingdoms [relations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relations). If you don't have a kingdom, it'll only have effect when a kingdom set their PvP relation attribute for Naturals to false.
 
 ___
 #### `/k top`
