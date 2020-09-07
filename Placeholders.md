@@ -76,7 +76,7 @@ Placeholder | Description
 `%kingdoms_bank%` | Kingdom bank money.
 `%kingdoms_ranks%` | Kingdom rank count.
 `%kingdoms_pacifist%` | `true` if pacifism mode is enabled for this kingdom, otherwise `false`.
-`%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins.
+`%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins from the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
 `%kingdoms_server_kingdom_tax%` | The amount of money your kingdom has to pay to server for taxes.
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
