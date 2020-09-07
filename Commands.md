@@ -226,7 +226,7 @@ Forcefully make a player join a specific kingdom.\
 
 ___
 #### `/k admin maxLandModifier <kingdom> <amount>`
-Gives a kingdom extra lands to claim to exceed their default max claims.\
+Gives a kingdom extra lands to claim to exceed their default max claims. This amount is not related to or affected by `max-claims` equation in `claims.yml` config at all.\
 **Options:**
 * `<kingdom>` The kingdom to give extra lands to.
 * `<amount>` The amount of extra lands to give to the kingdom.
