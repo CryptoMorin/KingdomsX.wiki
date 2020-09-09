@@ -16,6 +16,7 @@ Command options (arguments) are either in **<>** or **[]**
 **Options:**
 * `<required>` - You **must** to use this argument in the command.
 * `[optional]` - This argument **can** be used in the command.
+The parameter names that are possible to be used in that specific parameter, are separated with **/** (e.g. `<firt/second/third/...>`)\
 
 <br>
 
@@ -39,6 +40,17 @@ ___
 Rename your kingdom. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`\
 **Options:**
 * `<name>` The new name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
+
+___
+#### `/k claim [auto/fill/x] <y>`
+Claims a land for your kingdom. All the claiming settings can be found in `claims.yml` option. Some are in `invasions.yml` that are for invasion purposes.\
+**Options:**
+* `[auto/fill/x]`
+  * `auto` Begin to automatically claim lands as you go from one chunk to another. This will start by attempting to claim the current land you're standing in.
+  * `fill` **attempts** to fill the shape (by claiming them) with connected borders that are marked by claimed lands.
+  * `x` The x axis of the chunk you want to claim.
+* `<y>` Used only if `[x]` parameter from the previous parameter is used. The y axis of the chunk you want to claim.
+
 
 ___
 #### `/k lore <description/remove>`
