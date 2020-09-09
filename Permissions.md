@@ -37,8 +37,9 @@ ___
 # Other Permissions
 Permission | Description
 ---- | ----
-`kingdoms.command.show.others` | View another kingdom's info.
-`kingdoms.command.show.admin` | View the full info of another kingdom.
+`kingdoms.command.claim.chunk` | Claim using [/k claim <x> <y>]() command. Note this is required for claiming from [/k map]()
+`kingdoms.command.show.others` | View another kingdom's info for [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show-kingdomplayerkingdomplayer-kingdomplayer)
+`kingdoms.command.show.admin` | View the full info of another kingdom using [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show-kingdomplayerkingdomplayer-kingdomplayer)
 `kingdoms.command.nation.show.others` | View another nation's info.
 `kingdoms.command.nation.show.admin` | View the full info of another nation.
 `kingdoms.command.teleport.bypass.timer` | Bypass the `/k tp` teleportation timer for not moving.
