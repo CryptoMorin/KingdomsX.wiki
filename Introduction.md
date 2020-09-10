@@ -71,6 +71,11 @@ Benefits of joining a nation:
 * Nation Ranks
 * Nation Zones
 
+**Disadvantages**
+* If your nation doesn't have a shield, players can invade any of the member kingdoms even if they have an active shield individually.
+* Nation pacifism state is forced for kingdoms.
+* When the capital champion is weaker than your kingdom.
+
 ### Nation Zones
 Nation zones are the lands around the capital lands. The default radius for zones are 1, meaning 3x3 chunks around the land.
 These zones are basically like Powercell structure, but they cannot be invaded, claimed or used for building by a kingdom that is not in the nation.\
