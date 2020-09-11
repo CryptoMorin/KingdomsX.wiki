@@ -14,7 +14,23 @@ Powercell structures are specially made for invasions. They're extremely useful 
 
 ## Champion
 The champion is your kingdom main guardian. By default it's a zombie that can be upgraded in the nexus. This mob will spawn when someone tries to invade you. People getting 13 blocks close to the champion, will have the champion's health and time limit bossbars displayed for them.\
-You can successfully capture a land after you kill the champion. Note that multiple people can invade a single land, so whoever kills the champion faster will get the land.
+You can successfully capture a land after you kill the champion. Note that multiple people can invade a single land, so whoever kills the champion faster will get the land. Champions cannot teleport through any portals.
+
+## During Invasion
+* You're not allowed to teleport using any tools, commands, portals and etc...
+* You're not allowed to use certain commands.
+* You're not allowed to interact with certain blocks.
+
+## Ways to End Invasion
+* One of the defender members with permission uses /k surrender.
+* The attacker does /k surrender
+* The attacker logs out.
+* The attacker dies in any way.
+* The land is unclaimed.
+* The kingdom is disbanded for any sides.
+* The attacker is kicked out of the kingdom.
+* The champion timer ends.
+* The champion gets killed.
 
 ## MassWar
 Masswars are global server events that happen every 12 hours. Currently, they only allow you to invade other kingdoms for free as many times as you want. Masswars start with a title announcement and a bossbar showing the progress of the event. They also end with the bossbar progress disappearing and a title announcement. You can manually start or stop a masswar by using [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) command.\
