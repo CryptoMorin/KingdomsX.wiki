@@ -5,7 +5,7 @@ There are some useful methods you can use in the config files.
 * All the Minecraft materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 * All the Minecraft sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volumes start from `0.0` to `1.0` Any number higher than that will just increase the radius the player can hear the sound from, normal is `1.0`. Pitch starts from `0.5` to `2.0` normal is `1.0` You can also test this by using the [/k admin testSound](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-testsound-sound-volume-pitch) command.
 * Surprisingly one thing that some people don't know, is that you can use **Ctrl + F** to search for something in a file. This is useful for searching for config options or language entries. If you didn't know this, Google **Ctrl + Z** and **Ctrl + R** as well.
-* Most of the config options in the config that represent a time, support time suffixes. The default time suffix is seconds. Some time suffixes:
+* Most of the config options in the config that represent a time, support time suffixes. The default time suffix is seconds. Please also note that most of the cooldown options in the config are temporary, meaning that the timer will reset after server restarts. Some time suffixes:
   * `s`, `sec`, `secs`, `second`, `seconds`
   * `m`, `min`, `mins`, `minutes`, `minutes`
   * `h`, `hr`, `hrs`, `hour`, `hours`
