@@ -303,6 +303,7 @@ Event | Description
 `KingdomInvadeEvent` | Called after the cooldown of /k invade command.
 `KingdomJoinEvent` | Called when someone join a kingdom.
 `KingdomLeaveEvent` | Called when someone leaves a kingdom.
+`KingdomResourcePointDonateEvent` | Called when a player donates resource points to a kingdom. Specifically called when `KingdomPlayer#donate` is used.
 `LandChangeEvent` | Called when someone goes from a land to another land. This is basically a chunk change event but with kingdoms data. (for performance reason.
 `LandLoadEvent` | When a kingdom land data loads. (When chunks load) Note that this will not do anything if the land is null (with no data attached to it)
 `LandUnloadEvent` | When a kingdom land data unloads. (When chunks unload) Note that this will not do anything if the land is null (with no data attached 
