@@ -401,13 +401,19 @@ if (land != null && !land.isClaimed()) kp.getKingdom().claim(kp, simpLocation);
 ```
 
 #### Resource Points Donation
+You don't need to use everything from here. Take what you need.
 ```java
 Collection<ItemStack> items = ...;
 List<ItemStack> stacked = XItemStack.stack(items);
 Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
 
-Pair<Long, List<ItemStack>> result = Kingdom.convertToResourcePoints(stacked, null);
+// You can leave the second argument as null if you don't want to modify anything.
+Pair<Long, List<ItemStack>> result = Kingdom.convertToResourcePoints(stacked, (item, leftOvers) -> {
+    // Return null if you want the item to be handled normally according to the config.
+    // You can also add a part of the item to the leftOvers list. You don't need to clone the item.
+    // If you return a nonnull value, the item will not be added to the leftOvers list and the amount will be added to the result.
+});
 long added = result.getKey();
 List<ItemStack> leftOvers = result.getValue();
 KingdomResourcePointDonateEvent event = kp.donate(added, stacked, leftOvers);
