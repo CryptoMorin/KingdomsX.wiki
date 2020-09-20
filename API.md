@@ -403,15 +403,22 @@ if (land != null && !land.isClaimed()) kp.getKingdom().claim(kp, simpLocation);
 #### Resource Points Donation
 ```java
 Collection<ItemStack> items = ...;
+List<ItemStack> stacked = XItemStack.stack(items);
 Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
 
-Pair<Long, List<ItemStack>> result = kingdom.addToResourcePoints(items);
+Pair<Long, List<ItemStack>> result = Kingdom.convertToResourcePoints(stacked, null);
 long added = result.getKey();
+List<ItemStack> leftOvers = result.getValue();
+KingdomResourcePointDonateEvent event = kp.donate(added, stacked, leftOvers);
 
-kp.donate(added);
-Map<Integer, ItemStack> drop = player.getInventory().addItem(result.getValue().toArray(new ItemStack[0]));
-XItemStack.giveOrDrop(player, true, result.getValue().toArray(new ItemStack[0]));
+if (!event.isCancelled()) {
+    added = event.getAmount();
+    leftOvers = event.getLeftOvers();
+
+    kingdom.addResourcePoints(added);
+    if (leftOvers != null) XItemStack.giveOrDrop(player, true, leftOvers.toArray(new ItemStack[0]));
+}
 ```
 
 #### Taxes
