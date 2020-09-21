@@ -5,7 +5,7 @@ Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 
 Currently, Kingdoms has no Maven repository. The fastest way is to just import the JAR directly.\
 If you're using maven to compile, you can use the following command to install the repo locally.
-You can use any version name you want, it's recommended to keep the version format like `major.minor.patch` even if you're using the latest build. The version number here will not be updated. Please take it from [Spigot](https://www.spigotmc.org/resources/77670/)\
+You can use any version name you want. It's recommended to keep the version format like `major.minor.patch` even if you're using the latest build. The version number here will not be updated. Please take it from [Spigot](https://www.spigotmc.org/resources/77670/)\
 A public repo is planned, but there's no release date.
 ```xml
 mvn install:install-file "-Dfile=Path to kingdoms jar" -DgroupId=org.kingdoms -DartifactId=kingdoms -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
