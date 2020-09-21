@@ -8,7 +8,7 @@ If you're using maven to compile, you can use the following command to install t
 You can use any version name you want. It's recommended to keep the version format like `major.minor.patch` even if you're using the latest build. The version number here will not be updated. Please take it from [Spigot](https://www.spigotmc.org/resources/77670/)\
 A public repo is planned, but there's no release date.
 ```xml
-mvn install:install-file "-Dfile=Path to kingdoms jar" -DgroupId=org.kingdoms -DartifactId=kingdoms -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
+mvn install:install-file "-Dfile=Path to Kingdoms JAR" -DgroupId=org.kingdoms -DartifactId=kingdoms -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
 ```
 Then you'll be able to use this:
 ```xml
