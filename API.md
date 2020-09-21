@@ -5,7 +5,7 @@ Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 
 Currently, Kingdoms has no Maven repository. The fastest way is to just import the JAR directly.\
 If you're using maven to compile, you can use the following command to install the repo locally.
-You can use any version name you want. It's recommended to keep the version format like `major.minor.patch` even if you're using the latest build. The version number here will not be updated. Please take it from [Spigot](https://www.spigotmc.org/resources/77670/)\
+You can use any version name you want. It's recommended to keep the version format like `major.minor.patch` even if you're using the latest build. The version number here will not be updated. Please take it from [Spigot](https://www.spigotmc.org/resources/77670/).\
 A public repo is planned, but there's no release date.
 ```xml
 mvn install:install-file "-Dfile=Path to Kingdoms JAR" -DgroupId=org.kingdoms -DartifactId=kingdoms -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
@@ -23,7 +23,7 @@ Then you'll be able to use this:
 All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
 
 You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
-90% of the API is thread-safe unless the method is dealing with Bukkit related operations.
+90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with nullability annotations.
 
 # Basics
 
@@ -139,7 +139,7 @@ if (kingdom != null) {
 }
 ```
 
-Checking if a land belongs to a kingdom.
+Checking if a land belongs to a kingdom.\
 Scenario 1: You have a location (Location, SimpleChunkLocation, SimpleLocation, Block and etc...) and a Kingdom instance.
 ```java
 // Or convert it to SimpleChunkLocation of other types.
@@ -167,6 +167,18 @@ if (kingdom.getId().equals(land.getKingdomId()))
 
 // DO
 if (land.getKingdomId().equals(kingdomID))
+```
+
+Comparing Lands
+```java
+Land one = ...;
+Land two = ...;
+
+// DONT
+if (one.equals(two))
+
+// DO
+if (one.simpleEquals(two))
 ```
 
 ___
