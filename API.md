@@ -20,7 +20,9 @@ Then you'll be able to use this:
 </dependency>
 ```
 
-All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
+All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization]() section for more info.
+
+You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
 90% of the API is thread-safe unless the method is dealing with Bukkit related operations.
 
 # Basics
@@ -28,6 +30,7 @@ All the objects have optimized `equals` and `hashCode` methods that can be used.
 #### Getting Kingdom Player
 
 You can get a kingdom player by either using an `OfflinePlayer` or `UUID` object.
+They're both the same, none is accurate or performs better than the other.
 ```java
 Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
@@ -114,6 +117,58 @@ if (!protectionSign.isPresent()) return;
 ProtectionSign protection = protectionSign.get();
 List<UUID> group = protection.getGroup();
 ```
+___
+<br>
+
+# Optimization
+Here I'll give you some examples for when and which correct method to use for the specific thing you want to do.
+
+This first example applies to getLand(), getKingdom(), getNation() and etc...
+```java
+KingdomPlayer kp = ...;
+
+// DONT
+if (kp.hasKingdom() {
+    if (kp.getKingdom().hasAttribute(...) && kp.getKingdom().equals(...)) 
+}
+
+// DO
+Kingdom kingdom = kp.getKingdom();
+if (kingdom != null) {
+    if (kingdom.hasAttribute(...) && kingdom.equals(...))
+}
+```
+
+Checking if a land belongs to a kingdom.
+Scenario 1: You have a location (Location, SimpleChunkLocation, SimpleLocation, Block and etc...) and a Kingdom instance.
+```java
+// Or convert it to SimpleChunkLocation of other types.
+SimpleChunkLocation chunk = ...;
+Kingdom kingdom = ...;
+
+// DONT
+Land land = chunk.getLand()
+if (land != null && land.isClaimed && land.getKingdom().equals(kingdom))
+
+// DO
+if (kingdom.isClaimed(chunk))
+```
+
+Scenario 2: You have a Land instance and the Kingdom ID.
+```java
+Land land = ...;
+UUID kingdomId = ...;
+
+// DONT
+Kingdom kingdom = Kingdom.getKingdom(kingdomId);
+if (kingdom.isClaimed(land.getLocation()))
+// OR
+if (kingdom.getId().equals(land.getKingdomId()))
+
+// DO
+if (land.getKingdomId().equals(kingdomID))
+```
+
 ___
 <br>
 
