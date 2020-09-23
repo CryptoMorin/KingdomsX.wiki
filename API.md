@@ -370,7 +370,7 @@ Event | Description
 `KingdomInvadeEndEvent` | Called when an invasion ends with the invasion results and reason.
 `KingdomPreInvadeEvent` | Called before the cooldown of /k invade starts.
 `KingdomInvadeEvent` | Called after the cooldown of /k invade command.
-`KingdomJoinEvent` | Called when someone join a kingdom.
+`KingdomJoinEvent` | Called when someone join a kingdom. This is also called right before `KingdomCreateEvent` when someone creates a kingdom.
 `KingdomLeaveEvent` | Called when someone leaves a kingdom.
 `KingdomResourcePointDonateEvent` | Called when a player donates resource points to a kingdom. Specifically called when `KingdomPlayer#donate` is used.
 `LandChangeEvent` | Called when someone goes from a land to another land. This is basically a chunk change event but with kingdoms data. (for performance reason.
