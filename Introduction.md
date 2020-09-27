@@ -17,12 +17,12 @@ It's preferred to remove the pacifism (by removing the option for the GUI) and u
 
 ### Resource Points
 Resource points are kingdoms currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
-They can be produced from the **Resource Points Converter** in the Nexus. Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **back** button.\
-Some items are blacklisted from converting to avoid mistakes and cheating.
+They can be produced from the **Resource Points Converter** in the kingdom's [Nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus). Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **Back** button. You have to click **Apply**.\
+Some items are blacklisted from converting to avoid mistakes and cheating. They're returned to the player's inventory.
 
-You can get one resource point for every 5 non-special items you put in the converter. Special items such as diamonds, emeralds, gold and etc... give a specific amount of resource points per item.
+You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, irons and etc... give a specific amount of resource points **per item**.
 
-All of these behaviours can be modified in `config.yml` -> `resource-points` section.
+All of these behaviours can be changed in `config.yml` -> `resource-points` section.
 
 
 ### Powerups
