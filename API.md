@@ -121,14 +121,14 @@ ___
 <br>
 
 # Optimization
-Here I'll give you some examples for when and which correct method to use for the specific thing you want to do.
+Here I'll give you some examples for when and which methods to use for your specific case.
 
 This first example applies to getLand(), getKingdom(), getNation() and etc...
 ```java
 KingdomPlayer kp = ...;
 
 // DONT
-if (kp.hasKingdom() {
+if (kp.hasKingdom()) {
     if (kp.getKingdom().hasAttribute(...) && kp.getKingdom().equals(...)) 
 }
 
@@ -147,7 +147,7 @@ SimpleChunkLocation chunk = ...;
 Kingdom kingdom = ...;
 
 // DONT
-Land land = chunk.getLand()
+Land land = chunk.getLand();
 if (land != null && land.isClaimed && land.getKingdom().equals(kingdom))
 
 // DO
