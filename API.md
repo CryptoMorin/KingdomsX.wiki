@@ -185,36 +185,37 @@ ___
 <br>
 
 # Turrets & Structures
-Making custom turrets and structures are a little more complicated.\
-Turrets and Structures mainly have 2 different objects, 3 for turrets.
+Making custom turrets and structures are more complicated because of the abstraction level.\
+Turrets and Structures have 2 different main objects, 3 for turrets.
 
-* **KingdomItem:** Unlike the name, each turrets and structures that *placed* are called kingdom items. They handle data for each turret and structure such as their ammo, holograms and etc...
-* **KingdomItemType:** The main mechanics for the turrets and structures that are the same type. They handle turrets and structures GUIs and how their data is saved and how turrets activate.
+* **KingdomItem:** Unlike the name, each turret and structure that's *placed* is called a kingdom item. They handle data for each turret and structure such as their location, ammo, holograms and etc...
+* **KingdomItemType:** The main mechanics for the turrets and structures that are the same type. They handle turrets and structures GUIs, how their data is saved and how turrets activate.
 * **KingdomItemStyle:** The modified version of **KingdomItemType** for *turrets*. They modify how turrets GUI works and how they activate.
 
 **KingdomItem** class for turrets is called **Turret** and for structures it's called **Structure**.\
-**KingdomItemType** class for turret types are called **TurretType** and for structures, it's called **StructureType**
+**KingdomItemType** class for turret types is called **TurretType** and for structures it's called **StructureType**
 
-So, each **Structure** & **Turret** is a **KingdomItem** and each **KingdomItem** have a **KingdomItemType**.\
-For turrets, each **Turret** has a **KingdomItemStyle** which is technically a **KingdomItemType** but with modified options.\
+So, each **Structure** & **Turret** is a **KingdomItem** and each **KingdomItem** has a **KingdomItemType**.\
+For turrets, each **Turret** has a **KingdomItemStyle** which is technically a **KingdomItemType** but with modified options which you can find the in turret config.\
 Structures cannot have a **KingdomItemStyle** because their mechanics are so unique that there is nothing special about them to be modified.
 
 Let's understand **KingdomItemStyle** and **KingdomItemType** a little more.\
-So, go to `Plugins/Kingdoms/Turrets` folder in your server. You'll see all the turret files. Each of these files are a **KingdomItemStyle** and their **KingdomItemType** that they're modifying is the `type` property inside the file.\
+Go to `Plugins/Kingdoms/Turrets` folder in your server. You'll see all the turret files. Each of these files are a **KingdomItemStyle** and their **KingdomItemType** that they're modifying is the `type` property inside the file.\
 That makes it more easier to understand.
 
 For example, by default there is a turret style named `arrow`.yml that uses the type `arrow` in the Turrets folder.\
 In this case, our **KingdomItem** is a **RangedTurret** which is a **Turret**.\
 And our **KingdomItemStyle** is a **RangedTurretType** which is a **TurretType** which is a **KingdomItemType**.
 
-An example for structures, take a look at `powercell` structure in `structures.yml`\
-**KingdomItem** is a **Structure**.\
-**KingdomItemType** is a **StructurePowercell** which is a **StructureType**\
-but for an `Extractor`
-**KingdomItem** is an **Extractor** which is a **Structure**\
-**KingdomItemType** is a **StructureExtractor** which is a **StructureType**
+As an example for structures, take a look at `powercell` structure in `structures.yml`\
+* **KingdomItem** is a **Structure**.\
+* **KingdomItemType** is a **StructurePowercell** which is a **StructureType**\
 
-Now you might ask why extractors have their own kingdom item object but not powercells? Because extractors save data such as the last collected time milliseconds, but powercells don't need to store any information.
+But now for an `Extractor`
+* **KingdomItem** is an **Extractor** which is a **Structure**\
+* **KingdomItemType** is a **StructureExtractor** which is a **StructureType**
+
+Now you might ask why extractors have their own kingdom item object but not powercells? Because extractors save data such as the last collected time milliseconds, but powercells don't need to store any extra information.
 
 ### Example
 Now let's make a complicated turret.
