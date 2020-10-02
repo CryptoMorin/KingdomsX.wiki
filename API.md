@@ -186,11 +186,12 @@ ___
 
 # Turrets & Structures
 Making custom turrets and structures are more complicated because of the abstraction level.\
-Turrets and Structures have 2 different main objects, 3 for turrets.
+Turrets and Structures have 2 different main objects, 3 for turrets.\
+When it's mentioned that a class `is a another x class` it means that class extends `x class`.
 
 * **KingdomItem:** Unlike the name, each turret and structure that's *placed* is called a kingdom item. They handle data for each turret and structure such as their location, ammo, holograms and etc...
 * **KingdomItemType:** The main mechanics for the turrets and structures that are the same type. They handle turrets and structures GUIs, how their data is saved and how turrets activate.
-* **KingdomItemStyle:** The modified version of **KingdomItemType** for *turrets*. They modify how turrets GUI works and how they activate.
+* **KingdomItemStyle:** The modified version of (extends) **KingdomItemType** for *turrets*. They modify how turrets GUI works and how they activate.
 
 **KingdomItem** class for turrets is called **Turret** and for structures it's called **Structure**.\
 **KingdomItemType** class for turret types is called **TurretType** and for structures it's called **StructureType**
@@ -206,13 +207,14 @@ That makes it more easier to understand.
 For example, by default there is a turret style named `arrow`.yml that uses the type `arrow` in the Turrets folder.\
 In this case, our **KingdomItem** is a **RangedTurret** which is a **Turret**.\
 And our **KingdomItemStyle** is a **RangedTurretType** which is a **TurretType** which is a **KingdomItemType**.
+Yes, in this case both of our **KingdomItemType** and **KingdomItemStyle** are called `arrow` which is allowed, but they're not the same.
 
-As an example for structures, take a look at `powercell` structure in `structures.yml`\
-* **KingdomItem** is a **Structure**.\
-* **KingdomItemType** is a **StructurePowercell** which is a **StructureType**\
+As an example for structures, take a look at `powercell` structure in `structures.yml`:
+* **KingdomItem** is a **Structure**.
+* **KingdomItemType** is a **StructurePowercell** which is a **StructureType**
 
-But now for an `Extractor`
-* **KingdomItem** is an **Extractor** which is a **Structure**\
+But now for an `Extractor`:
+* **KingdomItem** is an **Extractor** which is a **Structure**
 * **KingdomItemType** is a **StructureExtractor** which is a **StructureType**
 
 Now you might ask why extractors have their own kingdom item object but not powercells? Because extractors save data such as the last collected time milliseconds, but powercells don't need to store any extra information.
