@@ -222,6 +222,8 @@ But now for an `Extractor`:
 
 Now you might ask why extractors have their own kingdom item object but not powercells? Because extractors save data such as the last collected time milliseconds, but powercells don't need to store any extra information.
 
+![Extractor Tree](https://imgur.com/V8D7jus.png)
+
 ### Example
 Now let's make a complicated turret.
 ```java
