@@ -202,6 +202,7 @@ Structures cannot have a **KingdomItemStyle** because their mechanics are so uni
 
 Let's understand **KingdomItemStyle** and **KingdomItemType** a little more.\
 Go to `Plugins/Kingdoms/Turrets` folder in your server. You'll see all the turret files. Each of these files are a **KingdomItemStyle** and their **KingdomItemType** that they're modifying is the `type` property inside the file.\
+Now this means that servers can make their own **KingdomItemStyle** without needing to code anything.
 That makes it more easier to understand.
 
 For example, by default there is a turret style named `arrow`.yml that uses the type `arrow` in the Turrets folder.\
