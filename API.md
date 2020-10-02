@@ -209,6 +209,8 @@ In this case, our **KingdomItem** is a **RangedTurret** which is a **Turret**.\
 And our **KingdomItemStyle** is a **RangedTurretType** which is a **TurretType** which is a **KingdomItemType**.
 Yes, in this case both of our **KingdomItemType** and **KingdomItemStyle** are called `arrow` which is allowed, but they're not the same.
 
+![Image Example](https://imgur.com/oVuFlek.png)
+
 As an example for structures, take a look at `powercell` structure in `structures.yml`:
 * **KingdomItem** is a **Structure**.
 * **KingdomItemType** is a **StructurePowercell** which is a **StructureType**
