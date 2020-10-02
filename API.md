@@ -189,9 +189,6 @@ Making custom turrets and structures are more complicated because of the abstrac
 Turrets and Structures have 2 different main objects, 3 for turrets.\
 When it's mentioned that a class `is a another x class` it means that class extends `x class`.
 
-***IMPORTANT:***
-If the turret or structure you're making has additional data (**that is not temporary or transient**) other than the ones provided in the superclass, you **MUST** override its **hashCode()** method in addition to calling its `super.hashCode()` while building the hash. If you don't, the server might not save your data to the data files.
-
 * **KingdomItem:** Unlike the name, each turret and structure that's *placed* is called a kingdom item. They handle data for each turret and structure such as their location, ammo, holograms and etc...
 * **KingdomItemType:** The main mechanics for the turrets and structures that are the same type. They handle turrets and structures GUIs, how their data is saved and how turrets activate.
 * **KingdomItemStyle:** The modified version of (extends) **KingdomItemType** for *turrets*. They modify how turrets GUI works and how they activate.
@@ -225,6 +222,9 @@ But now for an `Extractor`:
 
 Now you might ask why extractors have their own kingdom item object but not powercells? Because extractors save data such as the last collected time milliseconds, but powercells don't need to store any extra information.
 
+***IMPORTANT:***
+If the turret or structure you're making has additional data (**that is not temporary or transient**) other than the ones provided in the superclass, you **MUST** override its **KingdomItem** **hashCode()** method in addition to calling its `super.hashCode()` while building the hash. If you don't, the server might not save your data to the data files.
+
 Example of overriding hashcode methods correctly for a kingdom item like extractors that has extra data:
 ```java
 @Override
@@ -244,7 +244,7 @@ public int hashCode() {
 ### Example
 Now let's make a complicated turret.
 ```java
-public class TurretGhasterBlaster extends RangedTurret { // RangedTurret extend Turret
+public class TurretGhasterBlaster extends RangedTurret { // RangedTurret extend Turret and Turret extends KingdomItem<Turret>
     private int blasts = 0;
     private int durability = 1000;
     public GhasterBlasterTurret(KingdomItemStyle type, SimpleLocation location) {
@@ -260,6 +260,17 @@ public class TurretGhasterBlaster extends RangedTurret { // RangedTurret extend 
         if (durability == 0) remove(getLand());
     }
 
+    @Override
+    public int hashCode() {
+        int prime = 31;
+        int result = 15;
+
+        result = prime * result + super.hashCode();
+        result = prime * result + blasts;
+        result = prime * result + durability;
+        return result;
+    }
+
     public int getBlasts() { return blasts; }
     public void setBlasts(int blasts) { this.blasts = blasts; }
 }
@@ -268,7 +279,7 @@ public class TurretGhasterBlaster extends RangedTurret { // RangedTurret extend 
 <br>
 
 ```java
-public class TurretGhasterBlaster extends TurretTypeRanged { // TurretTypeRanged extend TurretType
+public class TurretGhasterBlaster extends TurretTypeRanged { // TurretTypeRanged extend TurretType and TurretType extends KingdomItemType<Turret>
     public TurretGhasterBlaster () {
         super("ghasterblaster", false, true);
     }
