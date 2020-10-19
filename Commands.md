@@ -60,7 +60,7 @@ You need to have `LORE` kingdom permission to use this command.\
 * `<description>` The description of the lore. Supports color codes and must follow the rules specified in `config.yml` -> `kingdoms-lore` There also some special keyword such as `remove` to completely remove this lore.
 
 ___
-#### `/k home
+#### `/k home`
 Teleport to your kingdom's home. Moving or getting damaged during the teleportation, will cancel it.\
 Once you make a new kingdom, the plugin will automatically set your home at where you're standing if the land was automatically claimed successfully.
 
