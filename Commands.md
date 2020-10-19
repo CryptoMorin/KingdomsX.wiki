@@ -60,6 +60,11 @@ You need to have `LORE` kingdom permission to use this command.\
 * `<description>` The description of the lore. Supports color codes and must follow the rules specified in `config.yml` -> `kingdoms-lore` There also some special keyword such as `remove` to completely remove this lore.
 
 ___
+#### `/k home
+Teleport to your kingdom's home. Moving or getting damaged during the teleportation, will cancel it.\
+Once you make a new kingdom, the plugin will automatically set your home at where you're standing if the land was automatically claimed successfully.
+
+___
 #### `/k sethome [center/centerAxis/centerDirection]`
 Sets your kingdom home at your location. You need to have `SET_HOME` kingdom permission to use this command. Your kingdom home is probably already set after you create your kingdom.\
 **Options:**
@@ -118,7 +123,8 @@ View the top ranking kingdoms with the highest mights.
 
 ___
 #### `/k teleport`
-If you're under attack by another kingdom, use this command to teleport to the champion.
+If you're under attack by another kingdom, use this command to teleport to the champion. Moving or getting damaged during the teleportation, will cancel it.\
+This will teleport you to where the invasion was **started** to avoid getting stuck in traps.
 
 ___
 #### `/k map [auto/reset/height] [width]`
