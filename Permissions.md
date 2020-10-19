@@ -42,8 +42,8 @@ Permission | Description
 `kingdoms.command.show.admin` | View the full info of another kingdom using [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show-kingdomplayerkingdomplayer-kingdomplayer)
 `kingdoms.command.nation.show.others` | View another nation's info.
 `kingdoms.command.nation.show.admin` | View the full info of another nation.
-`kingdoms.command.teleport.bypass.timer` | Bypass the `/k tp` teleportation timer for not moving.
-`kingdoms.command.home.bypass.timer` | Bypass the `/k home` teleportation timer for not moving.
+`kingdoms.command.teleport.bypass.timer` | Bypass the [/k tp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-teleport) teleportation timer for not moving.
+`kingdoms.command.home.bypass.timer` | Bypass the [/k home](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-home) teleportation timer for not moving.
 `kingdoms.command.nation.home.bypass.timer` | Bypass the `/k nation spawn` teleportation timer for not moving.
 `kingdoms.nexus.remove` | Permission to remove nexus structure even if
 `kingdoms.protection-signs.open` | Open any protected blocks.
