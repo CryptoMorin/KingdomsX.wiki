@@ -1,5 +1,6 @@
-Welcome to the KingdomsX wiki! All the features and explanation here only apply to the latest version of the plugin on SpigotMC. Some of the explanations here are not meant to be understood
+Welcome to the KingdomsX wiki! All the features and explanation here only apply to the latest version of the plugin on [SpigotMC](https://www.spigotmc.org/resources/77670/). Some of the explanations here are not meant to be understood
 by the players, you might want to change them a little if you're making a server tutorial.\
+Note that all the mechanics explained here are the **default behavior** and can be changed.
 There's currently no video tutorial available for Kingdoms.
 
 Please read the wiki before asking questions. If you think somethings are still unclear\
