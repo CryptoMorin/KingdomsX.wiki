@@ -112,6 +112,18 @@ ___
 Sell a kingdom item with the price specified in the config for resource points.
 
 ___
+#### `/k promote <player>`
+Promote a player in your kingdom to a lower priority rank.\
+**Options:**
+* `<player>` The player to promote.
+
+___
+#### `/k demote <player>`
+Demote a player in your kingdom to a higher priority rank.\
+**Options:**
+* `<player>` The player to demote.
+
+___
 #### `/k pvp`
 Toggle PvP to fight with someone else. You'll be able to attack people who are your allies, or even your kingdom member.
 Both players need to have this enabled for it work.\
