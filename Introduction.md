@@ -54,6 +54,21 @@ If you're in the same nation with a kingdom, you can still have an individual re
 Kingdoms can also have custom relation attributes. You can manage your kingdom's relation attribute by going to your nexus settings.\
 One important thing to know is that the relation settings only apply to the kingdom itself, it won't change for other kingdoms that have a relationship with the kingdom. For example if you have `ceasefire` attribute off for allies, but your allies have it on, you can attack any of your ally members, but they cannot fight back until they disable that attribute for allies as well.
 
+### Ranks
+Kingdom rank settings can be changed in `ranks.yml` file. These ranks are customizable by default. Each rank have its own unique **node** and **priority**, but other options such as the **name**, **color**, **symbol**, **material** and **max claims** can be the same. Nations are the same and use the same settings from `ranks.yml`
+All these options except the material can be accessed as a [placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) for both kingdoms and nations.\
+Other than your own kingdom, rank permissions are also used after checking a relation attribute between two kingdoms. If the relation attribute is positive, it'll check the player's permission for some cases. For example, when placing blocks in another kingdom's lands, first it'll check if the kingdom relation allows such a thing between these two specific kingdoms, then if passed, it'll check if the player can place blocks with the rank they have.
+
+#### node
+The rank node is used to refer to an unique rank while managing a specific rank in-game or from the code.\
+This name must be unique per kingdom, without spaces or special characters (even though it's possible)
+
+#### Priority
+The highest rank (called `king` by default) has a priority of **0** and the lowest rank (called `member` by default) has a priority the same as the size of the ranks minus one. Although it's possible to do this from the API, rank priorities cannot be less than 0 or higher than the member rank priority.
+
+#### material
+This is only used to show the rank in the GUI.
+
 <br>
 
 # Nations
