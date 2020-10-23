@@ -83,7 +83,7 @@ Changes your kingdom [nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Intro
 **Options:**
 * `[open/remove]`
   * `open` If you have the permission, you can open your nexus remotely.
-  * `remove` Remove your kingdom's nexus remotely.
+  * `remove` Remove your kingdom's nexus remotely. You may want to check `nexus` -> `allow-removal` option in `config`.
 
 ___
 #### `/k bank <deposit/withdraw> <amount>`
