@@ -188,13 +188,13 @@ Donate resource points to another kingdom. You need to have `WITHDRAW` kingdom p
 
 ___
 #### `/k fly`
-Toggle kingdoms fly. You need to have `FLY` kingdom permission to use this.
-Note that this will get disabled by the following things:
+Toggle kingdoms flight. You need to have `FLY` kingdom permission to use this. This will also disable fly if you want to toggle fly from other plugins too.\
+This will get disabled by the following things:
 * If you get close to someone with `fly` attribute (by default only `enemies` if the person in the kingdom didn't change their relation attributes.)
 * If you go to an unclaimed land or a land that the kingdom doesn't allow `fly` attribute for your relation.
 * If a player damages you even if the first scenario above is not happening.
 
-What doesn't disable kingdom flight:
+Things that prevent kingdom flight from being disabled:
 * Getting close to a player without a kingdom.
 * Getting damaged by natural causes.
 * When in admin mode.
