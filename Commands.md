@@ -118,6 +118,18 @@ Promote a player in your kingdom to a lower priority rank.\
 * `<player>` The player to promote.
 
 ___
+#### `/k ally/truce/enemy <kingdom>`
+Send a request to a kingdom to change your relationship status with them.\
+**Options:**
+* `<kingdom>` The kingdom to request the relation.
+
+___
+#### `/k revoke <kingdom>`
+Revoke your relationship with a kingdom.\
+**Options:**
+* `<kingdom>` The kingdom to revoke relations with.
+
+___
 #### `/k demote <player>`
 Demote a player in your kingdom to a higher priority rank.\
 **Options:**
