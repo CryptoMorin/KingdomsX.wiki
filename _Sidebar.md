@@ -22,6 +22,7 @@
 
 # Advanced
 * [Protection Signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection-Signs)
+* [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
 * [Mechanics](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics)
   * [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
     * [Preparing](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Preparing)
