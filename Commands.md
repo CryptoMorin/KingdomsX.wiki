@@ -199,7 +199,7 @@ What doesn't disable kingdom flight:
 * Getting damaged by natural causes.
 * When in admin mode.
 * When in creative or spectator mode.
-* If you're op or have one of the flight permissions.
+* If you're op or have one of the kingdom flight bypass [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#other-permissions).
 
 ___
 #### `/k invade`
