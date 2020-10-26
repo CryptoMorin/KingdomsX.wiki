@@ -66,10 +66,10 @@ Language files automatically add new entries to their list, however they don't r
 The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section.
 
 All the language entries support:
-* Chat Colors
+* Chat Colors and [1.16 Hex Colors](https://github.com/CryptoMorin/KingdomsX/wiki/Config#116-hex-colors)
 * Line Breaks **\n** (It also keeps the color for the next line.)
-* Complex Messages
-* Internal & External Placeholders
+* [Complex Messages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#complex-messages-hover-messages) (90% of the non-GUI messages)
+* Internal & External Placeholders (for external placeholders you need PlaceholderAPI)
 * Complete Removal (by setting it to an empty text string **''** or **""**)
 
 All community translations are welcomed. You can also improve existing translations. You can translate the language file and all the GUIs located in the `guis` folder, but plugin configs are not translatable.\
