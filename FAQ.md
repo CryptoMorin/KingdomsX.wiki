@@ -2,7 +2,7 @@
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
 
 ### Support for 1.8 and lower versions
-Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's more than 7 years old.\
+Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's more than [click here](https://howoldisminecraft188.today/) old.\
 Almost 40% of the plugin features will stop working on this version and it's incredibly hard to maintain.\
 The only reason 1.9 and versions above are supported is because they're just easier to maintain. I always recommend using the latest Spigot version. The plugin doesn't guarantee that the old versions will always be supported.
 
