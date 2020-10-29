@@ -29,7 +29,7 @@ Please only use this if you want to disable the command for a certain group. If 
 The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements such as the resource points or money needed for something, or the blacklisted/whitelisted names.\
 `/k admin toggle` will toggle admin mode and you'll be able to access all the kingdom permissions.\
 This mode will not stay after logins. You can change this in `config.yml` -> `keep-admin-mode`\
-Remember to always check your admin mode is turned off before reporting bugs as it removes almost 99% of the restrictions.
+**Note:** Remember to always make sure that your admin mode is turned off before reporting bugs as it removes almost 99% of the restrictions which some are extremely game breaking.
 
 ___
 <br>
