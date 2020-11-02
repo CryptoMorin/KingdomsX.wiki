@@ -89,7 +89,7 @@ Some of these language files are outdated.
 Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.\
 If you translated the plugin, you can contact me and I'll add it to the plugin.
 
-_**All the language files are translated by the community, they're not guaranteed to be 100% accurate and complete. Developers are not responsible to update language files.**_
+_**All the language files are translated by the community. They're not guaranteed to be 100% accurate and complete. Developers and translators are not responsible to update the language files.**_
 
 # GUIs
 Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
