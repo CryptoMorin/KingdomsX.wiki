@@ -5,7 +5,7 @@ Before reporting bugs, let's make sure about a few things.
 You don't need to do this all, but it's recommended.
 * You're using Java 8 or 11
 * Make sure you're not in [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode).
-* You're using the latest version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest version of **1.14**
+* You're using the latest version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14**
 * Make sure you're using the latet **dev-build** Dev-builds are accessible in the discord server. The version on the Spigot isn't a dev-build.
 * You're using Spigot or Paper. Other forks might cause problems.
 * Check if other plugins might be causing this issue.
@@ -15,9 +15,9 @@ You don't need to do this all, but it's recommended.
 ### Reporting
 * Explain your issue, don't just leave the error.
 * When you're reporting a bug, please make sure to include the whole error, DO NOT cut the error. Some errors also have a message before them, make sure to include those as well when reporting.
-* When sending errors use [Pastebin](https://pastebin.com/), don't send me text files or another pasting website.
+* When sending errors use [Pastebin](https://pastebin.com/), don't send me text files (unless the file is too huge) or other pasting websites.
 * Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in /ver command)
-* If something is not working without a console error, I need the reproduction steps right after when the server starts, not when it happens all of the sudden.
+* If something is not working without a console error, I need the reproduction steps right after when the server starts, not when it happens all of the sudden. I cannot help you if you don't provide reproduction steps.
 
 #### Timings
 If you're experiencing lag in your server, you need to get a timings report. I do not accept Spigot timings as it's not really helpful. Using [Paper](https://papermc.io/) timings is a better way.
