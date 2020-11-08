@@ -181,6 +181,27 @@ if (one.equals(two))
 if (one.simpleEquals(two))
 ```
 
+Saving data
+```
+// DONT
+Map<Land, ...> map = new HashMap<>();
+Set<Land> set = new HashSet<>();
+
+// DO
+Map<SimpleChunkLocation, ...> map = new HashMap<>();
+Set<SimpleChunkLocation> set = new HashSet<>();
+
+// DONT
+Map<Turret, ...> map = new HashMap<>();
+Set<Turret> set = new HashSet<>();
+
+// DO
+Map<SimpleLocation, ...> map = new HashMap<>();
+Set<SimpleLocation> set = new HashSet<>();
+
+// This applies for structures which need to be saved with their SimpleLocation as well and Kingdom and KingdomPlayer which need to saved with their UUID.
+```
+
 ___
 <br>
 
