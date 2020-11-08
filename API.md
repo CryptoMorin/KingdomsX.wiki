@@ -182,7 +182,7 @@ if (one.simpleEquals(two))
 ```
 
 Saving data
-```
+```java
 // DONT
 Map<Land, ...> map = new HashMap<>();
 Set<Land> set = new HashSet<>();
@@ -199,7 +199,8 @@ Set<Turret> set = new HashSet<>();
 Map<SimpleLocation, ...> map = new HashMap<>();
 Set<SimpleLocation> set = new HashSet<>();
 
-// This applies for structures which need to be saved with their SimpleLocation as well and Kingdom and KingdomPlayer which need to saved with their UUID.
+// This applies for structures which need to be saved with their SimpleLocation as well and
+// Kingdom and KingdomPlayer which need to saved with their UUID.
 ```
 
 ___
