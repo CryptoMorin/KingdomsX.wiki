@@ -42,7 +42,9 @@ The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB
 Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages allow you to send messages with modern Minecraft features which allows you to do different things when hovering on a text in a message.\
 This feature that doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
 To send a complex message, you must add **COMPLEX:** at the beginning of that message. This is required so the plugin can know this message must be parsed using a stronger parser which means that if it's not specified, the plugin can handle the message normally for more performance.\
-Now you can use `hover:{}` anywhere in the message. The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside. Note that every space before and after the separators `;` are displayed in the message.
+Now you can use `hover:{}` anywhere in the message.
+
+The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside. Note that every space before and after the separators `;` are displayed in the message.
 
 * **Chat Message:** The message shown in the chat like the normal messages.
 * **Hover Message:** The message shown when you hover on `Chat Message` in the chat using your cursor.
@@ -70,7 +72,7 @@ The language entry format for all the commands are `commands -> [groups...] -> <
 All the language entries support:
 * Chat Colors and [1.16 Hex Colors](https://github.com/CryptoMorin/KingdomsX/wiki/Config#116-hex-colors)
 * Line Breaks **\n** (It also keeps the color for the next line.)
-* [Complex Messages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#complex-messages-hover-messages) (90% of the non-GUI messages)
+* [Complex Messages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#complex-messages) (90% of the non-GUI messages)
 * Internal & External Placeholders (for external placeholders you need PlaceholderAPI)
 * Complete Removal (by setting it to an empty text string **''** or **""**)
 
