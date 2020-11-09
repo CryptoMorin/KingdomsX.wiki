@@ -1,6 +1,6 @@
 This outpost does not refer to the Outpost structure. It's for /k outpost
 
-Outposts are regions around the map that are created with WorldGuard. Once an outpost is available, players from different kingdoms will have to fight other kingdoms and keep all their members inside this region. Once the event ended, the kingdom that had the most time in the region will win.
+Outposts are regions around the map that are created with [WorldGuard](https://dev.bukkit.org/projects/worldguard). Once an outpost is available, players from different kingdoms will have to fight other kingdoms and keep all their members inside this region. Once the event ended, the kingdom that had the most time in the region will win.
 
 The following settings are not required, but preferred to be used.
 • Players killed during this event will lose their items.
@@ -16,3 +16,5 @@ Once the event started with `/k outposts start <region> <time>`, kingdom members
 You can also set spawners from a custom mob plugin to make the event more challenging. You'll see a bossbar showing the event time progress when you're in the arena.
 
 Once the event has ended, all the players that lost the event, will be teleported back to the arenas spawn. They won't be able to enter the arena. Money and resource points rewards will be added to the kingdom directly. Item rewards will spawn at another location in the arena set in the outpost config. Anyone can pickup these items.
+
+These kind of events are usually ran with other plugins to make things more interesting. Such as setting up a spawner to spawn custom mobs or random items drops which are either managed by a plugin or a server administrator.
