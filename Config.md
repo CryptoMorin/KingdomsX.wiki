@@ -38,9 +38,10 @@ You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/For
 The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
 **Example:** `&2The &#6bffa5quick &#754646&lbrown &#c48d20&ofox &#549c1a&mjumped &#658b9e&nover &r&#531b52the &#62231alazy &#404040&kdog`
 
-### Complex Messages (Hover Messages)
+### Complex Messages (Hover Messages / Raw JSON Text)
 The feature that doesn't work on Bukkit servers (it works on Spigot, Paper and etc...)\
-To use a message as a complex message, add **COMPLEX:** at the beginning of that message.\
+[Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages allow you to send messages with some modern fancy Minecraft features.\
+To use a message as a complex message, add **COMPLEX:** at the beginning of that message. This is required so the plugin can know this message must be parsed using a stronger and parser which means that if it's not specified, the plugin can handle the message normally for more performance.\
 Now you can use `hover:{}` anywhere in the message. The default format for hover is `hover:{chat message; hover (lore) message; action}` they all support color codes and placeholders inside.
 * **Chat Message:** The message shown in the chat like the normal messages.
 * **Hover Message:** The message shown when you hover on `Chat Message` in the chat using your cursor.
