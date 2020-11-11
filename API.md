@@ -138,7 +138,7 @@ try {
     e.printStackTrace();
 }
 ```
-**Note:** You cannot register permissions after the server is fully loaded because the plugin loads data after that and if it can't find your permission, it'll discard the data. If you attempt to register the plugin after that, you'll get a `IllegalAccessError` So a good place to register your permissions is `onEnable()`\
+**Note:** You cannot register permissions after the server is fully loaded because the plugin loads data after that and if it can't find your permission, it'll discard the data. If you attempt to register permissions after that, you'll get a `IllegalAccessError`, so a good place to register your permissions is `onEnable()`\
 If you attempt to register a permission that already exists or use the kingdoms plugin instance, you'll get a `IllegalArgumentException`
 
 After you registered your permissions. You can do:
