@@ -147,7 +147,8 @@ KingdomPlayer kp = ...;
 kp.hasPermission(SomePermission.FIRST)
 kp.getRank().getPermissions().add(SomePermission.SECOND);
 
-// If other plugins want to use your permission, but don't want to import your JAR for some reasons, they can use:
+// If other plugins want to use your permission,
+// but don't want to import your JAR for some reasons, they can use:
 KingdomPermission permission = KingdomPermissionFactory.getPermission("THIRD");
 ```
 
