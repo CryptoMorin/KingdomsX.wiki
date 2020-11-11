@@ -120,7 +120,7 @@ List<UUID> group = protection.getGroup();
 ___
 <br>
 
-### Custom Permissions
+# Custom Permissions
 You can register your own custom permissions for ranks to use! It's really easy.
 
 ```java
@@ -148,9 +148,7 @@ kp.hasPermission(SomePermission.FIRST)
 kp.getRank().getPermissions().add(SomePermission.SECOND);
 
 // If other plugins want to use your permission, but don't want to import your JAR for some reasons, they can use:
-KingdomPermission permission = KingdomPermissionFactory.getPermission("THIRD")
-// You can also cast this if you want
-SomePermission somePerm = (KingdomPermission) permission;
+KingdomPermission permission = KingdomPermissionFactory.getPermission("THIRD");
 ```
 
 ___
