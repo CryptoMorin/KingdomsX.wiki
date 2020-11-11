@@ -120,6 +120,42 @@ List<UUID> group = protection.getGroup();
 ___
 <br>
 
+### Custom Permissions
+You can register your own custom permissions for ranks to use! It's really easy.
+
+```java
+public enum SomePermission implements KingdomPermission {
+    FIRST, SECOND, THIRD;
+}
+```
+**Note:** If you change the enum names, the plugin will not recognize the permission and the data will be discarded 
+
+Then you'll have to register it with:
+```java
+try {
+    KingdomPermissionFactory.registerPermissions(plugin, SomePermission.values());
+} catch (IllegalAccessException e) {
+    e.printStackTrace();
+}
+```
+**Note:** You cannot register permissions after the server is fully loaded because the plugin loads data after that and if it can't find your permission, it'll discard the data. If you attempt to register the plugin after that, you'll get a `IllegalAccessError` So a good place to register your permissions is `onEnable()`\
+If you attempt to register a permission that already exists or use the kingdoms plugin instance, you'll get a `IllegalArgumentException`
+
+After you registered your permissions. You can do:
+```java
+KingdomPlayer kp = ...;
+kp.hasPermission(SomePermission.FIRST)
+kp.getRank().getPermissions().add(SomePermission.SECOND);
+
+// If other plugins want to use your permission, but don't want to import your JAR for some reasons, they can use:
+KingdomPermission permission = KingdomPermissionFactory.getPermission("THIRD")
+// You can also cast this if you want
+SomePermission somePerm = (KingdomPermission) permission;
+```
+
+___
+<br>
+
 # Optimization
 Here I'll give you some examples for when and which methods to use for your specific case.
 
