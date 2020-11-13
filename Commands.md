@@ -47,7 +47,7 @@ Claims a land for your kingdom. All the claiming settings can be found in `claim
 **Options:**
 * `[auto/fill/x]`
   * `auto` Begin to automatically claim lands as you go from one chunk to another. This will start by attempting to claim the current land you're standing in.
-  * `fill` **attempts** to fill the shape (by claiming them) with connected borders that are marked by claimed lands.
+  * `fill` **attempts** to fill the shape (by claiming them) with connected borders that are marked by claimed lands. There are default limits to stop the server from lagging if the shape is not found or is too huge to claim. These options can be found in `claims.yml` -> `fill`
   * `x` The x axis of the chunk you want to claim.
 * `<y>` Used only if `[x]` parameter from the previous parameter is used. The y axis of the chunk you want to claim.
 
