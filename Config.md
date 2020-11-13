@@ -1,5 +1,4 @@
-Most of the config options are explained in their file. Please read those explanations there instead.\
-There are some useful methods you can use in the config files.
+Most of the config options are explained in their config, however here we'll take a look at some basic and advanced features that Kingdoms plugin allows you to use for the config options.
 * Setting a message option to `~` or `null` will not send that message, if you set it to `""` it'll still send an empty line.
 * You can use `\n` line break to break lines for messages.
 * All the Minecraft materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
