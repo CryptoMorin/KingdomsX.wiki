@@ -336,7 +336,7 @@ ___
 Toggle chat spy.
 
 ___
-#### `/k admin testSound <sound> [volume] [pitch]`
+#### `/k admin sound <sound> [volume] [pitch]`
 Test sound names before using them in the config.
 You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about how Minecraft sounds work.\
 **Options:**
@@ -396,3 +396,18 @@ Changes a kingdom's shield duration.\
   * `set` Set the kingdom's shield duration to x.
   * `remove` Remove x amount of shield from the kingdom.
 * `<amount>` The shield duration time for the kingdom. This supports time suffixes and uses hours by default.
+
+___
+#### `/k admin player [player]`
+Show all the possible kingdom related information about a player.\
+**Options:**
+* `[player]` The player to show information about or the command sender if not the console.
+
+___
+#### `/k admin land [world] <x> <z>`
+Teleports you to a specific land with the chunk coordinates, not location coordinates. Please make sure to teleport using creative game mode with your fly enabled. The land you're going to teleport to might be unloaded and you may fall into the void.\
+The y axis of this location is always the highest block found in the chunk coordinates.\
+**Options:**
+* `[world]` The world that this land belongs to.
+* `<x>` The x axis of the chunk location.
+* `<z>` The z axis of the chunk location.
