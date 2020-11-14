@@ -88,10 +88,10 @@ You can quick lock chests and use various codes to protect a chest, just choose 
 
 It also has the ability to change players and kingdoms who can access the chest, doesn't matter if they're in your kingdom or not. You can also use different **[everyone]** tags to give chest access to everyone in your kingdom or outside of your kingdom.
 
-[Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
+# [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
 Similar to KoTH (King of The Hill) plugins, but specifically made for kingdoms with extra features.
 
-[Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
+# [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
 The plugin attempts to provide the best options for popular plugins such as LuckPerms and Dynmap.\
 Especially Dynmap that has a very powerful config to customize your server. Kingdoms can choose their own flag and kingdom color.
 
