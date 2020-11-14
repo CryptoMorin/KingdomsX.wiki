@@ -54,6 +54,7 @@ This also has a check for nearby enemies to be automatically disabled.
 # Advanced [Commands](https://github.com/CryptoMorin/KingdomsX/wiki/Commands) & [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions)
 Kingdoms uses the new advanced command auto completion features to make it easier for players to understand what they should be typing.\
 Most of the permissions (mostly commands) follow a specific pattern so you can even use them without looking at the wiki.
+There are also commands to test certain things before using them in the config option.
 
 # Chat Channels & Join Messages
 Chat channels for global, kingdom and ally. Chat formats support hover messages and DiscordSRV.\
@@ -82,12 +83,15 @@ Kingdoms and nations support taxes from Vault. You can also make your own tax eq
 There is also a rank permission for excluding people from paying taxes!
 
 # [Protection Signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection-Signs)
-A way to protect your containers using signs. This is basically like Lockette Pro plugin but specially made for kingdoms.\
+A way to protect your containers using signs. This is basically similar to [LockettePro](https://www.spigotmc.org/resources/74354/) plugin but specially made for kingdoms with more powerful tools.\
 You can quick lock chests and use various codes to protect a chest, just choose one that's easier for you!
 
-It also has the ability to change players who can access the chest, doesn't matter if they're in your kingdom or not. You can also use different **[everyone]** tags to give chest access to everyone in your kingdom or outside of your kingdom.
+It also has the ability to change players and kingdoms who can access the chest, doesn't matter if they're in your kingdom or not. You can also use different **[everyone]** tags to give chest access to everyone in your kingdom or outside of your kingdom.
+
+[Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
+Similar to KoTH (King of The Hill) plugins, but specifically made for kingdoms with extra features.
 
 # Others
 Kingdoms plugin is heavily optimized and provides different options to adjust its behaviour for big servers.\
 It has a really easy API to use that everyone with basic Java knowledge can use most of its features.\
-Support isn't really 24/7 but I can assure you that you can get a response quickly in the discord server.
+Support isn't 24/7, but I can assure you that you can get a response quickly in the discord server. We're trying to keep the community friend without any toxicity.
