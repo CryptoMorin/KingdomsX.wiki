@@ -47,3 +47,4 @@ Only compatible with the latest version of the plugins mentioned below (except W
 * **[Dynmap](https://www.spigotmc.org/resources/274/):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings.
 * **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Support for kingdoms champion.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
+* **[Regionerator](https://www.spigotmc.org/resources/12219/)** Technically Regionerator is the plugin that's supposed to support Kingdoms, however the developer doesn't want to do that.
