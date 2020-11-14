@@ -20,7 +20,7 @@ This is one of the best core features of Kingdoms. The help pages for the `/k he
 These pages are designed based on Googles page layout.\
 Interactive means you can hover over messages to show a lore, just like items in your inventory.
 
-The kingdoms map is also interactive, meaning you don't have to use complicated symbols to show different things on the map. Just hovering on an element will tell you the information. Map sizes can also be changed per player with a limit.
+The kingdoms map is also interactive, meaning you don't have to use complicated symbols to show different things on the map. Just hovering on an element will tell you the information. You can even claim a land from interacting with the map! Map sizes can also be changed per player with a limit.
 
 # Update Checkers
 Kingdoms have an async update checker. Updating the plugin is quite easy and new options for language files will be automatically added.\
@@ -90,6 +90,10 @@ It also has the ability to change players and kingdoms who can access the chest,
 
 [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
 Similar to KoTH (King of The Hill) plugins, but specifically made for kingdoms with extra features.
+
+[Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
+The plugin attempts to provide the best options for popular plugins such as LuckPerms and Dynmap.\
+Especially Dynmap that has a very powerful config to customize your server. Kingdoms can choose their own flag and kingdom color.
 
 # Others
 Kingdoms plugin is heavily optimized and provides different options to adjust its behaviour for big servers.\
