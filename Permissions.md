@@ -37,6 +37,9 @@ ___
 # Other Permissions
 Permission | Description
 ---- | ----
+`kingdoms.land.build.place` | Place blocks in other kingdom's lands.
+`kingdoms.land.build.break` | Break blocks in other kingdom's lands.
+`kingdoms.land.interact` | Interact and use blocks in other kingdom's lands.
 `kingdoms.command.claim.chunk` | Claim using [/k claim <x> <y>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim-autofillx-y) command. Note this is required for claiming from [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map-autoresetheight-width)
 `kingdoms.command.show.others` | View another kingdom's info for [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show-kingdomplayerkingdomplayer-kingdomplayer)
 `kingdoms.command.show.admin` | View the full info of another kingdom using [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show-kingdomplayerkingdomplayer-kingdomplayer)
@@ -46,6 +49,8 @@ Permission | Description
 `kingdoms.command.home.bypass.timer` | Bypass the [/k home](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-home) teleportation timer for not moving.
 `kingdoms.command.nation.home.bypass.timer` | Bypass the `/k nation spawn` teleportation timer for not moving.
 `kingdoms.nexus.remove` | Permission to remove nexus structure even if
+`kingdoms.protection-signs.use` | Permission to use protection signs. Enabled by default.
+`kingdoms.protection-signs.use.creative` | Permission to use protection signs in creative mode. Enabled by default.
 `kingdoms.protection-signs.open` | Open any protected blocks.
 `kingdoms.protection-signs.break` | Break any protected blocks or signs.
 `kingdoms.debug` | Permission to view debug messages. Debug messages are quite rare in the plugin.
