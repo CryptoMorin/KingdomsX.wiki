@@ -409,7 +409,7 @@ Show all the possible kingdom related information about a player.\
 ___
 #### `/k admin land [world] <x> <z>`
 Teleports you to a specific land with the chunk coordinates, not location coordinates. Please make sure to teleport using creative game mode with your fly enabled. The land you're going to teleport to might be unloaded and you may fall into the void.\
-The y axis of this location is always the highest block found in the chunk coordinates.\
+The x z axis of this location is the center of the chunk and the y axis of this location is always the highest block found in the center of the chunk coordinates.\
 **Options:**
 * `[world]` The world that this land belongs to.
 * `<x>` The x axis of the chunk location.
