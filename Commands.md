@@ -5,21 +5,21 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 * /kingdom
 * /k
 
-The kingdom main command name and its aliases are customizable in config.yml However, you can't change the name for sub-commands.
+All the command names and aliases are customizable in `commands.yml` config.
 
-If you want to disable a command entirely, it's recommended that you disable it via config instead of removing the permission.\
-You can disable all the commands from `config.yml` -> `disabled-commands`. It's explained how to do it there. This can improve performance in some cases.
-Also, it's possible to disable commands per WorldGuard region, for example if you don't want players to use `/k fly` in certain regions, do `/rg flag <region> blocked-cmds k_fly`
+If you want to disable a command entirely, it's recommended that you disable it via `commands.yml` config instead of removing the permission.\
+Also, it's possible to disable commands per WorldGuard region, for example if you don't want players to use [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) in certain regions, you can use the command `/rg flag <region> blocked-cmds k_fly`
 
 You can read about command permissions on the [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) page.\
 Command options (arguments) are either in **<>** or **[]**
 **Options:**
 * `<required>` - You **must** to use this argument in the command.
 * `[optional]` - This argument **can** be used in the command.
-The parameter names that are possible to be used in that specific parameter, are separated with **/** (e.g. `<firt/second/third/...>`)\
+The parameter names that are possible to be used in that specific parameter, are separated with **/** (e.g. `<first/second/third/...>`)\
 
 <br>
 
+___
 
 # Commands
 
@@ -200,6 +200,8 @@ Things that prevent kingdom flight from being disabled:
 * When in admin mode.
 * When in creative or spectator mode.
 * If you're op or have one of the kingdom flight bypass [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#other-permissions).
+
+Your flight will not be disabled instantly by default, you'll be given a few seconds before returning and if you fail to do this or do this but instantly go again, your flight will be disabled.
 
 ___
 #### `/k invade`
