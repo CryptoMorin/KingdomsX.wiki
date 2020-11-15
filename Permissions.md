@@ -53,6 +53,7 @@ Permission | Description
 `kingdoms.protection-signs.use.creative` | Permission to use protection signs in creative mode. Enabled by default.
 `kingdoms.protection-signs.open` | Open any protected blocks.
 `kingdoms.protection-signs.break` | Break any protected blocks or signs.
+`kingdoms.command.visualize.details` | [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-togglepermanent) Shows almost every detail of the current land.
 `kingdoms.debug` | Permission to view debug messages. Debug messages are quite rare in the plugin.
 `kingdoms.creative.pickup` | Pickup structures and turrets in creative mode.
 `kingdoms.silent.leave` | Leave the server without the leave message.
