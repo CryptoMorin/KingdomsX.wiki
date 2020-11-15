@@ -411,3 +411,6 @@ The y axis of this location is always the highest block found in the chunk coord
 * `[world]` The world that this land belongs to.
 * `<x>` The x axis of the chunk location.
 * `<z>` The z axis of the chunk location.
+
+You can also find the server's chunk location in the [Debug Screen](https://minecraft.gamepedia.com/Debug_screen) by pressing **F3** in-game. See this [screenshot](https://user-images.githubusercontent.com/25098093/99180794-42c90e80-26de-11eb-8ca6-11eb0db3781f.png)\
+Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands/_edit#k-visualize-togglepermanent)
