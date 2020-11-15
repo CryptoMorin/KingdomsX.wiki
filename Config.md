@@ -104,7 +104,7 @@ If your conditional GUI options are not changing that means your Java version is
 * `title:` The title of the GUI.
 * `rows:` The rows of the GUI, it can be from `1` to `9`
 * `type:` If no rows is specified, a type will be used. You can see all the types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html).
-* `sound:` Sound when the GUI opens. Format is `sound: <type>, [volume], [pitch]`
+* `sound:` Sound when the GUI opens. Format is `sound: <type>, [volume], [pitch]` You can also use `default` to use the default sound specified in config.
 * `message:` Message when the GUI opens.
 * `commands:` Commands executed when the GUI opens.
 * `interactable:` Interactable slots of this GUI. If it only contains one slot and that number is lower than zero, then the list will act as a blacklist.
@@ -120,7 +120,7 @@ Some people might find the following information hard to understand. If you have
 * `material:` The [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) of the item.
 * `amount:` The item amount.
 * `damage:` The item's damage (durability).
-* `skull:` The item's skull texture. This can be a player's name, UUID, a textures.minecraft.com link or a Base64. The recommended value is always Base64 as it doesn't require encoding and connections. A good website to get skull textures from that also supports Base64 is [minecraft-heads.com](https://minecraft-heads.com/custom-heads). The value preference for this option from best to worst is as follows: `base64` -> `textures link` -> `UUID` -> `Name` Note that you need to set the material to `PLAYER_HEAD` for this to work.
+* `skull:` The item's skull texture. This can be a player's name, UUID, a textures.minecraft.com link or a Base64. The recommended value is always Base64 as it doesn't require encoding and connections. A good website to get skull textures from that also supports Base64 is [minecraft-heads.com](https://minecraft-heads.com/custom-heads). The value preference for this option from best to worst is as follows: `base64` -> `textures link` -> `UUID` -> `Name` Note that you need to set the material to `PLAYER_HEAD` for this to work. You can use `%player%` to use the skull of the current player who opened the GUI.
 * `unbreakable:` **true** or **false**. Whether this item should have an unbreakable attribute.
 * `model-data:` The 1.14 custom data models feature.
 * `enchants:` Item's [enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html). It's a yaml entry with the entry keys as the enchantment name and the entry values as the enchantment level. Example:
