@@ -231,7 +231,8 @@ Shows a list of special items that can give you a specific amount of resource po
 
 ___
 #### `/k visualize [toggle/permanent]`
-If no argument is specified, this will show the land indicators and the title of the kingdom.\
+If no argument is specified, this will show the land indicators and the title of the kingdom.
+If the player has `kingdoms.command.visualize.details` permission, it'll also show almost every detail associated with this land.\
 **Options:**
 * `[toggle/permanent]`
   * `toggle` Toggle land indicators when you go from a land to another.
@@ -412,5 +413,5 @@ The y axis of this location is always the highest block found in the chunk coord
 * `<x>` The x axis of the chunk location.
 * `<z>` The z axis of the chunk location.
 
-You can also find the server's chunk location in the [Debug Screen](https://minecraft.gamepedia.com/Debug_screen) by pressing **F3** in-game. See this [screenshot](https://user-images.githubusercontent.com/25098093/99180794-42c90e80-26de-11eb-8ca6-11eb0db3781f.png)\
-Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands/_edit#k-visualize-togglepermanent)
+You can also find the server's chunk location in the [Debug Screen](https://minecraft.gamepedia.com/Debug_screen) by pressing **F3** in-game. See this [screenshot](https://user-images.githubusercontent.com/25098093/99180794-42c90e80-26de-11eb-8ca6-11eb0db3781f.png).\
+Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands/_edit#k-visualize-togglepermanent) for land information.
