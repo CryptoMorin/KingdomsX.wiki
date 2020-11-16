@@ -1,23 +1,36 @@
 Kingdoms API is one of the things that was reconsidered a lot when it was being coded. It's quite stable and easy to learn.\
 Anyone with basic Java knowledge can use the API.\
 The API will definitely change if needed without hesitation, so some plugins might break after API updates.
-Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 
-Currently, Kingdoms has no Maven repository. The fastest way is to just import the JAR directly.\
-If you're using maven to compile, you can use the following command to install the repo locally.
-You can use any version name you want. It's recommended to keep the version format like `major.minor.patch` even if you're using the latest build. The version number here will not be updated. Please take it from [Spigot](https://www.spigotmc.org/resources/77670/).\
-A public repo is planned, but there's no release date.
-```xml
-mvn install:install-file "-Dfile=Path to Kingdoms JAR" -DgroupId=org.kingdoms -DartifactId=kingdoms -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
-```
-Then you'll be able to use this:
+### Getting Started
+Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
+Only certain versions of the plugin are uploaded to the repository. Mainly the major ones.
+
+**Maven**
 ```xml
 <dependency>
-    <groupId>org.kingdoms</groupId>
+    <groupId>com.github.cryptomorin</groupId>
     <artifactId>kingdoms</artifactId>
-    <version>1.0.0</version>
+    <version>1.10.3</version>
     <scope>provided</scope>
 </dependency>
+```
+**Gradle**
+```gradle
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly 'net.luckperms:api:5.2'
+}
+```
+**Manual**
+You can download the plugin for free on the [Discord](https://discord.gg/cKsSwtt) server.
+
+dependencies {
+    compileOnly 'net.luckperms:api:5.2'
+}
 ```
 
 All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
