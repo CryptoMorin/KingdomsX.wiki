@@ -55,6 +55,7 @@ Permission | Description
 `kingdoms.protection-signs.break` | Break any protected blocks or signs.
 `kingdoms.command.visualize.details` | [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-togglepermanent) Shows almost every detail of the current land.
 `kingdoms.debug` | Permission to view debug messages. Debug messages are quite rare in the plugin.
+`kingdoms.updates` | Sends a message to the player if the update checker is enabled and the plugin is outdated.
 `kingdoms.creative.pickup` | Pickup structures and turrets in creative mode.
 `kingdoms.silent.leave` | Leave the server without the leave message.
 `kingdoms.silent.join` | Join the server without the join message.
