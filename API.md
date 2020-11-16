@@ -28,11 +28,6 @@ dependencies {
 **Manual**
 You can download the plugin for free on the [Discord](https://discord.gg/cKsSwtt) server.
 
-dependencies {
-    compileOnly 'net.luckperms:api:5.2'
-}
-```
-
 All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
 
 You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
