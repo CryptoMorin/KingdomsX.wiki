@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'net.luckperms:api:5.2'
+    compileOnly 'com.github.cryptomorin:kingdoms:1.10.3'
 }
 ```
 **Manual**
