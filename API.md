@@ -31,7 +31,7 @@ You can download the plugin for free on the [Discord](https://discord.gg/cKsSwtt
 All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
 
 You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
-90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with [nullability annotations] (https://www.jetbrains.com/help/idea/nullable-and-notnull-annotations.html).
+90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with [Nullability Annotations](https://www.jetbrains.com/help/idea/nullable-and-notnull-annotations.html).
 
 # Basics
 
