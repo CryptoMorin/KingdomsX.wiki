@@ -4,14 +4,14 @@ The API will definitely change if needed without hesitation, so some plugins mig
 
 ### Getting Started
 Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
-Only certain versions of the plugin are uploaded to the repository. Mainly the major ones.
+You need to replace `version` with the version on [Spigot](https://www.spigotmc.org/resources/77670/)
 
 **Maven**
 ```xml
 <dependency>
     <groupId>com.github.cryptomorin</groupId>
     <artifactId>kingdoms</artifactId>
-    <version>1.10.3</version>
+    <version>version</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.github.cryptomorin:kingdoms:1.10.3'
+    compileOnly 'com.github.cryptomorin:kingdoms:version'
 }
 ```
 **Manual**
@@ -31,7 +31,7 @@ You can download the plugin for free on the [Discord](https://discord.gg/cKsSwtt
 All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
 
 You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
-90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with nullability annotations.
+90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with [nullability annotations] (https://www.jetbrains.com/help/idea/nullable-and-notnull-annotations.html).
 
 # Basics
 
@@ -50,6 +50,8 @@ You can get a kingdom/nation either by its UUID or name. It's always recommended
 Kingdom kingdom = Kingdom.getKingdom(name/id);
 Nation nation = Nation.getNation(name/id);
 ```
+
+It's also useful to know that `Kingdom` and `Nation` objects both inherit from a class called `Group` which shares the most common methods for these two objects. These two objects also have some methods that are exactly the same as `Group`, but with a different name. E.g. `Nation#getCapitalId()` and `Kingdom#getKingId()` are equivelant to `Group#getOwner()`
 
 90% of the time you don't even need to get a kingdom this way, most of the kingdom objects have a way to get to the kingdom object. They're all named `getKingdom()`\
 Notice that some objects have `getKingdomId()` method, this method is highly recommended instead of `getKingdom()` for performance reasons.
