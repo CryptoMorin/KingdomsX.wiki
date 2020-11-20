@@ -237,6 +237,8 @@ Settings related to land visualizers and indicators.
 If no argument is specified, this will show the land indicators and the title of the kingdom.
 If the player has `kingdoms.command.visualize.details` permission, it'll also show almost every detail associated with this land.
 
+<br>
+
 **Arguments:**
 ##### `/k visualize toggle`
 Toggle land indicators when you go from a land to another.
@@ -253,6 +255,7 @@ Set your land indicators markers type. The difference between this and the [F3+G
     * `Horizontal` Horizontal fake particles that are displayed at the chunk borders.
     * `Vertical` Vertical fake particles that are displayed at the chunk borders.
 
+___
 
 **Nation commands are pretty much the same as kingdom's.**
 
