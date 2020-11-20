@@ -3,8 +3,8 @@ Anyone with basic Java knowledge can use the API.\
 The API will definitely change if needed without hesitation, so some plugins might break after API updates.
 
 ### Getting Started
-Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
-You need to replace `version` with the version on [Spigot](https://www.spigotmc.org/resources/77670/)
+Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`\
+You need to replace `version` with the version on [Spigot](https://www.spigotmc.org/resources/77670/) in the following:
 
 **Maven**
 ```xml
