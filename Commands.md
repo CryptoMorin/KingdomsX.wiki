@@ -232,15 +232,26 @@ ___
 Shows a list of special items that can give you a specific amount of resource points for each item.
 
 ___
-#### `/k visualize [toggle/permanent]`
+#### `/k visualize`
+Settings related to land visualizers and indicators.
 If no argument is specified, this will show the land indicators and the title of the kingdom.
-If the player has `kingdoms.command.visualize.details` permission, it'll also show almost every detail associated with this land.\
+If the player has `kingdoms.command.visualize.details` permission, it'll also show almost every detail associated with this land.
+
+**Arguments:**
+##### `/k visualize toggle`
+Toggle land indicators when you go from a land to another.
+
+##### `/k visualize permanent`
+Permanently keep the land indicators. (The titles will stay go away)
+
+##### `/k visualize markers <type>`
+Set your land indicators markers type. The difference between this and the [F3+G Chunk Boundaries](https://minecraft.gamepedia.com/Debug_screen?section=6#More_debug-keys) is that this option shows the borders in a different way for each relation.\
 **Options:**
-* `[toggle/permanent]`
-  * `toggle` Toggle land indicators when you go from a land to another.
-  * `permanent` Permanently keep the land indicators. (The titles will stay go away)
-
-
+  * `<type>` the markers type. These names are customizable in `claims.yml` config. The players need `kingdoms.markers.<type>` permission for these to work which are given by default.
+    * `Default` The default markers type. The default markers type is `Blocks`, however if you use the default option and change the default markers method in `claims.yml` config, the player will also automatically use the new method.
+    * `Blocks` The fake blocks shown in the corner of chunks.
+    * `Horizontal` Horizontal fake particles that are displayed at the chunk borders.
+    * `Vertical` Vertical fake particles that are displayed at the chunk borders.
 
 
 **Nation commands are pretty much the same as kingdom's.**
