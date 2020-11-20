@@ -65,6 +65,6 @@ Permission | Description
 `kingdoms.lands.<amount>` | Players with this permission will give `<amount>` extra lands if they join a kingdom.
 `kingdoms.chat.colors` | Use color codes in the chat.
 `kingdoms.chat.bypass.ranged` | Allow players to use the prefix defined in the config to bypass the ranged channel and send the message to everyone.
-`kingdoms.markers.default` | Allow players to use [/k visualize markers] to set their markers type to default.
-`kingdoms.markers.blocks` | Allow players to use [/k visualize markers] to set their markers type to block visualizers.
-`kingdoms.markers.<particle>` | Allow players to use [/k visualize markers] to set their markers type to one of the particle types (by default `horizontal` and `vertical`) Note if you added or removed a particle marker type, these permission names may be outdated when auto-completing them in a permission plugin. You need to restart the server to fix this.
+`kingdoms.markers.default` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to default.
+`kingdoms.markers.blocks` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to block visualizers.
+`kingdoms.markers.<particle>` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to one of the particle types (by default `horizontal` and `vertical`) Note if you added or removed a particle marker type, these permission names may be outdated when auto-completing them in a permission plugin. You need to restart the server to fix this.
