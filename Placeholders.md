@@ -102,7 +102,8 @@ Placeholder | Description
 
 ___
 ### Relational Placeholders
-Not many plugins support relational placeholders. They can only be used if you have PlaceholderAPI plugin installed. Relational placeholders are placeholders that require two players. This will check the kingdom relation between them to make new special placeholders.
+Not many plugins support relational placeholders. They can only be used if you have PlaceholderAPI plugin installed. Relational placeholders are placeholders that require two players. This will check the kingdom relation between them to make new special placeholders.\
+If you're using these placeholders from PlaceholderAPI you need to add `rel_` at the beginning, so the format would be `%rel_<placeholder>%`
 
 Placeholder | Description
 --- | ---
