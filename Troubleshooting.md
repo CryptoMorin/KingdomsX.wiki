@@ -1,4 +1,4 @@
-You can report bugs in the [Spigot's Discussons](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server.
+You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server.
 
 ### Before Reporting
 Before reporting bugs, let's make sure about a few things.
