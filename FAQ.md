@@ -27,3 +27,7 @@ This is not a bug. The block is not required for the turret to continue working.
 ### Cannot translate placeholders for null player
 Related errors: /k disband and clicking on a turret\
 This is a 1.15/1.16 Spigot bug and I can't fix it, Spigot is supposed to do it which they already did. This happens to any GUI that has a hopper (and a few other special types) inventory. You'll have to update your server either by running [BuildTools (Spigot)](https://www.spigotmc.org/wiki/buildtools/) or getting a direct download from [Paper](https://papermc.io/downloads). Please avoid any other websites (even your host's provided Jars) or forks. They're mostly outdated as well and won't fix the issue.
+
+### Players are getting kicked because of turrets
+Only Inferno turrets can cause this. Unfortunately, due to these turrets using a beam, BungeeCord networks can't handle this, so this only happens if you're using BungeeCord. To fix this, simply go to the inferno turret's config and change the turret mechanic type to something else. You can delete the turret entirely, however if you do, all the placed inferno turrets will be bugged.\
+This issue currently has no proper fix yet as it's something between a BungeeCord bug and an advanced code that isn't used directly from the Spigot API.
