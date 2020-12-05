@@ -36,7 +36,21 @@ You can successfully capture a land after you kill the champion. Note that multi
 Masswars are global server events that happen every 12 hours. Currently, they only allow you to invade other kingdoms for free as many times as you want. Masswars start with a title announcement and a bossbar showing the progress of the event. They also end with the bossbar progress disappearing and a title announcement. You can manually start or stop a masswar by using [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) command.\
 All the masswar settings can be changed from `invasions.yml`
 
+___
 <br>
+
+# Guards & Soldiers
+Kingdom guards are the mobs spawned when a player enters a kingdom's land (without `CEASEFIRE` attribute) these mobs are stronger if the land is a nexus land.\
+Soldiers are mobs spawned from soldier turrets when the player is within their range.
+
+All these mob types will spawn right next to the player and will only target that specific player. They will not change their target under any circumstances.\
+These mobs will disappear under specific conditions:
+* Successfully killed their target.
+* Their target logged out.
+* Their target teleported without using [Ender Pearls](https://minecraft.gamepedia.com/Ender_Pearl) and [Chorus Fruit](https://minecraft.gamepedia.com/Chorus_Fruit)
+* If they couldn't kill their target within a certain amount of time.
+
+Note that unlike soldiers, kingdom guards will not spawn if even a single guard from the same kingdom is still targeting them. Doesn't matter if their a nexus guard or a normal land mob. In order for the guards to spawn again, all the guards from that kingdom that are targeting the player must disappear.
 
 # Structures
 Structures are stationary blocks that are used for different functions in kingdoms.\
