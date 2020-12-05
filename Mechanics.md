@@ -14,7 +14,11 @@ Powercell structures are specially made for invasions. They're extremely useful 
 
 ## Champion
 The champion is your kingdom main guardian. By default it's a zombie that can be upgraded in the nexus. This mob will spawn when someone tries to invade you. People getting 13 blocks close to the champion, will have the champion's health and time limit bossbars displayed for them.\
-You can successfully capture a land after you kill the champion. Note that multiple people can invade a single land, so whoever kills the champion faster will get the land. Champions cannot teleport through any portals.
+You can successfully capture a land after you kill the champion. Note that multiple people can invade a single land, so whoever kills the champion faster will get the land. Champions cannot teleport through any portals. Champions will only target the invader and will not change their target under any circumstances.
+
+Champions are immune to some natural occurrences such as transforming to another mob (zombie to [Drowned](https://minecraft.gamepedia.com/Drowned#Conversion)) or burning under the sun.
+
+Champions support MythicMobs and you can also change your champion type in your nexus.
 
 ## During Invasion
 * You're not allowed to teleport using any tools, commands, portals and etc...
