@@ -6,10 +6,11 @@ All the blocks and protection mechanics can be changed in `config.yml` -> `prote
 
 ### Protecting
 To protect a chest, put any sign on it and type `[protect]`, `[protected]`, `[private]` or `private` in the first line. If the chest is successfully protected, the sign will change.\
-The easiest way to protect your chest is to sneak and left-click a chest with any sign in your hand. This method even works in creative and is quite quick.
-
+The easiest way to protect your chest is to sneak and left-click a chest with any sign in your hand. This method even works in creative and is quite quick.\
 Now, only you can break the chest and the sign and open the chest. Also, if you make your chest a double chest, it'll also automatically protect that without you needing to replace the sign.\
-You can add other players to your chest group by right-clicking on the sign. After that, a GUI with be opened and you can add players using a button and typing their name in the chat. These players can access the chest, but cannot break the sign or the chest.
+
+You can edit the protection settings by right-clicking on the sign. You can configure your protection type which the two other types are introduced below. You can also add other players and kingdoms to your chest group to either include or exclude them from accessing the chest.
+Note that these settings will override the protection type.
 
 Unfortunately protecting doesn't work for doors.
 
@@ -17,3 +18,4 @@ Unfortunately protecting doesn't work for doors.
 There are two types of [Everyone] tags that you can use to protect your chest. The protection process is the same, except you have to write a different thing in the first line:
 * `[everyone]` Everyone in your kingdom can access this chest, but cannot break it.
 * `[everyone*]` Everyone can access this chest, whether they're in your kingdom or not, but they cannot break it.
+
