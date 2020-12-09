@@ -16,13 +16,16 @@ Shields costs and duration can be modified from `guis -> structures -> nexus -> 
 It's preferred to remove the pacifism (by removing the option for the GUI) and use shields only. This will encourage and motivate player to earn more resource points to keep their kingdom safe. New kingdoms will get a free shield for few days to prepare.
 
 ### Resource Points
-Resource points are kingdoms currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
+Resource points are kingdoms main currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
 They can be produced from the **Resource Points Converter** in the kingdom's [Nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus). Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **Back** button. You have to click **Apply**.\
 Some items are blacklisted from converting to avoid mistakes and cheating. They're returned to the player's inventory.
 
 You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, irons and etc... give a specific amount of resource points **per item**.
 
 All of these behaviours can be changed in `config.yml` -> `resource-points` section.
+
+Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/)\
+Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (which provide their own Vault version) support Vault.
 
 
 ### Powerups
@@ -94,8 +97,9 @@ In order to access these lands, you have the invade all the claimed nation lands
 
 # Taxes
 Taxes are collected every 24hrs (real world time) by default from kingdom/nation bank. This can be changed in `config.yml` -> `daily-checks-interval` You cannot use resource points as the tax since players can't save resource points.
-New kingdoms and nations are excluded from paying taxes for the first day by default. This can be changed in `config.yml` -> `tax` -> `kingdom/nation` -> `age`
-Kingdom and nations can also set their own tax equation from their nexus settings. You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.
-This is a tree showing how the overall tax collection process works. Yes, the design isn't really appealing...
+New kingdoms, members and nations are excluded from paying taxes for the first few days by default. This can be changed in `config.yml` -> `tax` -> `kingdom/nation` -> `age`
+Kingdoms and nations can also set their own tax equation from their nexus settings.\
+You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.\
+This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree. Yes, the design isn't really appealing...
 
 ![Kingdom Taxes](https://imgur.com/3KsxBRx.png)
