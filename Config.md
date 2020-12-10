@@ -21,8 +21,8 @@ Most of the config options are explained in their config, however here we'll tak
   * **Special Functions:**
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
     * **randInt(min, max)** Get a random integer number between the given minimum and the maximum numbers.
-    * **whatPercentOf(x, y)** Finds X is What % of Y which is equivalent to `(x / 100) * y`
-    * **percentOf(x, y)** Gets X percent of Y which is equivalent to `(x / y) * 100`
+    * **whatPercentOf(x, y)** Finds X is What % of Y which is equivalent to `(x / y) * 100`
+    * **percentOf(x, y)** Gets X percent of Y which is equivalent to `(x / 100) * y`
     * **naturalSum(n)** Calculates the [natural sum](https://en.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF) from 1 to the given number.
   * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [This](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character. They might conflict if used in conditional GUIs.
     * `&` Bitwise AND operator
