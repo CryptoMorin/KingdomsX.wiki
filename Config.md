@@ -36,7 +36,8 @@ Most of the config options are explained in their config, however here we'll tak
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes).
 The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
-**Example:** `&2The &#6bffa5quick &#754646&lbrown &#c48d20&ofox &#549c1a&mjumped &#658b9e&nover &r&#531b52the &#62231alazy &#404040&kdog`
+**Example:** `&2The &#6bffa5quick &#754646&lbrown &#c48d20&ofox &#549c1a&mjumped &#658b9e&nover &r&#531b52the &#62231alazy &#404040&kdog`\
+Note: Hex colors aren't supported for Windows terminal. Only Spigot can fix this.
 
 ### Complex Messages
 Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages allow you to send messages with modern Minecraft features which allows you to do different things when hovering on a text in a message.\
