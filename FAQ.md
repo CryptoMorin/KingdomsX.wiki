@@ -31,3 +31,7 @@ This is a 1.15/1.16 Spigot bug and I can't fix it, Spigot is supposed to do it w
 ### Players are getting kicked because of turrets
 Only Inferno turrets can cause this. Unfortunately, due to these turrets using a beam, BungeeCord networks can't handle this, so this only happens if you're using BungeeCord. To fix this, simply go to the inferno turret's config and change the turret mechanic type to something else. You can delete the turret entirely, however if you do, all the placed inferno turrets will be bugged.\
 This issue currently has no proper fix yet as it's something between a BungeeCord bug and an advanced code that isn't used directly from the Spigot API.
+
+### Bank services are currently unavailable
+This means you either don't have [Vault](https://www.spigotmc.org/resources/34315/) or an economy plugin installed.\
+You can use any plugin if it supports Vault. Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
