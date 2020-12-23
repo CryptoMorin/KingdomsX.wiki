@@ -521,7 +521,11 @@ kp.joinKingdom(kingdom);
 Opening /k map for players. This method is completely async.
 ```java
 Player player = ...;
-new MapDisplay(player, 10, 10);
+KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+kp.showMap(player);
+
+// or
+KingdomsMap.display(player, height, width, kp);
 ```
 
 #### Checking if two players can fight
