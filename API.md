@@ -505,8 +505,8 @@ Checking if player has permission in kingdom or nation.
 Player player = ...;
 KingdomPlayer kp = new KingdomPlayer(player);
 if (kp.hasKingdom()) {
-    kp.hasPermission(KingdomPermission.HOME);
-    if (kp.getKingdom().hasNation()) kp.hasNationPermission(KingdomPermission.HOME); // Spawn
+    kp.hasPermission(DefaultKingdomPermission.HOME);
+    if (kp.getKingdom().hasNation()) kp.hasNationPermission(DefaultKingdomPermission.HOME); // Spawn
 }
 ```
 
