@@ -33,6 +33,7 @@ Placeholder | Description
 --- | ---
 `%kingdoms_chat_channel%` | Your current chat channel name.
 `%kingdoms_joined%` | The time that you joined your kingdom.
+`%kingdoms_resource_points%` | Your kingdom's resource points.
 `%kingdoms_last_donation_time%` | Last time you donated resource points to your kingdom. This is changed by the option in `config.yml` -> `resource-points` -> `last-donation-duration`
 `%kingdoms_last_donation_amount%` | The total donations you made during your last donation time.
 `%kingdoms_total_donations%` | Your total resource points donations to your kingdom.
