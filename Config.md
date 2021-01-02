@@ -76,6 +76,7 @@ All the language entries support:
 * [Complex Messages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#complex-messages) (90% of the non-GUI messages)
 * Internal & External Placeholders (for external placeholders you need PlaceholderAPI)
 * Complete Removal (by setting it to an empty text string **''** or **""**)
+* If `prefix` option is enabled in config, you can use `NOPREFIX|` at the beginning of a message to exclude it, or if the option is disabled, you can use `PREFIX|` to use the prefix for that specific message.
 
 All community translations are welcomed. You can also improve existing translations. You can translate the language file and all the GUIs located in the `guis` folder, but plugin configs are not translatable.\
 Here are some rules when translating the plugin. These rules apply to GUI translations as well.
