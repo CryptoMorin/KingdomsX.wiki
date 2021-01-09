@@ -75,8 +75,8 @@ Kingdoms save locations (other than kingdom and nation home locations) in `Simpl
 * **SimpleChunkLocation** is the simplified version of `Chunk`
 
 These two objects have most of the useful methods (even more) of `Location` and `Chunk`\
-A land that's `null` is a land that has absolutely no data attached to it.\
-A land that's `not null` but is not claimed `!isClaimed()` doesn't have a kingdom, but might have protected chests, turrets, structures or other data.
+A land that's `null` is a land that has absolutely no (kingdom related) data attached to it.\
+A land that's `not null`, but is also not claimed (`!isClaimed()`) doesn't have a kingdom, but it might have protected chests, turrets, structures or other data in it.
 ```java
 Player player = ...;
 SimpleChunkLocation chunk = SimpleChunkLocation.of(player.getLocation());
