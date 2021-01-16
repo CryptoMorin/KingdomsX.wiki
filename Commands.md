@@ -215,7 +215,7 @@ Kicks a member out of your kingdom. You need to have `KICK` kingdom permission t
 
 ___
 #### `/k king <member>`
-Transfers kingdom ownership to another member in your kingdom.
+Transfers kingdom ownership to another member in your kingdom. This will announce a message to all the online kingdom members by default. There's also an option to announce it to all the online players.\
 **Options:**
 * `<member>` The member in your kingdom that you want to transfer the kingdom's ownership to.
 
