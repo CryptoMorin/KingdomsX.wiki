@@ -214,6 +214,12 @@ Kicks a member out of your kingdom. You need to have `KICK` kingdom permission t
 * `<member>` The member in your kingdom that you want to kick.
 
 ___
+#### `/k king <member>`
+Transfers kingdom ownership to another member in your kingdom.
+**Options:**
+* `<member>` The member in your kingdom that you want to transfer the kingdom's ownership to.
+
+___
 #### `/k show [#KINGDOM/#PLAYER/kingdom/player] [kingdom/player]`
 Shows detail about a kingdom. These details can be different whether you're an admin, a member of the kingdom, or an outsider.\
 **Options:**
