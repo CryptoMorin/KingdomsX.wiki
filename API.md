@@ -6,6 +6,8 @@ The API will definitely change if needed without hesitation, so some plugins mig
 Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`\
 You need to replace `version` with the version on [Spigot](https://www.spigotmc.org/resources/77670/) in the following:
 
+**Note:** You might get some errors about XSeries due to some local changes in some builds. So just exclude XSeries if you got that error.
+
 **Maven**
 ```xml
 <dependency>
