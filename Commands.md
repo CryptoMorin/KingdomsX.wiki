@@ -421,10 +421,11 @@ Changes a kingdom's shield duration.\
 * `<amount>` The shield duration time for the kingdom. This supports time suffixes and uses hours by default.
 
 ___
-#### `/k admin player [player]`
+#### `/k admin player [player] [fd]`
 Show all the possible kingdom related information about a player.\
 **Options:**
 * `[player]` The player to show information about or the command sender if not the console.
+* `[fd]` Meaning `find duplicate` searches **all** the kingdoms (this might take a few seconds depending on how many kingdoms your server has) to look if the player data can be found in multiple kingdoms. This is used for debugging critical issues which should not happen.
 
 ___
 #### `/k admin land [world] <x> <z>`
