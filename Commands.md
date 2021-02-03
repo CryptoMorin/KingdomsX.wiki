@@ -428,12 +428,12 @@ Show all the possible kingdom related information about a player.\
 
 ___
 #### `/k admin land [world] <x> <z>`
-Teleports you to a specific land with the chunk coordinates, not location coordinates. Please make sure to teleport using creative game mode with your fly enabled. The land you're going to teleport to might be unloaded and you may fall into the void.\
-The x z axis of this location is the center of the chunk and the y axis of this location is always the highest block found in the center of the chunk coordinates.\
+Teleports you to a specific land with the specified **chunk** coordinates (not **location** coordinates). Please make sure to teleport using creative game mode with your fly enabled. The land you're going to teleport to might be unloaded, and you might fall into the void if your connection is slow.\
+The x z axis of the teleportation location is the center of the chunk and the y axis of this location is always the highest block found in the center of the chunk.\
 **Options:**
 * `[world]` The world that this land belongs to.
-* `<x>` The x axis of the chunk location.
-* `<z>` The z axis of the chunk location.
+* `<x>` The x axis of the **chunk** location.
+* `<z>` The z axis of the **chunk** location.
 
 You can also find the server's chunk location in the [Debug Screen](https://minecraft.gamepedia.com/Debug_screen) by pressing **F3** in-game. See this [screenshot](https://user-images.githubusercontent.com/25098093/99180794-42c90e80-26de-11eb-8ca6-11eb0db3781f.png).\
 Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands/#k-visualize-togglepermanent) for land information.
