@@ -436,4 +436,4 @@ The x z axis of the teleportation location is the center of the chunk and the y 
 * `<z>` The z axis of the **chunk** location.
 
 You can also find the server's chunk location in the [Debug Screen](https://minecraft.gamepedia.com/Debug_screen) by pressing **F3** in-game. See this [screenshot](https://user-images.githubusercontent.com/25098093/99180794-42c90e80-26de-11eb-8ca6-11eb0db3781f.png).\
-Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands/#k-visualize-togglepermanent) for land information.
+Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize) command for getting a land's information.
