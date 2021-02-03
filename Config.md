@@ -40,19 +40,19 @@ The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB
 Note: Hex colors aren't supported for Windows terminal. Only Spigot can fix this.
 
 ### Complex Messages
-Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages allow you to send messages with modern Minecraft features which allows you to do different things when hovering on a text in a message.\
-This feature that doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
-To send a complex message, you must add **COMPLEX:** at the beginning of that message. This is required so the plugin can know this message must be parsed using a stronger parser which means that if it's not specified, the plugin can handle the message normally for more performance.\
-Now you can use `hover:{}` anywhere in the message.
+Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message.\
+This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
+To send a complex message, you must add **COMPLEX:** at the beginning of that message. This is required so the plugin can know this message must be parsed using an advanced parser, which means if it's not specified, the plugin can handle the message normally for more performance.\
+After specifying the tag, you can now use `hover:{}` anywhere in the message.
 
-The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside. Note that every space before and after the separators `;` are displayed in the message.
+The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside them. Note that every space (or any other character) before and after the separators `;` are also displayed in the message (except for the Action, read below for more details)!
 
 * **Chat Message:** The message shown in the chat like the normal messages.
 * **Hover Message:** The message shown when you hover on `Chat Message` in the chat using your cursor.
 * **Action:** The action performed when you click on `Chat Message` in the chat.
-  * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead.
-  * **Suggestions:** Put a text in player's chat box. Instead of `/` you have to use `|`
-  * **URL:** Open an URL in player's browser. Instead of `/` you have to use `url:`
+  * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead as if the player sent this message normally themselves.
+  * **Suggestions:** Put the text in player's chat box. Instead of `/` you have to use `|`
+  * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `url:`
 
 **Example:** `COMPLEX:&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
 
