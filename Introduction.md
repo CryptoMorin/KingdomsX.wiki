@@ -89,8 +89,8 @@ Benefits of joining a nation:
 * When the capital champion is weaker than your kingdom.
 
 ### Nation Zones
-Nation zones are the lands around the capital lands. The default radius for zones are 1, meaning 3x3 chunks around the land.
-These zones are basically like Powercell structure, but they cannot be invaded, claimed or used for building by a kingdom that is not in the nation.\
+Nation zones are the lands around the capital kingdom's land. The default radius is 1, meaning 3x3 chunks around each land that belongs to the capital kingdom.
+These zones are basically like Powercell structure, but they cannot be invaded, claimed or used for building by another kingdom that is not in the nation same nation as the capital kingdom.
 In order to access these lands, you have the invade all the claimed nation lands around the land (3x3). Nation zones are not shown in the map. If the capital claims a land next to a claimed land from another kingdom that is not in the nation, the claimed land will not be affected by nation zones if it's inside of the 3x3 zone range.
 
 <br>
