@@ -76,3 +76,13 @@ ___
 # Turrets
 Turrets are stationary blocks that shoot mobs or heal allies inside and outside of the land within a range. They're custom and you can make your own turrets with your own settings and levels in the `Turrets` folder.\
 Turrets are known to be laggy in Kingdoms, so try to keep the usage low.
+
+___
+<br>
+
+# Others
+## Nether Portal Protection
+When using the nether portals to teleport, if the destination location is owned by a kingdom that doesn't have **casefire** _or_ **turret ceasefire** attributes, the teleportation will be canceled.
+
+## Beacons
+When beacons are placed in a claimed land, only players with **ceasefire** attribute will be affected by the beacon.
