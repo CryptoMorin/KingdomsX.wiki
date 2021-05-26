@@ -17,3 +17,14 @@ There are two types of [Everyone] tags that you can use to protect your chest. T
 * `[everyone]` Everyone in your kingdom can access this chest, but cannot break it.
 * `[everyone*]` Everyone can access this chest, whether they're in your kingdom or not, but they cannot break it.
 
+### Transferring Items
+Items from a **protected** inventory _cannot_ be transferred to other **unprotected** inventories. Such as items from chest to hoppers.
+Items from an unprotected inventory _cannot_ be transferred to other **protected** inventories. Such as items from hopper to chests.
+
+If **source** and **destination** inventories are both protected by the **same** player, items can be transferred.
+If the **destination** inventory is protected by a player who is allowed to access the **source** inventory, items can be transferred.
+This behavior depends on the `disallow-container-transfers` option in `protection-signs` config.
+
+### Protection Sign Kingdom Permission
+Players with this permission in kingdom are allowed to remove and access your chest and chest settings, however they cannot modify the settings.
+Unlike other kingdom permissions, members from other kingdoms that have the `build` or `interact` attribute may not remove or access the chest even with this permission.
