@@ -35,3 +35,9 @@ This issue currently has no proper fix yet as it's something between a BungeeCor
 ### Bank services are currently unavailable
 This means you either don't have [Vault](https://www.spigotmc.org/resources/34315/) or an economy plugin installed.\
 You can use any plugin if it supports Vault. Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
+
+### Changing relation attributes has no effects
+If you've changed the default relation attributes in `relations.yml`, the previously created kingdoms will not inherit the new settings by default. They'll keep their old settings. To prevent this, you could disable `custom-attributes` option in `relations.yml` config, and maybe even remove the relation attributes from nexus settings GUI entirely.
+
+If you've changed the settings for your own kingdom in nexus settings, it'll only take effect once **both** kingdoms have the **same attribute** enabled for the **same relation**. You can change this by disabling `agreements` option in `relations.yml`, but it's definitely not recommended.
+For example, if kingdom A has _ceasefire_ attribute enabled, but kingdom B doesn't have that enabled, then both kingdom A and B will be able to fight each other, however this is not the case when you change the `agreements` option.
