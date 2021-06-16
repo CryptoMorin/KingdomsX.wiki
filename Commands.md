@@ -44,7 +44,7 @@ Rename your kingdom. Duplicated and blacklisted names depend on the config optio
 
 ___
 #### `/k claim`
-**Syntax:** `/k claim [auto | fill | x] [z]`
+**Syntax:** `/k claim [auto | fill | x] [z]`\
 Claims a land for your kingdom. All the claiming settings can be found in `claims.yml` option. Some are in `invasions.yml` that are for invasion purposes.\
 **Options:**
 * `[auto/fill/x]`
