@@ -154,7 +154,7 @@ This will teleport you to where the invasion was **started** to avoid getting st
 
 ___
 #### `/k map`
-**Syntax:** `/k map [ auto | reset | height] [width]`
+**Syntax:** `/k map [ auto | reset | height] [width]`\
 Show the map for your current location or change its settings. You can also claim lands from the map.\
 **Options:**
 * `[auto/reset/height]`
