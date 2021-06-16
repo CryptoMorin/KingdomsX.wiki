@@ -61,10 +61,10 @@ Structures are stationary blocks that are used for different functions in kingdo
 Each land can only have one single structure. Kingdom and nation nexus is also considered a structure. Having multiple structures is a planned feature.
 
 * **Nexus:** The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using (/k nexus)[https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus-openremove] command. Related config settings for nexus can be found in `config.yml` -> `nexus`
-* **Powercell:** Protects 3x3 lands around the land, invaders will have to invade powercell lands before invading the 3x3 lands around them.
+* **Powercell:** Protects 3x3 lands around the powercell land. Which means invaders will have to invade powercell lands before invading the 3x3 lands around them (if they're claimed).
   * If the land is surrounded by walls, check if the kingdom has anti-explosion misc upgrade.
   * Check if the land has caves surrounding it so you can invade underground.
-  * Build a flying [slime plane](https://minecraft.gamepedia.com/Tutorials/Flying_machines)
+  * If all negative, build a flying [slime plane](https://minecraft.gamepedia.com/Tutorials/Flying_machines).
 * **Extractor:** Produces resource points over time with a maximum capacity.
 * **Outpost:** Buy different items using resource points and access your nexus remotely.
 * **Warp Pad:** Teleport to all the different structures in your kingdom. Each warp pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram.
@@ -74,8 +74,8 @@ ___
 <br>
 
 # Turrets
-Turrets are stationary blocks that shoot mobs or heal allies inside and outside of the land within a range. They're custom and you can make your own turrets with your own settings and levels in the `Turrets` folder.\
-Turrets are known to be laggy in Kingdoms, so try to keep the usage low.
+Turrets are stationary blocks that shoot mobs or heal allies inside and outside of the land within a specific range. They're custom and you can make your own turrets with your own settings and levels in the `Turrets` folder.\ They can only be placed on specific blocks. Namely fences and wall blocks. Although you can technically place them on these blocks and break them again and the turret will continue to function properly. They're cosmetic, it's not intended to be a restrictive measure for turrets, it'd cause lag in some situations.\
+Turrets are known to be laggy in Kingdoms, so try to keep the usage low. They need ammo to be able to shoot. You can purchase ammo by right-clicking on the turret. They can also be upgraded to increase their range, damage and etc.
 
 ___
 <br>
