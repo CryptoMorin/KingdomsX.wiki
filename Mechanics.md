@@ -1,9 +1,8 @@
 These are the special Kingdom mechanics other than the simple claiming stuff.
 
 # Invasion
-Invading a kingdom is the way to capture a land that belongs to another kingdom. The main point of invading a kingdom, is to steal their stuff. If you use a plugin like PlayerVault with unlimited storage, it'll destroy the whole purpose of the plugin.
-
-You need to be in a kingdom and have enough resource points to invade a kingdom.
+Invading a kingdom is the only way to capture a land that belongs to another kingdom. The main point of invading a kingdom is to loot their stuff. If you use a plugin like [PlayerVault](https://www.spigotmc.org/resources/9228/) with unlimited storage, it'll destroy the whole purpose of the plugin.\
+You need to be in a kingdom and have enough resource points to invade a kingdom. There are also many other conditions that you'll occasionally have to deal with.
 
 ## Preparing
 
