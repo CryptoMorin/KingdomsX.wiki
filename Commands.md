@@ -16,6 +16,7 @@ Command options (arguments) are either in **<>** or **[]**
 * `<required>` - You **must** to use this argument in the command.
 * `[optional]` - This argument **can** be used in the command.
 The parameter names that are possible to be used in that specific parameter, are separated with **/** (e.g. `<first/second/third/...>`)\
+All these rules mostly follow the [official Minecraft command syntax](https://minecraft.fandom.com/wiki/Commands#Command_guide).
 
 <br>
 
@@ -42,7 +43,8 @@ Rename your kingdom. Duplicated and blacklisted names depend on the config optio
 * `<name>` The new name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
 
 ___
-#### `/k claim [auto/fill/x] <y>`
+#### `/k claim`
+**Syntax:** `/k claim [auto | fill | x] [z]`
 Claims a land for your kingdom. All the claiming settings can be found in `claims.yml` option. Some are in `invasions.yml` that are for invasion purposes.\
 **Options:**
 * `[auto/fill/x]`
