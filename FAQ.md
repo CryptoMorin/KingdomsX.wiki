@@ -36,6 +36,19 @@ This issue currently has no proper fix yet as it's something between a BungeeCor
 This means you either don't have [Vault](https://www.spigotmc.org/resources/34315/) or an economy plugin installed.\
 You can use any plugin if it supports Vault. Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
 
+### What links can I use for Dynmap flag?
+You need to use a link that points **directly** to an image file. This can be a **png**, **jpg** and etc.
+By a direct link, it means that when you open the link in your browser, it must only open an image and nothing else. They all end with the image's file extension.
+Here are some examples:\
+**Direct Links**
+  * https://i.imgur.com/Mz7cbAV.png
+  * https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_160x56dp.png
+  * https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/19/Block_overview.png
+
+**Invalid**
+  * https://imgur.com/a/ABiBvPj
+  * https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/19/Block_overview.png/revision/latest?cb=20200821110146
+
 ### Changing relation attributes has no effects
 If you've changed the default relation attributes in `relations.yml`, the previously created kingdoms will not inherit the new settings by default. They'll keep their old settings. To prevent this, you could disable `custom-attributes` option in `relations.yml` config, and maybe even remove the relation attributes from nexus settings GUI entirely.
 
