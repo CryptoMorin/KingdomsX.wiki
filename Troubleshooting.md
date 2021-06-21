@@ -2,7 +2,7 @@ You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threa
 
 ### Before Reporting
 Before reporting bugs, let's make sure about a few things. You don't need to do this all, but it's recommended.
-* You're using Java 8 or 11. Any Java version above Java 8 should work, but not necessarily.
+* You're using Java 8 or 11 (16 for 1.17+). Any Java version above Java 8 should work, but not necessarily.
 * Make sure you're not in [Admin Mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) or have [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) (or op) that can bypass specific limits.
 * You're using the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version.
 * Make sure you're using the latest **dev-build** Dev-builds are accessible in the discord server. The version on the Spigot is the latest dev-build most of the times.
@@ -14,7 +14,7 @@ Before reporting bugs, let's make sure about a few things. You don't need to do 
 ### Reporting
 * Explain your issue, don't just leave the error unless it's self-explanatory.
 * Make sure to include the whole error, DO NOT cut the error. Some errors also have a message before them, make sure to include those as well when reporting. If you're not 100% sure, just paste the whole log file.
-* When sending errors use [Pastebin](https://pastebin.com/). Don't send screenshots or files (unless the file is too huge or a video) or other pasting websites.
+* When sending errors use [Pastebin](https://pastebin.com/) (or any other pasting service). Don't send screenshots or files (unless the file is too huge or a video) or other pasting websites.
 * Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in /ver command)
 * If something is not working without a console error, the reproduction steps from scratch are needed, not when it happens all of the sudden. I cannot help you if you don't provide reproduction steps.
 
