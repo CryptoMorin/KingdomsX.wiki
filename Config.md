@@ -14,7 +14,7 @@ Most of the config options are explained in their config, however here we'll tak
 
 ### Math Equations
   * Note that these rules apply to all the math equations in any configs.
-  * Support all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
+  * Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
     * `/` You should know this one! It's the division operator. Fractional numbers!
     * `%` in computers mean `modulo` which is basically the `remainder` of a division. For example `4 / 3` has a remainder of `1` so `4 % 3` is `1` and `4 / 2` has a remainder of `0` so `4 % 2` is `0`
     * `*` in computers mean `multiply`
@@ -23,7 +23,7 @@ Most of the config options are explained in their config, however here we'll tak
   * Placeholder support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations.
   * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate-expression) command.
   * They support integers, decimals and hexadecimals.
-  * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
+  * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
   * **Special Functions:**
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
     * **randInt(min, max)** Get a random integer number between the given minimum and the maximum numbers.
