@@ -15,6 +15,9 @@ Most of the config options are explained in their config, however here we'll tak
 ### Math Equations
   * Note that these rules apply to all the math equations in any configs.
   * Support all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
+    * `*` in computers mean `multiply`
+    * `^` in computers usually refer to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
+    * They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
   * Placeholder support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations.
   * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate-expression) command.
   * They support integers, decimals and hexadecimals.
