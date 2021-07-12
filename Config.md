@@ -15,6 +15,8 @@ Most of the config options are explained in their config, however here we'll tak
 ### Math Equations
   * Note that these rules apply to all the math equations in any configs.
   * Support all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
+    * `/` You should know this one! It's the division operator. Fractional numbers!
+    * `%` in computers mean `modulo` which is basically the `remainder` of a division. For example `4 / 3` has a remainder of `1` so `4 % 3` is `1` and `4 / 2` has a remainder of `0` so `4 % 2` is `0`
     * `*` in computers mean `multiply`
     * `^` in computers usually refer to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
     * They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
