@@ -115,3 +115,9 @@ Placeholder | Description
 --- | ---
 `%kingdoms_relation_name%` | The relation name defined in `relations.yml` between your kingdoms.
 `%kingdoms_relation_color%` | The relation color defined in `relations.yml` between your kingdoms.
+
+___
+### Server-wide Placeholders
+These placeholders can be used with no context. They don't require a player, kingdom, nation and etc.
+--- | ---
+`%kingdoms_top_<number>_<placeholder>` | The placeholder used to retrieve one of the kingdoms that coressponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<number>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top_5_name%` would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot.
