@@ -39,6 +39,7 @@ Placeholder | Description
 `%kingdoms_total_donations%` | Your total resource points donations to your kingdom.
 `%kingdoms_tax%` | The amount of money you have to pay to your kingdom.
 `%kingdoms_territory%` | The kingdom name of the current player land, otherwise the default value.
+`%kingdoms_power%` | Your power amount.
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
 `%kingdoms_rank_color%` | Your kingdom's rank color.
@@ -50,6 +51,8 @@ Placeholder | Description
 `%kingdoms_nation_rank_color%` | Your nation's rank color.
 `%kingdoms_nation_rank_symbol%` | Your nation's rank symbol.
 `%kingdoms_nation_rank_priority%` | Your nation's rank priority. 0 is king and the maximum number is the member rank.
+`%kingdoms_map_width%` | Your [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) width which is customizable.
+`%kingdoms_map_height%` | Your [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) height which is customizable.
 
 
 ___
@@ -57,7 +60,8 @@ ___
 Placeholder | Description
 --- | ---
 `%kingdoms_name%` | Your kingdom name.
-`%kingdoms_lore%` | Your kingdom lore that can be set and removed from `/k lore`
+`%kingdoms_lore%` | Your kingdom lore that can be set and removed using [/k lore](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-lore)
+`%kingdoms_tag%` | Your kingdom tag that can be set and removed using [/k tag](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tag)
 `%kingdoms_members%` | Your kingdom members count.
 `%kingdoms_max_members%` | Your kingdom max members count.
 `%kingdoms_online_members%` | Your kingdom online members count.
@@ -70,6 +74,7 @@ Placeholder | Description
 `%kingdoms_home%` | Your kingdom home location.
 `%kingdoms_nexus%` | Your kingdom nexus location.
 `%kingdoms_lands%` | Your kingdom land count.
+`%kingdoms_kingdom_power%` | Your kingdom's total power.
 `%kingdoms_max_lands%` | Kingdom max land count.
 `%kingdoms_shield_since%` | Time that you activated your kingdom shield.
 `%kingdoms_shield_time%` | Your kingdom shield duration.
