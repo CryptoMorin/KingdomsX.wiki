@@ -55,11 +55,19 @@ Claims a land for your kingdom. All the claiming settings can be found in `claim
 
 
 ___
-#### `/k lore <description/remove>`
+#### `/k lore`
+**Syntax:** `/k lore <description/remove>`\
 Set your kingdom lore. This lore will display when players come from another land to your land. It might not display the lore depending if you came from the same land type. (Wilderness -> Wilderness, Another Kingdom -> Your Kingdom, etc...)\
 You need to have `LORE` kingdom permission to use this command.\
 **Options:**
 * `<description>` The description of the lore. Supports color codes and must follow the rules specified in `config.yml` -> `kingdoms-lore` There also some special keyword such as `remove` to completely remove this lore.
+
+___
+#### `/k tag`
+**Syntax:** `/k tag <name/remove>`\
+Set your kingdom's tag. This tag is usually a small name (smaller than the kingdom's name) that serves as a cosmetic placeholder `%kingdoms_tag%` that can be used in different places where a compact name is preferred.
+**Options:**
+* `<name>` Supports color codes and must follow the rules specified in `config.yml` -> `kingdoms-tag` There also some special keyword such as `remove` to completely remove this lore.
 
 ___
 #### `/k home`
