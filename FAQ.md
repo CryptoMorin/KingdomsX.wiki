@@ -1,3 +1,19 @@
+### Table of Contents
+* [(Why) Can I get the plugin for free?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#why-can-i-get-the-plugin-for-free)
+* [Support for 1.8 and lower versions](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#support-for-18-and-lower-versions)
+* [Why players can't pickup turret and structure items?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#why-players-cant-pickup-turret-and-structure-items)
+* [Why aren't my turrets shooting?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#why-arent-my-turrets-shooting)
+* [Duplicated Chat](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#duplicated-chat)
+* [When breaking the block underneath turrets, they still work.](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#when-breaking-the-block-underneath-turrets-they-still-work)
+* [Cannot translate placeholders for null player](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#cannot-translate-placeholders-for-null-player)
+* [Players are getting kicked because of turrets](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#players-are-getting-kicked-because-of-turrets)
+* [Bank services are currently unavailable](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#bank-services-are-currently-unavailable)
+* [What links can I use for Dynmap flag?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#what-links-can-i-use-for-dynmap-flag)
+* [Changing relation attributes has no effects](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#changing-relation-attributes-has-no-effects)
+* [I'm getting warnings about missing config options on server startup?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#im-getting-warnings-about-missing-config-options-on-server-startup)
+* [How can I change max claims a Kingdom can have?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-can-i-change-max-claims-a-kingdom-can-have)
+
+___
 ### (Why) Can I get the plugin for free?
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
 
