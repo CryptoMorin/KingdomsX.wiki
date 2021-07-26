@@ -107,4 +107,5 @@ You can also perform a manual daily check using [/k admin dailycheck](https://gi
 This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree.
 
 [//]: # "Old, unused chart: https://imgur.com/3KsxBRx.png"
-![Kingdoms Taxes](https://i.imgur.com/7JXBvbo.png)
+[//]: # "New chart, solid background version: https://i.imgur.com/7JXBvbo.png"
+![Kingdoms Taxes](https://i.imgur.com/oZQmY5J.png)
