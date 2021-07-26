@@ -28,8 +28,7 @@ You can get **one** resource point for every **5 non-special items** you put in 
 
 All of these behaviours can be changed in `config.yml` -> `resource-points` section.
 
-Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/).\
-Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
+Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/). Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
 
 
 ### Powerups
@@ -108,4 +107,4 @@ This is a tree showing how the overall tax collection process works. Note that t
 
 [//]: # "Old, unused chart: https://imgur.com/3KsxBRx.png"
 [//]: # "New chart, solid background version: https://i.imgur.com/7JXBvbo.png"
-![Kingdoms Taxes](https://i.imgur.com/oZQmY5J.png)
+![Kingdoms Taxes](https://i.imgur.com/CKhGUhC.png)
