@@ -104,6 +104,7 @@ Taxes are collected every 24hrs (real world time) by default from kingdom/nation
 New kingdoms, members and nations are excluded from paying taxes for the first few days by default. This can be changed in `config.yml` -> `tax` -> `kingdom/nation` -> `age`
 Kingdoms and nations can also set their own tax equation from their nexus settings.\
 You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.\
-This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree. Yes, the design isn't really appealing...
+This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree.
 
-![Kingdom Taxes](https://imgur.com/3KsxBRx.png)
+[//]: # "Old, unused chart: https://imgur.com/3KsxBRx.png"
+![Kingdoms Taxes](https://i.imgur.com/7JXBvbo.png)
