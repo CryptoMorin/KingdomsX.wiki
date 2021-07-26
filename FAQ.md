@@ -106,4 +106,4 @@ max-claims: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms
 * `%kingdoms_max_land_modifier%` = `0`, as we don't have any extra lands given by admins from the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
 * `max_claims` = `0`. This is a special placeholder for the `max-claims` misc upgrade which can be found in `misc-upgrades.yml`. Since we didn't purchase any additional lands in `Nexus` -> `Misc Upgrades` -> `Max Claims`, it's `0`.
 
-In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0)` = `2 * 5` = `10`.
+In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0` = `2 * 5` = `10`.
