@@ -66,3 +66,28 @@ If you've changed the default relation attributes in `relations.yml`, the previo
 
 If you've changed the settings for your own kingdom in nexus settings, it'll only take effect once **both** kingdoms have the **same attribute** enabled for the **same relation**. You can change this by disabling `agreements` option in `relations.yml`, but it's definitely not recommended.
 For example, if kingdom A has _ceasefire_ attribute enabled, but kingdom B doesn't have that enabled, then both kingdom A and B will be able to fight each other, however this is not the case when you change the `agreements` option.
+
+___
+### I'm getting warnings about missing config options on server startup?
+This is nothing to worry about, as those warnings just inform you that there have been new config additions in the Kingdoms version you're currently using.\
+Config files don't get updated automatically with new features due to loss of comments. The reason for this is because the way Bukkit handles the configuration, doesn't allow for comments.\
+Kingdoms will always use the default values for these missing options, but if you want to get access and control over them, you need to update your files.
+
+The easiest and most convenient way is always deleting the file and letting Kingdoms regenerate it, containing the new features. This however becomes an issue if you made changes to the file and don't want to lose them. In this case only a manual update is a viable solution.
+
+Kingdoms' default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
+
+___
+### How can I change max claims a Kingdom can have?
+This can be done by going to `claims.yml` and modifying the `max-claims` option. By default it uses an equation and is set to scale depending on various factors, such as kingdoms' members, etc. You can use [kingdom](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) and [nation](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations) placeholders here, as well as math operations and functions.
+
+Here's a quick rundown of how the calculation is done, using a kingdom with two players in it and the default equation:
+```yaml
+max-claims: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms_max_lands_modifier% + max_claims"
+```
+* `%kingdoms_members%` = `2`, since we only have two members in the kingdom.
+* `%kingdoms_nation_kingdoms%` = `0`, as we're not in a nation.
+* `%kingdoms_max_land_modifier%` = `0`, as we don't have any extra lands given by admins from the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
+* `max_claims` = `0`. This is a special placeholder for the `max-claims` misc upgrade which can be found in `misc-upgrades.yml`. Since we didn't purchase any additional lands in `Nexus` -> `Misc Upgrades` -> `Max Claims`, it's `0`.
+
+In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0)` = `2 * 5` = `10`.
