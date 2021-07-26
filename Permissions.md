@@ -48,6 +48,7 @@ Permission | Description
 `kingdoms.command.teleport.bypass.timer` | Bypass the [/k tp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-teleport) teleportation timer for not moving.
 `kingdoms.command.home.bypass.timer` | Bypass the [/k home](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-home) teleportation timer for not moving.
 `kingdoms.command.nation.home.bypass.timer` | Bypass the `/k nation spawn` teleportation timer for not moving.
+`kingdoms.command.admin.execute.console` | Permission for executing [/k admin execute console ...](todo) This is disabled by default even for OPs as a security measure.
 `kingdoms.nexus.remove` | Permission to remove nexus structure even if
 `kingdoms.protection-signs.use` | Permission to use protection signs. Enabled by default.
 `kingdoms.protection-signs.use.creative` | Permission to use protection signs in creative mode. Enabled by default.
