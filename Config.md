@@ -14,7 +14,7 @@ Most of the config options are explained in their config, however here we'll tak
 
 ### Math Equations
   * Note that these rules apply to all the math equations in any configs.
-  * Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^` etc...
+  * Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^`, etc...
     * `/` You should know this one! It's the division operator. Fractional numbers!
     * `%` in computers mean `modulo` which is basically the `remainder` of a division. For example `4 / 3` has a remainder of `1` so `4 % 3` is `1` and `4 / 2` has a remainder of `0` so `4 % 2` is `0`
     * `*` in computers mean `multiply`
@@ -81,7 +81,7 @@ All the language entries support:
 * Line Breaks **\n** (It also keeps the color for the next line.)
 * [Complex Messages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#complex-messages) (90% of the non-GUI messages)
 * Internal & External Placeholders (for external placeholders you need PlaceholderAPI)
-* Complete Removal (by setting it to an empty text string **''** or **""**)
+* Complete Removal (by setting it to an empty text string: `''` or `""`)
 * If `prefix` option is enabled in config, you can use `NOPREFIX|` at the beginning of a message to exclude it, or if the option is disabled, you can use `PREFIX|` to use the prefix for that specific message.
 
 All community translations are welcomed. You can also improve existing translations. You can translate the language file and all the GUIs located in the `guis` folder, but plugin configs are not translatable.\
@@ -101,7 +101,7 @@ Some of these language files are outdated.
 Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.\
 If you translated the plugin, you can contact me and I'll add it to the plugin.
 
-_**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Developers and translators are not responsible to update the language files.**_
+_**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Developers and translators are not responsible to update the language files. Latest available translations can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources/languages).**_
 
 # GUIs
 Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
@@ -121,7 +121,7 @@ If your conditional GUI options are not changing that means your Java version is
 #### Item Options
 These options are used under the item names which are under `options` entry of GUIs. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it'll not do anything when clicked on. This is where conditional GUIs come to use.\
 All the text options in items support color codes and placeholders.\
-Some people might find the following information hard to understand. If you have a quetion for any options below, ask me.
+Some people might find the following information hard to understand. If you have a question for any options below, ask me.
 
 * `name:` The name of the item.
 * `lore:` The lore of the item. You can use this differently. Either by using yaml lists or using strings and `\n`. You can also use `\n` if you're using a list.
@@ -149,7 +149,7 @@ attributes:
     name: https://minecraft.gamepedia.com/Attribute
     amount: The modifier's number.
     operation: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
-    slot: HEAD - CHEST - LEGS - FEET` - HAND - OFF_HAND
+    slot: HEAD - CHEST - LEGS - FEET - HAND - OFF_HAND
 ```
 * `sound:` The sound played when this item is clicked.
 * `commands:` The commands executed when this item is clicked.
