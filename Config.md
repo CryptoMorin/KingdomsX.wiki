@@ -41,12 +41,17 @@ Most of the config options are explained in their config, however here we'll tak
 
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes).
+There are various formats to use hex colors. We'll go through them all. Note that all the formats below are case-insensitive.\
+* **&#<hex>** where `<hex>` is a 6-digit hexadecimal color in the form of `RRGGBB` e.g. `&#658b9e` - `&#62231A`
+* **{#<hex>}** where `<hex>` can either be a 3 or 6 digit hexadecimal color in the form of `RGB` or `RRGGBB` e.g. `{#68e}` - `{#62231a}`
+* **{#<color>}** where `<color>` is a predefined color name in `chat.yml` e.g. `{#Navy}` - `{#Maroon}`
+* **{#<r>, <g>, <b>}** it's the simple RGB format. E.g. `{#255, 0, 0}` - `{#120, 0, 120}`
 The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
-**Example:** `&2The &#6bffa5quick &#754646&lbrown &#c48d20&ofox &#549c1a&mjumped &#658b9e&nover &r&#531b52the &#62231alazy &#404040&kdog`\
+**Example:** `&2The &#6bffa5quick {#754646}&lbrown {#c82}&ofox {#255, 0, 0}&mjumped {#Navy}&nover &r&#531b52the &#62231alazy &#404040&kdog`\
 Note: Hex colors aren't supported for Windows terminal. Only Spigot can fix this.
 
 ### Complex Messages
-Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message.\
+Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
 This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
 To send a complex message, you must add **COMPLEX:** at the beginning of that message. This is required so the plugin can know this message must be parsed using an advanced parser, which means if it's not specified, the plugin can handle the message normally for more performance.\
 After specifying the tag, you can now use `hover:{}` anywhere in the message.
@@ -61,6 +66,36 @@ The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action
   * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `url:`
 
 **Example:** `COMPLEX:&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
+
+Complex messages also have a feature called **color backreferences**.\
+Imagine you have a message like this
+```haskell
+&2Added %rank% &2to player &6%player%
+```
+
+Possible values for **%rank%** are:
+`%rank%` = `[&6Admin] &c`
+`%rank%` = `[&eModerator] &e`
+
+What if you wanted to change `%player%` color according to the __last__ color captured by `%rank%`?
+In this case, it'd be either `&c` or `&e`. You can't simply do `%rank%%player%` because `%rank%` would be replaced by the enter rank text, we only want the last color.
+
+That's where color backreferences will be useful.
+```haskell
+&2Added %rank% &2to player {%rank% & -1}%player%
+```
+
+`{%rank% & -1}` will be translated to the last color captured by the `%rank%` placeholder.\
+E.g. if `%rank%` is `&8[&cAdmin&8] &6` using this special format gives you `&6`
+
+The syntax for a color backreference declaration is `{%placeholder% [& index]}`
+  **-** Where `%placeholder%` is simply the placeholder name, you should not put any space between `{` and the placeholder.
+  **-** Where `index` is an optional position that the color should be retrieved from. Omitting this option (e.g. `{%rank%}`) is the equivalent of `{%rank% & -1}` which gives you the last color.\
+  The position can be either positive or negative. Positive positions means that the search should start from the beginning of the placeholder while negative positions mean that the color search should start from the end of the string.
+
+Note that a `color` in this case is considered a group of color codes that can when used together they change how the message is displayed. `color` here also captures `formatting` codes (`&l`, `&n`, `&k` and etc)\
+So for example in a message like if `%msg%` placeholder value is `&2&lHello &c&3world` doing `{%msg% & 1}` will give you `&2&l` not `&l`\
+This is because when `&2` is mixed with `&l` it preserves the previous code (`&2`) and make a new format out of it. In this case a **bold** green text, but doing `{%msg% & 2}` on the same message gives you `&c` and not `&c&3` this is because `&3` does not preserve `&c` and it completely changes the color of the text, thus making the previous code unnecessary, although it's questionable why someone would format their messages in this way...
 
 You can test all the chat features using the [/k admin test](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-test-message) command.
 
