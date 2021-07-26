@@ -75,7 +75,8 @@ Teleport to your kingdom's home. Moving or getting damaged during the teleportat
 Once you make a new kingdom, the plugin will automatically set your home at where you're standing if the land was automatically claimed successfully.
 
 ___
-#### `/k sethome [center/centerAxis/centerDirection]`
+#### `/k sethome`
+**Syntax:** `/k sethome [center/centerAxis/centerDirection]`\
 Sets your kingdom home at your location. You need to have `SET_HOME` kingdom permission to use this command. Your kingdom home is probably already set after you create your kingdom.\
 **Options:**
 * `[Safe Options]`
@@ -88,7 +89,8 @@ ___
 Removes your kingdom home. You need to have `SET_HOME` kingdom permission to use this command.
 
 ___
-#### `/k nexus [open/remove]`
+#### `/k nexus`
+**Syntax:** `/k nexus [open/remove]`\
 Changes your kingdom [nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#nexus) location. You need to have `NEXUS` kingdom permission to use this command.\
 **Options:**
 * `[open/remove]`
@@ -96,7 +98,8 @@ Changes your kingdom [nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Intro
   * `remove` Remove your kingdom's nexus remotely. You may want to check `nexus` -> `allow-removal` option in `config`.
 
 ___
-#### `/k bank <deposit/withdraw> <amount>`
+#### `/k bank`
+**Syntax:** `/k bank <deposit/withdraw> <amount>`
 Put or take money from your kingdom. Kingdom banks are used for taxes.
 You need to have `WITHDRAW` permission to take money from your kingdom's bank.\
 **Options:**
@@ -104,7 +107,8 @@ You need to have `WITHDRAW` permission to take money from your kingdom's bank.\
 * `<amount>` The amount of money to take from or put to your account.
 
 ___
-#### `/k resourcepoints <deposit/withdraw/transfer> [kingdom/nation] <amount>`
+#### `/k resourcepoints`
+**Syntax:** `/k resourcepoints <deposit/withdraw/transfer/converter> [kingdom/nation] <amount>`
 Put, take or transfer resource points from your kingdom.
 You need to have `WITHDRAW` permission to take or transfer resource points.\
 **Options:**
@@ -112,6 +116,7 @@ You need to have `WITHDRAW` permission to take or transfer resource points.\
   * `deposit` Convert your money to resource points.
   * `withdraw` Convert your kingdom's resource points to money.
   * `transfer` Transfer your kingdom's resource points to your nation's and vice versa.
+  * `converter` Opens the resource point converter GUI from the nexus remotely.
 * `[kingdom/nation]`
   * `kingdom` Transfer resource points to your kingdom from your nation.
   * `nation` Transfer resource points to your nation from your kingdom.
