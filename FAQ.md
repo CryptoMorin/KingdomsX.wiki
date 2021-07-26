@@ -1,4 +1,4 @@
-### Can I get the plugin for free?
+### (Why) Can I get the plugin for free?
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
 
 ___
