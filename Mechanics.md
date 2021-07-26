@@ -57,10 +57,10 @@ These mobs will disappear under specific conditions:
 Note that unlike soldiers, kingdom guards will not spawn if even a single guard from the same kingdom is still targeting them. Doesn't matter if their a nexus guard or a normal land mob. In order for the guards to spawn again, all the guards from that kingdom that are targeting the player must disappear.
 
 # Structures
-Structures are stationary blocks that are used for different functions in kingdoms.\
-Each land can only have one single structure. Kingdom and nation nexus is also considered a structure. Having multiple structures is a planned feature.
+Structures are stationary blocks that provide different functions in kingdoms.\
+Each land can only have one single structure. Kingdom and nation nexus is also considered a structure. Having multiple structures (for certain structures only) is a planned feature.
 
-* **Nexus:** The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using (/k nexus)[https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus-openremove] command. Related config settings for nexus can be found in `config.yml` -> `nexus`
+* [**Nexus:**](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus) The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using (/k nexus)[https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus] command. Related config settings for nexus can be found in `config.yml` -> `nexus`
 * **Powercell:** Protects 3x3 lands around the powercell land. Which means invaders will have to invade powercell lands before invading the 3x3 lands around them (if they're claimed).
   * If the land is surrounded by walls, check if the kingdom has anti-explosion misc upgrade.
   * Check if the land has caves surrounding it so you can invade underground.
@@ -69,6 +69,11 @@ Each land can only have one single structure. Kingdom and nation nexus is also c
 * **Outpost:** Buy different items using resource points and access your nexus remotely.
 * **Warp Pad:** Teleport to all the different structures in your kingdom. Each warp pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram.
 * **Regulator:** Manage various things in your land, such as mob and animal spawning, explosions, turret ammo auto refill, which players can interact with what type of block and etc...
+* **Siege Cannon:** Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting an iron block in the structure's GUI. Then players must sit on the cannon thru the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
+You can also right-click anywhere while sitting on a cannon to open the structure's GUI for convenience.
+The cannon will tell you about the situation of the land that the it hit. Hitting anywhere in a land that belongs to a kingdom will reduce that kingdom's shield by `10mins`. Cannons have a `10 second` cooldown.\
+Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade, however these cannons cannot break `powercells` and `nexus` structures. These cannons are also intentionally effective for friendly lands. Meaning that you could destroy your own land. 
+
 
 ___
 <br>
@@ -76,6 +81,8 @@ ___
 # Turrets
 Turrets are stationary blocks that shoot mobs or heal allies inside and outside of the land within a specific range. They're custom and you can make your own turrets with your own settings and levels in the `Turrets` folder.\ They can only be placed on specific blocks. Namely fences and wall blocks. Although you can technically place them on these blocks and break them again and the turret will continue to function properly. They're cosmetic, it's not intended to be a restrictive measure for turrets, it'd cause lag in some situations.\
 Turrets are known to be laggy in Kingdoms, so try to keep the usage low. They need ammo to be able to shoot. You can purchase ammo by right-clicking on the turret. They can also be upgraded to increase their range, damage and etc.
+
+I also recommend checking out [Battle Drones](https://www.spigotmc.org/resources/81850/) a really cool plugin similar to turrets, but they fly around like your pet.
 
 ___
 <br>
