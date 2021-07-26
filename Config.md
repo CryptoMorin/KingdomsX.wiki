@@ -93,7 +93,7 @@ The syntax for a color backreference declaration is `{%placeholder% [& index]}`
   **-** Where `index` is an optional position that the color should be retrieved from. Omitting this option (e.g. `{%rank%}`) is the equivalent of `{%rank% & -1}` which gives you the last color.\
   The position can be either positive or negative. Positive positions means that the search should start from the beginning of the placeholder while negative positions mean that the color search should start from the end of the string.
 
-Note that a `color` in this case is considered a group of color codes that can when used together they change how the message is displayed. `color` here also captures `formatting` codes (`&l`, `&n`, `&k` and etc)\
+Note that a `color` in this case is considered a group of color codes that when used together can change how the message is displayed. `color` here also includes `formatting` codes (`&l`, `&n`, `&k` and etc)\
 So for example in a message like if `%msg%` placeholder value is `&2&lHello &c&3world` doing `{%msg% & 1}` will give you `&2&l` not `&l`\
 This is because when `&2` is mixed with `&l` it preserves the previous code (`&2`) and make a new format out of it. In this case a **bold** green text, but doing `{%msg% & 2}` on the same message gives you `&c` and not `&c&3` this is because `&3` does not preserve `&c` and it completely changes the color of the text, thus making the previous code unnecessary, although it's questionable why someone would format their messages in this way...
 
