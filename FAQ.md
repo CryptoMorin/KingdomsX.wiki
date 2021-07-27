@@ -11,7 +11,8 @@
 * [What links can I use for Dynmap flag?](#what-links-can-i-use-for-dynmap-flag)
 * [Changing relation attributes has no effects](#changing-relation-attributes-has-no-effects)
 * [I'm getting warnings about missing config options on server startup?](#im-getting-warnings-about-missing-config-options-on-server-startup)
-* [How can I change max claims a Kingdom can have?](#how-can-i-change-max-claims-a-kingdom-can-have)
+* [How can I change max claims a kingdom can have?](#how-can-i-change-max-claims-a-kingdom-can-have)
+* [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
 
 ___
 ### (Why) Can I get the plugin for free?
@@ -94,7 +95,7 @@ The easiest and most convenient way is always deleting the file and letting King
 Kingdoms' default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
 
 ___
-### How can I change max claims a Kingdom can have?
+### How can I change max claims a kingdom can have?
 This can be done by going to `claims.yml` and modifying the `max-claims` option. By default it uses an equation and is set to scale depending on various factors, such as kingdoms' members, etc. You can use [kingdom](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) and [nation](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations) placeholders here, as well as math operations and functions.
 
 Here's a quick rundown of how the calculation is done, using a kingdom with two players in it and the default equation:
@@ -107,3 +108,9 @@ max-claims: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms
 * `max_claims` = `0`. This is a special placeholder for the `max-claims` misc upgrade which can be found in `misc-upgrades.yml`. Since we didn't purchase any additional lands in `Nexus` -> `Misc Upgrades` -> `Max Claims`, it's `0`.
 
 In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0` = `2 * 5` = `10`.
+
+___
+### Where can I change the items and prices in the Outpost structure?
+Go to `guis` -> `<lang>` -> `structures` -> `outpost.yml`. Here you'll find some predefined items, along with their prices and other standard [GUI options](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis).\
+If you want to keep the default items and just modify their prices, simply change the `cost` option for each of them.\
+Items being sold here must have the item key beginning with the `sell-` prefix, otherwise it will not work. Remove (or modify) the existing items and configure your own ones and you're ready to go.
