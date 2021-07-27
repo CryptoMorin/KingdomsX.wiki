@@ -86,10 +86,10 @@ For example, if kingdom A has _ceasefire_ attribute enabled, but kingdom B doesn
 ___
 ### I'm getting warnings about missing config options on server startup?
 This is nothing to worry about, as those warnings just inform you that there have been new config additions in the Kingdoms version you're currently using.\
-Config files don't get updated automatically with new features due to loss of comments. The reason for this is because the way Bukkit handles the configuration, doesn't allow for comments.\
+Config files don't get updated automatically with new features due to loss of comments above options. The reason for this is because the way Bukkit handles the configuration, doesn't allow for comments.\
 Kingdoms will always use the default values for these missing options, but if you want to get access and control over them, you need to update your files.
 
-The easiest and most convenient way is always deleting the file and letting Kingdoms regenerate it, containing the new features. This however becomes an issue if you made changes to the file and don't want to lose them. In this case only a manual update is a viable solution.
+The easiest and most convenient way is always deleting the file and letting Kingdoms regenerate it, containing the new features. This, however, becomes an issue if you made changes to the file and don't want to lose them. In this case only a manual update is a viable solution.
 
 Kingdoms' default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
 
