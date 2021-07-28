@@ -66,7 +66,7 @@ If you have another economy plugin installed with Essentials, it should usually 
 ___
 ### What links can I use for Dynmap flag?
 You need to use a link that points **directly** to an image file. This can be a **png**, **jpg** and etc.
-By a direct link, it means that when you open the link in your browser, it must only open an image and nothing else. They all end with the image's file extension.
+By a direct link, it means that when you open the link in your browser, it must only open an image and nothing else. Almost 90% of them end with the image's file extension.
 Here are some examples:\
 **Direct Links**
   * https://i.imgur.com/Mz7cbAV.png
