@@ -31,13 +31,15 @@ Opens the interactive kingdoms help pages for the players. Only the commands tha
 **Options:**
 * `[page]` The page number.
 
-#### `/k create <name>`
+#### `/k create`
+**Syntax:** `/k create <name>`\
 Create a new kingdom with the specified name. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`\
 **Options:**
 * `<name>` The name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
 
 ___
-#### `/k rename <name>`
+#### `/k rename`
+**Syntax:** `/k rename <name>`\
 Rename your kingdom. Duplicated and blacklisted names depend on the config options. This also can cost money if you're using Vault. Can be changed in `config.yml` -> `economy`\
 **Options:**
 * `<name>` The new name of the kingdom. Must follow the naming convention specified in `config.yml` -> `kingdoms-name`
