@@ -63,7 +63,6 @@ Permission | Description
 `kingdoms.flight.damage` | Player flight will not be disabled after taking damage.
 `kingdoms.flight.lands` | Player flight will not be disabled while entering lands other than the player's kingdom.
 `kingdoms.flight.nearby-enemies` | Player flight will not be disabled if an enemy is nearby.
-`kingdoms.lands.<amount>` | Players with this permission will give `<amount>` extra lands if they join a kingdom.
 `kingdoms.chat.colors` | Use color codes in the chat.
 `kingdoms.chat.bypass.ranged` | Allow players to use the prefix defined in the config to bypass the ranged channel and send the message to everyone.
 `kingdoms.markers.default` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to default.
