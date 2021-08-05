@@ -154,9 +154,12 @@ Demote a player in your kingdom to a higher priority rank.\
 
 ___
 #### `/k pvp`
-Toggle PvP to fight with someone else. You'll be able to attack people who are your allies, or even your kingdom member.
-Both players need to have this enabled for it work.\
-This mostly depends on kingdoms [relations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relations). If you don't have a kingdom, it'll only have effect when a kingdom set their PvP relation attribute for Naturals to false.
+By default, you can't PvP with your own kingdom members and allies due to [relations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relations) attributes.\
+What this command does is only allow you to PvP these players that you normally can't.\
+If you don't have a kingdom, it'll only have effect when a kingdom set their PvP relation attribute for Naturals to false.
+
+**Note:** Both players need to have this enabled for it work. That basically means you can PvP anyone that has this enabled.\
+**Note:** This does not allow PvP if another plugin prevents it. For example, it does not work if WorldGuard's PvP flag is denied.
 
 ___
 #### `/k top`
