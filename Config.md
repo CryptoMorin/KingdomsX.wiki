@@ -41,11 +41,11 @@ Most of the config options are explained in their config, however here we'll tak
 
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes).
-There are various formats to use hex colors. We'll go through them all. Note that all the formats below are case-insensitive.\
-* **&#<hex>** where `<hex>` is a 6-digit hexadecimal color in the form of `RRGGBB` e.g. `&#658b9e` - `&#62231A`
-* **{#<hex>}** where `<hex>` can either be a 3 or 6 digit hexadecimal color in the form of `RGB` or `RRGGBB` e.g. `{#68e}` - `{#62231a}`
-* **{#<color>}** where `<color>` is a predefined color name in `chat.yml` e.g. `{#Navy}` - `{#Maroon}`
-* **{#<r>, <g>, <b>}** it's the simple RGB format. E.g. `{#255, 0, 0}` - `{#120, 0, 120}`
+There are various formats to use hex colors. We'll go through them all. Note that all the formats below are case-insensitive.
+* `&#<hex>` where `<hex>` is a 6-digit hexadecimal color in the form of `RRGGBB` e.g. `&#658b9e` - `&#62231A`
+* `{#<hex>}` where `<hex>` can either be a 3 or 6 digit hexadecimal color in the form of `RGB` or `RRGGBB` e.g. `{#68e}` - `{#62231a}`
+* `{#<color>}` where `<color>` is a predefined color name in `chat.yml` e.g. `{#Navy}` - `{#Maroon}`
+* `{#<r>, <g>, <b>}` it's the simple RGB format. E.g. `{#255, 0, 0}` - `{#120, 0, 120}`
 The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
 **Example:** `&2The &#6bffa5quick {#754646}&lbrown {#c82}&ofox {#255, 0, 0}&mjumped {#Navy}&nover &r&#531b52the &#62231alazy &#404040&kdog`\
 Note: Hex colors aren't supported for Windows terminal. Only Spigot can fix this.
