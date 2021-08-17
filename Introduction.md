@@ -20,7 +20,7 @@ Shields costs and duration can be modified from `guis -> structures -> nexus -> 
 It's preferred to remove the pacifism (by removing the option for the GUI) and use shields only. This will encourage and motivate player to earn more resource points to keep their kingdom safe. New kingdoms will get a free shield for few days to prepare.
 
 ### Resource Points
-Resource points are kingdoms main currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
+Commonly abbreviated to "RP", resource points are kingdoms main currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
 They can be produced from the **Resource Points Converter** in the kingdom's [Nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus). Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **Back** button. You have to click **Apply**.\
 Some items are blacklisted from converting to avoid mistakes and cheating. They're returned to the player's inventory.
 
