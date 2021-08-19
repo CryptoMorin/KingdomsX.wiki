@@ -217,6 +217,7 @@ This will get disabled by the following things:
 
 Things that prevent kingdom flight from being disabled:
 * Getting close to a player without a kingdom.
+* Getting close to a player that has [/k sneak](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-sneak) on.
 * Getting damaged by natural causes.
 * When in admin mode.
 * When you are in creative or spectator mode.
@@ -224,6 +225,12 @@ Things that prevent kingdom flight from being disabled:
 * If you're op or have one of the kingdom flight bypass [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#other-permissions).
 
 Your flight will not be disabled instantly by default, you'll be given a few seconds before returning and if you fail to do this or do this but instantly go again, your flight will be disabled.
+
+___
+#### `/k sneak`
+Normally if you [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) around a player that you're not friendly with your flight will get disabled.\
+Now if that player enables `/k sneak`, that won't happen again for any nearby player.\
+It's like the [/k pvp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp) version of kingdom flight
 
 ___
 #### `/k invade`
