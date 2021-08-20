@@ -12,6 +12,21 @@ Most of the config options are explained in their config, however here we'll tak
   * `d`, `day`, `days`
   * **Example:** `time-limit: 10days`
 
+___
+### Boss Bars
+Boss bars are the progress bars that you usually see on the top of your screen when fighting [withers](https://minecraft.fandom.com/wiki/Wither) and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon).\
+You can see both of them in this image:
+
+![BossBar](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0f/HealthBarComparison.png)
+
+**Options:**
+  * `enabled` Usually this option is present to determine whether the bar should be shown at all or not.
+  * `title` The title of the bar which supports colors (including hex colors) and placeholders, but they do not support line breaks.
+  * `color` The color of the bar. You can find all the colors [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html).
+  * `style` The style of the bar. Bars can be either a solid line just like the ones shown in the image above, or segmented with indicators that divide the bar with small vertical lines. You can find all the styles [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarStyle.html).
+  * `flags` A list of cool visual side-effects. You can find all the flags [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarFlag.html).
+
+___
 ### Math Equations
   * Note that these rules apply to all the math equations in any configs.
   * Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^`, etc...
@@ -39,6 +54,7 @@ Most of the config options are explained in their config, however here we'll tak
     * `<` Bitwise Binary Left Shift Operator `<<`
     * `$` Bitwise Shift Right Zero Fill Operator `>>>`
 
+___
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes).
 There are various formats to use hex colors. We'll go through them all. Note that all the formats below are case-insensitive.
@@ -50,6 +66,7 @@ The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB
 **Example:** `&2The &#6bffa5quick {#754646}&lbrown {#c82}&ofox {#255, 0, 0}&mjumped {#Navy}&nover &r&#531b52the &#62231alazy &#404040&kdog`\
 Note: Hex colors aren't supported for Windows terminal. Only Spigot can fix this.
 
+___
 ### Complex Messages
 Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
 This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
@@ -99,6 +116,7 @@ This is because when `&2` is mixed with `&l` it preserves the previous code (`&2
 
 You can test all the chat features using the [/k admin test](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-test-message) command.
 
+___
 # Main
 Plugin configuration files are split into separate files to organize options. The main config is `config.yml` for sure.\
 All the config files are automatically reloaded, please read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading).\
@@ -138,6 +156,7 @@ If you translated the plugin, you can contact me and I'll add it to the plugin.
 
 _**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Developers and translators are not responsible to update the language files. Latest available translations can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources/languages).**_
 
+___
 # GUIs
 Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
 Unlike language files, they don't automatically add new options since their 100% customizable.\
