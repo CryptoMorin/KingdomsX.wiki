@@ -88,7 +88,7 @@ ___
 <br>
 
 # Plunders
-An alternative to the champion invasion system. This method of invading doesn't involve the champion at all__.\
+An alternative to the champion invasion system. This method of invading doesn't involve champions <ins>at all</ins>.\
 Just like before, to invade a kingdom, a player has to do [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) to begin the invasion.\
 In plunder invasions, both the attacker and the defender kingdoms will have to kill each other until one side loses all its lives and lose. If attackers fail to kill enough defenders after a certain amount of time, defenders will win.\
 Note that it doesn't matter how the players die in this fight, they could die from the opponent, mobs and even natural causes, and it will still count as a score for the other side, meaning that allies can participate in these invasions.
