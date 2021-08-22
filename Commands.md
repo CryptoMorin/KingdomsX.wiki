@@ -228,9 +228,9 @@ Your flight will not be disabled instantly by default, you'll be given a few sec
 
 ___
 #### `/k sneak`
-Normally if you [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) around a player that you're not friendly with your flight will get disabled.\
-Now if that player enables `/k sneak`, that won't happen again for any nearby player.\
-It's like the [/k pvp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp) version of kingdom flight
+Normally if you [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) around a player that you're not friendly with, your flight will get disabled.\
+Now if that player enables `/k sneak`, that won't happen again for any nearby players.\
+It's like the [/k pvp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp) version of kingdom flight.
 
 ___
 #### `/k invade`
