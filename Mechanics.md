@@ -104,7 +104,7 @@ If there are more attackers <ins>in the invaded land</ins> than defenders after 
   * They kill a certain amount of attackers.
   * They hold out against the attackers until the time limit is reached.
 
-**Configuration**
+**Configuration**\
 Anything related to champions such as champion upgrades should be entirely removed from the GUIs when enabling plunder invasions as they're useless. Many options from `invasions.yml` are reused for plunder invasions. Note that you must set a player death limit to use plunders.
 
 ___
