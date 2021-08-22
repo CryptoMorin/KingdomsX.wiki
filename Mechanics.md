@@ -87,9 +87,34 @@ I also recommend checking out [Battle Drones](https://www.spigotmc.org/resources
 ___
 <br>
 
+# Plunders
+An alternative to the champion invasion system. This method of invading doesn't involve the champion at all__.\
+Just like before, to invade a kingdom, a player has to do [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) to begin the invasion.\
+In plunder invasions, both the attacker and the defender kingdoms will have to kill each other until one side loses all its lives and lose. If attackers fail to kill enough defenders after a certain amount of time, defenders will win.\
+Note that it doesn't matter how the players die in this fight, they could die from the opponent, mobs and even natural causes, and it will still count as a score for the other side, meaning that allies can participate in these invasions.
+
+If there are more attackers <ins>in the invaded land</ins> than defenders after a certain amount of time, attackers will win. This is called **capture progress**, but if there are <ins>the same or more</ins> defenders in the invaded land than attackers, capture progress will <ins>not</ins> advance. A similar concept to _KoTH_ and the _Outpost event_.
+
+**Attackers will win if:**
+  * They kill a certain amount of defenders.
+  * They keep defenders out of the land to win by *capturing*.
+
+**Defenders will win if:**
+  * They kill a certain amount of attackers.
+  * They hold out against the attackers until the time limit is reached.
+
+**Configuration**
+Anything related to champions such as champion upgrades should be entirely removed from the GUIs when enabling plunder invasions as they're useless. Many options from `invasions.yml` are reused for plunder invasions. Note that you must set a player death limit to use plunders.
+
+___
+<br>
+
 # Others
-## Nether Portal Protection
+### Nether Portal Protection
 When using the nether portals to teleport, if the destination location is owned by a kingdom that doesn't have **casefire** _or_ **turret ceasefire** attributes, the teleportation will be canceled.
 
-## Beacons
+### Beacons
 When beacons are placed in a claimed land, only players with **ceasefire** attribute will be affected by the beacon.
+
+### Potion Effects
+Players with **ceasefire** attribute cannot use any of the **debuff* potions (such as poison and weakness) on another friendly player using splash or lingering potions.
