@@ -1,7 +1,4 @@
-Installing the plugin is quite easy. It's the same as any other plugins.
-The plugin doesn't need internet access or any other dependencies.
-
-However you have to have the basic requirements a Spigot plugin needs.
+Installing the plugin is quite easy. It's the same as any other plugin. It doesn't need internet access or any other dependencies.
 - **Java 8,  11 or 16** - It'd be better if you use the JDK. If your host uses the JRE instead of JDK, conditional GUIs will not work. If you use Java 11 you're definitely using the JDK, because there is no JRE for Java 11. You'll obviously need JDK16 for 1.17
 - **Minecraft Version** - The plugin is compatible for 1.9+ (the latest version that is supported is on the Spigot page) using the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version. You'll get **all** the plugin features only on the **latest Minecraft version** that the plugin supports.
 - **Spigot** - Your server must be a **Spigot** server. The plugin will not work on Bukkit, however it *should* work on [Paper](https://papermc.io/) or any other Spigot forks. If it doesn't, it's a bug with that fork, not the plugin. Note that it might not function properly on **Forge+Bukkit** server softwares (specially [Magma](https://github.com/magmafoundation/Magma) which is extremely buggy)
@@ -9,11 +6,11 @@ However you have to have the basic requirements a Spigot plugin needs.
 <br>
 
 ### Setup
-Kingdoms default config and settings are designed in a way that most owners prefer. All the needed permissions are given by default that you can remove them too. The plugin is pretty much just Plug and Play.\
+Kingdoms default config and settings are designed in a way that most owners prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) them too. The plugin is pretty much just Plug and Play.\
 Each config option is explained in its file, join the discord server if you have any questions.
 
 ### Reloading
-**NEVER use /reload command or PlugMan**\
+<ins>**NEVER use /reload command or PlugMan**</ins>\
 For 90% of the changes in the configs, you do not need to do anything. Yes, you heard that right. The plugin will automatically reload the specific file that you made changes too.\
 However some complicated changes might need a plugin reload (/k reload) or even a server restart.\
 Almost 99% of the features can be reloaded properly using **/k reload** command.\
@@ -29,8 +26,6 @@ New language options will be added automatically to your language file, for othe
 ### Uninstallation
 Kingdoms plugin can be removed from your server safely, however the turret and structure blocks and holograms will stay in the world.\
 So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
-
-If you just want to do a simple reset for players to start over again, other than resetting world and inventories, you just need to remove the **Players**, **Kingdoms**, **Nations** and **Lands** folders in the plugin folder.
 
 <br>
 
