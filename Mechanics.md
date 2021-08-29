@@ -87,6 +87,22 @@ I also recommend checking out [Battle Drones](https://www.spigotmc.org/resources
 ___
 <br>
 
+# Power
+This is the same as the old Factions power system which is not enabled by default.
+
+**Power** is a number for each player in a faction that automatically increases over time. It's like a little mini currency. The faction can claim lands with the <ins>total number of powers</ins> from the faction members, so factions themselves don't have any power, the power comes from the members and nothing else. Players lose power when they die and when they're inactive for more than a day.
+
+For example, I have 10 power and you have 5 power. Let's say each land needs 5 power, so the faction can claim a total of 3 lands.
+If your faction loses power more than it can hold lands, in our previous example, the faction claimed 3 lands, but I died a few times and now I only have 5 power (you still have your 5) the faction will have 1 extra claim. Because it can only hold 2 claims with **5+5=10** power.
+What other factions can do is that they can simply [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) one of your faction lands. This is called **overclaiming**.
+
+You can also take advantage of this system and instead of allowing overclaiming straight with /k claim, allow them to invade the faction instead [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade)
+
+You can enable the power system from `powers.yml` config.
+
+___
+<br>
+
 # Plunders
 An alternative to the champion invasion system. This method of invading doesn't involve champions <ins>at all</ins>.\
 Just like before, to invade a kingdom, a player has to do [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) to begin the invasion.\
