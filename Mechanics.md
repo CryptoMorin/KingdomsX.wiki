@@ -88,6 +88,7 @@ ___
 <br>
 
 # Power
+**Note:** Not to be confused with [powercell structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structures) or [powerups](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#powerups)
 This is the same as the old Factions power system which is not enabled by default.
 
 **Power** is a number for each player in a faction that automatically increases over time. It's like a little mini currency. The faction can claim lands with the <ins>total number of powers</ins> from the faction members, so factions themselves don't have any power, the power comes from the members and nothing else. Players lose power when they die and when they're inactive for more than a day.
