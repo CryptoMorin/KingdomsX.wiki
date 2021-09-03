@@ -1,4 +1,5 @@
-Here we will learn the basic concepts of the plugin that your players will have to understand.
+Here we will learn the basic concepts of the plugin that your players will have to understand.\
+You can also watch a [Spanish tutorial video](https://www.youtube.com/watch?v=FKtmrE6yHh4) on YouTube.
 
 # Kingdom
 A kingdom is a group of people that share the same lands and resources.\
