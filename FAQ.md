@@ -120,7 +120,7 @@ ___
 ### How to disable a command?
 All the commands can be disabled in `commands.yml`\
 You can disable a command by simply adding `disabled: true` option to the command yourself.\
-Let's say you want to disable `invade` command`, find it in the config and:
+Let's say you want to disable `invade` command, find it in the config and replace it with the following:
 ```yml
 invade:
   disabled: true
