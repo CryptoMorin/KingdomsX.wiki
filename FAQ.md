@@ -13,6 +13,7 @@
 * [I'm getting warnings about missing config options on server startup?](#im-getting-warnings-about-missing-config-options-on-server-startup)
 * [How can I change max claims a kingdom can have?](#how-can-i-change-max-claims-a-kingdom-can-have)
 * [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
+* [How to disable a command?](#how-to-disable-a-command)
 
 ___
 ### (Why) Can I get the plugin for free?
@@ -114,3 +115,17 @@ ___
 Go to `guis` -> `<lang>` -> `structures` -> `outpost.yml`. Here you'll find some predefined items, along with their prices and other standard [GUI options](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis).\
 If you want to keep the default items and just modify their prices, simply change the `cost` option for each of them.\
 Items being sold here must have the item key beginning with the `sell` prefix, otherwise it will not work. Remove (or modify) the existing items and configure your own ones and you're ready to go.
+
+___
+### How to disable a command?
+All the commands can be disabled in `commands.yml`\
+You can disable a command by simply adding `disabled: true` option to the command yourself.\
+Let's say you want to disable `invade` command`, find it in the config and:
+```yml
+invade:
+  disabled: true
+  name: invade
+  aliases: [ invasion ]
+```
+It's important to put the spaces before `disabled: true` or it won't work.\
+This will cause doing `/k invade` to show the default _unknown command_ error message.
