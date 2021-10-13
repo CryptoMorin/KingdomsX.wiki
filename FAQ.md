@@ -99,7 +99,7 @@ ___
 ### How can I change max claims a kingdom can have?
 This can be done by going to `claims.yml` and modifying the `max-claims` option. By default it uses an equation and is set to scale depending on various factors, such as kingdoms' members, etc. You can use [kingdom](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) and [nation](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations) placeholders here, as well as math operations and functions.
 
-Here's a quick rundown of how the calculation is done, using a kingdom with two players in it and the default equation:
+Here's a quick rundown of how the calculation is done, using a kingdom with two players in it and the default equation as an example:
 ```yaml
 max-claims: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms_max_lands_modifier% + max_claims"
 ```
