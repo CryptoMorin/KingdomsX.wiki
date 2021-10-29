@@ -520,28 +520,28 @@ Kingdom kingdom = Kingdom.getKingdom(...);
 kp.joinKingdom(kingdom);
 ```
 
-Opening /k map for players. This method is completely async.
+Opening [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) for players.
 ```java
 Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
-kp.showMap(player);
+kp.buildMap().display(); // This considers the custom map size set by the player.
 
 // or
-KingdomsMap.display(player, height, width, kp);
+new KingdomsMap().forPlayer(player).display();
 ```
 
 #### Checking if two players can fight
 If you're using `EntityDamageByEntityEvent` event, simply check if the event is cancelled. Kingdoms uses `LOW` event priority to make it easier for other plugins.
 
 To check if two players can PvP each other in any circumstances you can use the following code. This will consider all the kingdom features and configured options.\
-**Note:** It's important that which player is the damager and which is the victim.
+**Note:** It's important that which player is the damager and which is the victim (method arguments order).
 ```java
 Player damager = ...;
 Player victim = ...;
 boolean canFight = PvPManager.canFight(damager, victim);
 ```
 
-A manual way to do this, and get to know how canFight method works.
+An **oversimplified** manual way to do this:
 ```java
 Player damager = ...;
 Player victim = ...;
@@ -558,10 +558,11 @@ Kingdom victimKingdom = victimKp.getKingdom();
 return !victimKingdom.hasAttribute(damagerKingdom, KingdomRelation.Attribute.CEASEFIRE);
 ```
 
-Checking if an entity is a kingdom spawned mob:
+Checking if an entity is a kingdom entity. A _kingdom entity_ is any entity that is spawned by Kingdoms plugin.\
+This includes champions, turret soldiers, guards and etc.
 ```java
 LivingEntity entity = ...;
-boolean isKingdomMob = PvPManager.isKingdomMob(entity);
+boolean isKingdomMob = KingdomEntityRegistry.isKingdomEntity(entity);
 ```
 
 #### Claiming a Land
@@ -587,7 +588,7 @@ Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
 
 // You can leave the second argument as null if you don't want to modify anything.
-Pair<Long, List<ItemStack>> result = Kingdom.convertToResourcePoints(stacked, (item, leftOvers) -> {
+Pair<Long, List<ItemStack>> result = ResourcePointManager.convertToResourcePoints(stacked, (item, leftOvers) -> {
     // Return null if you want the item to be handled normally according to the config.
     // You can also add a part of the item to the leftOvers list. You don't need to clone the item.
     // If you return a nonnull value, the item will not be added to the leftOvers list and the amount will be added to the result.
