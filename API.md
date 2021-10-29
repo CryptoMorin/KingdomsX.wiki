@@ -671,7 +671,7 @@ Land land = kp.getInvading();
 
 // From entity (champions):
 Entity entity = ...;
-Land land = Invasion.getLandFromSession(entity);
+Land land = Invasion.getInvasion(entity);
 ```
 
 Getting invasion stuff from land.
