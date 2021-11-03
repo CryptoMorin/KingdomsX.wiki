@@ -3,6 +3,7 @@
 * [Support for 1.8 and lower versions](#support-for-18-and-lower-versions)
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
+* [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
 * [Duplicated Chat](#duplicated-chat)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
 * [Cannot translate placeholders for null player](#cannot-translate-placeholders-for-null-player)
@@ -36,6 +37,13 @@ If you like an admin to bypass this, give them `kingdoms.creative.pickup` permis
 ___
 ### Why aren't my turrets shooting?
 Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
+
+___
+### Regulator structures don't refill turret ammo automatically
+In order for a turret to be refilled, there are a few conditions:
+* If turrets reached **0 ammo**.
+* Turrets must be in the **same land** as the regulator structure.
+* The kingdom can afford the full price (resource points) for the max ammo.
 
 ___
 ### Duplicated Chat
