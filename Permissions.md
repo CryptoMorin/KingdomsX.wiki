@@ -26,8 +26,8 @@ For example, to take **kingdoms.command.home** permission using [LuckPerms](http
 Please only use this if you want to disable the command for a certain group. If you want to completely remove a command go to `commands.yml`config.
 
 ### Admin Mode
-The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements such as the resource points or money needed for something, or the blacklisted/whitelisted names.\
-`/k admin toggle` will toggle admin mode and you'll be able to access all the kingdom permissions.\
+The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements such as the resource points or money needed for something, or the blacklisted/whitelisted names. This mode will even bypass some limitations that **even opped players can't**.\
+[/k admin toggle](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-toggle) will toggle admin mode and you'll be able to access all the kingdom permissions.\
 This mode will not stay after logins. You can change this in `config.yml` -> `keep-admin-mode`\
 **Note:** Remember to always make sure that your admin mode is turned off before reporting bugs as it removes almost 99% of the restrictions which some are extremely game breaking.
 
