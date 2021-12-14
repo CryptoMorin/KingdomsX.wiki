@@ -23,6 +23,8 @@ If you're upgrading Minecraft versions, that's totally fine, however you can't d
 Updating plugin versions should be fine as well. If anything breaks, you can still use the backups provided.\
 New language options will be added automatically to your language file, for other configs, if the option is missing it'll use the default option in the plugin. However that's not the same for GUIs as they're 100% customizable.
 
+You could however update your config manually by checking the [version history of configs](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources) or you could also use a file difference checker tool such as [diffchecker](https://www.diffchecker.com/) to compare your config to the latest version. There are plans to automate this process.
+
 ### Uninstallation
 Kingdoms plugin can be removed from your server safely, however the turret and structure blocks and holograms will stay in the world.\
 So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
