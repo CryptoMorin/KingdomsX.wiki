@@ -99,3 +99,13 @@ Especially Dynmap that has a very powerful config to customize your server. King
 Kingdoms plugin is heavily optimized and provides different options to adjust its behaviour for big servers.\
 It has a really easy API to use that everyone with basic Java knowledge can use most of its features.\
 Support isn't 24/7, but I can assure you that you can get a response quickly in the discord server. We're trying to keep the community friend without any toxicity.
+
+# Feature Cycles
+Kingdoms suggestions are added to the plugin in a specific order. Most suggestions are discussed and pinned in the discord server, but these features will not be added gradually to the plugin.
+
+Once there are no bug reports (even minor bugs, unless they're extremely insignificant like a simple grammar issue with the English language file) for at least **a month**, the **feature update cycle** will be started. During this cycle, all suggestions will be implemented which takes up to _a month_ depending on the features, _no bugs will be fixed_, even if they're quite major.\
+At the start of each cycle, a **feature request poll** will be posted on the discord server. Allowing members to vote between a few features that have been frequently requested by the community, but their implementation needs a lot of time and effort. The top voted major feature along with all the other small suggestions will be implemented. Users can still suggest a feature during this cycle, but once this cycle ends, feature requests will be added to the to-do list once again for the next feature cycle to arrive.
+
+Similar to how bugs will not be fixed during feature update cycles, no feature will be added outside of feature update cycle periods even if they're very minor. This will help maintain the plugin stable.
+
+These time periods are approximate, but this is a general concept.
