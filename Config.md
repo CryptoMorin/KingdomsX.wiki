@@ -225,8 +225,21 @@ attributes:
   * `type` The firework [type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html).
 
 #### Conditional
-GUI items use a simple logical evaluator to change item appearance depending on a condition.
+GUI items use a simple logical-relational evaluator to change item appearance depending on a condition.
 You can change the entire item property by using `condition` option and putting each under a custom condition name. You can also use conditions for sounds, slots and messages.
+
+Currently this evaluator only supports numbers.\
+Supported operations:
+Symbol | Description
+--- | ---
+`==` | Checks if two numbers are equal. (You could also use `=`, but `==` is conventional.
+`!=` | Checks if two numbers are _not_ equal.
+`>` | Checks if a number is greater than a number.
+`<` | Checks if a number is less than a number.
+`>=` | Checks if a number is greater than or equals to a number.
+`<=` | Checks if a number is less than or equal to a number.
+`&&` | Checks if both conditions are true.
+`\|\|` | Checks if either conditions are true.
 
 Example:
 ```yml
@@ -235,7 +248,7 @@ options:
     # Note that "activated" and "else" are just normal names that have no effects.
     # The last condition which is always used if none of the conditions above it were met, is named "else" most of the times.
     activated:
-      condition: "%kingdoms_members% > 10"
+      condition: "%kingdoms_members% > 10 && %kingdoms_members% < 20"
       name: "&2Activated"
       material: GREEN_WOOL
     else:
