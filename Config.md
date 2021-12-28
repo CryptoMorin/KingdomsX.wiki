@@ -226,13 +226,14 @@ attributes:
 
 #### Conditional
 GUI items use a simple logical evaluator to change item appearance depending on a condition.
-You can change the entire item property by using `condition` option and putting each under a custom condition name. You can also use conditions for sounds, slots and messages.\
+You can change the entire item property by using `condition` option and putting each under a custom condition name. You can also use conditions for sounds, slots and messages.
 
 Example:
 ```yml
 options:
   hello:
-    # Note that "activated" and "else" are just normal names that have no effects. The last condition which is always used if none of the conditions above it were met, is named "else" most of the times.
+    # Note that "activated" and "else" are just normal names that have no effects.
+    # The last condition which is always used if none of the conditions above it were met, is named "else" most of the times.
     activated:
       condition: "%kingdoms_members% > 10"
       name: "&2Activated"
