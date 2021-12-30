@@ -1,5 +1,6 @@
 Most of the config options are explained in their config, however here we'll take a look at some basic and advanced features that Kingdoms plugin allows you to use for the config options.
 * Setting a message option to `~` or `null` will not send that message, if you set it to `""` it'll still send an empty line.
+* Most numeric options can be disabled by setting their value to 0 (or lower) unless specified otherwise. This disables any side effects that the option might have (such as sending messages)
 * You can use `\n` line break to break lines for messages.
 * All the Minecraft materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 * Sounds are parsed using the `[~]<sound>, [volume], [pitch]` format. All the Minecraft sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volumes start from `0.0` to `1.0` Any number higher than that will just increase the radius the player can hear the sound from, normal is `1.0`. Pitch starts from `0.5` to `2.0` normal is `1.0` You can also test this by using the [/k admin testSound](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-sound-sound-volume-pitch) command. Where `~` is also an optional prefix to play the sound at the player's location rather than to the player only so other nearby players can hear it too.
