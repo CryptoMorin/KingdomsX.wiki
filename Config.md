@@ -4,6 +4,14 @@ Most of the config options are explained in their config, however here we'll tak
 * You can use `\n` line break to break lines for messages.
 * All the Minecraft materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 * Sounds are parsed using the `[~]<sound>, [volume], [pitch]` format. All the Minecraft sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volumes start from `0.0` to `1.0` Any number higher than that will just increase the radius the player can hear the sound from, normal is `1.0`. Pitch starts from `0.5` to `2.0` normal is `1.0` You can also test this by using the [/k admin testSound](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-sound-sound-volume-pitch) command. Where `~` is also an optional prefix to play the sound at the player's location rather than to the player only so other nearby players can hear it too.
+* Options that you can specify commands for always take one or multiple commands.
+  * Singular like `commands: "k admin rp %kingdoms_name% add 100"` **or** `commands: [ "k admin rp %kingdoms_name% add 100" ]`
+  * Multiple like `commands: [ "give %player% diamond 10", "give %player% grass 4" ]`
+  * The slash at the beginning of the commands are optional, but if you ever had to use a plugin which uses 2 slashes (such as `//wand`) you have to use 3 slashes instead `commands: "///wand"`
+  * There are 2 command directive prefixes that changes the executor of the command
+    * `OP:` By default commands are executed as if the player executed them. Using this directive will make the player execute the commands as op.
+    * `CONSOLE:` This tells the server to execute the command from console. This is preferred over OP directive.
+    * E.g. `commands: [ "CONSOLE:give %player% diamond 10", "OP:give %player% diamond 10" ]`
 * Surprisingly one thing that some people don't know, is that you can use **Ctrl + F** to search for something in a file. This is useful for searching for config options or language entries. If you didn't know this, Google **Ctrl + Z** and **Ctrl + R** as well.
 * Most of the config options in the config that represent a time, support time suffixes. The default time suffix is seconds. Please also note that most of the cooldown options in the config are temporary, meaning that the timer will reset after server restarts. Some time suffixes:
   * You might see some config options that only support [ticks](https://minecraft.gamepedia.com/Tick). In Minecraft each second is **20 ticks**.
