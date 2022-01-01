@@ -8,7 +8,7 @@ Most of the config options are explained in their config, however here we'll tak
   * Singular like `commands: "k admin rp %kingdoms_name% add 100"` **or** `commands: [ "k admin rp %kingdoms_name% add 100" ]`
   * Multiple like `commands: [ "give %player% diamond 10", "give %player% grass 4" ]`
   * The slash at the beginning of the commands are optional, but if you ever had to use a plugin which uses 2 slashes (such as `//wand`) you have to use 3 slashes instead `commands: "///wand"`
-  * There are 2 command directive prefixes that changes the executor of the command
+  * There are two command directive prefixes that change the executor of the command:
     * `OP:` By default commands are executed as if the player executed them. Using this directive will make the player execute the commands as op.
     * `CONSOLE:` This tells the server to execute the command from console. This is preferred over OP directive.
     * E.g. `commands: [ "CONSOLE:give %player% diamond 10", "OP:give %player% diamond 10" ]`
