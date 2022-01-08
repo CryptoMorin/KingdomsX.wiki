@@ -15,6 +15,7 @@
 * [How can I change max claims a kingdom can have?](#how-can-i-change-max-claims-a-kingdom-can-have)
 * [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
 * [How to disable a command?](#how-to-disable-a-command)
+* [How do I set SafeZone/WarZone?]()
 
 ___
 ### (Why) Can I get the plugin for free?
@@ -22,7 +23,7 @@ Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) se
 
 ___
 ### Support for 1.8 and lower versions
-Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's [click here](https://howoldisminecraft188.today/) old.\
+Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's [click here](https://cryptomorin.github.io/Minecraft-1.8-Counter/) old.\
 Almost 40% of the plugin features will stop working on this version and it's incredibly hard to maintain.\
 The only reason 1.9 and versions above are supported is because they're just easier to maintain. I always recommend using the latest Spigot version. The plugin doesn't guarantee that the old versions will always be supported.
 
@@ -137,3 +138,31 @@ invade:
 ```
 It's important to put the spaces before `disabled: true` or it won't work.\
 This will cause doing `/k invade` to show the default _unknown command_ error message.
+
+___
+### How do I set SafeZone/WarZone?
+SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
+
+* **SafeZone:** Players cannot PvP or build in these regions. Usually the spawn it self.
+* **WarZone:** Players can PvP, but can't build in these regions. Usually set _around_ the spawn.
+
+Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard) and therefore there is no reason for Kingdoms to support such features.
+
+If you want the basic SafeZone/WarZone system you can do that thru a feature called [template regions](https://worldguard.enginehub.org/en/latest/regions/priorities/#template-regions) and [inheritance](https://worldguard.enginehub.org/en/latest/regions/priorities/#inheritance).
+
+```yml
+# Two template regions without any physical size. They're just abstract regions.
+/rg define -g safezone
+/rg define -g warzone
+
+# we don't want to redefine common flags.
+/rg setparent warzone safezone
+
+/rg flag safezone pvp deny
+/rg flag safezone build deny
+/rg flag warzone pvp allow   # override flag
+# You may want to add more flags, but add it to the safezone.
+```
+
+Now using [WorldEdit](https://dev.bukkit.org/projects/worldedit) **//wand** command select an area then `/rg create <name>` and `/rg setparent <name> warzone|safezone`\
+Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick-start/) for more information.
