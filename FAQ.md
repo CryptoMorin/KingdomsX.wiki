@@ -148,7 +148,7 @@ SafeZones and WarZones are an old Factions concept that provide basic protection
 
 Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard) and therefore there is no reason for Kingdoms to support such features.
 
-If you want the basic SafeZone/WarZone system you can do that thru a feature called [template regions](https://worldguard.enginehub.org/en/latest/regions/priorities/#template-regions) and [inheritance](https://worldguard.enginehub.org/en/latest/regions/priorities/#inheritance).
+If you want the basic SafeZone/WarZone system you can do that with a feature called [template regions](https://worldguard.enginehub.org/en/latest/regions/priorities/#template-regions) and [inheritance](https://worldguard.enginehub.org/en/latest/regions/priorities/#inheritance).
 
 ```yml
 # Two template regions without any physical size. They're just abstract regions.
