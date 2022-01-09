@@ -144,7 +144,7 @@ ___
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
 
 * **SafeZone:** Players cannot PvP or build in these regions. Usually the spawn it self.
-* **WarZone:** Players can PvP, but can't build in these regions. Usually set _around_ the spawn.
+* **WarZone:** Players can PvP, but can't build in these regions. Usually set _around_ the spawn. (Some plugins also had the option to enable PvP even between friendly players in these zones, but it was rarely used)
 
 Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard) and therefore there is no reason for Kingdoms to support such features.
 
