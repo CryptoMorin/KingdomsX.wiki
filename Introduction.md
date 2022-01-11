@@ -25,9 +25,9 @@ Commonly abbreviated to "RP", resource points are kingdoms main currency. You ca
 They can be produced from the **Resource Points Converter** in the kingdom's [Nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus). Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **Back** button. You have to click **Apply**.\
 Some items are blacklisted from converting to avoid mistakes and cheating. They're returned to the player's inventory.
 
-You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, irons and etc... give a specific amount of resource points **per item**.
+You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, irons and etc ([/k tradable](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tradable) for a list) give a specific amount of resource points **per item**.
 
-All of these behaviours can be changed in `config.yml` -> `resource-points` section.
+All of these behaviors can be changed in `resource-points.yml` config. You can also make additional items with certain properties (name, lore and etc) to have more worth. You can also give players certain predefined items using [/k give]().
 
 Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/). Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
 
