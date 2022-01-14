@@ -27,7 +27,7 @@
   * [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
     * [Preparing](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Preparing)
     * [Champion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Champion)
-    * [Masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Masswar)
+    * [Masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars)
   * [Structures](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Structures)
   * [Turrets](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Turrets)
 
