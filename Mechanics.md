@@ -36,7 +36,7 @@ Champions support MythicMobs and you can also change your champion type in your 
 * The champion gets killed.
 
 ## Mass Wars
-Mass wars are global server events that happen every 12 hours. By default, they only allow you to invade other kingdoms for free as many times as you want, but there are many other features to disable/enable certain kingdom features during these events.\
+Mass wars are global server events that happen every 12 hours. By default, they only allow you to invade shielded kingdoms and invade for free as many times as you want, but there are many other features to disable/enable certain kingdom features during these events.\
 Mass wars start with a title announcement and a bossbar showing the progress of the event. They also end with the bossbar progress disappearing and a title announcement. You can manually start or stop a masswar by using [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) command.\
 All the mass war settings can be found in `invasions.yml`
 
