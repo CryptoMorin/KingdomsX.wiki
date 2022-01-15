@@ -136,6 +136,9 @@ Config files don't automatically add new options for outdated configs, they use 
 The default language file is `en.yml` which is not saved in the plugin, it's generated automatically.\
 Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead. Language entries don't have any explanation, they're mostly easy to understand. If you couldn't find the usage for an entry, you can always ask.
 
+You can change the language by changing `lang` option in `config.yml` to one of the supported language codes (specified above the option)
+and then use [/k reload](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-reload) command.
+
 The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section.
 
 All the language entries support:
@@ -152,7 +155,7 @@ Here are some rules when translating the plugin. These rules apply to GUI transl
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
 * You can change the colors, but do not use 1.16 hex color codes.
 * You shouldn't change the plugin prefix. Anywhere that the name `Kingdoms` is used that is referring to the plugin and not the name itself, shouldn't be translated.
-* Make sure to [validate](https://codebeautify.org/yaml-validator) your files.
+* Make sure to [validate](https://jsonformatter.org/yaml-validator) your files.
 * You can change the GUI design as long as it has all the functional options used.
 * You can give credits, but only at the beginning of the file. No IPs are allowed unless you have a domain that redirects to an appropriate website with SSL certificate (HTTPS).
 * You can add explanations anywhere in the file if you want.
@@ -163,7 +166,7 @@ Some of these language files are outdated.
 Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.\
 If you translated the plugin, you can contact me and I'll add it to the plugin.
 
-_**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Developers and translators are not responsible to update the language files. Latest available translations can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources/languages).**_
+_**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Developers and translators are not responsible to update the language files. Latest available translations can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources/languages) and [GUI](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources/guis).**_
 
 ___
 # GUIs
