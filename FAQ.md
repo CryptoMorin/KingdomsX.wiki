@@ -15,14 +15,15 @@
 * [How can I change max claims a kingdom can have?](#how-can-i-change-max-claims-a-kingdom-can-have)
 * [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
 * [How to disable a command?](#how-to-disable-a-command)
-* [How do I set SafeZone/WarZone?]()
+* [How do I set SafeZone/WarZone?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ/_edit#how-do-i-set-safezonewarzone)
+* [MythicMob Champions](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ/_edit#mythicmobs-champions)
 
 ___
-### (Why) Can I get the plugin for free?
+
+## (Why) Can I get the plugin for free?
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
 
-___
-### Support for 1.8 and lower versions
+# Support for 1.8 and lower versions
 Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's [click here](https://cryptomorin.github.io/Minecraft-1.8-Counter/) old.\
 Almost 40% of the plugin features will stop working on this version and it's incredibly hard to maintain.\
 The only reason 1.9 and versions above are supported is because they're just easier to maintain. I always recommend using the latest Spigot version. The plugin doesn't guarantee that the old versions will always be supported.
@@ -30,51 +31,42 @@ The only reason 1.9 and versions above are supported is because they're just eas
 If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
 Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses a little more resource is because of the newly added features which is completely normal.
 
-___
-### Why players can't pickup turret and structure items?
+## Why players can't pickup turret and structure items?
 They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
 If you like an admin to bypass this, give them `kingdoms.creative.pickup` permission.
 
-___
-### Why aren't my turrets shooting?
+## Why aren't my turrets shooting?
 Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
 
-___
-### Regulator structures don't refill turret ammo automatically
+# Regulator structures don't refill turret ammo automatically
 In order for a turret to be refilled, there are a few conditions:
 * If turrets reached **0 ammo**.
 * Turrets must be in the **same land** as the regulator structure.
 * The kingdom can afford the full price (resource points) for the max ammo.
 
-___
-### Duplicated Chat
+# Duplicated Chat
 If you want to use another chat plugin other than kingdom's built-in system, you have to go to `chat.yml` -> `global-channel` -> `format` -> `false`\
 Another thing you can do is to parse kingdom chat formats as placeholders to use in other chat plugins (if they support the use of normal chat channel `AsyncPlayerChatEvent`) by going to `chat.yml` -> `parse-as-placeholder` -> `true`\
 Most people use another plugin because the support hovering on messages. Kingdoms also support that too if you want to use it.
 
-___
-### When breaking the block underneath turrets, they still work.
+# When breaking the block underneath turrets, they still work.
 This is not a bug. The block is not required for the turret to continue working. It's just a practice to encourage players to put their turrets on specific blocks. You cannot force the turrets to stop working after the block is broken, because it can lead to server lag when used excessively. This is a planned feature for future updates.
 
-___
-### Cannot translate placeholders for null player
+# Cannot translate placeholders for null player
 Related errors: /k disband and clicking on a turret\
 This is a 1.15/1.16 Spigot bug and I can't fix it, Spigot is supposed to do it which they already did. This happens to any GUI that has a hopper (and a few other special types) inventory. You'll have to update your server either by running [BuildTools (Spigot)](https://www.spigotmc.org/wiki/buildtools/) or getting a direct download from [Paper](https://papermc.io/downloads). Please avoid any other websites (even your host's provided Jars) or forks. They're mostly outdated as well and won't fix the issue.
 
-___
-### Players are getting kicked because of turrets
+# Players are getting kicked because of turrets
 Only Inferno turrets can cause this. Unfortunately, due to these turrets using a beam, BungeeCord networks can't handle this, so this only happens if you're using BungeeCord. To fix this, simply go to the inferno turret's config and change the turret mechanic type to something else. You can delete the turret entirely, however if you do, all the placed inferno turrets will be bugged.\
 This issue currently has no proper fix yet as it's something between a BungeeCord bug and an advanced code that isn't used directly from the Spigot API.
 
-___
-### Bank services are currently unavailable
+# Bank services are currently unavailable
 This means you either don't have [Vault](https://www.spigotmc.org/resources/34315/) or an economy plugin installed.\
 You can use any plugin if it supports Vault. Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
 
 If you have another economy plugin installed with Essentials, it should usually take priority and enable, but if that didn't happen and your server is still using Vault as your economy plugin (this can happen in a plugin such as [Ultra Economy](https://www.spigotmc.org/resources/83374/), you'll have to look for an option in the other economy plugin to fix that as there is no option to change the economy plugin in Essentials or Vault.
 
-___
-### What links can I use for Dynmap flag?
+# What links can I use for Dynmap flag?
 You need to use a link that points **directly** to an image file. This can be a **png**, **jpg** and etc.
 By a direct link, it means that when you open the link in your browser, it must only open an image and nothing else. Almost 90% of them end with the image's file extension.
 Here are some examples:\
@@ -87,15 +79,13 @@ Here are some examples:\
   * https://imgur.com/a/ABiBvPj
   * https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/19/Block_overview.png/revision/latest?cb=20200821110146
 
-___
-### Changing relation attributes has no effects
+# Changing relation attributes has no effects
 If you've changed the default relation attributes in `relations.yml`, the previously created kingdoms will not inherit the new settings by default. They'll keep their old settings. To prevent this, you could disable `custom-attributes` option in `relations.yml` config, and maybe even remove the relation attributes from nexus settings GUI entirely.
 
 If you've changed the settings for your own kingdom in nexus settings, it'll only take effect once **both** kingdoms have the **same attribute** enabled for the **same relation**. You can change this by disabling `agreements` option in `relations.yml`, but it's definitely not recommended.
 For example, if kingdom A has _ceasefire_ attribute enabled, but kingdom B doesn't have that enabled, then both kingdom A and B will be able to fight each other, however this is not the case when you change the `agreements` option.
 
-___
-### I'm getting warnings about missing config options on server startup?
+# I'm getting warnings about missing config options on server startup?
 This is nothing to worry about, as those warnings just inform you that there have been new config additions in the Kingdoms version you're currently using.\
 Config files don't get updated automatically with new features due to loss of comments above options. The reason for this is because the way Bukkit handles the configuration, doesn't allow for comments.\
 Kingdoms will always use the default values for these missing options, but if you want to get access and control over them, you need to update your files.
@@ -104,8 +94,7 @@ The easiest and most convenient way is always deleting the file and letting King
 
 Kingdoms' default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
 
-___
-### How can I change max claims a kingdom can have?
+# How can I change max claims a kingdom can have?
 This can be done by going to `claims.yml` and modifying the `max-claims` option. By default it uses an equation and is set to scale depending on various factors, such as kingdoms' members. You can use [kingdom](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) and [nation](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations) placeholders here, as well as math operations and functions.
 
 Here's a quick rundown of how the calculation is done, using a kingdom with two players in it and the default equation as an example:
@@ -119,14 +108,12 @@ max-claims: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms
 
 In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0` = `2 * 5` = `10`.
 
-___
-### Where can I change the items and prices in the Outpost structure?
+## Where can I change the items and prices in the Outpost structure?
 Go to `guis` -> `<lang>` -> `structures` -> `outpost.yml`. Here you'll find some predefined items, along with their prices and other standard [GUI options](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis).\
 If you want to keep the default items and just modify their prices, simply change the `cost` option for each of them.\
 Items being sold here must have the item key beginning with the `sell` prefix, otherwise it will not work. Remove (or modify) the existing items and configure your own ones and you're ready to go.
 
-___
-### How to disable a command?
+# How to disable a command?
 All the commands can be disabled in `commands.yml`\
 You can disable a command by simply adding `disabled: true` option to the command yourself.\
 Let's say you want to disable `invade` command, find it in the config and replace it with the following:
@@ -139,8 +126,7 @@ invade:
 It's important to put the spaces before `disabled: true` or it won't work.\
 This will cause doing `/k invade` to show the default _unknown command_ error message.
 
-___
-### How do I set SafeZone/WarZone?
+# How do I set SafeZone/WarZone?
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
 
 * **SafeZone:** Players cannot PvP or build in these regions. Usually the spawn it self.
@@ -166,3 +152,23 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 
 Now using [WorldEdit](https://dev.bukkit.org/projects/worldedit) **//wand** command select an area then `/rg create <name>` and `/rg setparent <name> warzone|safezone`\
 Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick-start/) for more information.
+
+# MythicMobs Champions
+To use [MythicMobs](https://www.spigotmc.org/resources/5702/) plugin as the champion, you can go to `champion-upgrades.yml` config. Under each champion there's an option called `base`, under that option, you can add an option named `mythicmob` with the MythicMob's name as the value (you can get a list of your MythicMob names with [/mm mobs list](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Commands%20and%20Permissions#mob-commands) command.)
+
+For example, it should look something like
+```yml
+champions:
+  zombie:
+    name: 'Equipment'
+    cost: "(lvl + 1) * 100"
+    max-level: 5
+    base:
+      mythicmob: SkeletonKing # <---------------------
+      type: ZOMBIE
+      baby: false
+      name: "&c%kingdoms_name% &6Champion"
+    levels: ~
+```
+
+All other upgrades will work correctly as long as the MythicMob settings don't conflict with them. The usual `equipment` champion upgrade (that is used to upgrade the champion's armor and weapon) will be replaced with the MythicMob level. The level of equipment upgrade _is_ the MythicMob level. You can use different settings for different MythicMob levels to make the champion stronger.
