@@ -1,3 +1,4 @@
+This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubleshooting) guide designed specifically for this plugin, although most of it involves basics of troubleshooting for any software.\
 You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server.
 
 ### Before Reporting
@@ -25,3 +26,6 @@ Now, to start timings, you have to turn it on by using `/timings on` command, th
 
 Note that the only part of the plugin that is known to be laggy is turrets. The rest of the plugin is completely optimized using the latest techniques (unless it's a bug) If you increased your turret limit per land or changed their settings in Turrets folder unreasonably, I cannot help.\
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
+
+#### Reproduction Steps
+Most errors are straight-forward for many developers, but sometimes you might be asked to provide **reproduction steps** in order for a developer to help you. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server install with the latest version of the plugin and server software with no other plugin installed unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". Without this it's almost [impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
