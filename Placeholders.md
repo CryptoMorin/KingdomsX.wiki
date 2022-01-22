@@ -39,6 +39,8 @@ Placeholder | Description
 `%kingdoms_total_donations%` | Your total resource points donations to your kingdom.
 `%kingdoms_tax%` | The amount of money you have to pay to your kingdom.
 `%kingdoms_territory%` | The kingdom name of the current player land, otherwise the default value.
+`%kingdoms_claims%` | Amount of claims the kingdom has. This number can be higher than `%kingdoms_claims%` in various situations.
+`%kingdoms_max_claims%` | Maximum amount of claims a kingdom can have.
 `%kingdoms_power%` | Your power amount.
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
