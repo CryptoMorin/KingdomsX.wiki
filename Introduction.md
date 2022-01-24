@@ -106,6 +106,7 @@ Kingdoms and nations can also set their own tax equation from their nexus settin
 You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.\
 This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree.
 
-[//]: # "Old, unused chart: https://imgur.com/3KsxBRx.png"
-[//]: # "New chart, solid background version: https://i.imgur.com/7JXBvbo.png"
-![Kingdoms Taxes](https://i.imgur.com/CKhGUhC.png)
+[//]: # "Crypto Morin: Old, unused chart: https://imgur.com/3KsxBRx.png"
+[//]: # "Afk: New chart, solid background version: https://i.imgur.com/7JXBvbo.png | https://i.imgur.com/CKhGUhC.png"
+[//]: # "24/1/2022 Crypto Morin: https://i.imgur.com/nNxf7IH.png"
+![Kingdoms Taxes](https://i.imgur.com/nNxf7IH.png)
