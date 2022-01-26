@@ -69,10 +69,10 @@ Each land can only have one single structure. Kingdom and nation nexus is also c
 * **Outpost:** Buy different items using resource points and access your nexus remotely.
 * **Warp Pad:** Teleport to all the different structures in your kingdom. Each warp pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram.
 * **Regulator:** Manage various things in your land, such as mob and animal spawning, explosions, turret ammo auto refill, which players can interact with what type of block and etc...
-* **Siege Cannon:** Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting an iron block in the structure's GUI. Then players must sit on the cannon thru the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
+* **Siege Cannon:** Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting an iron block in the structure's GUI. Players must sit on the cannon thru the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
 You can also right-click anywhere while sitting on a cannon to open the structure's GUI for convenience.
-The cannon will tell you about the situation of the land that the it hit. Hitting anywhere in a land that belongs to a kingdom will reduce that kingdom's shield by `10mins`. Cannons have a `10 second` cooldown.\
-Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade, however these cannons cannot break `powercells` and `nexus` structures. These cannons are also intentionally effective for friendly lands. Meaning that you could destroy your own land. 
+The cannon will tell you about the situation of the land that it hit. Hitting anywhere in a land that belongs to a kingdom will reduce that kingdom's shield by `10mins`. Cannons have a `10 second` shooting cooldown.\
+Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade. However, these cannons cannot break `powercells` and `nexus` structures, and are also intentionally effective for friendly lands — meaning that you could destroy your own land. 
 
 
 ___
