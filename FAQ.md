@@ -15,8 +15,8 @@
 * [How can I change max claims a kingdom can have?](#how-can-i-change-max-claims-a-kingdom-can-have)
 * [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
 * [How to disable a command?](#how-to-disable-a-command)
-* [How do I set SafeZone/WarZone?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ/_edit#how-do-i-set-safezonewarzone)
-* [MythicMob Champions](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ/_edit#mythicmobs-champions)
+* [How do I set SafeZone/WarZone?](#how-do-i-set-safezonewarzone)
+* [MythicMob Champions](#mythicmobs-champions)
 
 ___
 
