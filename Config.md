@@ -99,9 +99,7 @@ Imagine you have a message like this
 &2Added %rank% &2to player &6%player%
 ```
 
-Possible values for **%rank%** are:
-`%rank%` = `[&6Admin] &c`
-`%rank%` = `[&eModerator] &e`
+Possible values for **%rank%** are `[&6Admin] &c`, `[&eModerator] &e` and ...
 
 What if you wanted to change `%player%` color according to the __last__ color captured by `%rank%`?
 In this case, it'd be either `&c` or `&e`. You can't simply do `%rank%%player%` because `%rank%` would be replaced by the enter rank text, we only want the last color.
