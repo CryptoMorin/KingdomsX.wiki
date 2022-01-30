@@ -71,6 +71,7 @@ Permission | Description
 `kingdoms.flight.nearby-enemies` | Player flight will not be disabled if an enemy is nearby.
 `kingdoms.chat.colors` | Use color codes in the chat.
 `kingdoms.chat.bypass.ranged` | Allow players to use the prefix defined in the config to bypass the ranged channel and send the message to everyone.
+`kingdoms.inactivity.disband` | Prevents the kingdom that the player is in being disbanded due to inactivity.
 `kingdoms.markers.default` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to default.
 `kingdoms.markers.blocks` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to block visualizers.
 `kingdoms.markers.<particle>` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to one of the particle types (by default `horizontal` and `vertical`) Note if you added or removed a particle marker type, these permission names may be outdated when auto-completing them in a permission plugin. You need to restart the server to fix this.
