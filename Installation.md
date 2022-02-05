@@ -6,7 +6,8 @@ Installing the plugin is quite easy. It's the same as any other plugin. It doesn
 <br>
 
 ### Setup
-Kingdoms default config and settings are designed in a way that most owners prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) them too. The plugin is pretty much just Plug and Play.\
+Kingdoms default settings are designed in a way that most owners would prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) as well.\
+The plugin is pretty much just Plug and Play for the latest Minecraft version. It might need a few tweaks for older versions as not all features are available in older versions.\
 Each config option is explained in its file, join the discord server if you have any questions.
 
 ### Reloading
