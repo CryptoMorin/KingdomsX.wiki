@@ -3,6 +3,8 @@ Kingdoms aims to provide a lot more core features than other plugins such as Fac
 Here's a brief list of Kingdoms main features.\
 This is just an overview of the main features, for specific details please refer to the main section for that specific topic in the wiki.
 
+**Note:** Not all features are available for older versions.
+
 # [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
 Kingdoms is mostly known for its PvP features such as the invasion and turrets system.
 Invading a kingdom is a way to get another kingdom's land.
