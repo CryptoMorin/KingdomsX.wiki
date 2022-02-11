@@ -100,6 +100,12 @@ Changes your kingdom [nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Intro
   * `remove` Remove your kingdom's nexus remotely. You may want to check `nexus` -> `allow-removal` option in `config`.
 
 ___
+#### `/k vault`
+**Syntax:** `/k nexus [kingdom]`\
+
+Opens your kingdom chest. Opening others chest requires `kingdoms.command.vault.others` permission.
+
+___
 #### `/k bank`
 **Syntax:** `/k bank <deposit/withdraw> <amount>`
 Put or take money from your kingdom. Kingdom banks are used for taxes.
