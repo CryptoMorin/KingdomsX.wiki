@@ -136,3 +136,15 @@ When beacons are placed in a claimed land, only players with **ceasefire** attri
 
 ### Potion Effects
 Players with **ceasefire** attribute cannot use any of the **debuff* potions (such as poison and weakness) on another friendly player using splash or lingering potions.
+
+### Chat
+
+Kingdoms chat supports various features:
+* [Spies](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-spy)
+* [DiscordSRV integration](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
+* Supports [relational placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#relational-placeholders)
+* Different formats for different ranks.
+* Supports colored messages including hex colors and predefined color names with `kingdoms.chat.colors` permission.
+* Supports discord-like tags with the `@name` format using `kingdoms.chat.tag` permission. This will change `@name` differently for the tagger, tagged player and other players seeing the tag. It will also play a sound to the tagged player and show an actionbar.
+* Ranged channels with a prefix to bypass `!` (not enabled by default for any channel)
+* High compatibility with other chat-dependent plugins by adjusting various internal chat handler settings.
