@@ -390,7 +390,7 @@ Change a kingdom's bank.\
 
 ___
 #### `/k admin spy`
-Toggle chat spy.
+Toggle chat spy. Spies are able to see private channels of other kingdoms (kingdoms, ally and truce chats) and they also see all ranged channels automatically.
 
 ___
 #### `/k admin sound <sound> [volume] [pitch]`
