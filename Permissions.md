@@ -46,6 +46,7 @@ Permission | Description
 `kingdoms.(structures \| turrets).build.break` | Break structures/turrets in any land.
 `kingdoms.(structures \| turrets).interact` | Interact with structures/turrets in any land.
 `kingdoms.structures.warppad.bypass.countdown` | Warp Pad teleport countdown bypass.
+`kingdoms.inventory.bypass` | Prevents players from using kingdom items as vanilla items (e.g. fuel in furnace)
 `kingdoms.command.claim.chunk` | Claim using [/k claim <x> <y>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim-autofillx-y) command. Note this is required for claiming from [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map-autoresetheight-width)
 `kingdoms.command.show.others` | View another kingdom's info for [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show-kingdomplayerkingdomplayer-kingdomplayer)
 `kingdoms.command.show.admin` | View the full info of another kingdom using [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show-kingdomplayerkingdomplayer-kingdomplayer)
