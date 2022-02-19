@@ -108,7 +108,7 @@ max-claims: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms
 
 In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0` = `2 * 5` = `10`.
 
-## Where can I change the items and prices in the Outpost structure?
+# Where can I change the items and prices in the Outpost structure?
 Go to `guis` -> `<lang>` -> `structures` -> `outpost.yml`. Here you'll find some predefined items, along with their prices and other standard [GUI options](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis).\
 If you want to keep the default items and just modify their prices, simply change the `cost` option for each of them.\
 Items being sold here must have the item key beginning with the `sell` prefix, otherwise it will not work. Remove (or modify) the existing items and configure your own ones and you're ready to go.
