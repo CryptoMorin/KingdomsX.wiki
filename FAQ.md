@@ -165,7 +165,7 @@ champions:
     max-level: 5
     base:
       mythicmob: SkeletonKing # <---------------------
-      type: ZOMBIE
+      #type: ZOMBIE this should be managed by MythicMobs
       baby: false
       name: "&c%kingdoms_name% &6Champion"
     levels: ~
