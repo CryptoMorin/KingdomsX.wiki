@@ -13,8 +13,10 @@ Command | Permission
 **/k admin unclaim** | kingdoms.command.admin.unclaim
 **/k admin nation disband** | kingdoms.command.admin.nation.disband
 
-Note that some names are not command groups, they're command arguments.\
-For example in **/k visualize permanent** command, the `permanent` is a command argument, however you can still use a permission for it, which is **kingdoms.command.visualize.permanent** but that is not the same for all the other arguments of other commands.
+Notice how the permission for `/k info` and `/k show` are the same, since the former is an alias of the latter command. It wouldn't accept `kingdoms.command.info` even if you changed its name in `commands.yml`
+
+Note that some names are not command groups, they're command arguments.
+For example in **/k invade ransack** command, the `ransack` is an optional command argument, however you can still use a permission for it, which is **kingdoms.command.invade.ransack**, but that is not the same for all the other arguments of other commands.
 
 If your permission plugin supports wildcards `*` you can use that as well. For example **kingdoms.command.admin.***\
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
