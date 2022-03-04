@@ -48,6 +48,7 @@ ___
   * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate-expression) command.
   * They support integers, decimals and hexadecimals.
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
+  * Some options rarely support equations for time formats. In these equations you can represent the time by surrounding with square brackets. E.g. `lvl * [1 day]`
   * **Special Functions:**
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
     * **randInt(min, max)** Get a random integer number between the given minimum and the maximum numbers.
@@ -79,7 +80,7 @@ ___
 ### Complex Messages
 Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
 This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
-To send a complex message, you must add **COMPLEX:** at the beginning of that message. This is required so the plugin can know this message must be parsed using an advanced parser, which means if it's not specified, the plugin can handle the message normally for more performance.\
+To send a complex message, you must add **@** at the beginning of that message. This is required so the plugin can know this message must be parsed using an advanced parser, which means if it's not specified, the plugin can handle the message normally for more performance.\
 After specifying the tag, you can now use `hover:{}` anywhere in the message.
 
 The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside them. Note that every space (or any other character) before and after the separators `;` are also displayed in the message (except for the Action, read below for more details)!
@@ -91,7 +92,7 @@ The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action
   * **Suggestions:** Put the text in player's chat box. Instead of `/` you have to use `|`
   * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `url:`
 
-**Example:** `COMPLEX:&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
+**Example:** `@&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
 
 Complex messages also have a feature called **color backreferences**.\
 Imagine you have a message like this
