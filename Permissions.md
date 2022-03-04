@@ -18,6 +18,8 @@ Notice how the permission for `/k info` and `/k show` are the same, since the fo
 Note that some names are not command groups, they're command arguments.
 For example in **/k invade ransack** command, the `ransack` is an optional command argument, however you can still use a permission for it, which is **kingdoms.command.invade.ransack**, but that is not the same for all the other arguments of other commands.
 
+To make this easier, the plugin has an admin command named [/k admin command](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-command) that lets you get and copy permission of a specific command using its main name or alias.
+
 If your permission plugin supports wildcards `*` you can use that as well. For example **kingdoms.command.admin.***\
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
 
