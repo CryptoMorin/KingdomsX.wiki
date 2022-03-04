@@ -3,30 +3,78 @@ Kingdoms supports its own placeholders without needing a placeholder plugin. It 
 Some of these placeholders have a default value in special cases which is accessed from `config.yml` -> `default-placeholders`\
 For example `%kingdoms_name%` will return the default value of the player is not in a kingdom. Or `%kingdoms_territory%` will return the default value if the land is not owned by any kingdom.
 
-## Short & Fancy Placeholders
-Kingdoms has a very unique feature for showing number placeholders. These features can also be used via PlaceholderAPI.
+## Placeholders Modifiers
+Kingdoms has a very unique feature for showing numeric placeholders. These features can also be used via PlaceholderAPI.\
+Placeholder modifiers are a single word used after the placeholder id and before the placeholder name.\
+**Format:** `%kingdoms_<modifier>_<placeholder>%`
 
-### Short Placeholders
-A short placeholder is a number placeholder that is shortened with number suffixes for big numbers to fit in small messages.\
-To display a number placeholder as a short placeholder, you have to use `short` after `%kingdoms_` So the proper format would be `%kingdoms_short_<placeholder>%`
+#### Short Placeholders
+`short` A placeholder that is shortened with number suffixes for big numbers to fit in small messages.
 
-### Fancy Placeholders
-A fancy placeholder is a number placeholder that is formatted with the currency format `###.00`.\
-To display a number placeholder as a fancy placeholder, you have to use `fancy` after `%kingdoms_` So the proper format would be `%kingdoms_fancy_<placeholder>%`
+#### Fancy Placeholders
+`fancy` A placeholder that is formatted with the currency format `###.00`.
+
+#### Roman Placeholders
+`roman` A placeholder that is formatted as [roman numerals](https://en.wikipedia.org/wiki/Roman_numerals).
+These are only useful for very small numbers (1 to 4000) if they're used for lower or higher numbers the plugin will error.
 
 #### Examples:
 
-Short Placeholder | Fancy Placeholder | Value | Short Output | Fancy Output
+`%kingdoms_short_members%` - `%kingdoms_fancy_bank%` - `%kingdoms_roman_rank_priority%`
+
+Value | Short | Fancy | Roman
 --- | --- | --- | --- | ---
-`%kingdoms_short_members%` | `%kingdoms_fancy_members%` | 130 | 130 | 130
-`%kingdoms_short_bank%` | `%kingdoms_fancy_bank%` | 12330.34 | 12.3K | 12,330.34
-`%kingdoms_short_nation_kingdoms%` | `%kingdoms_fancy_nation_kingdoms%` | 42345234 | 42.3M | 42,345,234
+100 | 100 | 100 | C
+12330.34 | 12.3K | 12,330.34 | Error
+42345234 | 42.3M | 42,345,234 | Error
+
+
+___
+## Default Placeholders
+Most placeholders will depend on a certain context to get their information from. For example `%kingdoms_name%` or `%kingdoms_lore%` will need you to be in a kingdom to get its name and lore, otherwise there is no kingdom to get its name or lore. For this reason, instead of having the plugin yell at you with a big error, the concept of default placeholders come into play.
+
+If you don't have a kingdom, all the text (string) placeholder will output an empty text (no spaces) and all the number placeholders will give 0 with a few exceptions. These can be changed in `config.yml` placeholder section.
+
+___
+## Placeholder Formats
+
+Normally when you use a placeholder like `%kingdoms_name%` you get the kingdom's name or an empty text if the player doesn't have a kingdom.
+Now let's say you wanted to decorate this text and do something like `[%kingdoms_name%]` this looks great when the player has a kingdom, but it'll show `[]` for players with no kingdom.
+
+To solve this issue placeholder formats are defined in config:
+```yml
+formats:
+  brackets:
+    normal: '[%]'
+    default: ''
+  parens:
+    normal: "(%)"
+    default: ''
+```
+
+In order to use these you write `%kingdoms_name@brackets%` (with the format `%placeholder@formatname%`)
+In above `%` is a shorthand for the current placeholder.
+
+___
+## Placeholder Functions
+
+If you wanted to get the count of a specific type of structures in a land, normally you'd think that the placeholder would look something like `%kingdoms_structures_powercell_count%`, well that looks like a good guess, but the problem is that placeholders are predefined by the plugin itself. You can't _make_ a new placeholder yourself and since you can make new structure styles yourself, it'd be very inefficient for the plugin to automatically create placeholders for each of these structures.
+
+To solve this issue placeholder functions take some parameters and operate on that parameter instead.\
+Following our previous example `%kingdoms_structures_powercell_count%` is actually pretty close to the actual placeholder which is `%kingdoms_structures:count style=powercell`
+
+This format might look very weird at first, but it's really easy to understand, so let's take a look at each part.
+* `structures` is simply the placeholder name, just like all the other placeholders.
+* `:count` is saying that perform the `count` function (indicated by the colon `:`) for this placeholder. Note that the `count` function is unique to this placeholder and you can't use it with all other placeholders. For example you can't say `%kingdoms_members:count%` because there's nothing to calculate. `%kingdoms_members%` placeholder itself returns the calculated result.
+* `style=powercell` Here `style` is a parameter of `count` function and its value is `powercell` (indicated by the equals sign `=`)
+
+So the general format for placeholder functions is: `%kingdoms_<placeholder>:<function> [parameters]%`\
+Where parameters are zero or more `<parameter name>=<parameter value>`
 
 <br>
 
 ___
 # Placeholders
-If you don't have a kingdom, all the text (string) placeholder will output an empty text (no spaces) and all the number placeholders will give 0 with a few exceptions.
  
 ### Players
 Placeholder | Description
