@@ -1,3 +1,45 @@
+First let's answer what is a `placeholder` exactly since the official PlaceholderAPI plugin doesn't even have a technical definition for it. What does it mean?
+
+A `placeholder` is a simple English word, however I'll stick to its Minecraft plugin definition. A placeholder is simply a text that gets replaced by another text in a message.
+
+For example in this message `Hi, my kingdom name is %kingdoms_name%` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to.
+
+If we wanted a more technical definition of a placeholder, in its core placeholders are made out of 3 main components.\
+**Format:** `%identifier_<name>%`
+* A placeholder is always surrounded by two [percent sign](https://en.wikipedia.org/wiki/Percent_sign). Anything between these percent signs including the percent signs themselves will be replaced by something else.
+* The `identifier` which is a name to group a list of placeholders together to prevent conflicts. The identifier is always similar to the plugin name. For this plugin, KingdomsX, it's `kingdoms`
+* The name of the placeholder which is separated by an underscore from the identifier.
+
+Sometimes placeholder names are longer than just one word, like `%kingdoms_nation_kingdoms%` which are separated by underscores.\
+Almost all plugins that you use separate names with an underscore too.
+
+Note that the only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions and etc.
+
+**What do placeholders do?**\
+Almost 95% percent of the time placeholders only replace text with no side effects, but rarely they'll also have side effects.\
+Technically placeholders can do things ranging from replacing a simple text to crashing your system.
+
+**Who defines placeholders?**\
+Placeholders are defined by plugins, their behavior is also defined by plugins.
+
+**What is PlaceholderAPI?**\
+[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) is a Minecraft plugin that allows people to register and use placeholders.\
+One of the main benefits of this plugin is that it allows you to use placeholders from other plugins in other plugins. This is where the `identifier` part is important, to avoid placeholder conflicts since there are just so many plugins out there with their own placeholders.
+
+Here's a list of [placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) that you can use.
+
+There are two ways you can use placeholders defined by other plugins with this plugin. Some plugins like Kingdoms don't require any additional setup while other plugins have a separate package that PlaceholderAPI will download for you to use. For more information about downloading packages refer to [Expansion Cloud](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Expansion-cloud) guide.
+
+PlaceholderAPI will not yell at your if it finds a placeholder that doesn't know how to translate, it instead leaves it be without replacing it at all.
+Kingdoms also does the same thing, however other plugins might now.
+
+**I've seen a lot of placeholders with one word before.**
+If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, these are standalone placeholders provided by plugins themselves. PlaceholderAPI doesn't handle these placeholders. For example kingdoms has two universal standalone placeholders `%player%` and `%displaynane%`. The former just shows the player name and the later shows the player name including any rank (permission plugin) prefix/suffix.
+
+<br>
+
+___
+
 Kingdoms supports its own placeholders without needing a placeholder plugin. It supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/). You don't need to download the expansion from Papi ecloud, they're internally implemented into the plugin. The plugin's internal placeholder system is much more optimized than any other placeholder plugin, so it's technically better if you don't install these plugins when you don't need to use them.
 
 Some of these placeholders have a default value in special cases which is accessed from `config.yml` -> `default-placeholders`\
