@@ -158,6 +158,17 @@ Demote a player in your kingdom to a higher priority rank.\
 * `<player>` The player to demote.
 
 ___
+#### `/k gui`
+**Syntax:** `/k gui <name>`\
+Opens a GUI remotely with its name.
+**Options:**
+* `<gui>` The name of the GUI to open. These names are the full path relative to the `guis` folder, however since almost all GUIs that can be accessed remotely are nexus GUIs, this command can accept relative names to `guis/lang/structures/nexus` folder.
+
+**Examples:**
+* `/k gui nexus`
+* `/k gui champion-upgrades`
+
+___
 #### `/k pvp`
 By default, you can't PvP with your own kingdom members and allies due to [relations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relations) attributes.\
 What this command does is only allow you to PvP these players that you normally can't.\
@@ -507,7 +518,7 @@ Injects an amount of resource points the item you're holding is worth into the i
 **Options:**
 * `<amount>` The amount of resource points to inject into this item.
 
-**Example:** `/k admin item rp crystal`
+**Example:** `/k admin item inject 3000`
 
 ___
 #### `/k admin item`
@@ -522,3 +533,23 @@ Gives you the kingdom item with the specified name and amount.
 * `/k admin item turret arrow`
 * `/k admin item turret heatbeam 3`
 * `/k admin item structure powercell`
+
+
+___
+#### `/k admin gui`
+
+This command enables GUI mode. When the GUI mode is enabled, opening any kind container (chests, dispenser, hoppers etc) will parse that container as a GUI config. The parsed GUI will be saved as `parsed-gui-<num>.yml` in Kingdoms plugin folder. This command also uses smart analysis for stacked items or items that are meant to decorative, however it's only a great config as a start, you'll still have to change their name and lore yourself later on in the config.
+
+___
+#### `/k admin pacifism`
+**Syntax:** `/k admin pacifism <kingdom>`\
+Toggles [pacifism mode](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields) for a certain kingdom.
+**Options:**
+* `<kingdom>` The kingdom name to enable pacifism for.
+
+___
+#### `/k admin permanent`
+**Syntax:** `/k admin permanent <kingdom>`\
+Enables permanent mode for a kingdom. Permanent mode is a mode that can only be changed using this command. Permanent kingdoms are excluded from paying taxes and inactivity disbands. They're mainly used for servers that have predefined admin kingdoms without letting players create kingdoms themselves.
+**Options:**
+* `<kingdom>` The kingdom name to enable permanent mode for.
