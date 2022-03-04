@@ -476,3 +476,49 @@ The x z axis of the teleportation location is the center of the chunk and the y 
 
 You can also find the server's chunk location in the [Debug Screen](https://minecraft.gamepedia.com/Debug_screen) by pressing **F3** in-game. See this [screenshot](https://user-images.githubusercontent.com/25098093/99180794-42c90e80-26de-11eb-8ca6-11eb0db3781f.png).\
 Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize) command for getting a land's information.
+
+___
+#### `/k admin command`
+**Syntax:** `/k admin command <command>`\
+Used to display all available information for a kingdom command. Such as it's main name, parent, aliases, permission and etc.\
+This command also allows you to copy the permission name.
+**Options:**
+* `<command>` The command name without slash or /k. Command parents are also separated by spaces, but no _argument_ should be passed to them. This parameter support the command aliases.
+
+**Examples:**
+* `/k admin command show`
+* `/k admin command admin command`
+* `/k admin command admin nation disband`
+
+___
+#### `/k admin item resourcepoints`
+**Syntax:** `/k admin item resourceponts <item> [amount]`\
+Gives you a custom item that is worth a custom amount.
+**Options:**
+* `<item>` The item name defined in `resource-points.yml`
+* `[amount]` The amount of the item given or 1 by default.
+
+**Example:** `/k admin item rp crystal`
+
+___
+#### `/k admin item inject`
+**Syntax:** `/k admin item inject <amount>`\
+Injects an amount of resource points the item you're holding is worth into the item. You can convert this item back to resource points of the specified amount from the resource points converter. Note that the injected amount is for per item. This injected amount will persist even if the plugin disabled, although you can't do anything with it.
+**Options:**
+* `<amount>` The amount of resource points to inject into this item.
+
+**Example:** `/k admin item rp crystal`
+
+___
+#### `/k admin item`
+**Syntax:** `/k admin item <turret | structure> <style> [amount]`\
+Gives you the kingdom item with the specified name and amount.
+**Options:**
+* `<turrets | structures>` Whether the item is going to be a turret or a structure.
+* `<style>` The style name of this kingdom item which is the same name of the config file for turrets in `Turrets` folder and the structure section name of structures in `structures.yml`
+* `[amount]` The amount of the item given or 1 by default.
+
+**Examples:** 
+* `/k admin item turret arrow`
+* `/k admin item turret heatbeam 3`
+* `/k admin item structure powercell`
