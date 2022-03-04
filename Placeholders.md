@@ -33,7 +33,7 @@ There are two ways you can use placeholders defined by other plugins with this p
 PlaceholderAPI will not yell at your if it finds a placeholder that doesn't know how to translate, it instead leaves it be without replacing it at all.
 Kingdoms also does the same thing, however other plugins might now.
 
-**I've seen a lot of placeholders with one word before.**
+**I've seen a lot of placeholders with one word before.**\
 If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, these are standalone placeholders provided by plugins themselves. PlaceholderAPI doesn't handle these placeholders. For example kingdoms has two universal standalone placeholders `%player%` and `%displaynane%`. The former just shows the player name and the later shows the player name including any rank (permission plugin) prefix/suffix.
 
 <br>
@@ -65,7 +65,7 @@ These are only useful for very small numbers (1 to 4000) if they're used for low
 `%kingdoms_short_members%` - `%kingdoms_fancy_bank%` - `%kingdoms_roman_rank_priority%`
 
 Value | Short | Fancy | Roman
---- | --- | --- | --- | ---
+--- | --- | --- | ---
 100 | 100 | 100 | C
 12330.34 | 12.3K | 12,330.34 | Error
 42345234 | 42.3M | 42,345,234 | Error
