@@ -48,7 +48,7 @@ ___
   * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate-expression) command.
   * They support integers, decimals and hexadecimals.
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
-  * Some options rarely support equations for time formats. In these equations you can represent the time by surrounding with square brackets. E.g. `lvl * [1 day]`
+  * Some options rarely support equations for time formats. In these equations you can represent the time by surrounding it with square brackets. E.g. `lvl * [1 day]`
   * **Special Functions:**
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
     * **randInt(min, max)** Get a random integer number between the given minimum and the maximum numbers.
@@ -93,6 +93,30 @@ The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action
   * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `url:`
 
 **Example:** `@&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
+
+There's another form of complex messages supported in the language file. If one of the language entries is a _section_ instead of just _text_, you'll be able to benefit from several features:
+```yml
+# before
+message-entry: "@Hello I'm a normal complex message"
+
+# after
+message-entry:
+  # Sound played to the player when the message is sent.
+  sound: BLOCK_NOTE_BLOCK_BASS, 1, 1
+
+  # Actionbar shown to the player for a short period of time ~3 seconds
+  actionbar: "I support colors and placeholders too."
+
+  # Refer to titles section below to learn how these work.
+  titles:
+    title: "I support colors and placeholders as well"
+    subtitle: "Me too"
+    fade-in: 30
+    stay: 15
+    fade-out: 30
+
+  message: "I'm a complex message, but notice how I don't need the @ anymore to be counted as one"
+```
 
 Complex messages also have a feature called **color backreferences**.\
 Imagine you have a message like this
