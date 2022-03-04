@@ -2,10 +2,10 @@ First let's answer what is a `placeholder` exactly since the official Placeholde
 
 A `placeholder` is a simple English word, however I'll stick to its Minecraft plugin definition. A placeholder is simply a text that gets replaced by another text in a message.
 
-For example in this message `Hi, my kingdom name is %kingdoms_name%` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to.
+For example in this message `My kingdom's name is %kingdoms_name%.` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to.
 
-If we wanted a more technical definition of a placeholder, in its core placeholders are made out of 3 main components.\
-**Format:** `%identifier_<name>%`
+If we wanted a more technical definition of a placeholder, in its core placeholders are made out of at least 3 main components.\
+**Format:** `%<identifier>_<name>%`
 * A placeholder is always surrounded by two [percent sign](https://en.wikipedia.org/wiki/Percent_sign). Anything between these percent signs including the percent signs themselves will be replaced by something else.
 * The `identifier` which is a name to group a list of placeholders together to prevent conflicts. The identifier is always similar to the plugin name. For this plugin, KingdomsX, it's `kingdoms`
 * The name of the placeholder which is separated by an underscore from the identifier.
@@ -40,10 +40,7 @@ If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, t
 
 ___
 
-Kingdoms supports its own placeholders without needing a placeholder plugin. It supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/). You don't need to download the expansion from Papi ecloud, they're internally implemented into the plugin. The plugin's internal placeholder system is much more optimized than any other placeholder plugin, so it's technically better if you don't install these plugins when you don't need to use them.
-
-Some of these placeholders have a default value in special cases which is accessed from `config.yml` -> `default-placeholders`\
-For example `%kingdoms_name%` will return the default value of the player is not in a kingdom. Or `%kingdoms_territory%` will return the default value if the land is not owned by any kingdom.
+Kingdoms supports its own placeholders without needing a placeholder plugin. It supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/). You don't need to download the expansion from Papi ecloud, they're internally implemented into the plugin. The plugin's internal placeholder system is much more optimized than any other placeholder plugin, so it's technically better if you don't install these plugins when you don't need to use them, however the core syntax still remains the same.
 
 ## Placeholders Modifiers
 Kingdoms has a very unique feature for showing numeric placeholders. These features can also be used via PlaceholderAPI.\
