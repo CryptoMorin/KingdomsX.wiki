@@ -111,7 +111,14 @@ This format might look very weird at first, but it's really easy to understand, 
 * `style=powercell` Here `style` is a parameter of `count` function and its value is `powercell` (indicated by the equals sign `=`)
 
 So the general format for placeholder functions is: `%kingdoms_<placeholder>:<function> [parameters]%`\
-Where parameters are zero or more `<parameter name>=<parameter value>`
+Where parameters are zero or more `<parameter name>=<parameter value>` separated by commas.
+
+Additionally instead of specifically writing the parameter name, you can separate them in the position they appear without the function name only if the placeholder has one function.\
+**Format:** `%kingdoms_<placeholder> <parameters>%`
+**<parameter>** = zero or more `<parameter value>` separated by commas.
+E.g. `%kingdoms_structures powercell%` - `%kingdoms_top 1 max_members%`
+
+How do I know the position these arguments appear in? Check the parameters in this guide!
 
 <br>
 
@@ -154,6 +161,7 @@ Placeholder | Description
 `%kingdoms_name%` | Your kingdom name.
 `%kingdoms_lore%` | Your kingdom lore that can be set and removed using [/k lore](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-lore)
 `%kingdoms_tag%` | Your kingdom tag that can be set and removed using [/k tag](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tag)
+`%kingdoms_top_position%` | Your kingdom's position in [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) leaderboard.
 `%kingdoms_members%` | Your kingdom members count.
 `%kingdoms_max_members%` | Your kingdom max members count.
 `%kingdoms_online_members%` | Your kingdom online members count.
@@ -166,6 +174,7 @@ Placeholder | Description
 `%kingdoms_home%` | Your kingdom home location.
 `%kingdoms_nexus%` | Your kingdom nexus location.
 `%kingdoms_lands%` | Your kingdom land count.
+`%kingdoms_avg_lands_distance%` | The average distance of your lands from your nexus or home (in order or 0 if none is set) This placeholder is mostly useful for taxes.
 `%kingdoms_kingdom_power%` | Your kingdom's total power.
 `%kingdoms_max_lands%` | Kingdom max land count.
 `%kingdoms_shield_since%` | Time that you activated your kingdom shield.
@@ -178,6 +187,10 @@ Placeholder | Description
 `%kingdoms_server_kingdom_tax%` | The amount of money your kingdom has to pay to server for taxes.
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
+`%kingdoms_structures_total%` | Total number of structures in kingdom.
+`%kingdoms_turrets_total%` | Total number of structures in kingdom.
+`%kingdoms_structures:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_structures powercell%`
+`%kingdoms_turrets:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_turrets arrow%`
 
 ___
 ### Nations
@@ -214,4 +227,4 @@ These placeholders can be used with no context. They don't require a player, kin
 
 Placeholder | Description
 --- | ---
-`%kingdoms_top_<number>_<placeholder>` | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<number>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top_5_name%` would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot.
+`%kingdoms_top:at pos=<position> of=<placeholder>%` | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top 5 name%` would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot.
