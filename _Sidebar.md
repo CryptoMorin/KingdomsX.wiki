@@ -16,9 +16,8 @@
   * [Kingdoms](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms)
   * [Nations](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations)
 * [Config](https://github.com/CryptoMorin/KingdomsX/wiki/Config)
-  * [Main](https://github.com/CryptoMorin/KingdomsX/wiki/Config#main)
   * [Language File](https://github.com/CryptoMorin/KingdomsX/wiki/Config#language-file)
-  * [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis)
+  * [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs)
 
 # Advanced
 * [Protection Signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection-Signs)
