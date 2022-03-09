@@ -29,6 +29,11 @@ To take away the default permissions given to players, you have to give them a n
 For example, to take **kingdoms.command.home** permission using [LuckPerms](https://github.com/lucko/LuckPerms/wiki/Command-Usage:-Permission#lp-usergroup-usergroup-permission-set-node-truefalse-context), you need to do **/lp group \<group> permission set kingdoms.command.home false** (which in LuckPerms context, the group is **default** in most cases)
 Please only use this if you want to disable the command for a certain group. If you want to completely remove a command go to `commands.yml`config.
 
+If you don't have permissions by default, it's possible that:
+* You negated `*` or `kingdoms.*` permission from the default group.
+* You turned off [Bukkit default permissions](https://luckperms.net/wiki/Configuration#apply-bukkit-default-permissions) for LuckPerms.
+* Your permission plugin doesn't support default groups.
+
 ### Admin Mode
 The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements such as the resource points or money needed for something, or the blacklisted/whitelisted names. This mode will even bypass some limitations that **even opped players can't**.\
 [/k admin toggle](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-toggle) will toggle admin mode and you'll be able to access all the kingdom permissions.\
