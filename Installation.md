@@ -5,10 +5,19 @@ Installing the plugin is quite easy. It's the same as any other plugin. It doesn
 
 <br>
 
+### System Requirements
+Kingdoms tend to sacrifice memory for performance, so you need at least 1GB for a medium-sized server (around ~100 players).\
+The only resource-intense system that kingdoms has is turrets. The plugin tries its best to make turrets as fast as possible, however due to the single-threaded nature of Minecraft Java edition, it has its own limits for old CPUs.
+
+**Note:** These numbers are just estimates and they're given regardless of your server version and other plugins.
+
 ### Setup
 Kingdoms default settings are designed in a way that most owners would prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) as well.\
 The plugin is pretty much just Plug and Play for the latest Minecraft version. It might need a few tweaks for older versions as not all features are available in older versions.\
 Each config option is explained in its file, join the discord server if you have any questions.
+
+It is important to disable certain features that you want to disable before publishing your server since disabling them after the plugin started to save players data can cause errors or even data corruptions.\
+One example is that you can't disable a structure/turret type (or more technically referred to as a "style") since they're already placed and removing them doesn't remove the block or hologram from the world and the plugin will start yelling at you because it doesn't know how to handle them.
 
 ### Reloading
 <ins>**NEVER use /reload command or PlugMan**</ins>\
