@@ -99,7 +99,9 @@ This can be done by going to `claims.yml` and modifying the `max-claims` option.
 
 Here's a quick rundown of how the calculation is done, using a kingdom with two players in it and the default equation as an example:
 ```yaml
-max-claims: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms_max_lands_modifier% + max_claims"
+max-claims:
+  # Worlds can have different limits, "default" is used for any world name that is not specified here.
+  default: "((%kingdoms_members% + %kingdoms_nation_kingdoms%) * 5) + %kingdoms_max_lands_modifier% + max_claims"
 ```
 * `%kingdoms_members%` = `2`, since we only have two members in the kingdom.
 * `%kingdoms_nation_kingdoms%` = `0`, as we're not in a nation.
