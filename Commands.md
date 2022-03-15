@@ -408,7 +408,8 @@ ___
 Toggle chat spy. Spies are able to see private channels of other kingdoms (kingdoms, ally and truce chats) and they also see all ranged channels automatically.
 
 ___
-#### `/k admin sound <sound> [volume] [pitch]`
+#### `/k admin sound`
+**Syntax:** `/k admin sound <sound> [volume] [pitch]`\
 Test sound names before using them in the config.
 You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about how Minecraft sounds work.\
 **Options:**
@@ -417,13 +418,15 @@ You can read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config) about 
 * `[pitch]` The pitch of the sound.
 
 ___
-#### `/k admin test <message>`
+#### `/k admin test`
+**Syntax:** `/k admin test <message>`\
 Test the unique features of the plugin [message system](https://github.com/CryptoMorin/KingdomsX/wiki/Config) before using it in the config. Note that some of these features will not work for normal chat formatting. This command is special and will format the message in a way to make some special features such as the line breaks to work.\
 **Options:**
 * `<message>` The message to display. Supports line breaks, complex messages, hex color codes and etc...
 
 ___
-#### `/k admin hologram <radius>`
+#### `/k admin hologram`
+**Syntax:** `/k admin hologram <radius>`\
 Remove bugged structure and turret holograms for any reason (such as server crashes) in a radius.
 This won't affect armorstands or holograms that are not markers (you don't really need to understand what a marker hologram is).\
 **Options:**
@@ -438,8 +441,9 @@ ___
 Toggles [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode).
 
 ___
-#### `/k admin evaluate <expression>`
-Evaluates an expression using the math engine. You can read about how the math engine works [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math-equations).\
+#### `/k admin evaluate`
+**Syntax:** `/k admin evaluate <expression>`\
+Evaluates an expression using the math compiler. You can read about how the math engine works [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math-equations). The math compiler has a robust hint system already, but this command will give even more detailed hints for what you're trying to do. It'll also provide a temporary environment so you can test your equations before deploying them on your server's config.
 **Options:**
 * `<expression>` The expression to evaluate.
 
