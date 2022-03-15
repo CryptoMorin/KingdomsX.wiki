@@ -50,7 +50,7 @@ ___
     * `^` in computers usually refer to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
     * They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
   * Placeholder support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations.
-  * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate-expression) command.
+  * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate) command.
   * They support integers, decimals and hexadecimals.
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
   * Some options rarely support equations for time formats. In these equations you can represent the time by surrounding it with square brackets. E.g. `lvl * [1 day]`
@@ -68,6 +68,40 @@ ___
     * `>` Bitwise Binary Right Shift Operator `>>`
     * `<` Bitwise Binary Left Shift Operator `<<`
     * `$` Bitwise Shift Right Zero Fill Operator `>>>`
+
+When we say a [math equation](https://en.wikipedia.org/wiki/Equation) you'll normally expect to see something like the common [Quadratic equation](https://en.wikipedia.org/wiki/Quadratic_equation) or a simpler [Polynomial equation](https://en.wikipedia.org/wiki/Polynomial) such as `x + 3 = 10` (which would be `x = 10 - 3`), but in configs, the core concept is represented a little differently.
+
+Let's say there's an option for the max number of members that can join your kingdom.
+```yml
+max-members: 10
+```
+
+Obviously this doesn't look really fun because a kingdom can only have 10 members no matter how big it is, so for this option, we're going to spice things up a little and use a math expression. So how would we write this? We can use the [%kingdoms_max_members%](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) placeholder as our variable that the equation is going to be solved for and `%kingdoms_lands%` as a factor for the equation. Let's say we want kingdoms to have `2 members` for every `one land` that they claimed.
+```yml
+max-members: %kingdoms_max_members% = %kingdoms_lands% * 2
+```
+
+While this looks logical, it's just redundant. If you look at the option name, it's already named `max-members` so it's like you're writing
+```hs
+maxMembers = maxMembers = lands * 2
+```
+
+if this were on paper, so the important point is that **the option name itself is the variable that we're solving**. We can rewrite this as:
+```yml
+max-members: %kingdoms_lands% * 2
+```
+
+Now if we wanted to get a little more advanced and say we want to cap this value at 50 members, we can use the function feature.
+```yml
+max-members: min(%kingdoms_lands% * 2, 50)
+```
+
+Now even if a kingdom claimed 100 lands (`100 * 2 = 200`) they'll only have 50 max members, because that's what the `max()` function is doing.\
+[Functions](https://en.wikipedia.org/wiki/Function_(mathematics)) are just like normal math functions `f(x)` the only difference is that their name is a little more obvious.
+
+`min(x, y)` function is really simple. It says I'll take both `x` and `y` inputs and give you the minimum of the two values as the output. So for example `min(3, 1)` gives you `1` obviously because `1 < 3`
+
+The plugin provides a lot more operators and functions that you can use, but most of the time you don't need to use them all.
 
 ___
 ### 1.16 Hex Colors
