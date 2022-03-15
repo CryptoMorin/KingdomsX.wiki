@@ -18,6 +18,11 @@ Command options (arguments) are either in **<>** or **[]**
 The parameter names that are possible to be used in that specific parameter, are separated with **/** (e.g. `<first/second/third/...>`)\
 All these rules mostly follow the [official Minecraft command syntax](https://minecraft.fandom.com/wiki/Commands#Command_guide).
 
+## Tab Completion
+When you're writing a command such as `/k cla` you'll notice that the plugin will suggest a few commands with a small box above your chat box. To use one of the suggested commands, you can use the [Tab key](https://en.wikipedia.org/wiki/Tab_key) to navigate through this list and select one of the suggestions without writing the full command yourself. The plugin takes advantage of the new Minecraft command system and provides a very smart tab completion system. Unlike other plugins, this plugin will go through multiple analysis of your message and suggest the best matches that it can find. This robust system saves your players from going through the help page one by one just to find a command.
+
+This system also works with translated commands and removes any duplicated suggestions.
+
 <br>
 
 ___
@@ -443,7 +448,7 @@ Toggles [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#a
 ___
 #### `/k admin evaluate`
 **Syntax:** `/k admin evaluate <expression>`\
-Evaluates an expression using the math compiler. You can read about how the math engine works [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math-equations). The math compiler has a robust hint system already, but this command will give even more detailed hints for what you're trying to do. It'll also provide a temporary environment so you can test your equations before deploying them on your server's config.
+Evaluates an expression using the math compiler. You can read about how the math engine works [here](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math-equations). The math compiler has a robust hint system already, but this command will give even more detailed hints for what you're trying to do. It'll also provide a temporary environment so you can test your equations before deploying them on your server's config. It also has a really advanced tab completion system that works with different math components.
 **Options:**
 * `<expression>` The expression to evaluate.
 
