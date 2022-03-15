@@ -86,7 +86,7 @@ While this looks logical, it's just redundant. If you look at the option name, i
 maxMembers = maxMembers = lands * 2
 ```
 
-if this were on paper, so the important point is that **the option name itself is the variable that we're solving**. We can rewrite this as:
+if this was on paper, so the important point is that **the option name itself is the variable that we're solving**. We can rewrite this as:
 ```yml
 max-members: %kingdoms_lands% * 2
 ```
@@ -96,7 +96,7 @@ Now if we wanted to get a little more advanced and say we want to cap this value
 max-members: min(%kingdoms_lands% * 2, 50)
 ```
 
-Now even if a kingdom claimed 100 lands (`100 * 2 = 200`) they'll only have 50 max members, because that's what the `max()` function is doing.\
+Now even if a kingdom claimed 100 lands (`100 * 2 = 200`) they'll only have 50 max members, because that's what the `min()` function is doing.\
 [Functions](https://en.wikipedia.org/wiki/Function_(mathematics)) are just like normal math functions `f(x)` the only difference is that their name is a little more obvious.
 
 `min(x, y)` function is really simple. It says I'll take both `x` and `y` inputs and give you the minimum of the two values as the output. So for example `min(3, 1)` gives you `1` obviously because `1 < 3`
