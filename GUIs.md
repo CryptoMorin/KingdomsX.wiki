@@ -33,13 +33,13 @@ message: Text # The message sent to the player when this item is clicked.
 can-take: Boolean # If this item can be taken out of the GUI by the player.
 
 # The position(s) of the item.
-slot:  Number   ; 0 - 54
+slot:   Number  ; 0 - 54
 slots: [Number] ; 0 - 54 # When this option is used, the same item will be placed in multiple slots.
-posx: Number ; 1 - 9
-posy: Number ; 1 - 6
+posx:   Number  ; 1 - 9
+posy:   Number  ; 1 - 6
 
-alias Sound:   # https://github.com/CryptoMorin/KingdomsX/wiki/Config
-alias Command: # https://github.com/CryptoMorin/KingdomsX/wiki/Config
+alias Sound:   for Text # https://github.com/CryptoMorin/KingdomsX/wiki/Config
+alias Command: for Text # https://github.com/CryptoMorin/KingdomsX/wiki/Config
 ```
 
 #### Conditional
