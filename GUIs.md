@@ -35,7 +35,8 @@ Currently this evaluator only supports numbers.\
 Supported operations:
 Symbol | Description
 --- | ---
-`==` | Checks if two numbers are equal. (You could also use `=`, but `==` is conventional.
+`!` | Negation. E.g. `!test` will be `false` if `test` is `true` and vice versa.
+`==` | Checks if two numbers are equal.
 `!=` | Checks if two numbers are _not_ equal.
 `>` | Checks if a number is greater than a number.
 `<` | Checks if a number is less than a number.
