@@ -21,11 +21,26 @@ These options are used under the item names which are under `options` entry of G
 All the text options in items support color codes and placeholders.\
 Some people might find the following information hard to understand. If you have a question for any options below, ask me.
 
-* `sound:` The sound played when this item is clicked.
-* `commands:` The commands executed when this item is clicked.
-* `message:` The message sent to the player when this item is clicked.
-* `can-take:` **true** or **false**. If this item can be taken out of the GUI by the player.
-* `slots/posx,posy/slot:` The position(s) of the item. When using `slot`, you need to count the slots of the GUI from top to bottom and left to right and then subtract that number by one. When using `posx` and `posy` You just need to know the exact position in the GUI. When using `slots` it's the same as `slot`, but you can put the item in multiple slots with the same properties and actions. `slots: [34, 35, 36, 37]`
+For the general options used to create items which is even used outside of GUIs, refer to [this](https://github.com/CryptoMorin/XSeries/wiki/XItemStack/) documentation.
+
+Other options that are specific to GUIs:
+
+```rb
+condition: Text # Refer to the section below for more information.
+sound: Sound # The sound played when this item is clicked.
+commands: [Command] # The commands executed when this item is clicked.
+message: Text # The message sent to the player when this item is clicked.
+can-take: Boolean # If this item can be taken out of the GUI by the player.
+
+# The position(s) of the item.
+slot:  Number   ; 0 - 54
+slots: [Number] ; 0 - 54 # When this option is used, the same item will be placed in multiple slots.
+posx: Number ; 1 - 9
+posy: Number ; 1 - 6
+
+alias Sound:   # https://github.com/CryptoMorin/KingdomsX/wiki/Config
+alias Command: # https://github.com/CryptoMorin/KingdomsX/wiki/Config
+```
 
 #### Conditional
 GUI items use a simple logical-relational evaluator to change item appearance depending on a condition.
