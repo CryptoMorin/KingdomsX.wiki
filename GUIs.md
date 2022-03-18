@@ -44,9 +44,8 @@ alias Command: for Text # https://github.com/CryptoMorin/KingdomsX/wiki/Config
 
 #### Conditional
 GUI items use a simple logical-relational evaluator to change item appearance depending on a condition.
-You can change the entire item property by using `condition` option and putting each under a custom condition name. You can also use conditions for sounds, slots and messages.
+You can certain item properties by using `condition` option and putting each under a custom condition name.
 
-Currently this evaluator only supports numbers.\
 Supported operations:
 Symbol | Description
 --- | ---
@@ -64,19 +63,21 @@ Example:
 ```yml
 options:
   hello:
+
+    # Options defined outside of conditional options are inherited.
+    # So for example if the lore doesn't change in below situations,
+    # you can write it here once instead of writing it twice or more.
+    lore: "This option disables\nsomething somewhere"
+   
     # Note that "activated" and "else" are just normal names that have no effects.
     # The last condition which is always used if none of the conditions above it were met, is named "else" most of the times.
     activated:
       condition: "%kingdoms_members% > 10 && %kingdoms_members% < 20"
       name: "&2Activated"
       material: GREEN_WOOL
-    else:
-      # We use true here because if the previous condition wasn't met,
-      # there is no need for us to use "%kingdoms_members% <= 10" here.
-      condition: true
+    else: # You should use this name as well, it might be problematic in future versions.
+      # Note that there's no "condition" option here. There is no need for us to use "%kingdoms_members% <= 10" here.
+      # Omitting the condition will automatically default to always match.
       name: "&4Disabled"
       material: RED_WOOL
-      sound:
-        "%kingdoms_members% <= 5": BLOCK_ANVIL_FALL
-        "true": BLOCK_ANVIL_BREAK
 ```
