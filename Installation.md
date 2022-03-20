@@ -36,7 +36,7 @@ New language options will be added automatically to your language file, for othe
 You could however update your config manually by checking the [version history of configs](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources) or you could also use a file difference checker tool such as [diffchecker](https://www.diffchecker.com/) to compare your config to the latest version. There are plans to automate this process.
 
 ### Uninstallation
-Kingdoms plugin can be removed from your server safely, however the turret and structure blocks and holograms will stay in the world.\
+Kingdoms plugin can't be removed from your server safely if structures or turrets are used. The turret and structure blocks and holograms will stay in the world.\
 So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
 
 If you for some reasons dismissed this warning or wanted to reuse the same world, you have to remove all structures and turrets one by one and remove their hologram by standing near them and using [/k admin hologram](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-hologram) command. For example `/k admin hologram 5`
