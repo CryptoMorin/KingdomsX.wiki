@@ -11,7 +11,7 @@ The only resource-intense system that kingdoms has is turrets. The plugin tries 
 
 ### Setup
 Kingdoms default settings are designed in a way that most owners would prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) as well.\
-The plugin is pretty much just Plug and Play for the latest Minecraft version. It might need a few tweaks for older versions as not all features are available in older versions.\
+The plugin is pretty much just Plug and Play for the latest Minecraft version. It might need a few tweaks for older versions as not all features are available in older versions. Not doing so can even result in errors.\
 Each config option is explained in its file, join the discord server if you have any questions.
 
 Note that kingdoms does not have any dependencies or any official add-ons. All the features in the plugin are included in the main JAR. It does support a few other plugins, but these are merely for compatibility and doesn't directly make any new features available for Kingdoms plugin itself.
@@ -38,6 +38,8 @@ You could however update your config manually by checking the [version history o
 ### Uninstallation
 Kingdoms plugin can be removed from your server safely, however the turret and structure blocks and holograms will stay in the world.\
 So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
+
+If you for some reasons dismissed this warning or wanted to reuse the same world, you have to remove all structures and turrets one by one and remove their hologram by standing near them and using [/k admin hologram](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-hologram) command. For example `/k admin hologram 5`
 
 <br>
 
