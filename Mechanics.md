@@ -67,7 +67,12 @@ Previously each land could only have a single structure, but now you can have mu
   * If all negative, build a flying [slime plane](https://minecraft.gamepedia.com/Tutorials/Flying_machines).
 * **Extractor:** Produces resource points over time with a maximum capacity.
 * **Outpost:** Buy different items using resource points and access your nexus remotely.
-* **Warp Pad:** Teleport to all the different structures in your kingdom. Each warp pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram.
+
+### Warp Pad
+Teleport to all the different structures in your kingdom. Each Warp Pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram. They require `fuel` to teleport players around. You can refill a Warp Pad by throwing `coals` at it. Each coal gives you `30` fuel.
+
+The amount of fuel required to teleport to another structure depends on its distance from the Warp Pad (it's half of the amount of blocks between the two structure). So for example, teleporting to a structure right next to the Warp Pad doesn't cost that much, but teleporting to a structure hundreds of chunks away can be quite expensive.\
+Structures in other worlds are given a special price of `300` fuel.
 
 ### Regulator
 Manage various things in your land. These are divided into several sections. One common misunderstanding with regulators is that they're not **kingdom-wide**, they only affect the current [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that they're placed in. This means that for example disabling mob spawning, will only disable mob spawning in the land that the regulator was placed in. Mobs can still summon from surrounding lands and come to the regulator land.
