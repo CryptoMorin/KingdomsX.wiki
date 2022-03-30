@@ -46,8 +46,8 @@ ___
 # Other Permissions
 Permission | Description
 ---- | ----
-`kingdoms.commands.bypass.cooldown.<command>` | Bypass cooldown of a specific command.
-`kingdoms.commands.bypass.disabled-worlds.<command>` | Bypass disabled worlds for a certain command.
+`kingdoms.command.<command>.bypass.cooldown` | Bypass cooldown of a specific command.
+`kingdoms.command.<command>.bypass.disabled-worlds` | Bypass disabled worlds for a certain command.
 `kingdoms.land.build.place` | Place blocks in other kingdom's lands.
 `kingdoms.land.build.break` | Break blocks in other kingdom's lands.
 `kingdoms.land.interact` | Interact and use blocks in other kingdom's lands.
