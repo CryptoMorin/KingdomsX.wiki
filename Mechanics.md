@@ -58,7 +58,7 @@ Note that unlike soldiers, kingdom guards will not spawn if even a single guard 
 
 # Structures
 Structures are stationary blocks that provide different functions in kingdoms.\
-Each land can only have one single structure. Kingdom and nation nexus is also considered a structure. Having multiple structures (for certain structures only) is a planned feature.
+Previously each land could only have a single structure, but now you can have multiple. Note that a single land still cannot contain both kingdom and nation nexus.
 
 * [**Nexus:**](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus) The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using (/k nexus)[https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus] command. Related config settings for nexus can be found in `config.yml` -> `nexus`
 * **Powercell:** Protects 3x3 lands around the powercell land. Which means invaders will have to invade powercell lands before invading the 3x3 lands around them (if they're claimed).
@@ -68,8 +68,25 @@ Each land can only have one single structure. Kingdom and nation nexus is also c
 * **Extractor:** Produces resource points over time with a maximum capacity.
 * **Outpost:** Buy different items using resource points and access your nexus remotely.
 * **Warp Pad:** Teleport to all the different structures in your kingdom. Each warp pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram.
-* **Regulator:** Manage various things in your land, such as mob and animal spawning, explosions, turret ammo auto refill, which players can interact with what type of block and etc...
-* **Siege Cannon:** Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting an iron block in the structure's GUI. Players must sit on the cannon thru the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
+
+### Regulator
+Manage various things in your land. These are divided into several sections. One common misunderstanding with regulators is that they're not **kingdom-wide**, they only affect the current [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that they're placed in. This means that for example disabling mob spawning, will only disable mob spawning in the land that the regulator was placed in. Mobs can still summon from surrounding lands and come to the regulator land.
+
+**Rules:**
+* Disable Mob Spawning: Disables mob spawning in certain situations (only natural spawns, lightnings and silverfishes), therefore this does not disable plugin-spawned mobs such as Kingdoms' guards, soldiers and champions.
+* Disable Animal Spawning: The same situations as above apply.
+* Disable Turrets: To temporary allow any players to enter the land without getting hurt.
+* Allow Explosions: Normally this is disallowed because of Misc upgrades.
+* Auto Fill Turrets: Automatically fills the turrets ammo fully with the cost specified for the full refill in each turret's config. Note that this only activates once the turrets hits 0 ammo and only if the kingdom has enough resource points to afford the costs.
+
+**Attributes:**
+Allows certain players outside of your kingdom to manage things inside this land regardless of relationship attributes.
+
+**Interactions:**
+Allows certain players outside of your kingdom to interact with certain blocks in this land regardless of relationship attributes.
+
+### Siege Cannon 
+Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting an iron block in the structure's GUI. Players must sit on the cannon thru the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
 You can also right-click anywhere while sitting on a cannon to open the structure's GUI for convenience.
 The cannon will tell you about the situation of the land that it hit. Hitting anywhere in a land that belongs to a kingdom will reduce that kingdom's shield by `10mins`. Cannons have a `10 second` shooting cooldown.\
 Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade. However, these cannons cannot break `powercells` and `nexus` structures, and are also intentionally effective for friendly lands — meaning that you could destroy your own land. 
@@ -79,7 +96,8 @@ ___
 <br>
 
 # Turrets
-Turrets are stationary blocks that shoot mobs or heal allies inside and outside of the land within a specific range. They're custom and you can make your own turrets with your own settings and levels in the `Turrets` folder.\ They can only be placed on specific blocks. Namely fences and wall blocks. Although you can technically place them on these blocks and break them again and the turret will continue to function properly. They're cosmetic, it's not intended to be a restrictive measure for turrets, it'd cause lag in some situations.\
+Turrets are stationary blocks that shoot mobs or heal allies inside and outside of the land within a specific range. They're custom and you can make your own turrets with your own settings and levels in the `Turrets` folder.\
+They can only be placed on specific blocks. Namely fences and wall blocks. Although you can technically place them on these blocks and break them again and the turret will continue to function properly. They're cosmetic, it's not intended to be a restrictive measure for turrets, it'd cause lag in some situations.\
 Turrets are known to be laggy in Kingdoms, so try to keep the usage low. They need ammo to be able to shoot. You can purchase ammo by right-clicking on the turret. They can also be upgraded to increase their range, damage and etc.
 
 I also recommend checking out [Battle Drones](https://www.spigotmc.org/resources/81850/) a really cool plugin similar to turrets, but they fly around like your pet.
