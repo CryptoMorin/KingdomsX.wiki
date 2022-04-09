@@ -13,6 +13,7 @@ Kingdoms plugin is technically free. You can get a free copy from the Discord se
 The only reason it's not free on Spigot is to avoid people who do not read descriptions/wikis and those who leave misleading reviews blindly without asking for support or asking for unreasonable features.\
 You can consider this as a way of donating to me. The discord versions and the spigot versions have <ins>**no difference**</ins> whatsoever.\
 People who did not buy the plugin will not get any sort of prioritization and there will be no discrimination in how they're treated or given support. Do not misunderstand this statement. It's not "Thank you for buying, now fuck off", it's merely saying there's no discrimination between people who bought the plugin and people who didn't. You'll be given equal support, feature acceptance and bug fix priorities.
+
 Some people might say it deserves to be premium because of its quality, however I'm having some issues with PayPal, so even the money that comes from you buying the plugin on Spigot doesn't go to my wallet, but don't worry, the money goes to the right place.\
 I will not add people manually to Spigot's plugin buyer list for any reason.\
 Just telling me that you enjoy the plugin really motivates me even more to keep improving it with new features.
