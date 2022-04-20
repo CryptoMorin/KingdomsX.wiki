@@ -109,6 +109,21 @@ Kingdoms plugin is heavily optimized and provides different options to adjust it
 It has a really easy API to use that everyone with basic Java knowledge can use most of its features.\
 Support isn't 24/7, but I can assure you that you can get a response quickly in the discord server. We're trying to keep the community friend without any toxicity.
 
+# Auto Config Updater
+Kingdoms is the first Minecraft plugin that automatically updates configs while keeping comments.\
+This also _tries_ to keep the original format of the values given to options:
+```
+# It distinguishes between these and keeps their format
+option: hello
+option: 'hello'
+option: "Hello"
+```
+But this is not always the case.
+
+The only downside of this feature is that **it does not keep the comments that you added yourself** because it simply doesn't know whether the comments you added yourself were removed as a result of being obsolete from the previous version or if you wanted to keep it here.
+
+This system will not touch GUIs at all, because GUIs are completely customizable and the plugin can't know whether a new option that was added in a new update was removed by you manually or not.
+
 # Feature Cycles
 Kingdoms suggestions are added to the plugin in a specific order. Most suggestions are discussed and pinned in the discord server, but these features will not be added gradually to the plugin.
 
