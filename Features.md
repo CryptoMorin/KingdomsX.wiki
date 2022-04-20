@@ -97,6 +97,13 @@ Similar to KoTH (King of The Hill) plugins, but specifically made for kingdoms w
 The plugin attempts to provide the best options for popular plugins such as LuckPerms and Dynmap.\
 Especially Dynmap that has a very powerful config to customize your server. Kingdoms can choose their own flag and kingdom color.
 
+# Compilers
+Kingdoms is the first Minecraft plugin that runs on "compilers". This means that it has built-in systems that validate and optimize configuration settings during server startup. This has two significant advantages.
+
+When settings are validated during server startup, it'll warn you in the console if settings are using an invalid value or even fail to load the plugin completely for crucial options. This helps server owners to identify most issues before players encounter them. Some of these validations are strict and server owners might not like them. This validation can sometimes even help owners and give them hints on how they can solve the problem.
+
+Validating settings during server startup allows the plugin to heavily optimize options being used. For example turrets use math equations for most of them options. If the equation is parsed by the plugin every time, it can slow down things a lot.
+
 # Others
 Kingdoms plugin is heavily optimized and provides different options to adjust its behaviour for big servers.\
 It has a really easy API to use that everyone with basic Java knowledge can use most of its features.\
