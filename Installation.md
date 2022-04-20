@@ -8,6 +8,7 @@ Installing the plugin is quite easy. It's the same as any other plugin. It doesn
 - **Hardware:** Kingdoms tend to sacrifice memory for performance, so you need at least 1GB for a medium-sized server (around ~100 players).\
 The only resource-intense system that kingdoms has is turrets. The plugin tries its best to make turrets as fast as possible, however due to the single-threaded nature of Minecraft Java edition, it has its own limitations for old/low-budget CPUs.\
 **Note:** These numbers are just estimates and they're given regardless of your server version and other plugins.
+- **Clients:** The plugin is supposed to work with all modded clients, but if for some reason, somehow, the plugin didn't work on modded clients, but it did work on the official non-modded client, you'll have to report this issue to the client devs.
 
 ### Setup
 Kingdoms default settings are designed in a way that most owners would prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) as well.\
