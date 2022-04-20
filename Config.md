@@ -3,6 +3,8 @@ All the config files are automatically reloaded, please read [here](https://gith
 Config files are not translatable but the language file and all the GUIs are.\
 Config files don't automatically add new options for outdated configs, they use the default option if an option is missing.
 
+Kingdoms configs don't support advanced YAML features such as explicit tags, directives, explicit document start and ends, and a few others. 99% of the time, people don't even bother which these features when dealing with configuration files, so there's no issue.
+
 Most of the config options are explained in their config, however here we'll take a look at some basic and advanced features that Kingdoms plugin allows you to use for the config options.
 * Setting a message option to `~` or `null` will not send that message, if you set it to `""` it'll still send an empty line.
 * Most numeric options can be disabled by setting their value to 0 (or lower) unless specified otherwise. This disables any side effects that the option might have (such as sending messages)
