@@ -59,3 +59,5 @@ Also, the v7 support adds a flag called `claimable` that treats a chunk in a pro
 * **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Support for kingdoms champion.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
 * **[Regionerator](https://www.spigotmc.org/resources/12219/)** Technically Regionerator is the plugin that's supposed to support Kingdoms, however the developer [doesn't want to](https://github.com/Jikoo/Regionerator/wiki/Hooks#adding-support) do that. Stops the plugin from deleting chunks that are claimed.
+
+Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
