@@ -11,6 +11,7 @@ Before reporting bugs, let's make sure about a few things. You don't need to do 
 * Check if other plugins are causing this issue.
 * Check if your issue is related to a broken/outdated config file.
 * Some corrupted data errors automatically fix themselves after occurring once. They usually come with a message before the error. These issues can only be caused by manually modifying data files, force stopping the server or server crashes.
+* Due to the nature of [compilers](https://github.com/CryptoMorin/KingdomsX/wiki/Features#compilers) design system, some plugin errors are actually made for server owners to understand them. Make sure to actually read the error message first. The useful messages are *typically* the first 2 messages in the whole error.
 
 ### Reporting
 * Explain your issue, don't just leave the error unless it's self-explanatory.
