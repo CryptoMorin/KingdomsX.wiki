@@ -1,5 +1,5 @@
 This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubleshooting) guide designed specifically for this plugin, although most of it involves basics of troubleshooting for any software.\
-You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server.
+You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server or open and issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues).
 
 ### Before Reporting
 Before reporting bugs, let's make sure about a few things. You don't need to do this all, but it's recommended.
