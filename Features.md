@@ -53,6 +53,8 @@ option: "100 * level"
 # which will make the plugin panic and throw errors.
 ```
 
+The option to enable this feature can be found in `config.yml` -> `updates` -> `configs`
+
 # [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis)
 Plugin GUIs are 100% customizable with conditional JavaScript support which almost no plugin has.\
 GUI types, slot, sounds, messages, interactable slots, advanced item properties and etc... can be changed for each GUI.
