@@ -75,13 +75,13 @@ The amount of fuel required to teleport to another structure depends on its dist
 Structures in other worlds are given a special price of `300` fuel.
 
 ### Regulator
-Manage various things in your land. These are divided into several sections. One common misunderstanding with regulators is that they're not **kingdom-wide**, they only affect the current [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that they're placed in. This means that for example disabling mob spawning, will only disable mob spawning in the land that the regulator was placed in. Mobs can still summon from surrounding lands and come to the regulator land.
+Manage various things in your land. These are divided into several sections. One common misunderstanding with regulators is that they're **kingdom-wide**, but they only affect the current [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that they're placed in. This means that for example disabling mob spawning, will only disable mob spawning in the land that the regulator was placed in. Mobs can still summon from surrounding lands and come to the regulator land.
 
 **Rules:**
 * Disable Mob Spawning: Disables mob spawning in certain situations (only natural spawns, lightnings and silverfishes), therefore this does not disable plugin-spawned mobs such as Kingdoms' guards, soldiers and champions.
 * Disable Animal Spawning: The same situations as above apply.
 * Disable Turrets: To temporary allow any players to enter the land without getting hurt.
-* Allow Explosions: Normally this is disallowed because of Misc upgrades.
+* Allow Explosions: Normally this is disallowed because of Misc upgrades. You can disable misc upgrades entirely for the kingdom in the nexus GUI.
 * Auto Fill Turrets: Automatically fills the turrets ammo fully with the cost specified for the full refill in each turret's config. Note that this only activates once the turrets hits 0 ammo and only if the kingdom has enough resource points to afford the costs.
 
 **Attributes:**
