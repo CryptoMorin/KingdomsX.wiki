@@ -56,7 +56,7 @@ Also, the v7 support adds a flag called `claimable` that treats a chunk in a pro
 * **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
 * **[LuckPerms](https://www.spigotmc.org/resources/8140/):** Context support for current land territory. Self, allies, truces, enemies and nations. The context name is `territory`
 * **[BlueMap](https://www.spigotmc.org/resources/83557/)** & **[Dynmap](https://www.spigotmc.org/resources/274/):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings.
-* **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Support for kingdoms champion.
+* **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
 * **[Regionerator](https://www.spigotmc.org/resources/12219/)** Technically Regionerator is the plugin that's supposed to support Kingdoms, however the developer [doesn't want to](https://github.com/Jikoo/Regionerator/wiki/Hooks#adding-support) do that. Stops the plugin from deleting chunks that are claimed.
 
