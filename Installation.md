@@ -32,9 +32,9 @@ If an option requires a restart to change, it's commented above them.
 ### Updating
 If you're upgrading Minecraft versions, that's totally fine, however you can't downgrade Minecraft versions, it'll corrupt your world.
 Updating plugin versions should be fine as well. If anything breaks, you can still use the backups provided.\
-New language options will be added automatically to your language file, for other configs, if the option is missing it'll use the default option in the plugin. However that's not the same for GUIs as they're 100% customizable.
+New language options will be added automatically to your language file, for other configs, you can also use the [auto config updater](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater) feature or you update your config manually by checking the [version history of configs](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources) or you could also use a file difference checker tool such as [diffchecker](https://www.diffchecker.com/) to compare your config to the latest version. There are plans to automate this process.
 
-You could however update your config manually by checking the [version history of configs](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources) or you could also use a file difference checker tool such as [diffchecker](https://www.diffchecker.com/) to compare your config to the latest version. There are plans to automate this process.
+Updating isn't always easy if you changed a lot of settings in your configs. One of the main kingdom's principles is that it doesn't sacrifice performance and config semantics for the backwards compatibility of configs. Even with the auto config update system, the format of some options might change and there's no way for the auto config updater to "update" these settings because it might override your own preferences.
 
 ### Uninstallation
 Kingdoms plugin can't be removed from your server safely if structures or turrets are used. The turret and structure blocks and holograms will stay in the world.\
