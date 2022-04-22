@@ -12,9 +12,11 @@ aliases:
     - version $1-
   claim:
     - k claim
-  ally
+  ally:
     - k chat a
 ```
+
+<br>
 
 If you want to disable a command entirely, it's recommended that you disable it via `commands.yml` config instead of removing the permission.\
 Also, it's possible to disable commands per WorldGuard region, for example if you don't want players to use [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) in certain regions, you can use the command `/rg flag <region> blocked-cmds k_fly`
