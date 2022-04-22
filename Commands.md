@@ -5,7 +5,7 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 * /kingdom
 * /k
 
-All the command names and aliases are customizable in `commands.yml` config. It possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
+All the command names and aliases are customizable in `commands.yml` config. It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
 ```yml
 aliases:
   icanhasbukkit:
