@@ -5,7 +5,16 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 * /kingdom
 * /k
 
-All the command names and aliases are customizable in `commands.yml` config.
+All the command names and aliases are customizable in `commands.yml` config. It possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
+```yml
+aliases:
+  icanhasbukkit:
+    - version $1-
+  claim:
+    - k claim
+  ally
+    - k chat a
+```
 
 If you want to disable a command entirely, it's recommended that you disable it via `commands.yml` config instead of removing the permission.\
 Also, it's possible to disable commands per WorldGuard region, for example if you don't want players to use [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) in certain regions, you can use the command `/rg flag <region> blocked-cmds k_fly`
