@@ -28,3 +28,5 @@ Just like mentioned in the *Credits* section, kingdom is only maintained by a si
 For example, I can't help you if you don't know the simple process of updating the plugin or if you don't know how your server's file management system works, how to save configs correctly and etc.
 
 Before asking for support, make sure to read [troubleshooting](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting) section, if you were unable to resolve your issue, you can ask for help in [Discord](https://discord.gg/cKsSwtt), [Spigot's Discussions sections](https://www.spigotmc.org/threads/435368/) or [GitHub Issues](https://github.com/CryptoMorin/KingdomsX/issues). None of them takes priority over the other, but generally, people are more willing to help in the Discord Server.
+
+**I do not provide private support. There exception to this rule for friends and major/game-breaking bugs, but generally privately contacting staff about any kind of support will be either rejected or ignored.**
