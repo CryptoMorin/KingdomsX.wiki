@@ -41,7 +41,7 @@ But this is not always the case.
 
 The only downside of this feature is that **it does not keep the comments that you added yourself** because it simply doesn't know whether the comments you added yourself were removed as a result of being obsolete from the previous version or if you wanted to keep it here.
 
-This system will not touch GUIs at all, because GUIs are completely customizable and the plugin can't know whether a new option that was added in a new update was removed by you manually or not.
+This system will not change GUIs at all, because GUIs are completely customizable. The plugin can't know whether a new option that was added in a new update was removed by you manually or not. Or whether an existing option was changed by you manually or not.
 
 It will not try to update options that had their meaning/format changed in newer versions.
 ```yml
