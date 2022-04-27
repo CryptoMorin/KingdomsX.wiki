@@ -120,12 +120,11 @@ The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB
 Note: Hex colors aren't supported for Windows terminal. Only Spigot can fix this.
 
 ___
-### Complex Messages
-Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
+### Messages
+Plugin supports Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
 This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
-To send a complex message, you must add `@` at the beginning of that message. This is required so the plugin can know this message must be parsed using an advanced parser, which means if it's not specified, the plugin can handle the message normally for more performance.\
-After specifying the tag, you can now use `hover:{}` anywhere in the message.
 
+You can now use `hover:{}` anywhere in the message.
 The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside them. Note that every space (or any other character) before and after the separators `;` are also displayed in the message (except for the Action, read below for more details)!
 
 * **Chat Message:** The message shown in the chat like the normal messages.
@@ -133,14 +132,14 @@ The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action
 * **Action:** The action performed when you click on `Chat Message` in the chat.
   * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead as if the player sent this message normally themselves.
   * **Suggestions:** Put the text in player's chat box. Instead of `/` you have to use `|`
-  * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `url:`
+  * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `@`
 
 **Example:** `@&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
 
 There's another form of complex messages supported in the language file. If one of the language entries is a _section_ instead of just _text_, you'll be able to benefit from several features:
 ```yml
 # before
-message-entry: "@Hello I'm a normal complex message"
+message-entry: "Hello I'm a normal complex message"
 
 # after
 message-entry:
@@ -161,7 +160,7 @@ message-entry:
   message: "I'm a complex message, but notice how I don't need the @ anymore to be counted as one"
 ```
 
-Complex messages also have a feature called **color backreferences**.\
+Messages also have a feature called **color backreferences**.\
 Imagine you have a message like this
 ```haskell
 &2Added %rank% &2to player &6%player%
