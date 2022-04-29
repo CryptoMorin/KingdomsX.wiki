@@ -133,9 +133,12 @@ When settings are validated during server startup, it'll warn you in the console
 Validating settings during server startup allows the plugin to heavily optimize options being used. For example turrets use math equations for most of them options. If the equation is parsed by the plugin every time, it can slow down things a lot.
 
 # Others
-Kingdoms plugin is heavily optimized and provides different options to adjust its behaviour for big servers.\
-It has a really easy API to use that everyone with basic Java knowledge can use most of its features.\
-Support isn't 24/7, but I can assure you that you can get a response quickly in the discord server. We're trying to keep the community friend without any toxicity.
+Kingdoms plugin is heavily optimized and provides different options to adjust its behavior for big servers.\
+It has a really easy and well-documented [API](https://github.com/CryptoMorin/KingdomsX/wiki/API) to use that everyone with basic Java knowledge can use most of its features.\
+For support refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#support) section.
+
+#### Easter Eggs
+The plugin contains some very rare easter eggs. There are some that only people with access to the config files can figure out, others are accessible by all players. These easter eggs aren't documented, but they're not harmful in any way, but of course some of them can restrict the way players interact with certain features in-game, but they're extremely insignificant.
 
 # Feature Cycles
 Kingdoms suggestions are added to the plugin in a specific order. Most suggestions are discussed and pinned in the discord server, but these features will not be added gradually to the plugin.
