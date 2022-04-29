@@ -144,3 +144,5 @@ The plugin contains some very rare easter eggs. There are some that only people 
 Kingdoms suggestions are added to the plugin in a specific order. Most suggestions are discussed and pinned in the discord server, but these features will not be added gradually to the plugin.
 
 Once there are no bug reports (even minor bugs, unless they're extremely insignificant like a simple grammar issue with the English language file) left for at least **a month**, the **feature update cycle** will be started. During this cycle, all suggestions will be implemented which takes up to _a month_
+
+Bugs are mostly fixed weekly outside of feature cycles unless they're major bugs.
