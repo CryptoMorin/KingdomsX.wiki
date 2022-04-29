@@ -13,6 +13,12 @@ Kingdom name and lore options can be modified in config.yml **kingdom-name** and
 Basically a [chunk](https://minecraft.fandom.com/wiki/Chunk) is a land. Lands can be claimed by kingdoms to protect their chests, place turrets and structures. You can claim a land using the [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) command. There are other advanced claiming commands that make this process way easier. The easiest way is to claim chunks from the map [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map)\
 **Note:** You might come across the term `claim` somewhere. This simply refers to a land that is claimed. Not all lands are claimed. A land is technically any chunk that contains any sort of kingdom data.
 
+Players may get more claims in different ways, these are controlled by some factors from a config option.
+* **5** claims for each **members**
+* If your kingdom is in a nation, **5** claims for each **kingdom** in the nation.
+* Max claims misc upgrade.
+* Claims given to specific kingdoms with the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier)
+
 ### Pacifism & Shields
 Kingdoms can choose to be pacifist or not, they're not pacifist by default. A pacifist kingdom cannot invade and cannot be invaded.\
 Kingdoms cannot go in pacifist mode after a certain amount of time after their last invasion.\
