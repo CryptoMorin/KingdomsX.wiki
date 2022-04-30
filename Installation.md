@@ -47,8 +47,8 @@ If you for some reasons dismissed this warning or wanted to reuse the same world
 ### Compatibility
 Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
-* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallow claiming in regions. Supports 16\*255*16 chunk cuboid check. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. The only difference between v6 and v7 support is that v7 support is extremely more optimized (from kingdoms plugin side) than v6
-Also, the v7 support adds a flag called `claimable` that treats a chunk in a protected region as wilderness.
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallows claiming in regions by default. Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. The only difference between v6 and v7 support is that v7 support is extremely more optimized (from kingdoms plugin side) than v6
+Also, the v7 support adds a flag called `claimable` which allows anyone to claim in that region.
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel. Also used for announcements such as invasions.
 * **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs.
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets.
