@@ -1,7 +1,7 @@
 ### System Requirements
 
 Installing the plugin is quite easy. It's the same as any other plugin. It doesn't need internet access or any other (hard) dependencies.
-- **Java** - It'd be better if you use the JDK. If your host uses the JRE instead of JDK, conditional GUIs will not work. If you use Java 11 you're definitely using the JDK, because there is no JRE for Java 11. You'll need the **latest** Java version for versions 1.17+
+- **Java** - 1.8 or above.
 - **Minecraft Edition:** This plugin is only compatible with [Minecraft Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition) the plugin will/can't make no attempt to support other editions that are linked by other softwares.
 - **Server Version** - The plugin is compatible with 1.9+ up to the latest version that is supported is on the Spigot page, but only for the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version. You'll get **all** the plugin features only on the **latest Minecraft version** that the plugin supports.
 - **Software** - Your server must be a **Spigot or Paper** server. The plugin will not work on Bukkit, however it *should* work on [Paper](https://papermc.io/) or any other Spigot forks. If it doesn't, it's a bug with that fork, not the plugin. Note that it might not function properly on **Forge+Bukkit** server softwares (specially [Magma](https://github.com/magmafoundation/Magma) and [Mohist](https://mohistmc.com/) which are extremely buggy)
