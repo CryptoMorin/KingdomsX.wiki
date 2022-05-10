@@ -488,7 +488,7 @@ Changes a kingdom's shield duration.\
   * `add` Add x amount of time to shield.
   * `set` Set the kingdom's shield duration to x.
   * `remove` Remove x amount of shield from the kingdom.
-* `<amount>` The shield duration time for the kingdom. This supports time suffixes and uses hours by default.
+* `<time>` The shield duration time for the kingdom. This supports time suffixes and uses hours by default.
 
 ___
 #### `/k admin player [player] [fd]`
