@@ -118,9 +118,9 @@ If you want to keep the default items and just modify their prices, simply chang
 Items being sold here must have the item key beginning with the `sell` prefix, otherwise it will not work. Remove (or modify) the existing items and configure your own ones and you're ready to go.
 
 # How to disable a command?
-All the commands can be disabled in `commands.yml`\
+All the commands can be disabled and managed in `commands.yml`.\
 You can disable a command by simply adding `disabled: true` option to the command yourself.\
-Let's say you want to disable `invade` command, find it in the config and replace it with the following:
+Let's say you want to disable `invade` command. Find it in the config and replace it with the following:
 ```yml
 invade:
   disabled: true
