@@ -32,4 +32,10 @@ Also, FPS drops or high pings are not related to most plugins (at least not this
 #### Reproduction Steps
 Most errors are straight-forward for many developers, but sometimes you might be asked to provide **reproduction steps** in order for a developer to help you. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server install with the latest version of the plugin and server software with no other plugin installed unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
 
-Not all reproduction steps are useful. I need steps that actually **contribute** to the issue. For example if you tell me "/k nexus command doesn't open any GUI after dying, respawning and going to the server's spawn" and the actual issue is "/k nexus command doesn't open any GUI after dying and respawning" the fact that "you went to the server's spawn" doesn't change anything. The issue still occurs if you don't go there, thus that doesn't contribute to the reproduction steps.
+Not all reproduction steps are useful. I need steps that actually **contribute** to the issue. For example if you tell me:
+> /k nexus command doesn't open any GUI after dying, respawning and going to the server's spawn
+
+and the actual issue is:
+> /k nexus command doesn't open any GUI after dying and respawning
+
+the fact that "you went to the server's spawn" doesn't change anything. The issue still occurs if you don't go there, thus that doesn't contribute to the reproduction steps and is a waste of time for both people who reported it and people testing it.
