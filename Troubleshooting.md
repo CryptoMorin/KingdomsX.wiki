@@ -44,7 +44,7 @@ Ignoring what "this" refers to, the first issue here is that the context is miss
 After rewording it a little, the reporter now says:
 > I'm using [ChestCommands](https://dev.bukkit.org/projects/chest-commands) to open the nexus GUI.
 
-But the question still remains. How can the item actually open the nexus GUI? Well, from the plugin's name, any moron can guess that it opens "chests" (GUIs) with "commands" and the command that can open Nexus GUI remotely is [/k nexus open](), but developers don't like this kind of guessing game or start reading the entire plugin's description/wiki just to find this little piece of information. So, a complete useful sentence will be:
+But the question still remains. How can the item actually open the nexus GUI? Well, in this case, it's very obvious from the plugin's name. Any moron can guess that it opens "chests" (GUIs) with "commands" and the command that can open Nexus GUI remotely is [/k nexus open](), but developers don't like this kind of guessing game or start reading the entire plugin's description/wiki just to find this little piece of information. So, a complete useful sentence will be:
 > I use ChestCommands plugin which allows me to bind **/k nexus open** command to a certain item and it executes that command when I right-click that item. When I right-click that item and it opens my Nexus GUI, this happens.
 
 ___
