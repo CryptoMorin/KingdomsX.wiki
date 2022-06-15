@@ -35,6 +35,7 @@ Also, FPS drops or high pings are not related to most plugins (at least not this
 #### Reproduction Steps
 Most errors are straight-forward for many developers, but sometimes you might be asked to provide **reproduction steps** in order for a developer to help you. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server install with the latest version of the plugin and server software with no other plugin installed unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
 
+___
 You need to explain reproduction steps in detail. Specially when it involves other plugins. I as Minecraft plugin dev, have a basic general knowledge about most other popular plugins, but I can't remember on the details and I need to be sure.\
 For example if you tell me:
 > This happens when I right-clicked the item and my Nexus GUI opened.
@@ -46,6 +47,7 @@ After rewording it a little, the reporter now says
 But the question still remains. How can the item actually open the nexus GUI? Well, from the plugin's name, any moron can guess that it opens "chests" (guis) with "commands" and the command that can open Nexus GUI remotely is [/k nexus open](), but developers don't like this kind of guessing game. So, a complete useful sentence will be:
 > I use ChestCommands plugin which allows me to bind **/k nexus open** command to a certain item and it executes that command when I right-click that item. When I right-click that item and it opens my Nexus GUI, this happens.
 
+___
 Not all reproduction steps are useful. I need steps that actually **contribute** to the issue. For example if you tell me:
 > /k nexus command doesn't open any GUI after dying, respawning and going to the server's spawn
 
