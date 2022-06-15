@@ -1,8 +1,11 @@
 This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubleshooting) guide designed specifically for this plugin, although most of it involves basics of troubleshooting for any software.\
+
+You don't need to do all the steps below, but reading it definitely adds to your "general knowledge" as a server owner and can be extremely useful.
+
 You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server or open and issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues).
 
 ### Before Reporting
-Before reporting bugs, let's make sure about a few things. You don't need to do this all, but it's recommended.
+Before reporting bugs, let's make sure about a few things.
 * You're using Java 8 or 11 (16 for 1.17+). Any Java version above Java 8 should work, but not necessarily.
 * Make sure you're not in [Admin Mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) or have [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) (or op) that can bypass specific limits.
 * You're using the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version.
@@ -31,6 +34,17 @@ Also, FPS drops or high pings are not related to most plugins (at least not this
 
 #### Reproduction Steps
 Most errors are straight-forward for many developers, but sometimes you might be asked to provide **reproduction steps** in order for a developer to help you. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server install with the latest version of the plugin and server software with no other plugin installed unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
+
+You need to explain reproduction steps in detail. Specially when it involves other plugins. I as Minecraft plugin dev, have a basic general knowledge about most other popular plugins, but I can't remember on the details and I need to be sure.\
+For example if you tell me:
+> This happens when I right-clicked the item and my Nexus GUI opened.
+
+Ignoring what "this" refers to, the first issue here is that the context is missing a lot. What item did you right click exactly? How did this item have the ability to open the nexus GUI?\
+After rewording it a little, the reporter now says
+> I'm using [ChestCommands](https://dev.bukkit.org/projects/chest-commands) to open the nexus GUI.
+
+But the question still remains. How can the item actually open the nexus GUI? Well, from the plugin's name, any moron can guess that it opens "chests" (guis) with "commands" and the command that can open Nexus GUI remotely is [/k nexus open](), but developers don't like this kind of guessing game. So, a complete useful sentence will be:
+> I use ChestCommands plugin which allows me to bind **/k nexus open** command to a certain item and it executes that command when I right-click that item. When I right-click that item and it opens my Nexus GUI, this happens.
 
 Not all reproduction steps are useful. I need steps that actually **contribute** to the issue. For example if you tell me:
 > /k nexus command doesn't open any GUI after dying, respawning and going to the server's spawn
