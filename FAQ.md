@@ -29,7 +29,7 @@ Almost 40% of the plugin features will stop working on this version and it's inc
 The only reason 1.9 and versions above are supported is because they're just easier to maintain. I always recommend using the latest Spigot version. The plugin doesn't guarantee that the old versions will always be supported.
 
 If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
-Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses a little more resource is because of the newly added features which is completely normal.
+Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses a little more resource is because of the newly added features which is completely normal. This little increase in resource usage is extremely insignificant compared to versions above 1.12
 
 ## Why players can't pickup turret and structure items?
 They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
