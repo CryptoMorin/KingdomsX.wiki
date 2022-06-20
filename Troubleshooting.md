@@ -2,7 +2,7 @@ This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubles
 
 You don't need to do all the steps below, but reading it definitely adds to your "general knowledge" as a server owner and can be extremely useful.
 
-You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/) or you can join the [Discord](https://discord.gg/cKsSwtt) server or open and issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues).
+You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/), joining the [Discord](https://discord.gg/cKsSwtt) server, or open and issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues).
 
 ### Before Reporting
 Before reporting bugs, let's make sure about a few things.
