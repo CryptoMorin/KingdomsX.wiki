@@ -1,4 +1,4 @@
-This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubleshooting) guide designed specifically for this plugin, although most of it involves basics of troubleshooting for any software.\
+This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubleshooting) guide designed specifically for this plugin, although most of it involves basics of troubleshooting for any software.
 
 You don't need to do all the steps below, but reading it definitely adds to your "general knowledge" as a server owner and can be extremely useful.
 
@@ -55,3 +55,5 @@ and the actual issue is:
 > /k nexus command doesn't open any GUI after dying and re-spawning
 
 the fact that "you went to the server's spawn" doesn't change anything. The issue still occurs if you don't go there, thus that doesn't contribute to the reproduction steps and is a waste of time for both people who reported it and people testing it.
+
+This also includes situations when the developer asks you about a specific thing and only want an answer related to that specific thing. Having additional information isn't necessarily going to annoy the developer, it's just that it might be a waste of time, specially for you. This mostly happens with yes-no questions.
