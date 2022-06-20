@@ -17,10 +17,10 @@ Before reporting bugs, let's make sure about a few things.
 * Due to the nature of [compilers](https://github.com/CryptoMorin/KingdomsX/wiki/Features#compilers) design system, some plugin errors are actually made for server owners to understand them. Make sure to actually read the error message first. The useful messages are *typically* the first 2 messages in the whole error.
 
 ### Reporting
-* Explain your issue, don't just leave the error unless it's self-explanatory.
+* Explain your issue, don't just leave the error unless you're sure that it's self-explanatory.
 * Make sure to include the whole error, DO NOT cut the error. Some errors also have a message before them, make sure to include those as well when reporting. If you're not 100% sure, just paste the whole log file.
 * When sending errors use [Pastebin](https://pastebin.com/) (or any other pasting service). Don't send screenshots or files (unless the file is too huge or a video) or other pasting websites.
-* Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in /ver command)
+* Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in [/ver](https://bukkit.fandom.com/wiki/CraftBukkit_Commands#Bukkit_Commands_and_Permissions) command)
 * If something is not working without a console error, the reproduction steps from scratch are needed, not when it happens all of the sudden. I cannot help you if you don't provide reproduction steps.
 
 ### Timings
