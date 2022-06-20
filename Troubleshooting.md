@@ -11,11 +11,10 @@ Before reporting bugs, let's make sure about a few things.
 * You're using the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version.
 * Make sure you're using the latest **dev-build** Dev-builds are accessible in the discord server. The version on the Spigot is the latest dev-build most of the times.
 * You're using Spigot or Paper. Other forks might cause issues.
-* Check if other plugins are causing this issue.
+* Check if other plugins are causing this issue (plugin conflicts). Read [compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility) section for info on what's supported and what isn't. Specially if you're using server mods, which are not supported.
 * Check if your issue is related to a broken/outdated config file.
 * Some corrupted data errors automatically fix themselves after occurring once. They usually come with a message before the error. These issues can only be caused by manually modifying data files, force stopping the server or server crashes.
 * Due to the nature of [compilers](https://github.com/CryptoMorin/KingdomsX/wiki/Features#compilers) design system, some plugin errors are actually made for server owners to understand them. Make sure to actually read the error message first. The useful messages are *typically* the first 2 messages in the whole error.
-* Check for plugin conflicts. Read [compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility) section for info on what's supported and what isn't.
 
 ### Reporting
 * Explain your issue, don't just leave the error unless it's self-explanatory.
