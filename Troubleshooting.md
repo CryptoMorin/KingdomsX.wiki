@@ -29,6 +29,8 @@ If you're experiencing lag in your server, you need to get a timings report. I d
 
 Now, to start timings, you have to turn it on by using `/timings on` command, then you'll have to wait **at least 10 minutes** for it to gather accurate information. Once the 10 minutes is done, get a report using `/timings paste` command. Now you'll get a link. Report that link to the developer.
 
+During the time you wait for timings to gather information, the best thing you can do and you should do is to continue doing what you might suspect to be the source of the lag. For example if you're experiencing server lag when someone breaks a structure block, then keep placing and breaking structure blocks during that time.
+
 Note that the only part of the plugin that is known to be laggy is turrets. The rest of the plugin is completely optimized using the latest techniques (unless it's a bug) If you increased your turret limit per land or changed their settings in Turrets folder unreasonably, I cannot help.\
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
 
