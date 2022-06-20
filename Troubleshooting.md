@@ -24,17 +24,17 @@ Before reporting bugs, let's make sure about a few things.
 * Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in /ver command)
 * If something is not working without a console error, the reproduction steps from scratch are needed, not when it happens all of the sudden. I cannot help you if you don't provide reproduction steps.
 
-#### Timings
+### Timings
 If you're experiencing lag in your server, you need to get a timings report. I do not accept Spigot timings as it's not really helpful. Using [Paper](https://papermc.io/) timings is a better way.
 
 Now, to start timings, you have to turn it on by using `/timings on` command, then you'll have to wait **at least 10 minutes** for it to gather accurate information. Once the 10 minutes is done, get a report using `/timings paste` command. Now you'll get a link. Report that link to the developer.
 
-During the time you wait for timings to gather information, the best thing you can do and you should do is to continue doing what you might suspect to be the source of the lag. For example if you're experiencing server lag when someone breaks a structure block, then keep placing and breaking structure blocks during that time.
+During the time you wait for timings to gather information, the best thing you can do and you should do is to continue doing what you might suspect to be the source of the lag. For example, if you're experiencing server lag when someone breaks a structure block, then keep placing and breaking structure blocks during that time.
 
 Note that the only part of the plugin that is known to be laggy is turrets. The rest of the plugin is completely optimized using the latest techniques (unless it's a bug) If you increased your turret limit per land or changed their settings in Turrets folder unreasonably, I cannot help.\
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
 
-#### Reproduction Steps
+### Reproduction Steps
 Most errors are straight-forward for many developers, but sometimes you might be asked to provide **reproduction steps** in order for a developer to help you. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server install with the latest version of the plugin and server software with no other plugin installed unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
 
 ___
