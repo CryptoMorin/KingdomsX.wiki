@@ -6,7 +6,7 @@ A kingdom is a group of people that share the same lands and resources.\
 Each kingdom has its own [resource points](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#resource-points), bank, upgrades, ranks, relation attributes and lands.\
 Kingdoms can create or join [nations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations). They have their own tax equations that can be changed when collecting taxes from the members. If a kingdom doesn't have enough money in the bank to pay server taxes, it'll be disbanded.
 New kingdom don't need to pay taxes for a few days.\
-You can rename your kingdom and set a lore for it using [/k rename](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-rename) and [/k lore](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-lore) commands. This will be displayed when a player moves to your land as a title, which is called **land indicators**.
+You can rename your kingdom and set a lore for it using [/k rename](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-rename) and [/k lore](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-lore) commands. Your kingdom's name and lore will be displayed when a player moves to your land as a big title on their screen. This along with the blocks that appear when you go to another land is called **land indicators/visualizers** which can be manually triggered and configured with [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize) command.\
 Kingdom name and lore options can be modified in config.yml **kingdom-name** and **kingdom-lore** sections.
 
 # Land
