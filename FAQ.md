@@ -79,6 +79,8 @@ Here are some examples:\
   * https://imgur.com/a/ABiBvPj
   * https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/19/Block_overview.png/revision/latest?cb=20200821110146
 
+Also, the link must not come from a blacklisted domain. Typically popular porn websites by default, but it's pretty easy to bypass this.
+
 # Changing relation attributes has no effects
 If you've changed the default relation attributes in `relations.yml`, the previously created kingdoms will not inherit the new settings by default. They'll keep their old settings. To prevent this, you could disable `custom-attributes` option in `relations.yml` config, and maybe even remove the relation attributes from nexus settings GUI entirely.
 
