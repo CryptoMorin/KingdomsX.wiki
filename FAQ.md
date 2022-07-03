@@ -184,7 +184,7 @@ All other upgrades will work correctly as long as the MythicMob settings don't c
 Generally speaking, nations are the most useful if your server has a lot of active players and/or kingdoms. Since they allow two or more kingdoms to be "grouped" into a nation, that can make the game boring on low player counts.\
 The general logic in those situations is that you want more smaller kingdoms, rather than a few big ones, as that would result in most action between players.
 
-**The easiest way to disable nations** is to disable the main `/k nation` command. That way player's wont be able to use any nation commands, and will never be able to create or join a nation.\
+**The easiest way to disable nations** is to disable the main `/k nation` command. That way players won't be able to use any nation commands, and will never be able to create, join or use nations.\
 Go to `commands.yml` and find the ["Nation" section](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/commands.yml#L287-L295). Simply add the `disabled: true` option to the command and you're done!
 
 The final result is something looking like this:
