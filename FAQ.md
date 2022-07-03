@@ -17,6 +17,7 @@
 * [How to disable a command?](#how-to-disable-a-command)
 * [How do I set SafeZone/WarZone?](#how-do-i-set-safezonewarzone)
 * [MythicMob Champions](#mythicmobs-champions)
+* [How do I disable Nations?](#how-do-i-disable-nations)
 
 ___
 
@@ -178,3 +179,18 @@ champions:
 ```
 
 All other upgrades will work correctly as long as the MythicMob settings don't conflict with them. The usual `equipment` champion upgrade (that is used to upgrade the champion's armor and weapon) will be replaced with the MythicMob level. The level of equipment upgrade _is_ the MythicMob level. You can use different settings for different MythicMob levels to make the champion stronger.
+
+# How do I disable Nations?
+Generally speaking, nations are the most useful if your server has a lot of active players and/or kingdoms. Since they allow two or more kingdoms to be "grouped" into a nation, that can make the game boring on low player counts.\
+The general logic in those situations is that you want more smaller kingdoms, rather than a few big ones, as that would result in most action between players.
+
+**The easiest way to disable nations** is to disable the main `/k nation` command. That way player's wont be able to use any nation commands, and will never be able to create or join a nation.\
+Go to your `commands.yml` and find the ["Nation" section](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/commands.yml#L287-L295). Simply add the `disabled: true` option to the command and you're done!\
+The final result is something looking like this:
+```yaml
+nation:
+  disabled: true
+  name: nation
+  aliases: [ community, civilization, civil ]
+```
+
