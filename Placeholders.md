@@ -1,22 +1,22 @@
-First let's answer what is a `placeholder` exactly since the official PlaceholderAPI plugin doesn't even have a technical definition for it. What does it mean?
+First let's answer what is a `placeholder` exactly since the official [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) plugin doesn't even have a technical definition for it. What does it mean?
 
-A `placeholder` is a simple English word, however I'll stick to its Minecraft plugin definition. A placeholder is simply a text that gets replaced by another text in a message.
+A `placeholder` is a simple English word, however I'll try to explain it in Minecraft context specifically. A placeholder is simply a text that gets replaced by another text in a message.
 
-For example in this message `My kingdom's name is %kingdoms_name%.` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to.
+For example, in this message `My kingdom's name is %kingdoms_name%.` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. It's like variable `x` in math that gets replaced by a number. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to, and the message usually (**but not always**) _belongs to_ the person who receives that message.
 
 If we wanted a more technical definition of a placeholder, in its core placeholders are made out of at least 3 main components.\
 **Format:** `%<identifier>_<name>%`
 * A placeholder is always surrounded by two [percent sign](https://en.wikipedia.org/wiki/Percent_sign). Anything between these percent signs including the percent signs themselves will be replaced by something else.
 * The `identifier` which is a name to group a list of placeholders together to prevent conflicts. The identifier is always similar to the plugin name. For this plugin, KingdomsX, it's `kingdoms`
-* The name of the placeholder which is separated by an underscore from the identifier.
+* The `name` of the placeholder which is separated by an underscore from the identifier.
 
 Sometimes placeholder names are longer than just one word, like `%kingdoms_nation_kingdoms%` which are separated by underscores.\
 Almost all plugins that you use separate names with an underscore too.
 
-Note that the only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions and etc.
+Note that the only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example, kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions and etc which I explained further into the wiki.
 
 **What do placeholders do?**\
-Almost 95% percent of the time placeholders only replace text with no side effects, but rarely they'll also have side effects.\
+Almost 99% percent of the time placeholders only replace text with no side effects, but rarely they'll also have side effects.\
 Technically placeholders can do things ranging from replacing a simple text to crashing your system.
 
 **Who defines placeholders?**\
@@ -30,8 +30,7 @@ Here's a list of [placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI
 
 There are two ways you can use placeholders defined by other plugins with this plugin. Some plugins like Kingdoms don't require any additional setup while other plugins have a separate package that PlaceholderAPI will download for you to use. For more information about downloading packages refer to [Expansion Cloud](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Expansion-cloud) guide.
 
-PlaceholderAPI will not yell at your if it finds a placeholder that doesn't know how to translate, it instead leaves it be without replacing it at all.
-Kingdoms also does the same thing, however other plugins might now.
+PlaceholderAPI and most plugins will not yell at your if it finds a placeholder that doesn't know how to translate, it instead leaves it be without replacing it at all. Kingdoms however, will yell at you if it doesn't recognize a placeholder of its own (not the placeholder of other plugins)
 
 **I've seen a lot of placeholders with one word before.**\
 If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, these are standalone placeholders provided by plugins themselves. PlaceholderAPI doesn't handle these placeholders. For example kingdoms has two universal standalone placeholders `%player%` and `%displaynane%`. The former just shows the player name and the later shows the player name including any rank (permission plugin) prefix/suffix.
@@ -100,7 +99,7 @@ ___
 If you wanted to get the count of a specific type of structures in a land, normally you'd think that the placeholder would look something like `%kingdoms_structures_powercell_count%`, well that looks like a good guess, but the problem is that placeholders are predefined by the plugin itself. You can't _make_ a new placeholder yourself and since you can make new structure styles yourself, it'd be very inefficient for the plugin to automatically create placeholders for each of these structures.
 
 To solve this issue placeholder functions take some parameters and operate on that parameter instead.\
-Following our previous example `%kingdoms_structures_powercell_count%` is actually pretty close to the actual placeholder which is `%kingdoms_structures:count style=powercell`
+Following our previous example `%kingdoms_structures_powercell_count%` is actually pretty close to the actual placeholder which is `%kingdoms_structures:count style=powercell%`
 
 This format might look very weird at first, but it's really easy to understand, so let's take a look at each part.
 * `structures` is simply the placeholder name, just like all the other placeholders.
@@ -110,7 +109,7 @@ This format might look very weird at first, but it's really easy to understand, 
 So the general format for placeholder functions is: `%kingdoms_<placeholder>:<function> [parameters]%`\
 Where parameters are zero or more `<parameter name>=<parameter value>` separated by commas.
 
-Additionally instead of specifically writing the parameter name, you can separate them in the position they appear without the function name only if the placeholder has one function.\
+Additionally instead of explicitly writing the parameter name, you can separate their values in the position they appear without commas. You can also omit the function name only if the placeholder has one function.\
 **Format:** `%kingdoms_<placeholder> <parameters>%`
 **<parameter>** = zero or more `<parameter value>` separated by commas.
 E.g. `%kingdoms_structures powercell%` - `%kingdoms_top 1 max_members%`
@@ -224,4 +223,4 @@ These placeholders can be used with no context. They don't require a player, kin
 
 Placeholder | Description
 --- | ---
-`%kingdoms_top:at pos=<position> of=<placeholder>%` | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top 5 name%` would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot.
+`%kingdoms_top:at pos=<position> of=<placeholder>%` | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top 5 name%` (or `%kingdoms_top:at pos=1, of=name%`) would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot.
