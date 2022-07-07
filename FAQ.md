@@ -65,7 +65,7 @@ This issue currently has no proper fix yet as it's something between a BungeeCor
 This means you either don't have [Vault](https://www.spigotmc.org/resources/34315/) or an economy plugin installed.\
 You can use any plugin if it supports Vault. Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
 
-If you have another economy plugin installed with Essentials, it should usually take priority and enable, but if that didn't happen and your server is still using Vault as your economy plugin (this can happen in a plugin such as [Ultra Economy](https://www.spigotmc.org/resources/83374/), you'll have to look for an option in the other economy plugin to fix that as there is no option to change the economy plugin in Essentials or Vault.
+If you have another economy plugin installed with Essentials, it should usually take priority and enable, but if that didn't happen and your server is still using Vault as your economy plugin (this can happen in a plugin such as [Ultra Economy](https://www.spigotmc.org/resources/83374/)), you'll have to look for an option in the other economy plugin to fix that as there is no option to change the economy plugin in Essentials or Vault.
 
 # What links can I use for Dynmap flag?
 You need to use a link that points **directly** to an image file. This can be a **png**, **jpg** and etc.
