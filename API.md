@@ -6,7 +6,11 @@ The API will definitely change if needed without hesitation, so some plugins mig
 Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`\
 You need to replace `version` with the version on [Spigot](https://www.spigotmc.org/resources/77670/) in the following:
 
-**Note:** The version specified on Spigot is almost never available on Maven. If the latest version wasn't available, take the [Semantic Versioning](https://semver.org/) of the latest version (major.minor.patch) and it should be available. If that's not even available, take the previous patch.
+The version specified in this page is considered to be the most up to date version with the latest API version that's guaranteed to be on Maven. Other versions are 90% not going to be available.
+
+```yml
+version: 1.13.9
+```
 
 **Maven**
 ```xml
