@@ -6,7 +6,7 @@ For example, in this message `My kingdom's name is %kingdoms_name%.` the placeho
 
 If we wanted a more technical definition of a placeholder, in its core placeholders are made out of at least 3 main components.\
 **Format:** `%<identifier>_<name>%`
-* A placeholder is always surrounded by two [percent sign](https://en.wikipedia.org/wiki/Percent_sign). Anything between these percent signs including the percent signs themselves will be replaced by something else.
+* A placeholder is always surrounded by two [percent signs](https://en.wikipedia.org/wiki/Percent_sign). Anything between these percent signs including the percent signs themselves will be replaced by something else.
 * The `identifier` which is a name to group a list of placeholders together to prevent conflicts. The identifier is always similar to the plugin name. For this plugin, KingdomsX, it's `kingdoms`
 * The `name` of the placeholder which is separated by an underscore from the identifier.
 
