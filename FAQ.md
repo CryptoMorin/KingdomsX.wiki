@@ -32,6 +32,18 @@ The only reason 1.9 and versions above are supported is because they're just eas
 If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
 Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses a little more resource is because of the newly added features which is completely normal. This little increase in resource usage is extremely insignificant compared to versions above 1.12
 
+## How do I change the language?
+
+1. Stop your server completely.
+
+2. Go to `config.yml` and look for [lang](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L88) option.
+
+3. Read the line above that option. You will see the language name with two letters next to them. For example, Spanish is `es` and German is `de`, find your language and replace `en` with those two letters.
+
+4. Start your server again.
+
+5. If you see any language errors or untranslated messages, that's because these are all provided unofficially by the community and we can't fix them. For more info read [languages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#language-file) section of the wiki.
+
 ## Why players can't pickup turret and structure items?
 They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
 If you like an admin to bypass this, give them `kingdoms.creative.pickup` permission.
