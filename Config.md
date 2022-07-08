@@ -116,8 +116,9 @@ There are various formats to use hex colors. We'll go through them all. Note tha
 * `{#<color>}` where `<color>` is a predefined color name in `chat.yml` e.g. `{#Navy}` - `{#Maroon}`
 * `{#<r>, <g>, <b>}` it's the simple RGB format. E.g. `{#255, 0, 0}` - `{#120, 0, 120}`
 The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
-**Example:** `&2The &#6bffa5quick {#754646}&lbrown {#c82}&ofox {#255, 0, 0}&mjumped {#Navy}&nover &r&#531b52the &#62231alazy &#404040&kdog`\
-Note: Hex colors aren't supported for Windows terminal. Only Spigot can fix this.
+**Example:** `&2The &#6bffa5quick {#754646}&lbrown {#c82}&ofox {#255, 0, 0}&mjumped {#Navy}&nover &r&#531b52the &#62231alazy &#404040&kdog`
+
+This plugin also offers backwards compatible hex colors with pre-1.16 version. It has a simple built-in system which tries to find the closest color to the hex color. It'll give you a white color if it's not possible to approximate a solid color from the given hex color.
 
 ___
 ### Messages
