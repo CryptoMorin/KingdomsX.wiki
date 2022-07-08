@@ -53,7 +53,7 @@ ___
     * `*` in computers mean `multiply`
     * `^` in computers usually refer to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
     * They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
-  * Placeholder support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations.
+  * [Placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations. For more info, visit the linked wiki.
   * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate) command.
   * They support integers, decimals and hexadecimals.
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
@@ -160,37 +160,6 @@ message-entry:
 
   message: "I'm a complex message, but notice how I don't need the @ anymore to be counted as one"
 ```
-
-Messages also have a feature called **color backreferences**.\
-Imagine you have a message like this
-```haskell
-&2Added %rank% &2to player &6%player%
-```
-
-Possible values for **%rank%** are `[&6Admin] &c`, `[&eModerator] &e` and ...
-
-What if you wanted to change `%player%` color according to the __last__ color captured by `%rank%`?
-In this case, it'd be either `&c` or `&e`. You can't simply do `%rank%%player%` because `%rank%` would be replaced by the enter rank text, we only want the last color.
-
-That's where color backreferences will be useful.
-```haskell
-&2Added %rank% &2to player {%rank% & -1}%player%
-```
-
-`{%rank% & -1}` will be translated to the last color captured by the `%rank%` placeholder.\
-E.g. if `%rank%` is `&8[&cAdmin&8] &6` using this special format gives you `&6`
-
-The syntax for a color backreference declaration is `{%placeholder% [& index]}`
-  **-** Where `%placeholder%` is simply the placeholder name, you should not put any space between `{` and the placeholder.
-  **-** Where `index` is an optional position that the color should be retrieved from. Omitting this option (e.g. `{%rank%}`) is the equivalent of `{%rank% & -1}` which gives you the last color.\
-  The position can be either positive or negative. Positive positions means that the search should start from the beginning of the placeholder while negative positions mean that the color search should start from the end of the string.
-
-Note that a `color` in this case is considered a group of color codes that when used together can change how the message is displayed. `color` here also includes `formatting` codes (`&l`, `&n`, `&k` and etc)\
-So for example in a message like if `%msg%` placeholder value is `&2&lHello &c&3world` doing `{%msg% & 1}` will give you `&2&l` not `&l`\
-This is because when `&2` is mixed with `&l` it preserves the previous code (`&2`) and make a new format out of it. In this case a **bold** green text, but doing `{%msg% & 2}` on the same message gives you `&c` and not `&c&3` this is because `&3` does not preserve `&c` and it completely changes the color of the text, thus making the previous code unnecessary, although it's questionable why someone would format their messages in this way...
-
-You can test all the chat features using the [/k admin test](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-test-message) command.
-
 ___
 # Language File
 The default language file is `en.yml` which is not saved in the plugin, it's generated automatically.\
@@ -205,7 +174,7 @@ All the language entries support:
 * Chat Colors and [1.16 Hex Colors](https://github.com/CryptoMorin/KingdomsX/wiki/Config#116-hex-colors)
 * Line Breaks **\n** (It also keeps the color for the next line.)
 * [Complex Messages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#complex-messages) (90% of the non-GUI messages)
-* Internal & External Placeholders (for external placeholders you need PlaceholderAPI)
+* Internal & External [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders)
 * Complete Removal (by setting it to an empty text string: `''` or `""`)
 * If `prefix` option is enabled in config, you can use `NOPREFIX|` at the beginning of a message to exclude it, or if the option is disabled, you can use `PREFIX|` to use the prefix for that specific message.
 
