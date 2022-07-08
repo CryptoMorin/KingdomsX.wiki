@@ -93,6 +93,50 @@ formats:
 In order to use these you write `%kingdoms_name@brackets%` (with the format `%placeholder@formatname%`)
 In above `%` is a shorthand for the current placeholder.
 
+
+___
+## Macros
+
+Macros are basically just custom defined placeholders that work only in Kingdoms plugin. They're defined by [variables](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L256) option in config.yml (for historical reasons) and can be used by two formats:
+
+* `%var_<name>%`
+* `{$<name>}`
+
+where `<name>` is the name of the macro which is case-insensitive. These messages are also translated like normal messages, you can use colors and placeholders in them. This is mostly useful to stop repeating the same thing over and over again and allows you to change its text for multiple places faster by just changing a single option which helps by allowing you to easily follow primary/secondary [color theory](https://elementor.com/blog/color-theory-web-design/) for your messages.
+
+___
+## Color Back Reference
+
+Imagine you have a message like this
+```haskell
+&2Added %rank% &2to player &6%player%
+```
+
+Possible values for **%rank%** are `[&6Admin] &c`, `[&eModerator] &e` and ...
+
+What if you wanted to change `%player%` color according to the __last__ color captured by `%rank%`?
+In this case, it'd be either `&c` or `&e`. You can't simply do `%rank%%player%` because `%rank%` would be replaced by the enter rank text, we only want the last color.
+
+That's where color backreferences will be useful.
+```haskell
+&2Added %rank% &2to player {%rank% & -1}%player%
+```
+
+`{%rank% & -1}` will be translated to the last color captured by the `%rank%` placeholder.\
+E.g. if `%rank%` is `&8[&cAdmin&8] &6` using this special format gives you `&6`
+
+The syntax for a color backreference declaration is `{%placeholder% [& index]}`
+  **-** Where `%placeholder%` is simply the placeholder name, you should not put any space between `{` and the placeholder.
+  **-** Where `index` is an optional position that the color should be retrieved from. Omitting this option (e.g. `{%rank%}`) is the equivalent of `{%rank% & -1}` which gives you the last color.\
+  The position can be either positive or negative. Positive positions means that the search should start from the beginning of the placeholder while negative positions mean that the color search should start from the end of the string.
+
+Note that a `color` in this case is considered a group of color codes that when used together can change how the message is displayed. `color` here also includes `formatting` codes (`&l`, `&n`, `&k` and etc)\
+So for example in a message like if `%msg%` placeholder value is `&2&lHello &c&3world` doing `{%msg% & 1}` will give you `&2&l` not `&l`\
+This is because when `&2` is mixed with `&l` it preserves the previous code (`&2`) and make a new format out of it. In this case a **bold** green text, but doing `{%msg% & 2}` on the same message gives you `&c` and not `&c&3` this is because `&3` does not preserve `&c` and it completely changes the color of the text, thus making the previous code unnecessary, although it's questionable why someone would format their messages in this way...
+
+You can test all the chat features using the [/k admin test](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-test-message) command.
+
+
 ___
 ## Placeholder Functions
 
