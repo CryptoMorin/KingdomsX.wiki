@@ -1,6 +1,7 @@
 ### Table of Contents
 * [(Why) Can I get the plugin for free?](#why-can-i-get-the-plugin-for-free)
 * [Support for 1.8 and lower versions](#support-for-18-and-lower-versions)
+* [How do I change the language](#how-do-i-change-the-language)
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
@@ -36,9 +37,9 @@ Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 
 
 1. Stop your server completely.
 
-2. Go to `config.yml` and look for [lang](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L88) option.
+2. Go to `config.yml` and look for [lang](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L87-L88) option.
 
-3. Read the line above that option. You will see the language name with two letters next to them. For example, Spanish is `es` and German is `de`, find your language and replace `en` with those two letters.
+3. Read the line above that option. You will see different language names with two letters next to them. For example, Spanish is `es` and German is `de`, find your language and replace `en` with those two letters.
 
 4. Start your server again.
 
