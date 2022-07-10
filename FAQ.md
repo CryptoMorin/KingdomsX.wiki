@@ -144,7 +144,7 @@ fly:
   aliases: [ flight ]
 ```
 It's important to put the spaces before `disabled: true` or it won't work.\
-This will cause doing `/k invade` to show the default _unknown command_ error message.
+This will cause doing `/k fly` to show the default _unknown command_ error message.
 
 # How do I set SafeZone/WarZone?
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
