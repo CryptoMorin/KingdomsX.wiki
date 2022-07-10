@@ -136,12 +136,12 @@ Items being sold here must have the item key beginning with the `sell` prefix, o
 # How to disable a command?
 All the commands can be disabled and managed in `commands.yml`.\
 You can disable a command by simply adding `disabled: true` option to the command yourself.\
-Let's say you want to disable `invade` command. Find it in the config and replace it with the following:
+Let's say you want to disable `fly` command. Find it in the config and replace it with the following:
 ```yml
-invade:
+fly:
   disabled: true
-  name: invade
-  aliases: [ invasion ]
+  name: fly
+  aliases: [ flight ]
 ```
 It's important to put the spaces before `disabled: true` or it won't work.\
 This will cause doing `/k invade` to show the default _unknown command_ error message.
