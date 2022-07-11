@@ -342,6 +342,15 @@ ___
 Check for available updates on the Spigot page.
 
 ___
+#### `/k admin create`
+**Syntax:** /k admin create <"super" | name> [player]
+
+**Options:**
+* `"super"`: A super kingdom is a kingdom that when created, claims a square around the player if possible, gives a sum of resource points and bank money, adds all possible turrets and structures to the player's inventory if possible and sets home regardless of whether the land could be claimed or not, but only sets the nexus if the land was claimed. This is only used for testing purposes since it gives you most of the tools you need to test most features.
+* `<name>`: Creates a kingdom with the given name.
+* `[player]` If no player name is given, this creates a kingdom for the admin who executed the command (sets the king of the kingdom).
+
+___
 #### `/k admin claim <kingdom>`
 Claim a land forcefully for a specific kingdom.\
 **Options:**
