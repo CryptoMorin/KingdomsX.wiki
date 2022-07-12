@@ -211,7 +211,11 @@ nation:
 
 # Console is getting spammed with detected file changes messages without me doing anything?
 
-Automatic file updates are generally unreliable on Linux machines due to how Java implemented it. While this can't be fixed, it can be disabled if you're experiencing abnormal behaviors. This behavior is mainly affected by your text editor. For example, Vim and Sublime are known to cause duplicate saves, but the plugin tries to ignore these duplicates.
+This issue mostly affects only Linux environments and should work properly on Windows.\
+Automatic file updates are generally unreliable on Linux machines due to how Java implemented it. While this can't be fixed, it can be disabled if you're experiencing abnormal behaviors.\
+This behavior is mainly affected by your text editor. It can range from double reloads, no reloads or even infinite reloads.\
+For example, Vim and Sublime are known to cause duplicate saves, but the plugin tries to ignore these duplicates.
 
-To disable automatic file updates, open your `config.yml`, find the `automatic-config-reloads` and set it to `false`. Note that a server restart is required in order to make the option work.
+To disable automatic file updates, open your `config.yml`, find the `automatic-config-reloads` option and set it to `false`.\
+Note that a server restart is required in order to make the option work.
 
