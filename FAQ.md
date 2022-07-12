@@ -19,6 +19,7 @@
 * [How do I set SafeZone/WarZone?](#how-do-i-set-safezonewarzone)
 * [MythicMob Champions](#mythicmobs-champions)
 * [How do I disable Nations?](#how-do-i-disable-nations)
+* [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
 
 ___
 
@@ -207,4 +208,10 @@ nation:
   name: nation
   aliases: [ community, civilization, civil ]
 ```
+
+# Console is getting spammed with detected file changes messages without me doing anything?
+
+Automatic file updates are generally unreliable on Linux machines due to how Java implemented it. While this can't be fixed, it can be disabled if you're experiencing abnormal behaviors. This behavior is mainly affected by your text editor. For example, Vim and Sublime are known to cause duplicate saves, but the plugin tries to ignore these duplicates.
+
+To disable automatic file updates, open your `config.yml`, find the `automatic-config-reloads` and set it to `false`. Note that a server restart is required in order to make the option work.
 
