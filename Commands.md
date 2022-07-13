@@ -150,25 +150,29 @@ ___
 Sell a kingdom item with the price specified in the config for resource points.
 
 ___
-#### `/k promote <player>`
+#### `/k promote`
+**Syntax:** `/k promote <player>`
 Promote a player in your kingdom to a lower priority rank.\
 **Options:**
 * `<player>` The player to promote.
 
 ___
-#### `/k ally/truce/enemy <kingdom>`
+#### `/k ally/truce/enemy`
+**Syntax:** `/k ally/truce/enemy <kingdom>`
 Send a request to a kingdom to change your relationship status with them.\
 **Options:**
 * `<kingdom>` The kingdom to request the relation.
 
 ___
-#### `/k revoke <kingdom>`
+#### `/k revoke`
+**Syntax:** `/k revoke <kingdom>`
 Revoke your relationship with a kingdom.\
 **Options:**
 * `<kingdom>` The kingdom to revoke relations with.
 
 ___
-#### `/k demote <player>`
+#### `/k demote`
+**Syntax:** `/k demote <player>`
 Demote a player in your kingdom to a higher priority rank.\
 **Options:**
 * `<player>` The player to demote.
@@ -201,6 +205,13 @@ ___
 #### `/k teleport`
 If you're under attack by another kingdom, use this command to teleport to the champion. Moving or getting damaged during the teleportation, will cancel it.\
 This will teleport you to where the invasion was **started** to avoid getting stuck in traps.
+
+___
+#### `/k undo`
+Undo the last action in your claim history.
+___
+#### `/k redo`
+Redo the last action in your claim history.
 
 ___
 #### `/k map`
@@ -343,10 +354,11 @@ Check for available updates on the Spigot page.
 
 ___
 #### `/k admin create`
-**Syntax:** /k admin create <"super" | name> [player]
+**Syntax:** /k admin create <'^' | '*' | name> [player]
 
 **Options:**
-* `"super"`: A super kingdom is a kingdom that when created, claims a square around the player if possible, gives a sum of resource points and bank money, adds all possible turrets and structures to the player's inventory if possible and sets home regardless of whether the land could be claimed or not, but only sets the nexus if the land was claimed. This is only used for testing purposes since it gives you most of the tools you need to test most features.
+* `^`: A super kingdom is a kingdom that when created, claims a square around the player if possible, gives a sum of resource points and bank money, adds all possible turrets and structures to the player's inventory if possible and sets home regardless of whether the land could be claimed or not, but only sets the nexus if the land was claimed. This is only used for testing purposes since it gives you most of the tools you need to test most features.
+* `*`: Finds the first player (including every player that has ever joined the server until now) that doesn't have a kingdom. This is mostly useful for testing purposes.
 * `<name>`: Creates a kingdom with the given name.
 * `[player]` If no player name is given, this creates a kingdom for the admin who executed the command (sets the king of the kingdom).
 
