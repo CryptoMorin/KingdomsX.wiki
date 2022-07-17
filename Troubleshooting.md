@@ -37,6 +37,12 @@ Also, FPS drops or high pings are not related to most plugins (at least not this
 Most errors are straight-forward for many developers, but sometimes there might be no errors at all or you might be asked to provide **reproduction steps** in order for a developer to help you. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server install with the latest version of the plugin and server software with no other plugin installed unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
 
 ___
+Images are sometimes useful, but if you send an image of your entire screen and expect someone to spot the issue, that's not going to work. You need to explain what the issue is when you send images. Use [Windows Snip & Sketch tool](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b) which is the best screenshot tool you can get, and only capture the important parts, or even highlight small important details with the markers in the tool.
+
+Videos are sometimes very helpful and sometimes it just makes things very confusing. For example, if you send a video showing issues related to small graphic details and your video's quality is too low, nobody can understand anything from it. Sending a video without explaining anything in plain text, like what the issue is and what you're doing (specially when you're pressing keyboard keys) isn't going to help.
+You should never send videos, make GIFs, that way you can capture a part if your screen with the best quality and lowest size, FPS isn't an issue in almost all reports.
+
+___
 You need to explain reproduction steps in detail. Specially when it involves other plugins. I as Minecraft plugin dev, have a basic general knowledge about most other popular plugins, but I can't remember all the details and I need to be sure.\
 For example if you tell me:
 > This happens when I right-clicked the item and my Nexus GUI opened.
