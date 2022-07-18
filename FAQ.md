@@ -20,6 +20,7 @@
 * [MythicMob Champions](#mythicmobs-champions)
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
+* [I disabled mob spawning in the Regulator but mobs still spawn?](i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
 
 ___
 
@@ -218,4 +219,10 @@ For example, Vim and Sublime are known to cause duplicate saves, but the plugin 
 
 To disable automatic file reloads, open your `config.yml`, find the `automatic-config-reloads` option and set it to `false`.\
 Note that a server restart is required in order to make the option work.
+
+# I disabled mob spawning in the Regulator but mobs still spawn?
+
+This is a common misunderstanding and is related to the way how Regulators work.\
+Regulators do not give a kingdom-wide effect and instead they **only affect the current land they're placed in**. What this basically means is that if you disable mob spawning in a Regulator, it's only disabled for that claim (chunk) where the Regulator is located. Mobs can still spawn in surrounding lands and come to the Regulator land. Disabling mob spawning in multiple lands is only possible if you place a Regulator in every of those lands and disable it for each.\
+Regulators that provide a bigger area of effect is a planned feature for some future update.
 
