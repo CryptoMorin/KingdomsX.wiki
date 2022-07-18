@@ -21,6 +21,7 @@
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
+* [I removed some Turrets using WorldEdit but the hologram stayed?](#i-removed-some-turrets-using-worldedit-but-the-hologram-stayed)
 
 ___
 
@@ -222,7 +223,14 @@ Note that a server restart is required in order to make the option work.
 
 # I disabled mob spawning in the Regulator but mobs still spawn?
 
-This is a common misunderstanding and is related to the way how Regulators work.\
-Regulators do not give a kingdom-wide effect and instead they **only affect the current land they're placed in**. What this basically means is that if you disable mob spawning in a Regulator, it's only disabled for that claim (chunk) where the Regulator is located. Mobs can still spawn in surrounding lands and come to the Regulator land. Disabling mob spawning in multiple lands is only possible if you place a Regulator in every of those lands and disable it for each.\
-Regulators that provide a bigger area of effect is a planned feature for some future update.
+This is a common misunderstanding and is related to the way how Regulators work.
 
+Regulators do not give a kingdom-wide effect and instead they **only affect the current land they're placed in**. What this basically means is that if you disable mob spawning in a Regulator, it's only disabled for that claim (chunk) where the Regulator is located. Mobs can still spawn in surrounding lands and come to the Regulator land. Disabling mob spawning in multiple lands is only possible if you place a Regulator in every of those lands and disable it for each.
+
+Regulators that provide a bigger area of effect (affect multiple lands) is a planned feature for some future update.
+
+# I removed some Turrets using WorldEdit but the hologram stayed?
+
+Removing any Kingdoms structures or turrets using WorldEdit is not recommended as it doesn't actually remove their data - even though they get physically removed from the map. Kingdoms, however, has an automatic system on server startup that fixes such data inconsistencies, but what it can't fix is the leftover holograms.
+
+You need to remove those manually by standing near a hologram and using the command `/k admin holo <radius>`, for example: `/k admin holo 5`. This will remove any holograms in a 5-block radius around your location.
