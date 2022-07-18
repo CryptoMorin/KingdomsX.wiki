@@ -233,4 +233,4 @@ Regulators that provide a bigger area of effect (affect multiple lands) is a pla
 
 Removing any Kingdoms structures or turrets using WorldEdit is not recommended as it doesn't actually remove their data - even though they get physically removed from the map. Kingdoms, however, has an automatic system on server startup that fixes such data inconsistencies, but what it can't fix is the leftover holograms.
 
-You need to remove those manually by standing near a hologram and using the command `/k admin holo <radius>`, for example: `/k admin holo 5`. This will remove any holograms in a 5-block radius around your location.
+You need to remove those manually by standing near a hologram and using the command `/k admin hologram <radius>`, for example: `/k admin hologram 5`. This will remove any holograms in a 5-block radius from your location.
