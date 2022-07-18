@@ -20,7 +20,7 @@
 * [MythicMob Champions](#mythicmobs-champions)
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
-* [I disabled mob spawning in the Regulator but mobs still spawn?](i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
+* [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
 
 ___
 
