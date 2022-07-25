@@ -6,6 +6,7 @@
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
 * [Duplicated Chat](#duplicated-chat)
+* [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
 * [Cannot translate placeholders for null player](#cannot-translate-placeholders-for-null-player)
 * [Players are getting kicked because of turrets](#players-are-getting-kicked-because-of-turrets)
@@ -65,6 +66,14 @@ In order for a turret to be refilled, there are a few conditions:
 If you want to use another chat plugin other than kingdom's built-in system, you have to go to `chat.yml` -> `global-channel` -> `format` -> `false`\
 Another thing you can do is to parse kingdom chat formats as placeholders to use in other chat plugins (if they support the use of normal chat channel `AsyncPlayerChatEvent`) by going to `chat.yml` -> `parse-as-placeholder` -> `true`\
 Most people use another plugin because the support hovering on messages. Kingdoms also support that too if you want to use it.
+
+# Why is in-game chat not sent to Discord
+
+Kingdoms will automatically send messages to DiscordSRV since the default chat handler cannot handle complex features such as hover messages and it hides private kingdom chats.\
+But for some unknown reasons, this feature doesn't work for some people. We still don't know why.
+
+There are many ways to fix this, each have their own disadvantages.\
+The easiest is to [disable Kingdoms handling the global chat](https://github.com/CryptoMorin/KingdomsX/blob/877cdcc6b5bfc040025ee412936f85ae441d6332/src/main/resources/chat.yml#L95). You cannot use advanced chat features like hover messages if you disable this. Another way is to [make Kingdoms ignore DiscordSRV](https://github.com/CryptoMorin/KingdomsX/blob/877cdcc6b5bfc040025ee412936f85ae441d6332/src/main/resources/config.yml#L177), this will keep complex chat features but DiscordSRV will keep sending private kingdoms chat.
 
 # When breaking the block underneath turrets, they still work.
 This is not a bug. The block is not required for the turret to continue working. It's just a practice to encourage players to put their turrets on specific blocks. You cannot force the turrets to stop working after the block is broken, because it can lead to server lag when used excessively. This is a planned feature for future updates.
