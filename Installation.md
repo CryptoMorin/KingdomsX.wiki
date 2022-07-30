@@ -65,6 +65,10 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
 * **[Regionerator](https://www.spigotmc.org/resources/12219/)** Technically Regionerator is the plugin that's supposed to support Kingdoms, however the developer [doesn't want to](https://github.com/Jikoo/Regionerator/wiki/Hooks#adding-support) do that. Stops the plugin from deleting chunks that are claimed.
 
+#### Plugins that support Kingdoms
+* **[BetterRTP](https://www.spigotmc.org/resources/36081/)** Prevents people from getting teleported in middle of another kingdom.
+* **[FactionsTop](https://www.spigotmc.org/resources/20661/)** Provides different ways to represent top kingdoms.
+
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
 I'm not responsible for any kind of bugs caused by incompatibility with other plugins. I might fix some of them.
