@@ -63,11 +63,12 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 * **[BlueMap](https://www.spigotmc.org/resources/83557/)** & **[Dynmap](https://www.spigotmc.org/resources/274/):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings.
 * **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
-* **[Regionerator](https://www.spigotmc.org/resources/12219/)** Technically Regionerator is the plugin that's supposed to support Kingdoms, however the developer [doesn't want to](https://github.com/Jikoo/Regionerator/wiki/Hooks#adding-support) do that. Stops the plugin from deleting chunks that are claimed.
+* **[Regionerator](https://www.spigotmc.org/resources/12219/):** Technically Regionerator is the plugin that's supposed to support Kingdoms, however the developer [doesn't want to](https://github.com/Jikoo/Regionerator/wiki/Hooks#adding-support) do that. Stops the plugin from deleting chunks that are claimed.
 
 #### Plugins that support Kingdoms
-* **[BetterRTP](https://www.spigotmc.org/resources/36081/)** Prevents people from getting teleported in middle of another kingdom.
-* **[FactionsTop](https://www.spigotmc.org/resources/20661/)** Provides different ways to represent top kingdoms.
+* **[BetterRTP](https://www.spigotmc.org/resources/36081/):** Prevents people from getting teleported in middle of another kingdom.
+* **[FactionsTop](https://www.spigotmc.org/resources/20661/):** Provides different ways to represent top kingdoms.
+* **[SubSide's KoTH](https://www.spigotmc.org/resources/63842/) or [Benzimmer's KoTH](https://www.spigotmc.org/resources/6832/):** The plugin already has a built-in KoTH system called [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts) and is quite advanced, but if you for some reasons want this plugin, they're also compatible.
 
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
