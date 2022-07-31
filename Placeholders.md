@@ -213,7 +213,8 @@ Placeholder | Description
 `%kingdoms_home%` | Your kingdom home location.
 `%kingdoms_nexus%` | Your kingdom nexus location.
 `%kingdoms_lands%` | Your kingdom land count.
-`%kingdoms_avg_lands_distance%` | The average distance of your lands from your nexus or home (in order or 0 if none is set) This placeholder is mostly useful for taxes.
+`%kingdoms_distance_from_core%` | T
+`%kingdoms_avg_lands_distance%` | The average distance of your lands from your nexus or home (in order or 0 if none is set) This placeholder is measured in chunk distance (not block distance) and is mostly useful for taxes.
 `%kingdoms_kingdom_power%` | Your kingdom's total power.
 `%kingdoms_max_lands%` | Kingdom max land count.
 `%kingdoms_shield_since%` | Time that you activated your kingdom shield.
