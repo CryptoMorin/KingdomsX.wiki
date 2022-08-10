@@ -20,6 +20,16 @@ Note that kingdoms does not have any dependencies or any official add-ons. All t
 It is important to disable certain features that you want to disable before publishing your server since disabling them after the plugin started to save players data can cause errors or even data corruptions.\
 One example is that you can't disable a structure/turret type (or more technically referred to as a "style") since they're already placed and removing them doesn't remove the block or hologram from the world and the plugin will start yelling at you because it doesn't know how to handle them.
 
+### Libraries
+
+The files in the plugin's `libs` folder, some of these libraries are required for the plugin to function and others are optional.
+To avoid Spigot's file upload limit, they're not included with the plugin. Also, it helps by not downloading 
+useless content that are not required by certain configurations
+
+You can delete the files, but if you're going to do that, delete all of them. The plugin will download them all back again.
+
+You can move these files when you're moving kingdoms folder, they'll continue to work correctly.
+
 ### Reloading
 <ins>**NEVER use /reload command or PlugMan**</ins>\
 For 90% of the changes in the configs, you do not need to do anything. Yes, you heard that right. The plugin will automatically reload the specific file that you made changes too.\
