@@ -280,6 +280,13 @@ Now if that player enables `/k sneak`, that won't happen again for any nearby pl
 It's like the [/k pvp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp) version of kingdom flight.
 
 ___
+#### `/k language`
+**Syntax:** `/k language [language]`\
+Sets the language of each individual player. For more information see [languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
+**Options:**
+* `[langauge]` If it's not specified, the plugin will open a GUI instead.
+
+___
 #### `/k invade`
 Invade another kingdom's land. You need to have `INVADE` kingdom permission to use this.
 
@@ -595,3 +602,7 @@ ___
 Enables permanent mode for a kingdom. Permanent mode is a mode that can only be changed using this command. Permanent kingdoms are excluded from paying taxes and inactivity disbands. They're mainly used for servers that have predefined admin kingdoms without letting players create kingdoms themselves.
 **Options:**
 * `<kingdom>` The kingdom name to enable permanent mode for.
+
+___
+#### `/k admin languagepacks`
+Install, uninstall or update a language pack. For more information check the [languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
