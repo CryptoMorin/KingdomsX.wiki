@@ -191,6 +191,7 @@ Placeholder | Description
 `%kingdoms_nation_rank_priority%` | Your nation's rank priority. 0 is king and the maximum number is the member rank.
 `%kingdoms_map_width%` | Your [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) width which is customizable.
 `%kingdoms_map_height%` | Your [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) height which is customizable.
+`%kingdoms_mails_total%` | The total number of [mails](https://github.com/CryptoMorin/KingdomsX/wiki/Mails) that your kingdom has received and sent.
 
 
 ___
