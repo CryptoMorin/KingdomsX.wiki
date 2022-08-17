@@ -1,6 +1,6 @@
 ### System Requirements
 
-Installing the plugin is quite easy. It's the same as any other plugin. It doesn't need internet access or any other (hard) dependencies.
+Installing the plugin is quite easy. It's the same as any other plugin. While the plugin doesn't have any dependencies that you need to download manually, it does need internet connection for the first time you run the plugin. It also needs internet connection for additional optional content.
 - **Java** - 1.8 or above.
 - **Minecraft Edition:** This plugin is only compatible with [Minecraft Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition) the plugin will/can't make no attempt to support other editions that are linked by other softwares.
 - **Server Version** - The plugin is compatible with 1.9+ up to the latest version that is supported is on the Spigot page, but only for the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version. You'll get **all** the plugin features only on the **latest Minecraft version** that the plugin supports.
@@ -9,6 +9,10 @@ Installing the plugin is quite easy. It's the same as any other plugin. It doesn
 The only resource-intense system that kingdoms has is turrets. The plugin tries its best to make turrets as fast as possible, however due to the single-threaded nature of Minecraft Java edition, it has its own limitations for old/low-budget CPUs.\
 **Note:** These numbers are just estimates and they're given regardless of your server version and other plugins.
 - **Clients:** The plugin is supposed to work with all modded clients, but if for some reason, somehow, the plugin didn't work on modded clients, but it did work on the official non-modded client, you'll have to report this issue to the client devs.
+- **Internet Connection:**
+  * [**Libraries**](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#libraries)
+  * [**Language Packs**](https://github.com/CryptoMorin/KingdomsX/wiki/Languages)
+  * [**Addons**](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
 
 ### Setup
 Kingdoms default settings are designed in a way that most owners would prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) as well.\
