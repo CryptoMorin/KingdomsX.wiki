@@ -607,3 +607,8 @@ ___
 #### `/k admin languagepacks`
 Install, uninstall or update a language pack. For more information check the [languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
 When there are updates available, the language options will display a summary, you can also middle-click them to see a complete list of updated files in a format of [tree](https://en.wikipedia.org/wiki/Tree_(command)) command structure.
+
+
+___
+#### `/k admin addons`
+Install, uninstall or update an [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons).
