@@ -213,7 +213,7 @@ Placeholder | Description
 `%kingdoms_home%` | Your kingdom home location.
 `%kingdoms_nexus%` | Your kingdom nexus location.
 `%kingdoms_lands%` | Your kingdom land count.
-`%kingdoms_distance_from_core%` | T
+`%kingdoms_distance_from_core%` | The player's distance (in blocks) from their kingdom's `core`. The core is either nexus if set, or home otherwise (or the default value if none is set) If the player is in another world, [distance-from-core-other-world](https://github.com/CryptoMorin/KingdomsX/blob/d55c27dbeaedaf9a4fa5d87524d9551e785d1508/core/src/main/resources/config.yml#L310) equation is used instead. This is mostly useful for regulate claiming costs while allowing disconnected claims.
 `%kingdoms_avg_lands_distance%` | The average distance of your lands from your nexus or home (in order or 0 if none is set) This placeholder is measured in chunk distance (not block distance) and is mostly useful for taxes.
 `%kingdoms_kingdom_power%` | Your kingdom's total power.
 `%kingdoms_max_lands%` | Kingdom max land count.
@@ -249,6 +249,7 @@ Placeholder | Description
 `%kingdoms_nation_shield_since%` | Time that you activated your nation shield.
 `%kingdoms_nation_shield_time%` | Your nation shield duration.
 `%kingdoms_nation_shield_time_left%`| Nation shield time left.
+`%kingdoms_nation:sum of=<placeholder>%` | Used to sum any number property of the nation's kingdom members. For example to sum all the resource points that are in this nation, (not including the resource points of the nation itself) `%kingdoms_nation:sum of=resource_points%`
 
 
 ___
