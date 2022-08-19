@@ -2,14 +2,14 @@ This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubles
 
 You don't need to do all the steps below, but reading it definitely adds to your "general knowledge" as a server owner and can be extremely useful.
 
-You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/), joining the [Discord](https://discord.gg/cKsSwtt) server, or open and issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues).
+You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/), joining the [Discord](https://discord.gg/cKsSwtt) server, or open and issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues). Out of all these places, the Discord server is the most active of them all.
 
 ### Before Reporting
 Before reporting bugs, let's make sure about a few things.
 * You're using Java 8 or 11 (16 for 1.17+). Any Java version above Java 8 should work, but not necessarily.
 * Make sure you're not in [Admin Mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) or have [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) (or op) that can bypass specific limits.
 * You're using the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version.
-* Make sure you're using the latest **dev-build** Dev-builds are accessible in the discord server. The version on the Spigot is the latest dev-build most of the times.
+* Make sure you're using the latest dev-build which is accessible in the discord server. The version on the Spigot is also the latest dev-build most of the times. This might cause other [instability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#stability) issues.
 * You're using Spigot or Paper. Other forks might cause issues.
 * Check if other plugins are causing this issue (plugin conflicts). Read [compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility) section for info on what's supported and what isn't. Specially if you're using server mods, which are not supported.
 * Check if your issue is related to a broken/outdated config file.
