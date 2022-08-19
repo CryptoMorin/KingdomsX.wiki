@@ -92,7 +92,7 @@ I'm not responsible for any kind of bugs caused by incompatibility with other pl
 # Stability
 Some parts of this section applies to all kingdom versions, but most of them apply to beta versions only.
 
-When kingdoms releases a [beta version](https://en.wikipedia.org/wiki/Software_release_life_cycle#Beta) it means that the plugin is in an unstable situation. They should not be used in production servers. They can contain small to severe bugs such as exploits and dupes.
+When kingdoms releases a [beta version](https://en.wikipedia.org/wiki/Software_release_life_cycle#Beta) it means that the plugin is in an unstable state. They should not be used in production servers. They can contain small to severe bugs such as exploits, dupes or even data losses.
 
 However, there's one major drawback to using Kingdom's stable version. You might not receive support for specific errors since kingdom's internal structure usually goes through a major change during its beta stages and I won't be able to pinpoint certain issues due to their outdated errors/bugs. It's possible that some bugs that you've reported have already been fixed in the latest version. I cannot maintain two separate stable and unstable versions of the plugin because I'm simply not a company, I cannot do something that needs too much time and resources like this, therefore I prefer to focus on the latest version rather than stable versions.
 
