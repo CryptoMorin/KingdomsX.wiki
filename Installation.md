@@ -87,3 +87,17 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
 I'm not responsible for any kind of bugs caused by incompatibility with other plugins. I might fix some of them.
+
+
+# Stability
+Some parts of this section applies to all kingdom versions, but most of them apply to beta versions only.
+
+When kingdoms releases a [beta version](https://en.wikipedia.org/wiki/Software_release_life_cycle#Beta) it means that the plugin is in an unstable situation. They should not be used in production servers. They can contain small to severe bugs such as exploits and dupes.
+
+However, there's one major drawback to using Kingdom's stable version. You might not receive support for specific errors since kingdom's internal structure usually goes through a major change during its beta stages and I won't be able to pinpoint certain issues due to their outdated errors/bugs. It's possible that some bugs that you've reported have already been fixed in the latest version. I cannot maintain two separate stable and unstable versions of the plugin because I'm simply not a company, I cannot do something that needs too much time and resources like this, therefore I prefer to focus on the latest version rather than stable versions.
+
+If you decided to use a beta version, you should do so in a test server, in a server where you're okay with resetting things. If not, make sure to always take backups during beta stage yourself. Although the plugin already takes backups, you should take backup of other things in the server, such as your world since Kingdoms affects that. If you're using this in a production server, you should check [bug reports](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting) regularly to see if there are any exploits.
+
+I do my best to test new changes during beta stages, but I cannot test every possible situation. This is simply not possible for a single human being to do this. Kingdoms relies on server owners who are willing to take the risk of testing beta versions. That means if no one uses the new versions = no bugs reported = the plugin will remain unstable, but this situation never happened until now.
+
+Again anything can happen when you're using beta versions, so be careful. I'll do my best to help.
