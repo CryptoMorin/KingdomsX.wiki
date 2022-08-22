@@ -105,6 +105,31 @@ Turrets are stationary blocks that shoot mobs or heal allies inside and outside 
 They can only be placed on specific blocks. Namely fences and wall blocks. Although you can technically place them on these blocks and break them again and the turret will continue to function properly. They're cosmetic, it's not intended to be a restrictive measure for turrets, it'd cause lag in some situations.\
 Turrets are known to be laggy in Kingdoms, so try to keep the usage low. They need ammo to be able to shoot. You can purchase ammo by right-clicking on the turret. They can also be upgraded to increase their range, damage and etc.
 
+### Making custom turrets
+
+You can make custom turrets by going to your ["Turrets" folder](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/Turrets) and copying one of the files to the same folder to begin. I recommend starting with `arrow.yml` because it usually has all the possible options that normal arrow turrets can have and describes each one of them. The name of the file is important, we're going to use that later. For example, we're going to be using `singularity.yml` as the file name.
+
+Most of the options are obvious, but the [type](https://github.com/CryptoMorin/KingdomsX/blob/42ad219ce355a7da6c82fca80a81d8d55924b735/core/src/main/resources/Turrets/arrow.yml#L5) is important. This is the type of your turret which determines the primary function of your turret and what set of config options it's going to use (for technical purposes, each turret file is known as a `turret style` so you can make many styles out of different turret types. You can't make custom turret types yourself without using the API.) The most common of course is the default `arrow` option so we'll leave it at that. If you decided that you want to use a different type, you have to refer to the files of another turret that uses that type to see what config options it's using.
+
+Once you're done configuring your new file, you should make it accessible through nexus turrets GUI. To do that we need to add a new option to the GUI. This is where the file name is important. We need to add an option to the [options](https://github.com/CryptoMorin/KingdomsX/blob/527d99466be3eea23d8ae588c5fc243eb8d387bb/core/src/main/resources/guis/en/structures/nexus/turrets.yml#L5) section with the same name as the file name (excluding the file extension .yml), so for example:
+
+```yml
+singularity:
+  name: "&bSingularity"
+  material: OBSIDIAN
+  sound: ENTITY_ARROW_SHOOT
+  lore:
+    - "&6A custom turret!"
+    - ""
+    - "&2Cost&8: &6%cost%"
+posx: 1
+posy: 2
+```
+But note that the slot positions are important. You need to look at the turret GUI layout to see which slots are empty to put your turret.
+
+One last thing that you need to do is to make the GUI for the turret itself. The GUI that opens when you right-click them. To do this, go to [turrets GUI folder](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/guis/en/turrets) copy one of the files, rename it to the same name as your turret's file name, here `singularity.yml` again. Usually you don't need to change much with this file. Just change the turret names in the descriptions. Now restart the server and you're good to go.
+
+
 I also recommend checking out [Battle Drones](https://www.spigotmc.org/resources/81850/) a really cool plugin similar to turrets, but they fly around like your pet.
 
 ___
