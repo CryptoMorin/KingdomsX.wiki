@@ -69,7 +69,8 @@ Example:
 options:
   hello:
 
-    # Options defined outside of conditional options are inherited.
+    # Options defined outside of conditional options are inherited. This only works for general options such as name, lore, material etc.
+    # if a GUI defines special options for certain options, those will not be inherited.
     # So for example if the lore doesn't change in below situations,
     # you can write it here once instead of writing it twice or more.
     lore: "This option disables\nsomething somewhere"
