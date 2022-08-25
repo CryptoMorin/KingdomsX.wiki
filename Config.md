@@ -64,6 +64,15 @@ ___
     * **whatPercentOf(x, y)** Finds X is What % of Y which is equivalent to `(x / y) * 100`
     * **percentOf(x, y)** Gets X percent of Y which is equivalent to `(x / 100) * y`
     * **naturalSum(n)** Calculates the [natural sum](https://en.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF) from 1 to the given number.
+    * **reverse(n)** Returns the value obtained by reversing the order of the bits in the two's complement binary representation of the specified number.
+    * **reverseBytes(n)** Returns the value obtained by reversing the order of the bytes in the two's complement representation of the specified number.
+    * Conditional functions:
+      * **eq(var1, var2, var3, var4)** Gives `var3` if `var1` is _equal to_ `var2`, otherwise it'll give `var4`
+      * **ne(var1, var2, var3, var4)** Gives `var3` if `var1` is _not equal to_ `var2`, otherwise it'll give `var4`
+      * **gt(var1, var2, var3, var4)** Gives `var3` if `var1` is _greater than_ `var2`, otherwise it'll give `var4`
+      * **lt(var1, var2, var3, var4)** Gives `var3` if `var1` is _less than_ `var2`, otherwise it'll give `var4`
+      * **ge(var1, var2, var3, var4)** Gives `var3` if `var1` is _greater than or equal to_ `var2`, otherwise it'll give `var4`
+      * **le(var1, var2, var3, var4)** Gives `var3` if `var1` is _less than or equal to_ `var2`, otherwise it'll give `var4`
   * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [This](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character. They might conflict if used in conditional GUIs.
     * `&` Bitwise AND operator
     * `|` Bitwise OR operator
