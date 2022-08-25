@@ -33,8 +33,8 @@ message: Text # The message sent to the player when this item is clicked.
 can-take: Boolean # If this item can be taken out of the GUI by the player.
 
 # The position(s) of the item.
-slot:   Number  ; 0 - 54
-slots: [Number] ; 0 - 54 # When this option is used, the same item will be placed in multiple slots.
+slot:   Number  ; 0 - 53
+slots: [Number] ; 0 - 53 # When this option is used, the same item will be placed in multiple slots.
 posx:   Number  ; 1 - 9
 posy:   Number  ; 1 - 6
 
@@ -58,6 +58,8 @@ Symbol | Description
 `<=` | Checks if a number is less than or equal to a number.
 `&&` | Checks if both conditions are true.
 `\|\|` | Checks if either conditions are true.
+
+All conditional options also support a special placeholder that checks whether the player has a permission. The format is `perm_<permission>` where `<permission>` is the same as the permission text that you use in permission plugins, but instead of being separated by dots, they're separated by underscores. E.g. `kingdoms.command.show` would be `perm_kingdoms_command_show` and just like all the other placeholders in condition options, this one doesn't need to be surrounded by `%`s either.
 
 Example:
 ```yml
