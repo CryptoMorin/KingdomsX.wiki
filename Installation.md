@@ -54,6 +54,8 @@ New language options will be added automatically to your language file, for othe
 
 Updating isn't always easy if you changed a lot of settings in your configs. One of the main kingdom's principles is that it doesn't sacrifice performance and config semantics for the backwards compatibility of configs. Even with the auto config update system, the format of some options might change and there's no way for the auto config updater to "update" these settings because it might override your own preferences.
 
+If you're updating to an unstable version, you should read [stability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#stability) section for more information before updating.
+
 ### Uninstallation
 Kingdoms plugin can't be removed from your server safely if structures or turrets are used. The turret and structure blocks and holograms will stay in the world.\
 So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
