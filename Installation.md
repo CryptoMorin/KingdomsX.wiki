@@ -43,6 +43,8 @@ Please note that the automatic reload performance is much better than the comman
 These automatic reloads can take up to **5 seconds** until it detects the changes.\
 If an option requires a restart to change, it's commented above them.
 
+For the reasons above, kingdoms will disable **/reload** and any **PlugMan** command that tries to interfere with kingdoms plugin permanently and you cannot disable this restriction.
+
 Note that automatic updates are generally unreliable on Linux machines due to how Java implemented it. I cannot fix this, but you can disable this feature in the config if you're experiencing abnormal behaviors, but it should work properly on Windows. 
 On Linux its behavior can range from double reloads, no reloads or even infinite reloads.\
 Also, this behavior is affected by your text editor, whether you're on Windows or Linux. For example, Vim and Sublime are known to cause duplicate, saves, but the plugin tries to ignore these duplicates.
