@@ -59,7 +59,10 @@ Symbol | Description
 `&&` | Checks if both conditions are true.
 `\|\|` | Checks if either conditions are true.
 
+Condition options support placeholders of course, but just like math equations, you have to omit the `%`s when writing them.
+
 All conditional options also support a special placeholder that checks whether the player has a permission. The format is `perm_<permission>` where `<permission>` is the same as the permission text that you use in permission plugins, but instead of being separated by dots, they're separated by underscores. E.g. `kingdoms.command.show` would be `perm_kingdoms_command_show` and just like all the other placeholders in condition options, this one doesn't need to be surrounded by `%`s either.
+
 
 Example:
 ```yml
@@ -74,7 +77,7 @@ options:
     # Note that "activated" and "else" are just normal names that have no effects.
     # The last condition which is always used if none of the conditions above it were met, is named "else" most of the times.
     activated:
-      condition: "%kingdoms_members% > 10 && %kingdoms_members% < 20"
+      condition: "kingdoms_members > 10 && kingdoms_members < 20"
       name: "&2Activated"
       material: GREEN_WOOL
     else: # You should use this name as well, it might be problematic in future versions.
