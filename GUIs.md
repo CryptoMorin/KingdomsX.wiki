@@ -87,3 +87,5 @@ options:
       name: "&4Disabled"
       material: RED_WOOL
 ```
+
+If you're looking for something similar, but for math equations, you should search for `Conditional functions` in the [config](https://github.com/CryptoMorin/KingdomsX/wiki/Config) section.
