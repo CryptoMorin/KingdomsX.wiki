@@ -100,4 +100,11 @@ If you decided to use a beta version, you should do so in a test server, in a se
 
 I do my best to test new changes during beta stages, but I cannot test every possible situation. This is simply not possible for a single human being to do this. Kingdoms relies on server owners who are willing to take the risk of testing beta versions. That means if no one uses the new versions = no bugs reported = the plugin will remain unstable, but this situation never happened until now.
 
+Kingdoms suggestions are added to the plugin in a specific order. Most suggestions are discussed and accepted in the discord server, but these features will not be added gradually to the plugin.
+
+Once there are no bug reports (even minor bugs, unless they're extremely insignificant like a simple grammar issue with the English language file) left for at least **a month**, the **feature update cycle** will be started. During this cycle, all suggestions will be implemented which usually takes up to _a month_.
+
+During feature cycles, no bugs will be fixed (even major ones) until the first beta version out. This is why there is a long delay for bug reports before feature cycles start. All users are warned in the discord server about when feature cycles start.\
+Bugs are mostly fixed weekly outside of feature cycles unless they're major bugs. 
+
 Again anything can happen when you're using beta versions, so be careful. I'll do my best to help.
