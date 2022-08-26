@@ -78,10 +78,9 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 * **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economy like Kingdoms and Nations bank. It's also used for some prices like claiming a land. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
 * **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
 * **[LuckPerms](https://www.spigotmc.org/resources/28140/):** Context support for current land territory. Self, allies, truces, enemies and nations. The context name is `territory`
-* **[BlueMap](https://www.spigotmc.org/resources/83557/)** & **[Dynmap](https://www.spigotmc.org/resources/274/):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings.
+* **[BlueMap](https://www.spigotmc.org/resources/83557/)** - **[Dynmap](https://www.spigotmc.org/resources/274/) - [squaremap](https://github.com/jpenilla/squaremap) - [Pl3xMap](https://github.com/NeumimTo/Pl3xMap):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings. This exists as a separate [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) which you can download.
 * **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
-* **[Regionerator](https://www.spigotmc.org/resources/12219/):** Technically Regionerator is the plugin that's supposed to support Kingdoms, however the developer [doesn't want to](https://github.com/Jikoo/Regionerator/wiki/Hooks#adding-support) do that. Stops the plugin from deleting chunks that are claimed.
 
 #### Plugins that support Kingdoms
 * **[BetterRTP](https://www.spigotmc.org/resources/36081/):** Prevents people from getting teleported in middle of another kingdom.
