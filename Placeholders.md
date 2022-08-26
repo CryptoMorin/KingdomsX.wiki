@@ -245,7 +245,7 @@ Placeholder | Description
 `%kingdoms_nation_since%` | The date your nation was created in `year-month-day` format.
 `%kingdoms_nation_resource_points%` | Nation resource points.
 `%kingdoms_nation_might%` | Nation might rank.
-`%kingdoms_nation_capital%` | Nation's capital kingdom name.
+`%kingdoms_nation:capital get=<placeholder>%` | Gets information about the capital kingdom of the nation. E.g. to get the capital kingdom's name `%kingdoms_nation:capital get=name%`
 `%kingdoms_nation_tax%` | Nation's tax for kingdoms.
 `%kingdoms_server_nation_tax%` | The amount of money your nation has to pay to server for taxes.
 `%kingdoms_nation_shield_since%` | Time that you activated your nation shield.
