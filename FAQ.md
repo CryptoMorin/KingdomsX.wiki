@@ -248,9 +248,9 @@ For more information about safe uninstallation, visit [this](https://github.com/
 
 # What are these weird symbols
 
-You might notice some weird looking symbols such as `{$p}` or `{$s}` or stuff similar to that. These are technically called [macros](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#macros) and they are basically custom variables defined to be used in kingdoms plugin.
+You might notice some weird looking symbols such as `{$p}` or `{$s}` or stuff similar to that. These are called [macros](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#macros) and they are basically custom variables defined to be used in kingdoms plugin.
 
-`{$p}` and `{s}` specifically are color scheme macros which are defined by default in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/3af3cac6b7faaa6e3d033610966a736a75949b5d/core/src/main/resources/config.yml#L276-L305).\
+`{$p}` and `{$s}` specifically are color scheme macros which are defined by default in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/3af3cac6b7faaa6e3d033610966a736a75949b5d/core/src/main/resources/config.yml#L276-L305).\
 Why not just use `&2` and `&6` color codes? They're certainly easier to use, but imagine you want to change your entire color scheme. Find&Replace is your best option, but certain colors are not meant to be replaced by another color and you still have to replace them in the GUI files and other configs. By using **macros** you're [namespacing](https://en.wikipedia.org/wiki/Namespace) your color scheme which you can change any time reliably without worrying about what you're replacing.
 
 That's just one advantage of using macros. Another advantage is simply you don't have to repeat the same thing over and over again in configs.
