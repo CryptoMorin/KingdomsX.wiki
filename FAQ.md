@@ -23,7 +23,7 @@
 * [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
 * [I removed some Turrets using WorldEdit but the hologram stayed?](#i-removed-some-turrets-using-worldedit-but-the-hologram-stayed)
-
+* [What are these weird symbols?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#what-are-these-weird-symbols)
 ___
 
 ## (Why) Can I get the plugin for free?
