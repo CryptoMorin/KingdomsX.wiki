@@ -243,3 +243,14 @@ Regulators that provide a bigger area of effect (affect multiple lands) is a pla
 Removing any Kingdoms structures or turrets using WorldEdit is not recommended as it doesn't actually remove their data - even though they get physically removed from the map. Kingdoms, however, has an automatic system on server startup that fixes such data inconsistencies, but what it can't fix is the leftover holograms.
 
 You need to remove those manually by standing near a hologram and using the command `/k admin hologram <radius>`, for example: `/k admin hologram 5`. This will remove any holograms in a 5-block radius from your location.
+
+For more information about safe uninstallation, visit [this](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#uninstallation) section
+
+# What are these weird symbols
+
+You might notice some weird looking symbols such as `{$p}` or `{$s}` or stuff similar to that. These are technically called [macros](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#macros) and they are basically custom variables defined to be used in kingdoms plugin.
+
+`{$p}` and `{s}` specifically are color scheme macros which are defined by default in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/3af3cac6b7faaa6e3d033610966a736a75949b5d/core/src/main/resources/config.yml#L276-L305).\
+Why not just use `&2` and `&6` color codes? They're certainly easier to use, but imagine you want to change your entire color scheme. Find&Replace is your best option, but certain colors are not meant to be replaced by another color and you still have to replace them in the GUI files and other configs. By using **macros** you're [namespacing](https://en.wikipedia.org/wiki/Namespace) your color scheme which you can change any time reliably without worrying about what you're replacing.
+
+That's just one advantage of using macros. Another advantage is simply you don't have to repeat the same thing over and over again in configs.
