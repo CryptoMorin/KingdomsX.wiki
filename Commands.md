@@ -42,10 +42,12 @@ ___
 
 
 ## Players
-#### `/k help [page]`
+#### `/k help`
+**Syntax:** `/k help [ page | command ]`\
 Opens the interactive kingdoms help pages for the players. Only the commands that players have permission to are displayed in this list. So if you're op, you can see all the commands, or... can you?\
 **Options:**
 * `[page]` The page number.
+* `[command]` Gets information about a specific command. This command is similar to [/k admin command](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-command) but with reduced information for players.
 
 #### `/k create`
 **Syntax:** `/k create <name>`\
@@ -539,6 +541,7 @@ Also, check [/k visualize](https://github.com/CryptoMorin/KingdomsX/wiki/Command
 
 ___
 #### `/k admin command`
+The [/k help](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-help) command has something similar, but designed for players specifically.
 **Syntax:** `/k admin command <command>`\
 Used to display all available information for a kingdom command. Such as it's main name, parent, aliases, permission and etc.\
 This command also allows you to copy the permission name.
@@ -602,6 +605,16 @@ ___
 Enables permanent mode for a kingdom. Permanent mode is a mode that can only be changed using this command. Permanent kingdoms are excluded from paying taxes and inactivity disbands. They're mainly used for servers that have predefined admin kingdoms without letting players create kingdoms themselves.
 **Options:**
 * `<kingdom>` The kingdom name to enable permanent mode for.
+
+
+___
+#### `/k admin track`
+This very special command tells your the path of certain language entries when they're sent to you and path of GUI configs when you open one.\
+For example to know where the extractor GUI config is, you have to enable this command and find an extractor to open its GUI or if you want to know where **/k help** command messages are coming from just run the command.
+
+___
+#### `/k admin purge`
+This deletes all kingdoms data (without affecting configs). It'll kick all players and whitelist the server. You'll have to restart the server after the purging is done.
 
 ___
 #### `/k admin languagepacks`
