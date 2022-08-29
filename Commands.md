@@ -34,6 +34,28 @@ When you're writing a command such as `/k cla` you'll notice that the plugin wil
 
 This system also works with translated commands and removes any duplicated suggestions.
 
+Certain commands have arguments that aren't names of other players, kingdoms or nations. These arguments help the command to adjust its settings such as `#KINGDOM` and `#PLAYER` [selectors](https://github.com/CryptoMorin/KingdomsX/wiki/Commands/#selectors) which can be used to specify what the name you're passing to the command is referring to exactly. These can be translated for different languages, but if you ever wanted to use these commands in a config, you should always use the English identifiers since those always work regardless of the player's locale.
+
+### Selectors
+
+Command selectors are words use to help some commands pick exact values when there are more than one possibilities. The concept is similar to Minecraft's [target selectors](https://minecraft.fandom.com/wiki/Target_selectors) for commands.
+
+#### General Selectors
+For example, when using [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show) command, you could just write `/k show <name>`, most people would assume that **<name>** refers to a kingdom name since you're requesting information of a kingdom, but other times it's more convenient to write the player name instead and let the plugin check the kingdom they're in, so the plugin accepts both, but this causes an ambiguity issue. If a player have the same name as a kingdom, the plugin will prioritize the kingdom name, but sometimes you just want to be more precise if you don't want to memorize the ordering rules (or more importantly fore admins, you don't want a fail-safe behavior and execute certain important commands for the wrong kingdom)
+
+For these reasons, general selectors are defined as follows:
+`#NATION`: The specified name is for a nation.
+`#KINGDOM`: The specified name is for a kingdom.
+`#PLAYER`: The specified name is for a player.
+
+These are the default English identifiers (which admins should use in configs), but they might differ for different languages.\
+When none of them are specified, the plugin checks the names in the order they're specified above.
+
+**Examples:**
+* `/k nation show test`: First checks if **test** is a nation name, if not, checks if it's a kingdom name, if not, checks if it's a player name, and if not, it'll fail.
+* `/k show #PLAYER Domingo`: Checks if a player with the name **Domingo** exists (doesn't matter if they're online or not) and if they're in a kingdom, otherwise fails.
+* `/k show #KINGDOM CORE`: Checks if a kingdom with the name **CORE** exists, otherwise fails.
+
 <br>
 
 ___
@@ -305,7 +327,8 @@ Transfers kingdom ownership to another member in your kingdom. This will announc
 * `<member>` The member in your kingdom that you want to transfer the kingdom's ownership to.
 
 ___
-#### `/k show [#KINGDOM/#PLAYER/kingdom/player] [kingdom/player]`
+#### `/k show`
+**Syntax:** /k show [general-selectors](https://github.com/CryptoMorin/KingdomsX/wiki/Commands/#selectors)
 Shows detail about a kingdom. These details can be different whether you're an admin, a member of the kingdom, or an outsider.\
 **Options:**
 * `[#KINGDOM/#PLAYER/kingdom/player]`
