@@ -88,6 +88,7 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 * **[BetterRTP](https://www.spigotmc.org/resources/36081/):** Prevents people from getting teleported in middle of another kingdom.
 * **[FactionsTop](https://www.spigotmc.org/resources/20661/):** Provides different ways to represent top kingdoms.
 * **[SubSide's KoTH](https://www.spigotmc.org/resources/63842/) or [Benzimmer's KoTH](https://www.spigotmc.org/resources/6832/):** The plugin already has a built-in KoTH system called [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts) and is quite advanced, but if you for some reasons want this plugin, they're also compatible.
+* **[DeadlyDisasters](https://www.spigotmc.org/resources/100918/):** A plugin that simulates realistic disasters, specially if you live in London, but kingdom lands are an exception to these disasters because the government taxes the inhabitants, including the animals.
 
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
