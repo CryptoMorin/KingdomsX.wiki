@@ -4,7 +4,7 @@ Note that all the mechanics explained here are the **default behavior** and can 
 There's currently no video tutorial available for Kingdoms.
 
 Please read the wiki before asking questions. If you think somethings are still unclear, you can always join the [Discord](https://discord.gg/cKsSwtt) server.
-The wiki is simplified with common English words to make it easier to understand for users from other countries.
+The wiki is simplified with common English words when possible to make it easier to understand for users from other countries.
 
 You can report bugs both here and on the discord server. It's the same for feature requests.
 
@@ -23,9 +23,11 @@ Kingdoms plugin is an independent plugin made by just a single developer. I code
 Unfortunately if you're a developer and want to help, the plugin is not open source right now, but you can always contact me to discuss the features that you want added.
 
 ### Support
-Just like mentioned in the *Credits* section, kingdom is only maintained by a single developer. The support team is mostly made of a few volunteers. I'll try my best to help and guide you to get what you're after, but you'll have to have a basic knowledge of Minecraft servers, configs and plugins in order for me to help you. 
+Just like mentioned in the *Credits* section, kingdom is only maintained by a single developer. The support team is mostly made of a few volunteers. I'll try my best to help and guide you to get what you're after, but you'll have to have a intermediate understanding of English language and knowledge of Minecraft servers, configs and plugins in order for me to help you.
 
 For example, I can't help you if you don't know the simple process of updating the plugin or if you don't know how your server's file management system works, how to save configs correctly and etc.
+
+There's a reason plugin has concise and helpful error messages and the wiki is written in detail. If you're unable to understand what the error messages or the wiki, then I'm unable to help you. Listen carefully to what you're told, otherwise you might just get ignored. It's okay if you tried your best and didn't understand something, not everything is explained perfectly, so don't be afraid to ask for clarification if you genuinely tried.
 
 Before asking for support, make sure to read [troubleshooting](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting) section, if you were unable to resolve your issue, you can ask for help in [Discord](https://discord.gg/cKsSwtt), [Spigot's Discussions sections](https://www.spigotmc.org/threads/435368/) or [GitHub Issues](https://github.com/CryptoMorin/KingdomsX/issues). None of them takes priority over the other, but generally, people are more willing to help in the Discord Server.
 
