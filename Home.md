@@ -27,7 +27,7 @@ Just like mentioned in the [*Credits*](https://github.com/CryptoMorin/KingdomsX/
 
 For example, I can't help you if you don't know the simple process of updating the plugin or if you don't know how your server's file management system works, how to save configs correctly and etc.
 
-There's a reason plugin has concise and helpful error messages and the wiki is written in detail. If you're unable to understand what the error messages or the wiki, then I'm unable to help you. Listen carefully to what you're told, otherwise you might just get ignored. It's okay if you tried your best and didn't understand something, not everything is explained perfectly, so don't be afraid to ask for clarification if you genuinely tried.
+There's a reason plugin has concise and helpful error messages and the wiki is written in detail. Most kingdoms errors are meant to be helpful unlike most of the other plugins. If you're unable to understand what the error messages or the wiki, then I'm unable to help you. Listen carefully to what you're told, otherwise you might just get ignored. It's okay if you tried your best and didn't understand something, not everything is explained perfectly, so don't be afraid to ask for clarification if you genuinely tried.
 
 Before asking for support, make sure to read [troubleshooting](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting) section, if you were unable to resolve your issue, you can ask for help in [Discord](https://discord.gg/cKsSwtt), [Spigot's Discussions sections](https://www.spigotmc.org/threads/435368/) or [GitHub Issues](https://github.com/CryptoMorin/KingdomsX/issues). None of them takes priority over the other, but generally, people are more willing to help in the Discord Server.
 
