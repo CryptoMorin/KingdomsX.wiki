@@ -23,7 +23,7 @@ Kingdoms plugin is an independent plugin made by just a single developer. I code
 Unfortunately if you're a developer and want to help, the plugin is not open source right now, but you can always contact me to discuss the features that you want added.
 
 ### Support
-Just like mentioned in the [*Credits*](https://github.com/CryptoMorin/KingdomsX/wiki/Home#credits) section, kingdom is only maintained by a single developer. The support team is mostly made of a few volunteers. I'll try my best to help and guide you to get what you're after, but you'll have to have a intermediate understanding of English language and knowledge of Minecraft servers, configs and plugins in order for me to help you.
+Just like mentioned in the [*Credits*](https://github.com/CryptoMorin/KingdomsX/wiki#Credits) section, kingdom is only maintained by a single developer. The support team is mostly made of a few volunteers. I'll try my best to help and guide you to get what you're after, but you'll have to have a intermediate understanding of English language and knowledge of Minecraft servers, configs and plugins in order for me to help you.
 
 For example, I can't help you if you don't know the simple process of updating the plugin or if you don't know how your server's file management system works, how to save configs correctly and etc.
 
