@@ -3,7 +3,7 @@ All the config files are automatically reloaded, please read [here](https://gith
 Config files are not translatable but the language file and all the GUIs are.\
 Config files don't automatically add new options for outdated configs, they use the default option if an option is missing.
 
-Kingdoms configs don't support advanced YAML features such as explicit tags, directives, explicit document start and ends, and a few others. 99% of the time, people don't even bother which these features when dealing with configuration files, so there's no issue.
+Kingdoms configs aren't completely YAML compliant, for more info, refer to [YAML]() section
 
 All the configs except GUIs (due to the reasons specified in the following link) support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater).
 
@@ -29,6 +29,106 @@ Most of the config options are explained in their config, however here we'll tak
   * `h`, `hr`, `hrs`, `hour`, `hours`
   * `d`, `day`, `days`
   * **Example:** `time-limit: 10days`
+
+# YAML
+
+Kingdoms configs aren't 100% YAML compliant. Features such as explicit tags, directives, explicit document start and ends, and a few others. 99% of the time, people don't even bother which these features when dealing with configuration files, so there's no issue.
+
+### Variables
+
+In YAML files you can define variables using two things called **anchor** and **alias**.\
+Variables are obviously used to write something just once without writing it over and over again. Image you have this option:
+```yml
+# Lets say this option is for a turret that gives you the ability to configure which entities it targets for each level.
+# Most leveling systems in the config already inherit their values from previous levels, but just for the sake of example.
+targets:
+  1: [ZOMBIE, SKELETON, ENDERMAN, PLAYER, WITHER_SKELETON, COW, PIG]
+  2: [ZOMBIE, SKELETON, ENDERMAN, PLAYER, WITHER_SKELETON, COW, PIG]
+  3: [ZOMBIE, SKELETON, ENDERMAN, PLAYER, WITHER_SKELETON, COW, PIG]
+
+# This list might even become a lot longer and every time you want to add something, you have to do it 3 times
+# So instead we can do this:
+
+common-entites: &common-entities [ZOMBIE, SKELETON, ENDERMAN, PLAYER, WITHER_SKELETON, COW, PIG]
+targets:
+  1: *common-entites
+  2: *common-entites
+  3: *common-entites
+```
+
+`&common-entities` is called an **anchor**, which defines a variable. The option name and the anchor name can be different, they have nothing to do with each other. That's just there because some people like to define their variables like this:
+```yml
+targets:
+  1: &common-entities [ZOMBIE, SKELETON, ENDERMAN, PLAYER, WITHER_SKELETON, COW, PIG]
+  2: *common-entites
+  3: *common-entites
+```
+Which is shorter, but the later is more concise in my opinion.\
+`*common-entities` is called an **alias**. You use this when you want to refer to a variable defined before, not when defining a new variable. Note that before accessing a variable it must be defined before using an alias, for example, this won't work:
+```yml
+name: *zombie-name
+zombie-name: &zombie-name "My name is zombie"
+```
+
+This of course works with config sections:
+```yml
+common-settings: &common-settings
+  enabled:
+    condition: true
+    glow: true
+    name: "Enabled"
+  else:
+    name: "Disabled"
+
+first-option: *common-settings
+second-option: *common-settings
+```
+
+is transferred to:
+
+```yml
+
+first-option: 
+  enabled:
+    condition: true
+    glow: true
+    name: "Enabled"
+  else:
+    name: "Disabled"
+second-option:
+  enabled:
+    condition: true
+    glow: true
+    name: "Enabled"
+  else:
+    name: "Disabled"
+```
+
+Sometimes you want to change certain options from a section alias, you can do what's called **merging**:
+```yml
+common-settings: &common-settings
+  condition: true
+  glow: true
+  name: "Enabled"
+
+first-option:
+  enabled:
+    <<: *common-settings
+    name: "&2Open"
+
+# ->
+
+first-option:
+  enabled:
+    condition: true
+    glow: true
+    name: "&2Open"
+```
+
+This puts all the options from `common-settings` but uses ` name: "&2Open"` instead of `name: "Enabled"`
+
+Kingdoms also adds a special syntax called alias functions. It's a more advanced form of aliases which allows you to build your own options.\
+A great useful example is ...
 
 ___
 ### Boss Bars
