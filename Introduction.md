@@ -76,6 +76,14 @@ This name must be unique per kingdom, without spaces or special characters (even
 * **Priority:** The highest rank (called `king` by default) has a priority of **0** and the lowest rank (called `member` by default) has a priority the same as the size of the ranks minus one. Although it's possible to do this from the API, rank priorities cannot be less than 0 or higher than the member rank priority.
 * **Material:** This is only used to show the rank in the GUI.
 
+# Elections
+
+The plugin runs on democracy system by default. Meaning that the king of the kingdom is chosen via elections. Members of the kingdom choose the king of the kingdom. Every week, all members of the kingdom have permission to participate in the kingdom's election event using [/k elections statement](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-statement) command. Then all kingdom members will be able to vote for that person using [/k elections vote](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-vote) command.
+
+Elections last 24 hours. During this time no one can join or be kicked out of the kingdom. Once elections are over, a new king will be chosen only if more than **50%** of the kingdom members voted in total.
+
+All options related to elections can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/1c2f2b94d84d2d9a324ac44047582cacc4ad040f/core/src/main/resources/config.yml#L688).
+
 <br>
 
 # Nations
