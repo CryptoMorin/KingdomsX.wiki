@@ -346,6 +346,18 @@ ___
 Shows a list of special items that can give you a specific amount of resource points for each item.
 
 ___
+### `/k elections`
+For more information on what elections are, refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#elections) section.\
+Commands below only work when elections are in progress.
+
+##### `/k elections statement`
+**Syntax:** /k elections statement <statement>\
+Sign up as a candidate for the election. The statement that you set, will appear in the voting GUI that other members access via [/k elections vote](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-vote) command.
+
+##### `/k elections vote`
+Opens a GUI which allows kingdom members to vote for available candidates. Members can only vote for one person.
+
+___
 #### `/k visualize`
 Settings related to land visualizers and indicators.
 If no argument is specified, this will show the land indicators and the title of the kingdom.
