@@ -22,7 +22,7 @@
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
-* [I removed some Turrets using WorldEdit but the hologram stayed?](#i-removed-some-turrets-using-worldedit-but-the-hologram-stayed)
+* [I removed some Turrets/Structures using WorldEdit but the hologram stayed?](#i-removed-some-turretsstructures-using-worldedit-but-the-hologram-stayed)
 * [What are these weird symbols?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#what-are-these-weird-symbols)
 ___
 
@@ -238,15 +238,15 @@ Regulators do not give a kingdom-wide effect and instead they **only affect the 
 
 Regulators that provide a bigger area of effect (affect multiple lands) is a planned feature for some future update.
 
-# I removed some Turrets using WorldEdit but the hologram stayed?
+# I removed some Turrets/Structures using WorldEdit but the hologram stayed?
 
 Removing any Kingdoms structures or turrets using WorldEdit is not recommended as it doesn't actually remove their data - even though they get physically removed from the map. Kingdoms, however, has an automatic system on server startup that fixes such data inconsistencies, but what it can't fix is the leftover holograms.
 
 You need to remove those manually by standing near a hologram and using the command `/k admin hologram <radius>`, for example: `/k admin hologram 5`. This will remove any holograms in a 5-block radius from your location.
 
-For more information about safe uninstallation, visit [this](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#uninstallation) section
+For more information about safe uninstallation, visit [this](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#uninstallation) section.
 
-# What are these weird symbols
+# What are these weird symbols?
 
 You might notice some weird looking symbols such as `{$p}` or `{$s}` or stuff similar to that. These are called [macros](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#macros) and they are basically custom variables defined to be used in kingdoms plugin.
 
