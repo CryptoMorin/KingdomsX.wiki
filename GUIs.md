@@ -30,7 +30,7 @@ condition: Text # Refer to the section below for more information.
 sound: Sound # The sound played when this item is clicked.
 commands: [Command] # The commands executed when this item is clicked.
 message: Text # The message sent to the player when this item is clicked.
-interaction: GUIInteractionType # If this item can be taken out of the GUI by the player.
+interaction: GUIInteractionType # How should the plugin behave when a player interacts with this item in the GUI?
 
 alias GUIInteractionType: for Text 
   DISALLOW  # The default interaction type. Doesn't allow the player to click on the item in any way.
