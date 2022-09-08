@@ -479,9 +479,10 @@ Event | Description
 `KingdomInvadeEndEvent` | Called when an invasion ends with the invasion results and reason.
 `KingdomPreInvadeEvent` | Called before the cooldown of /k invade starts.
 `KingdomInvadeEvent` | Called after the cooldown of /k invade command.
+`SiegeCannonHitEvent` | When a Siege Cannon's projectile hits a land. You can modify its shield damage.
 `KingdomJoinEvent` | Called when someone join a kingdom. This is also called right before `KingdomCreateEvent` when someone creates a kingdom.
 `KingdomLeaveEvent` | Called when someone leaves a kingdom.
-`KingdomResourcePointDonateEvent` | Called when a player donates resource points to a kingdom. Specifically called when `KingdomPlayer#donate` is used.
+`GroupResourcePointConvertEvent` | Called when a player donates resource points to a nation or a kingdom. Specifically called when `KingdomPlayer#donate` is used.
 `LandChangeEvent` | Called when someone goes from a land to another land. This is basically a chunk change event but with kingdoms data. (for performance reason.
 `LandLoadEvent` | When a kingdom land data loads. (When chunks load) Note that this will not do anything if the land is null (with no data attached to it)
 `LandUnloadEvent` | When a kingdom land data unloads. (When chunks unload) Note that this will not do anything if the land is null (with no data attached 
@@ -492,6 +493,13 @@ Event | Description
 `KingdomItemPlaceEvent<? extends KingdomItem<?>>` | When someone places a structure or a turret.
 `KingdomItemInteractEvent<? extends KingdomItem<?>>` | When someone interacts with a structure or a turret.
 `TurretActivateEvent` | When a turret wants to target an entity.
+`GroupRelationshipChangeEvent` | When a nation/kingdom changes their relationship with another nation/kingdom.
+`GroupHomeTeleportEvent` | When a player teleports to nation/kingdom home.
+`KingdomColorChangeEvent` | When `Group#setColor` is called. Which is usually when a player changes it from their nexus settings.
+`KingdomFlagChangeEvent` | When `Group#setFlag` is called. Which is usually when a player changes it from their nexus settings.
+`KingdomGUIOpenEvent` | When the plugin is about to open a GUI for the player (before it's opened). You can modify the GUI.
+`MassWarStartEvent` | When [Mass War event](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) starts.
+`MassWarEndEvent` | When [Mass War event](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) ends.
 
 ___
 <br>
