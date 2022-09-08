@@ -737,6 +737,29 @@ KingdomRelation.Attribute attribute = ...;
 boolean hasAttribute = attribute.hasAttribute(kingdom, otherKingdom);
 ```
 
+#### Custom Relationship Attributes
+
+```java
+public class BendRelationAttribute extends RelationAttribute {
+    public BendRelationAttribute() {
+        super("BEND");
+    }
+
+    @Override
+    public boolean hasAttribute(@Nullable Group group, @Nullable Group other) {
+        return DefaultRelationAttribute.hasAttribute(this, group, other);
+    }
+}
+```
+
+Now somewhere else we do:
+```java
+public static final BendRelationAttribute BEND = new BendRelationAttribute();
+static {
+  RelationAttributeFactory.registerAttribute(yourPluginInstance, BEND);
+}
+```
+
 #### KingdomItemEvent
 Listening to `KingdomItemEvent`s is a little special since they use generic types.\
 In this example, we're going to use `KingdomItemPlaceEvent`
@@ -757,5 +780,40 @@ public void onPlace(KingdomItemPlaceEvent<?> event) {
 public void onPlace(KingdomItemPlaceEvent<Structure> event) {
     if (!(event.getKingdomItem() instanceof Structure)) return; // Yes, this line is still necessary.
     Structure structure = event.getKingdomItem();
+}
+```
+
+#### KingdomGUIOpenEvent
+In this example, I modified `arrow` turret [style](https://github.com/CryptoMorin/KingdomsX/wiki/API/#turrets--structures) to only be purchasable by opped players.
+```java
+@EventHandler(ignoreCancelled = true)
+public void onNexusOpen(KingdomGUIOpenEvent event) {
+    InteractiveGUI gui = event.getGUI();
+
+    // Make sure this is the turret's GUI that's being opened.
+    if (!gui.is(KingdomsGUI.STRUCTURES_NEXUS_TURRETS)) return;
+
+    // getOption() returns an option that has been already pushed to the GUI.
+    Optional<GUIOption> optionOpt = gui.getOption("arrow");
+    if (!optionOpt.isPresent()) return;
+
+    GUIOption option = optionOpt.get();
+    Runnable fn = option.getRunnables().values().iterator().next();
+
+    Runnable newFn = () -> {
+        if (!event.getPlayer().isOp()) {
+            event.getPlayer().sendMessage("You need to be op to buy this turret.");
+            return;
+        }
+
+        // This preserves the original functionality of the option so you won't need to copy the entire functionality yourself.
+        fn.run();
+    };
+
+    // toArray() is necessary to prevent concurrent modification.
+    for (ClickType clickType : option.getRunnables().keySet().toArray(new ClickType[0])) {
+        // The plugin usually has a single functionality for all clicking types.
+        option.getRunnables().put(clickType, newFn);
+    }
 }
 ```
