@@ -491,7 +491,7 @@ Event | Description
 `NexusMoveEvent` | After someone used /k nexus to move their nexus.
 `KingdomItemBreakEvent<? extends KingdomItem<?>>` | When someone breaks a structure or a turret block either from the GUI or manually.
 `KingdomItemPlaceEvent<? extends KingdomItem<?>>` | When someone places a structure or a turret.
-`KingdomItemInteractEvent<? extends KingdomItem<?>>` | When someone interacts with a structure or a turret.
+`KingdomItemInteractEvent<? extends KingdomItem<?>>` | A player right-clicks on a structure or a turret to open its GUI.
 `TurretActivateEvent` | When a turret wants to target an entity.
 `GroupRelationshipChangeEvent` | When a nation/kingdom changes their relationship with another nation/kingdom.
 `GroupHomeTeleportEvent` | When a player teleports to nation/kingdom home.
