@@ -30,7 +30,12 @@ condition: Text # Refer to the section below for more information.
 sound: Sound # The sound played when this item is clicked.
 commands: [Command] # The commands executed when this item is clicked.
 message: Text # The message sent to the player when this item is clicked.
-can-take: Boolean # If this item can be taken out of the GUI by the player.
+interaction: GUIInteractionType # If this item can be taken out of the GUI by the player.
+
+alias GUIInteractionType: for Text 
+  DISALLOW  # The default interaction type. Doesn't allow the player to click on the item in any way.
+  FREE      # The player can manipulate this slot freely. Take the item, and put new items in it.
+  TAKE_ONLY # The player can only take the item that was put by the GUI from this slot.
 
 # The position(s) of the item.
 slot:   Number  ; 0 - 53
