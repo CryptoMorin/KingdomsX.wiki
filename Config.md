@@ -205,15 +205,30 @@ if this was on paper, so the important point is that **the option name itself is
 max-members: %kingdoms_lands% * 2
 ```
 
+There's one issue left, in equations the percent signs `%` are useless and even cause errors. Because instead they're interpreted as **modulus operator** ("operators" are things like plus + and multiply \*) so you'll have to write:
+```yml
+max-members: kingdoms_lands * 2
+```
+
+#### Functions
+
 Now if we wanted to get a little more advanced and say we want to cap this value at 50 members, we can use the function feature.
 ```yml
-max-members: min(%kingdoms_lands% * 2, 50)
+max-members: min(kingdoms_lands * 2, 50)
 ```
 
 Now even if a kingdom claimed 100 lands (`100 * 2 = 200`) they'll only have 50 max members, because that's what the `min()` function is doing.\
 [Functions](https://en.wikipedia.org/wiki/Function_(mathematics)) are just like normal math functions `f(x)` the only difference is that their name is a little more obvious.
 
 `min(x, y)` function is really simple. It says I'll take both `x` and `y` inputs and give you the minimum of the two values as the output. So for example `min(3, 1)` gives you `1` obviously because `1 < 3`
+
+This is where things get juicier. You could also choose different numbers based on different conditions. Let's say you wanted `max-members` to be **10** if the kingdom has less than 10 lands, **35** if it has less than 20 lands, **50** if it has less than 30 lands and if none of those conditions match, just give them 100 lands (here we know that they definitely have more than 30 lands based on the previously failed conditions)\
+The solution to this isn't really pretty, but it is what it is:
+```yml
+max-members: lt(kingdoms_lands, 10, 10, lt(kingdoms_lands, 20, 30, lt(kingdoms_lands, 30, 50, 100))
+```
+
+These functions are conditional functions which you can read more about them above. There's nothing new about them except their functionality of course. These functions just happen to take another function as their parameter.
 
 The plugin provides a lot more operators and functions that you can use, but most of the time you don't need to use them all.
 
