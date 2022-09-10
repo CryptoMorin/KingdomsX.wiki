@@ -24,6 +24,7 @@
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
 * [I removed some Turrets/Structures using WorldEdit but the hologram stayed?](#i-removed-some-turretsstructures-using-worldedit-but-the-hologram-stayed)
 * [What are these weird symbols?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#what-are-these-weird-symbols)
+* [IllegalStateException: zip file closed](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#illegalstateexception-zip-file-closed)
 ___
 
 ## (Why) Can I get the plugin for free?
@@ -254,3 +255,9 @@ You might notice some weird looking symbols such as `{$p}` or `{$s}` or stuff si
 Why not just use `&2` and `&6` color codes? They're certainly easier to use, but imagine you want to change your entire color scheme. Find&Replace is your best option, but certain colors are not meant to be replaced by another color and you still have to replace them in the GUI files and other configs. By using **macros** you're [namespacing](https://en.wikipedia.org/wiki/Namespace) your color scheme which you can change any time reliably without worrying about what you're replacing.
 
 That's just one advantage of using macros. Another advantage is simply you don't have to repeat the same thing over and over again in configs.
+
+# IllegalStateException: zip file closed
+
+If you get this error that means the JAR file you've downloaded is corrupted. You simply need to redownload the JAR file in order for it to work. If redownloading doesn't help, it's likely that your browser or another software is preventing the file from being downloaded correctly.
+
+This rarely happens when you download JAR file, specially when your download is interrupted (for example by losing connection temporarily) and it has a higher risk when the file size is bigger. This could also happen if you try to run or open the plugin's JAR file itself using a ZIP program.
