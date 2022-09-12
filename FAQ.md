@@ -226,7 +226,7 @@ nation:
 On rare occasions, some people want to use Kingdoms for its mechanics without turrets.
 
 To disable them, go to `turrets.yml` and set `enabled: false`. Now that the turret functionalities are disabled, you still need to remove them from the Nexus GUI, so that people can't pointlessly buy them.\
-Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole `turrets` section (as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/nexus.yml#L46-L55)). By doing so, you are actually removing the button that opens the menu for buying turrets.
+Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole `turrets` section (as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/nexus.yml#L46-L55)). By doing so, you are actually removing the button that opens the menu for buying turrets, so that there's no way for players to obtain them.
 
 # Console is getting spammed with detected file changes messages without me doing anything?
 
