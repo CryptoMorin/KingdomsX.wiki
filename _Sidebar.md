@@ -4,6 +4,7 @@
   * [Setup](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#setup)
   * [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
   * [Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
+* [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ)
 
 # Basics
 * [Introduction](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction)
@@ -34,7 +35,6 @@
 
 # Others
 * [Troubleshooting](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting)
-* [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ)
 * [API](https://github.com/CryptoMorin/KingdomsX/wiki/API)
   * [Basics](https://github.com/CryptoMorin/KingdomsX/wiki/API#basics)
   * [Turrets & Structures](https://github.com/CryptoMorin/KingdomsX/wiki/API#turrets--structures)
