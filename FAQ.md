@@ -5,7 +5,7 @@
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
-* [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points]
+* [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points)
 * [Duplicated Chat](#duplicated-chat)
 * [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
