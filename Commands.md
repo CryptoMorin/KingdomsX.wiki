@@ -86,15 +86,39 @@ Rename your kingdom. Duplicated and blacklisted names depend on the config optio
 
 ___
 #### `/k claim`
-**Syntax:** `/k claim [auto | fill | x] [z]`\
-Claims a land for your kingdom. All the claiming settings can be found in `claims.yml` option. Some are in `invasions.yml` that are for invasion purposes.\
-**Options:**
-* `[auto/fill/x]`
-  * `auto` Begin to automatically claim lands as you go from one chunk to another. This will start by attempting to claim the current land you're standing in.
-  * `fill` **attempts** to fill the shape (by claiming them) with connected borders that are marked by claimed lands. There are default limits to stop the server from lagging if the shape is not found or is too huge to claim. These options can be found in `claims.yml` -> `fill`
-  * `x` The x axis of the chunk you want to claim.
-* `<y>` Used only if `[x]` parameter from the previous parameter is used. The y axis of the chunk you want to claim.
+Claims the current land that the player is standing on.
 
+##### /k claim <x> <z>
+* `x` The x axis of the chunk you want to claim. `<y>` Used only if `[x]` parameter from the previous parameter is used. The y axis of the chunk you want to claim. This is mostly meant to be used when players click on claims in [/k map]()
+
+##### /k claim auto
+Begin to automatically claim lands as you go from one chunk to another. This will start by attempting to claim the current land you're standing in.
+
+The following commands don't instantly claim the chunks, but adds them to a clipboard where it shows which lands cannot be claimed and which will be claimed so the player can check and even add/remove extra lands and confirm the final process.
+
+##### /k claim fill
+**Attempts** to fill the shape (by claiming them) with connected borders that are marked by claimed lands. There are default limits to stop the server from lagging if the shape is not found or is too huge to claim. These options can be found in `claims.yml` -> `fill`
+
+##### /k claim square <radius>
+Claims a square with an area of radius*radius chunks.
+
+##### /k claim corner < pos1 | pos2 >
+This is simply just a WorldEdit `//wand` version of claiming. You go to a location and set `/k claim corner pos1` then go to another location and `/k claim corner pos2` and the plugin will get all the chunks between these two set corners as a rectangle.
+
+##### /k claim line <chunks>
+Claims x chunks in a straight line where the player is facing.
+
+##### /k claim clipboard
+Shows all the selected lands from the previous claiming operations.
+
+##### /k claim confirm
+Confirms to claim all the lands in the clipboard.
+
+___
+#### `/k unclaim`
+
+##### /k unclaim all
+Unclaims all lands that don't have a turret or structure in them.
 
 ___
 #### `/k lore`
