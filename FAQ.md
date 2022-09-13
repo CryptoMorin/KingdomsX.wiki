@@ -68,33 +68,9 @@ Kingdoms comes with several powerful turrets by default, but also allows server 
 1. Begin by creating a new YML file for your turret in the `Turrets` folder.
 2. Copy the configuration of one of the existing turrets (from `arrow.yml` for example) and paste it into your new one.
 3. Modify the settings to make your new turret unique.
-4. Lastly, don't forget to make your turret available for purchase in the Nexus by adding it to the GUI (`guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`).
-
-<!-- Now, let's explain what each of the settings actually means and does.
-* `name`: The name used in chats and when the turret item is dropped on the ground. Can contain color codes.
-* `type`: Type of the turret. It can be either `arrow`, `healing`, `inferno`, `soldier` or `pressure_mine`.
-* `cost`: Resource points price of the turret when buying it from the Nexus.
-* `sell`: Resource points price of the turret for selling it using `/k sell`.
-* `max-level`: Maximum level the turret can be upgraded to.
-* `particles`: Particles shown to player when placing or breaking the turret.
-* `sounds`: Sounds played to player when placing or breaking the turret.
-* `death-messages`: The death message shown in chat when a player is killed by this turret. If more than one message is configured, one of the messages will be chosen randomly.
-* `dropped-exp`: The exp dropped by each of the mobs when killed by the turret. This is useful since mobs don't drop any exp (or items) when killed unnaturally (by turrets).
-* `hologram`: The hologram shown above the turret when it's placed.
-* `placing`: Settings used to define on which blocks can the turret be placed (eg. only on fences or walls).
-* `range`: Radius around the turret in which mobs/players must be in for the turret to start shooting them.
-* `cooldown`: The cooldown between each turret shot.
-* `max-targets`: Maximum targets the turret can be shooting at the same time if they're in range of it.
-* `max-ammo`: Maximum ammo that can be bought for the turret.
-* `upgrade-cost`: Cost for upgrading the turret to another level.
-* `particle`: Particle shown to the player when the turret is shooting.
-* `effects`: Effects given to the player the turret is currently shooting.
-* `projectile`: The projectile which the turret is shooting. 
-* `speed`: Speed at which the turret is shooting.
-* `damage`: Damage dealt to players/mobs by each turret shot.
-* `block`: The block which represents the turret "head". It makes most sense to have this set to `PLAYED_HEAD`, since you can give the head a custom skin (texture) that way.
-* `skull`: The texture of the turret head if the `block` option is set to `PLAYER_HEAD`.
-* `item`: Used to display the turret information when holding it in hand. -->
+4. Make your turret available for purchase in the Nexus by adding it to the GUI (`guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`).
+5. In `guis` -> `<lang>` -> `turrets` create a new YML file that is named exactly the same as in step 1. This will be the GUI shown when you right-click the turret after it's been placed, containing upgrade, ammo and buttons for other options.
+6. Copy one of the guis of existing turret (eg. `arrow.yml`) and paste it into your new file. Configure it to your liking.
 
 # Regulator structures don't refill turret ammo automatically
 In order for a turret to be refilled, there are a few conditions:
