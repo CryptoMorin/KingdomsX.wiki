@@ -26,6 +26,7 @@
 * [I removed some Turrets/Structures using WorldEdit but the hologram stayed?](#i-removed-some-turretsstructures-using-worldedit-but-the-hologram-stayed)
 * [What are these weird symbols?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#what-are-these-weird-symbols)
 * [IllegalStateException: zip file closed](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#illegalstateexception-zip-file-closed)
+* [How to disable resource points withdraw/deposit](#how-to-disable-resource-points-withdrawdeposit)
 ___
 
 ## (Why) Can I get the plugin for free?
@@ -268,3 +269,21 @@ That's just one advantage of using macros. Another advantage is simply you don't
 If you get this error that means the JAR file you've downloaded is corrupted. You simply need to redownload the JAR file in order for it to work. If redownloading doesn't help, it's likely that your browser or another software is preventing the file from being downloaded correctly.
 
 This rarely happens when you download JAR file, specially when your download is interrupted (for example by losing connection temporarily) and it has a higher risk when the file size is bigger. This could also happen if you try to run or open the plugin's JAR file itself using a ZIP program.
+
+# How to disable resource points withdraw/deposit
+
+First you need to disable the [/k resourcepoints withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints). Refer to this [this section](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) on how to disable commands. So go to [commands.yml](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/commands.yml#L204-L211) and change it to:
+```yml
+resourcepoints:
+  aliases: [ rp, resourcepoint ]
+  commands:
+    transfer:
+      disabled: true
+    transit: ~ # This is between nations and kingdoms, we don't need to disable it.
+    withdraw:
+      disabled: true
+    converter:
+      aliases: [ convert ]
+```
+
+Secondly, we also need to remove it from the resource points converter GUI. Go to the [GUI config](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/resource-points-converter.yml#L10-L34) and delete that text (note don't remove the `info` option between the two options) and that should remove it from the GUI.
