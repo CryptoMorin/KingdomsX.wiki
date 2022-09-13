@@ -490,8 +490,8 @@ Event | Description
 `LandChangeEvent` | Called when someone goes from a land to another land. This is basically a chunk change event but with kingdoms data. (for performance reason.
 `LandLoadEvent` | When a kingdom land data loads. (When chunks load) Note that this will not do anything if the land is null (with no data attached to it)
 `LandUnloadEvent` | When a kingdom land data unloads. (When chunks unload) Note that this will not do anything if the land is null (with no data attached 
-`ClaimLandEvent` | When someone claims a land for a kingdom.
-`UnclaimLandEvent` | When someone unclaims a land for a kingdom. Called even for /k unclaimall
+`ClaimLandEvent` | When someone claims one or more lands for a kingdom in one or different worlds.
+`UnclaimLandEvent` | When someone unclaims one or more lands for a kingdom in one or different worlds. Called even for [/k unclaim all](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-unclaim-all)
 `NexusMoveEvent` | After someone used /k nexus to move their nexus.
 `KingdomItemBreakEvent<? extends KingdomItem<?>>` | When someone breaks a structure or a turret block either from the GUI or manually.
 `KingdomItemPlaceEvent<? extends KingdomItem<?>>` | When someone places a structure or a turret.
@@ -504,6 +504,11 @@ Event | Description
 `KingdomGUIOpenEvent` | When the plugin is about to open a GUI for the player (before it's opened). You can modify the GUI.
 `MassWarStartEvent` | When [Mass War event](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) starts.
 `MassWarEndEvent` | When [Mass War event](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) ends.
+`KingdomMiscUpgradeUpgradeEvent` | When a misc-upgrade is upgraded.
+`KingdomMiscUpgradeToggleEvent` | When a misc-upgrade is enabled/disabled.
+`KingdomChampionUpgradeUpgradeEvent` | When a champion upgrade is upgraded.
+`KingdomPowerupUpgradeEvent` | When a powerup is upgraded.
+`KingdomItemUpgradeEvent` | When a structure/turret is upgraded.
 
 ___
 <br>
