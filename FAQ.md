@@ -5,6 +5,7 @@
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
+* [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points]
 * [Duplicated Chat](#duplicated-chat)
 * [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
@@ -64,6 +65,9 @@ In order for a turret to be refilled, there are a few conditions:
 * If turrets reached **0 ammo**.
 * Turrets must be in the **same land** as the regulator structure.
 * The kingdom can afford the full price (resource points) for the max ammo.
+
+# Extractors aren't producing any resource points
+Check if they have enough fuel.
 
 # Duplicated Chat
 If you want to use another chat plugin other than kingdom's built-in system, you have to go to `chat.yml` -> `global-channel` -> `format` -> `false`\
