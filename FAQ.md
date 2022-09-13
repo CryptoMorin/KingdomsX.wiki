@@ -4,6 +4,7 @@
 * [How do I change the language](#how-do-i-change-the-language)
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
+* [Creating custom turrets](#creating-custom-turrets)
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
 * [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points)
 * [Duplicated Chat](#duplicated-chat)
@@ -59,6 +60,14 @@ If you like an admin to bypass this, give them `kingdoms.creative.pickup` permis
 
 ## Why aren't my turrets shooting?
 Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
+
+# Creating custom turrets
+All turret configuration files are located in the `Turrets` folder.
+
+1. Begin by creating a new YML file for your turret in the `Turrets` folder.
+2. Copy the configuration of one of the existing turrets (from `arrow.yml` for example) and paste it into your new one.
+3. Modify the settings to make your new turret unique.
+4. Lastly, don't forget to make your turret available for purchase in the Nexus by adding it to the GUI (`guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`).
 
 # Regulator structures don't refill turret ammo automatically
 In order for a turret to be refilled, there are a few conditions:
