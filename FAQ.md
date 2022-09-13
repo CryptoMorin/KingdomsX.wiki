@@ -72,6 +72,8 @@ Kingdoms comes with several powerful turrets by default, but also allows server 
 5. In `guis` -> `<lang>` -> `turrets` create a new YML file that is named exactly the same as in step 1. This will be the GUI shown when you right-click the turret after it's been placed, containing upgrade, ammo and buttons for other options.
 6. Copy one of the guis of existing turret (eg. `arrow.yml`) and paste it into your new file. Configure it to your liking.
 
+Please refer [here](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#making-custom-turrets) for a much detailed explanation.
+
 # Regulator structures don't refill turret ammo automatically
 In order for a turret to be refilled, there are a few conditions:
 * If turrets reached **0 ammo**.
