@@ -83,6 +83,7 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 * **[BlueMap](https://www.spigotmc.org/resources/83557/)** - **[Dynmap](https://www.spigotmc.org/resources/274/) - [squaremap](https://github.com/jpenilla/squaremap) - [Pl3xMap](https://github.com/NeumimTo/Pl3xMap):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings. This exists as a separate [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) which you can download.
 * **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
+* **[Slimefun](https://github.com/Slimefun/Slimefun4):** Prevents the plugin items such as _Explosive Pickaxes_ from breaking turret and structure items. Due to how their system is designed, not all kingdoms options are compatible with them.
 
 #### Plugins that support Kingdoms
 * **[BetterRTP](https://www.spigotmc.org/resources/36081/):** Prevents people from getting teleported in middle of another kingdom.
