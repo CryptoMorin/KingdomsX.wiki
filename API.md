@@ -663,7 +663,9 @@ public void onLandChange(LandChangeEvent event) {
 
 ### Configs
 
-Now there's a high chance server owners might want to use your registered values in their configs. The way these values are used in configs are a little different. They're used in `namespace:value` format where `namespace` is untouched however `value` is converted into an all lowercase word with underscores replaced with dashes. Also since colons have special meanins in yaml, they have to use one of the string literals.
+Now there's a high chance server owners might want to use your registered values in their configs. The way these values are used in configs are a little different. They're used in `namespace:value` format where `namespace` is untouched however `value` is converted into an all lowercase word with underscores replaced with dashes. Also since colons have special meanings in yaml, they have to use one of the string literals.
+
+The config entry corresponds to the `Namespace#getConfigOptionName()` method.
 
 From previous examples:
 | Registry | Namespace | Config Name | Relevant Configs |
