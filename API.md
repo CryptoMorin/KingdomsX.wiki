@@ -910,29 +910,6 @@ KingdomRelation.Attribute attribute = ...;
 boolean hasAttribute = attribute.hasAttribute(kingdom, otherKingdom);
 ```
 
-#### Custom Relationship Attributes
-
-```java
-public class BendRelationAttribute extends RelationAttribute {
-    public BendRelationAttribute() {
-        super("BEND");
-    }
-
-    @Override
-    public boolean hasAttribute(@Nullable Group group, @Nullable Group other) {
-        return DefaultRelationAttribute.hasAttribute(this, group, other);
-    }
-}
-```
-
-Now somewhere else we do:
-```java
-public static final BendRelationAttribute BEND = new BendRelationAttribute();
-static {
-  RelationAttributeFactory.registerAttribute(yourPluginInstance, BEND);
-}
-```
-
 #### KingdomItemEvent
 Listening to `KingdomItemEvent`s is a little special since they use generic types.\
 In this example, we're going to use `KingdomItemPlaceEvent`
