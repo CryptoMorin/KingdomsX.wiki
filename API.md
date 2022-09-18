@@ -590,6 +590,8 @@ public void onPlayerShoot(ProjectileLaunchEvent event) {
 
 ### AuditLog
 
+The following example show very simple cases on how to use these logs, however in some cases where it's possible to gather bulk information, it's recommended to make your own delayed log system to gather information for a certain type of action that a player does. For example in below, you could make a log collector class and wait for 10 seconds every time the player enters a new chunk that belongs to its kingdom and if there were no new logs for 10 seconds, add all the chunks that the player has visited in a single list (or set if you want to remove duplicates) this way you're improving the user experience, performance, storage and RAM.
+
 ```java
 public final class LogLandChange extends AuditLog {
     private SimpleChunkLocation from, to;
@@ -601,7 +603,7 @@ public final class LogLandChange extends AuditLog {
         this.to = to;
     }
     
-    private static final Namespace NS = Namespace.kingdoms("LAND_CHANGE");
+    private static final Namespace NS = new Namespace("PluginName", "LAND_CHANGE");
     public static final AuditLogProvider PROVIDER = new AuditLogProvider() {
         @Override
         public AuditLog construct() {
@@ -647,7 +649,28 @@ public final class LogLandChange extends AuditLog {
 public void onLoad() {
   Kingdoms.get().getAuditLogRegistry().register(LogLandChange.PROVIDER);
 }
+
+@EventHandler(ignoreCancelled = true, priority = EventPriority.MONITOR)
+public void onLandChange(LandChangeEvent event) {
+    KingdomPlayer kp = event.getKingdomPlayer();
+    Kingdom kingdom = kp.getKingdom();
+    if (kingdom == null) return;
+    if (kingdom.isClaimed(event.getFromChunk()) || kingdom.isClaimed(event.getToChunk())) {
+        kingdom.log(new LogLandChange(event.getFromChunk(), event.getToChunk()));
+    }
+}
 ```
+
+### Configs
+
+Now there's a high chance server owners might want to use your registered values in their configs. The way these values are used in configs are a little different. They're used in `namespace:value` format where `namespace` is untouched however `value` is converted into an all lowercase word with underscores replaced with dashes. Also since colons have special meanins in yaml, they have to use one of the string literals.
+
+From previous examples:
+| Registry | Namespace | Config Name | Relevant Configs |
+| --- | --- | --- |
+| KingdomPermission |  `new Namespace("PluginName", "INV_TAKE")` | `PluginName:inv-take` | [ranks.yml](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/ranks.yml#L94-L96) |
+| RelationAttribute | `new Namespace("PluginName", "SHOOT")` | `PluginName:shoot` | [relations.yml](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/relations.yml#L82-L92) |
+| AuditLog | `new Namespace("PluginName", "LAND_CHANGE")` | `PluginName:land-change` | [logs.yml GUI](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/guis/en/structures/nexus/logs.yml#L7) |
 
 ___
 <br>
