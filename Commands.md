@@ -272,6 +272,15 @@ Show the map for your current location or change its settings. You can also clai
   * `height` Set your map's height.
 * `[width]` Set your map's width.
 
+
+___
+#### `/k extractor`
+**Syntax:** /k extractor [kingdom]
+Collects resource points from all extractors in your kingdom. The permission for this command is not given by default. It's mostly intended to be used as a VIP command.
+
+**Options:**
+* `[kingdom]` Only for admins that have `kingdoms.command.extractor.others` permission to collect resource points of all extractors of another kingdom.
+
 ___
 #### `/k broadcast <message>`
 Broadcast a message to all your kingdom members. You need to have `BROADCAST` kingdom permission to use this.
