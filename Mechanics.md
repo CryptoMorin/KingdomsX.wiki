@@ -65,7 +65,7 @@ Previously each land could only have a single structure, but now you can have mu
   * If the land is surrounded by walls, check if the kingdom has anti-explosion misc upgrade.
   * Check if the land has caves surrounding it so you can invade underground.
   * If all negative, build a flying [slime plane](https://minecraft.gamepedia.com/Tutorials/Flying_machines).
-* **Extractor:** Produces resource points over time with a maximum capacity.
+* **Extractor:** Produces resource points over time with a maximum capacity. They also need fuel to function. Once they run out of fuel, they'll stop producing resource points. For more information on how fuel works, you should open your extractor's GUI.
 * **Outpost:** Buy different items using resource points and access your nexus remotely.
 
 ### Warp Pad
