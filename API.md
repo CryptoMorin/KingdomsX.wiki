@@ -591,7 +591,7 @@ public void onPlayerShoot(ProjectileLaunchEvent event) {
 ### AuditLog
 
 ```java
-public static final class LogLandChange extends AuditLog {
+public final class LogLandChange extends AuditLog {
     private SimpleChunkLocation from, to;
     
     protected LogLandChange() {}
