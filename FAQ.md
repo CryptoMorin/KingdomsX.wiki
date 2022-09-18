@@ -74,6 +74,242 @@ Kingdoms comes with several powerful turrets by default, but also allows server 
 
 Please refer [here](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#making-custom-turrets) for a much detailed explanation.
 
+### Here's an example of a custom turret we created:
+It's going to be called the `Wizard` turret, so in the `Turrets` folder we'll create a fille named `wizard.yml`.\
+The name of this file is symbolic, but it makes the most sense to be called the same as the turret. We're also going to be using the name of this file later.
+
+The goal of this turret will be to give buffs to nearby kingdom members and allies, and the only turret type that can do such thing is `healing`. That's why we're going to copy the contents of the `healing.yml` turret into our `wizard.yml` and use it as a template for our new turret.
+```yaml
+# The name used in chats and when the item is dropped.
+name: "&5Wizard"
+
+# A list of turret types: arrow, healing, inferno, soldier, pressure_mine
+# "healing" type of turret only works on your kingdom members and allies.
+# It wouldn't make sense for the turret to give the boost effects to
+# enemies, right?
+type: healing 
+
+# Resource points cost when buying this turret from the nexus.
+cost: 200
+# Resource points gain when selling this turret using /k sell.
+sell: 100
+# Maximum level this turret can be upgraded to.
+max-level: 3
+
+# The turret can only be placed on walls and fences.
+placing:
+  whitelist: true
+  blocks:
+    - CONTAINS:FENCE
+    - CONTAINS:WALL
+
+# The hologram shown above the turret.
+# You can make a different hologram be shown depending on the turret level.
+# In this example, the turret hologram is only set for level "1".
+# Since "max-level" is set to "3", the turret will automatically use the
+# same hologram for levels 2 and 3 too.
+hologram:
+  1:
+    lines:
+      - "&8-=[ &5Wizard &8]=-"
+    height: 1
+
+# The turret can only be placed on fences and walls.
+placing:
+  whitelist: true
+  blocks:
+    - CONTAINS:FENCE
+    - CONTAINS:WALL
+
+particles:
+  1:
+    place:
+      particle: CLOUD
+      count: 70
+      offset: 0.5, 0.5, 0.5
+    break:
+      particle: CLOUD
+      count: 70
+      offset: 0.5, 0.5, 0.5
+
+sounds:
+  1:
+    place: BLOCK_PORTAL_AMBIENT
+    break: BLOCK_PORTAL_TRIGGER
+
+# The turret will only target players. Since the turret type is set to
+# "healing", it will not target enemy players, but your kingdom members
+# and allies.
+whitelist: true
+entities: [ PLAYER ]
+
+# "lvl" is a special placeholder used for the current level upgrade of
+# the turret. It's especially useful for creating equations which allow
+# scaling of options as the turret is upgraded.
+# Note that the "lvl" starts from 1, since the turrets are already on
+# level 1 when they're put down.
+range: 5 + lvl
+max-targets: lvl # will be 1 on level 1, 2 on level 2 and 3 on level 3
+max-ammo: lvl * 600
+upgrade-cost: lvl * 100
+fire: 100
+
+# This is the turret "shooting" particle in a straight line shown when 
+# it's giving the effects to players.
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+particle:
+  1:
+    particle: TOTEM
+    count: 1
+
+# If a shooting particle is set (see above), the projectile can't be set.
+# Both particle and projectile can't be set at the same time, and it also
+# doesn't make sense for this turret to be shooting any projectile.
+projectile: ~
+# The velocity of the projectile, unused in this case
+speed: 10
+
+# The effects the turret is giving to players for each level it's upgraded to.
+# Format is: "<effect>, <duration>, <modifier>"
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+effects:
+  1: [ "SPEED, 4, 1"]
+  2: [ "SPEED, 7, 1", "WATER_BREATHING, 4, 1" ]
+  3: [ "SPEED, 10, 1", "WATER_BREATHING, 7, 1", "FAST_DIGGING, 4, 1" ]
+
+# This is the cooldown between each turret "shot". We don't want it to be
+# set to a low number as the particle could get annoying for players.
+# Also, it doesn't make sense for it to be shooting any faster in this case,
+# as the effects the turret is giving already have some duration.
+# Note that the cooldown is in ticks. 20 ticks = 1 second.
+cooldown: 75 # 75 ticks = 75/20 = 3.75 seconds
+
+# When the turret type is set to "healing", the "damage" option actually means
+# the amount of health the turret will be healing the nearby players.
+# Since this turret isn't meant to be healing players, but rather give buffs
+# and positive effects to them, we set it to 0
+# IMPORANT NOTICE:
+# Note that due to the limitations of the "healing" turret type, this turret
+# will only work (be activated) when the player is missing some health.
+# This is because the turret is actually trying to heal the player, and will
+# continuously do so because it's set to 0.
+# It's currently not possible to have the turret always give effects unless
+# you want to do it yourself using the developer API.
+damage: 0
+
+# This is the turret "head".
+block:
+  1: PLAYER_HEAD
+
+# The skin/texture for the turret head if the block is set to "PLAYER_HEAD".
+# Here we have a different texture for each level the turret is upgraded to.
+# If you, for example, want to have the same texture on every level, you
+# would just remove the different texture for levels "2" and "3".
+skull:
+  1: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzViMDk2YjFlMjJlMTFmMGRhMDIwNGNjZmJiZWE1MTYyYzQ3NDI4MTM4ZjhkN2M5YTBkZmJkODVkNzc1Mzk3YSJ9fX0="
+  2: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGVhYjQwZjQzODUzYTc1YzUwOWY4NmU0NTFkYTM2OTljNGIzMDhkOTYzMDY4N2QxMDhhNzYzYjQyNTkzYzQ2ZCJ9fX0="
+  3: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2JmYzE3ZWQ5MjhhZGZhZmZmYmY5ZjkxNTg5ZjBkNWI3YWIyMTZmNzRjMGQ3MjE0ZjI5ZTY5NDM4ZTYwOTdiMCJ9fX0="
+
+# The turret item which will be shown in GUIs and when holding it in hand.
+item:
+  1:
+    name: "&5Wizard Turret"
+    material: BREWING_STAND
+    flags: [ HIDE_POTION_EFFECTS ]
+    lore:
+      - "&6Gives useful buffs to nearby kingdom"
+      - "members and allies. More new buffs are"
+      - "unlocked on higher levels."
+      - ""
+      - "&9Attributes&8:"
+      - "&7⚫ &2Level&8: &6%level_roman%"
+      - "&7⚫ &2Ammo&8: &6%ammo%"
+      - "&7⚫ &2Range&8: &6%range%"
+      - "&7⚫ &2Max Targets&8: &6%max_targets%"
+      - "&7⚫ &2Max Ammo&8: &6%max_ammo%"
+      - "&7⚫ &2Cooldown&8: &6%cooldown%"
+      - "&7⚫ &2Speed&8: &6%speed%"
+```
+
+After modifying the options to how we imagined the turret to be, we'll need to add the turret to the Nexus GUI so that players can buy it.\
+To do so, we'll go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`. Here we'll find a suitable spot for our turret and copy and modify one of the buttons from existing turrets under the `options` line.
+```yaml
+  wizard: # <--- This line needs to match the name of your turret file (wizard.yml), without the .yml part
+    name: "&5Wizard"
+    material: BREWING_STAND
+    sound: ENTITY_PARROT_IMITATE_WITCH
+    lore:
+      - "&6Gives useful buffs to nearby kingdom"
+      - "members and allies."
+      - ""
+      - "&2Cost&8: &6%cost%"
+    posx: 5
+    posy: 1
+```
+![The end result in-game](https://i.imgur.com/9T7wE1y.png)
+
+Lastly, we need to add the GUI that will show up when we right click the turret to buy ammo for it, upgrade it, etc.\
+To do so, go to `guis` -> `<lang>` -> `turrets` and create a file that's also named `wizard.yml`. Here we'll copy the options from the `healing.yml` file into our file and change the GUI `title`. Most of the other things don't need to be changed.
+```yaml
+title: "&5Wizard Turret"
+type: HOPPER
+sound: ITEM_ARMOR_EQUIP_DIAMOND
+
+options:
+  ammo:
+    name: "&9Ammo&8: &2%ammo%"
+    material: ARROW
+    ammo: 100
+    cost: 10
+    # Set to 0 to disable.
+    fill-cost: 'neededAmmo / 8'
+    lore: |
+      &2Buy &6%ammo-buy-amount% &2ammo for &6%cost% &2resource points.
+      &2Fully fill ammo by &6shift clicking
+      &2for &6%fill-cost% &2resource points.
+    slot: 0
+  upgrade:
+    upgrade:
+      condition: "level < max_level"
+      name: "&9Upgrade&8: &6%level_roman% &7➛ &6%next_level_roman%"
+      material: NETHER_STAR
+      lore:
+        - "&7⚫ &2Range&8: &6%range% &7➔ &6%next_range%"
+        - "&7⚫ &2Max Ammo&8: &6%max_ammo% &7➔ &6%next_max_ammo%"
+        - "&7⚫ &2Cooldown&8: &6%cooldown% &7➔ &6%next_cooldown%"
+        - "&7⚫ &2Max Targets&8: &6%max_targets% &7➔ &6%next_max_targets%"
+        - "&7⚫ &2Speed&8: &6%speed% &7➔ &6%next_speed%"
+        - "&7⚫ &2Damage&8: &6%damage% &7➔ &6%next_damage%"
+        - ""
+        - "&7⚫ &2Max Level&8: &6III"
+        - "&7⚫ &2Cost&8: &6%upgrade_cost%"
+    maxxed:
+      name: "&9Level&8: &6%level_roman%"
+      material: NETHER_STAR
+      lore:
+        - "&7⚫ &2Range&8: &6%range%"
+        - "&7⚫ &2Max Ammo&8: &6%max_ammo%"
+        - "&7⚫ &2Cooldown&8: &6%cooldown%"
+        - "&7⚫ &2Max Targets&8: &6%max_targets%"
+        - "&7⚫ &2Speed&8: &6%speed%"
+        - "&7⚫ &2Damage&8: &6%damage%"
+    slot: 1
+  break:
+    name: "&cBreak"
+    material: REDSTONE_BLOCK
+    lore:
+      - "&4Breaks this turret."
+    slot: 3
+  close:
+    name: "&cClose"
+    material: BARRIER
+    lore:
+      - "&6Close the GUI"
+    slot: 4
+```
+
+**That's it! You've successfully created your first custom turret.**
+
 # Regulator structures don't refill turret ammo automatically
 In order for a turret to be refilled, there are a few conditions:
 * If turrets reached **0 ammo**.
