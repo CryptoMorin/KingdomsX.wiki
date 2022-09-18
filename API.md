@@ -667,7 +667,7 @@ Now there's a high chance server owners might want to use your registered values
 
 From previous examples:
 | Registry | Namespace | Config Name | Relevant Configs |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | KingdomPermission |  `new Namespace("PluginName", "INV_TAKE")` | `PluginName:inv-take` | [ranks.yml](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/ranks.yml#L94-L96) |
 | RelationAttribute | `new Namespace("PluginName", "SHOOT")` | `PluginName:shoot` | [relations.yml](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/relations.yml#L82-L92) |
 | AuditLog | `new Namespace("PluginName", "LAND_CHANGE")` | `PluginName:land-change` | [logs.yml GUI](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/guis/en/structures/nexus/logs.yml#L7) |
