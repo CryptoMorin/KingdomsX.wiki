@@ -512,7 +512,7 @@ Event | Description
 `RankPermissionChangeEvent` | When a player changes the permissions of a rank through Nexus GUI.
 `ExtractorCollectEvent` | When a player collects resource points of an extractor by opening its GUI or using [/k extractor](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-extractor) command.
 `OutpostPurchaseItemEvent` | When a player purchases an item from an [Outpost structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structures).
-`WarpPadTeleportEvent` When a player teleports to another structure using [Warp Pad structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#warp-pad).
+`WarpPadTeleportEvent` | When a player teleports to another structure using [Warp Pad structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#warp-pad).
 
 ___
 <br>
@@ -556,7 +556,7 @@ public void onInventoryTake(InventoryClickEvent event) {
   SimpleChunkLocation chunk = SimpleChunkLocation.of(player.getLocation);
   Kingdom kingdom = kp.getKingdom();
   
-  if (kingdom == null || land == null || !kingdom.isClaimed(chunk )) return;
+  if (kingdom == null || land == null || !kingdom.isClaimed(chunk)) return;
   if (!kp.hasPermission(PERMISSION_INV_TAKE)) event.setCancelled(true);
 }
 ```
@@ -587,9 +587,10 @@ public void onPlayerShoot(ProjectileLaunchEvent event) {
 }
 ```
 
+
 ### AuditLog
 
-```yml
+```java
 public static final class LogLandChange extends AuditLog {
     private SimpleChunkLocation from, to;
     
