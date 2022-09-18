@@ -275,7 +275,7 @@ Show the map for your current location or change its settings. You can also clai
 
 ___
 #### `/k extractor`
-**Syntax:** /k extractor [kingdom]
+**Syntax:** /k extractor [kingdom]\
 Collects resource points from all extractors in your kingdom. The permission for this command is not given by default. It's mostly intended to be used as a VIP command.
 
 **Options:**
