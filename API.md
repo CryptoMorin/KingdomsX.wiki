@@ -509,6 +509,144 @@ Event | Description
 `KingdomChampionUpgradeUpgradeEvent` | When a champion upgrade is upgraded.
 `KingdomPowerupUpgradeEvent` | When a powerup is upgraded.
 `KingdomItemUpgradeEvent` | When a structure/turret is upgraded.
+`RankPermissionChangeEvent` | When a player changes the permissions of a rank through Nexus GUI.
+`ExtractorCollectEvent` | When a player collects resource points of an extractor by opening its GUI or using [/k extractor](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-extractor) command.
+`OutpostPurchaseItemEvent` | When a player purchases an item from an [Outpost structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structures).
+`WarpPadTeleportEvent` When a player teleports to another structure using [Warp Pad structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#warp-pad).
+
+___
+<br>
+
+
+# Registry
+
+Kingdoms allows you to define your own kingdom permissions, relationship attributes and audit logs. All these are done through registries which work with `Namespace` class.
+
+Available Registries
+| Registry | Object | Description |
+| --- | --- | --- |
+| `Kingdoms#getPermissionRegistery()` | `KingdomPermission` | Permissions are for kingdom/nation ranks which the admins of the kingdom can change in their Nexus GUI. |
+| `Kingdoms#getRelationAttributeRegistry()` | `RelationAttribute` | Attributes are agreements/permissions between two kingdoms/nations |
+| `Kingdoms#getAuditLogRegistry()` | `AuditLog` & `AuditLogProvider` | A record of changes and actions in a kingdom/nation. |
+
+### Namespace
+To register your own namespaced value, you have to register them in your plugin's `onLoad()` method. Doing so in `onEnable` will not work. You also cannot unregister them since it'll cause data inconsistencies due to performance reasons.
+
+In order to register your value, you have to make your own unqiue namespaced value to avoid conficts. A namespace can be created like:
+```java
+Namespace ns = new Namespace("PluginName", "TEST");
+```
+
+The first parameter `PluginName` can only contain alphabets (no spaces, numbers, underscores, dashes and etc). And the second parameter must be an all-caps alphanumeric (including underlines) value.
+
+### KingdomPermission
+
+```java
+public static final KingdomPermission PERMISSION_INV_TAKE = new KingdomPermission(new Namespace("PluginName", "INV_TAKE"));
+
+@Override
+public void onLoad() {
+  Kingdoms.get().getPermissionRegistery().register(PERMISSION_INV_TAKE);
+}
+
+@EventHandler(ignoreCancelled = true, priority = EventPriority.HIGHEST)
+public void onInventoryTake(InventoryClickEvent event) {
+  Player player = (Player) event.getWhoClicked();
+  KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
+  SimpleChunkLocation chunk = SimpleChunkLocation.of(player.getLocation);
+  Kingdom kingdom = kp.getKingdom();
+  
+  if (kingdom == null || land == null || !kingdom.isClaimed(chunk )) return;
+  if (!kp.hasPermission(PERMISSION_INV_TAKE)) event.setCancelled(true);
+}
+```
+
+
+### RelationAttribute
+
+```java
+public static final RelationAttribute ATTR_SHOOT_IN_LAND = new RelationAttribute(new Namespace("PluginName", "SHOOT"));
+
+@Override
+public void onLoad() {
+  Kingdoms.get().getRelationAttributeRegistry().register(ATTR_SHOOT_IN_LAND);
+}
+
+@EventHandler(ignoreCancelled = true)
+public void onPlayerShoot(ProjectileLaunchEvent event) {
+    Projectile projectile = event.getEntity();
+    if (!(projectile.getShooter() instanceof Player)) return;
+    
+    Player shooter = (Player) projectile.getShooter();
+    KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(shooter);
+    Kingdom kpKingdom = kp.getKingdom();
+    Land land = Land.getLand(shooter.getLocation());
+    Kingdom landKingdom = land == null || !land.isClaimed() ? null : land.getKingdom();
+    
+    if (!ATTR_SHOOT_IN_LAND.hasAttribute(kpKingdom, landKingdom)) event.setCancelled(true);
+}
+```
+
+### AuditLog
+
+```yml
+public static final class LogLandChange extends AuditLog {
+    private SimpleChunkLocation from, to;
+    
+    protected LogLandChange() {}
+    
+    public LogLandChange(SimpleChunkLocation from, SimpleChunkLocation to) {
+        this.from = from;
+        this.to = to;
+    }
+    
+    private static final Namespace NS = Namespace.kingdoms("LAND_CHANGE");
+    public static final AuditLogProvider PROVIDER = new AuditLogProvider() {
+        @Override
+        public AuditLog construct() {
+            return new LogLandChange();
+        }
+        @Override
+        public Namespace getNamespace() {
+            return NS;
+        }
+    };
+    @Override
+    public AuditLogProvider getProvider() {
+        return PROVIDER;
+    }
+
+    @Override
+    public void deserialize(DeserializationContext context) {
+        super.deserialize(context);
+        JsonObject json = context.getJson();
+        this.from = SimpleChunkLocation.fromString(json.get("from").getAsString());
+        this.to = SimpleChunkLocation.fromString(json.get("to").getAsString());
+    }
+
+    @Override
+    public void serialize(SerializationContext context) {
+        super.serialize(context);
+        JsonObject json = context.getJson();
+        json.addProperty("from", from.toString());
+        json.addProperty("to", to.toString());
+    }
+
+    @Override
+    protected void addEdits(MessageBuilder builder) {
+        super.addEdits(builder);
+        builder.parse("from", "&2" + + from.getWorld() + ", " + from.getX() + ", " + from.getZ());
+        
+        // Or using kingdoms built-in language entries:
+        builder.parse("to", KingdomsLang.LOCATIONS_CHUNK.parse(LocationUtils.getChunkEdits(to)));
+    }
+}
+
+@Override
+public void onLoad() {
+  Kingdoms.get().getAuditLogRegistry().register(LogLandChange.PROVIDER);
+}
+```
 
 ___
 <br>
