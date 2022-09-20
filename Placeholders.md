@@ -37,6 +37,10 @@ If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, t
 
 <br>
 
+**Important:** Always remember that if a placeholder is displayed correctly when used in `/papi parse me <placeholder>` command (e.g. `/papi parse me My kingdom is %kingdoms_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder.
+
+<br>
+
 ___
 
 Kingdoms supports its own placeholders without needing a placeholder plugin. It supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/). You don't need to download the expansion from Papi ecloud, they're internally implemented into the plugin. The plugin's internal placeholder system is much more optimized than any other placeholder plugin, so it's technically better if you don't install these plugins when you don't need to use them, however the core syntax still remains the same.
