@@ -290,7 +290,8 @@ This broadcast will also play a sound to the members.
 * `<message>` The message to broadcast. Supports color codes.
 
 ___
-#### `/k chat <channel> [message]`
+#### `/k chat`
+**Syntax:** /k chat <channel> [message]\
 Change your current chat channel.\
 **Options:**
 * `<channel>` The channel to switch to. Can be `Nation (n)`, `Kingdom (k)`, `Ally (a)` and `Global (g)`
