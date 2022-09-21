@@ -28,7 +28,7 @@ Kingdoms have an async update checker. Updating the plugin is quite easy and new
 Other config options that are missing from the config will use the default values to prevent errors.
 
 # Auto Config Updater
-Kingdoms is the first Minecraft plugin that automatically updates configs while keeping comments.\
+Kingdoms is the first Minecraft plugin that automatically updates configs while keeping comments reliably.\
 This also _tries_ to keep the original format of the values given to options:
 ```yml
 # It distinguishes between these and keeps their format
@@ -41,7 +41,7 @@ But this is not always the case.
 The only downside of this feature is that **it does not keep the comments that you added yourself** because it simply doesn't know whether the comments you added yourself were removed as a result of being obsolete from the previous version or if you wanted to keep it here.
 
 This system will not change GUIs at all, because GUIs are completely customizable. The plugin can't know whether a new option that was added in a new update was removed by you manually or not. Or whether an existing option was changed by you manually or not.\
-Default and up to date GUI configs can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources/guis/en). You should make your own changes where necessary.
+Default and up to date GUI configs can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/guis/en). You should make your own changes where necessary.
 
 The auto config updater will not try to update options that had their meaning/format changed in newer versions.
 ```yml
@@ -53,7 +53,7 @@ option: "100 * level"
 # which will make the plugin panic and throw errors.
 ```
 
-The option to enable this feature can be found in `config.yml` -> `updates` -> `configs`
+The option to enable this feature can be found in [`config.yml` -> `updates` -> `configs`](https://github.com/CryptoMorin/KingdomsX/blob/837af86ee986e0a04a033b6aa6f20f16d754856a/core/src/main/resources/config.yml#L75)
 
 # [GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/Config#guis)
 Plugin GUIs are 100% customizable with conditional JavaScript support which almost no plugin has.\
