@@ -86,9 +86,11 @@ Check if they have enough fuel.
 # Duplicated Chat
 This either means that you have another chat plugin installed or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
 
+If you want to continue using Kingdoms chat system, simply delete your other chat plugin (e.g. **EssentialsChat**, **HeroChat** or if you're using **CMI** you have to disable the chat functionality from their config)
+
 If you want to use another chat plugin other than kingdom's built-in system, you have to go to [`chat.yml` -> `global-channel` -> `format` -> `false`](https://github.com/CryptoMorin/KingdomsX/blob/837af86ee986e0a04a033b6aa6f20f16d754856a/core/src/main/resources/chat.yml#L96)\
 Another thing you can do is to parse kingdom chat formats as placeholders to use in other chat plugins (if they support the use of normal chat channel `AsyncPlayerChatEvent`) by going to [`chat.yml` -> `parse-as-placeholder` -> `true`](https://github.com/CryptoMorin/KingdomsX/blob/837af86ee986e0a04a033b6aa6f20f16d754856a/core/src/main/resources/chat.yml#L105)\
-Most people use another plugin because the support hovering on messages. Kingdoms also support that too if you want to use it.
+Most people use another plugin because the support hovering on messages. Kingdoms also support that too among [many other chat features](https://github.com/CryptoMorin/KingdomsX/wiki/Config#116-hex-colors) if you want to use it.
 
 If you've decided to use another chat plugin, you might also want to play around with the [priority](https://github.com/CryptoMorin/KingdomsX/blob/837af86ee986e0a04a033b6aa6f20f16d754856a/core/src/main/resources/chat.yml#L48) option if your chat messages are still duplicated when using [private kingdom chats](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-chat). Usually setting this option to `LOW` helps.
 
