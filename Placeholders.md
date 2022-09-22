@@ -62,6 +62,11 @@ Placeholder modifiers are a single word used after the placeholder id and before
 `roman` A placeholder that is formatted as [roman numerals](https://en.wikipedia.org/wiki/Roman_numerals).
 These are only useful for very small numbers (1 to 4000) if they're used for lower or higher numbers the plugin will error.
 
+#### Boolean Placeholders
+
+Works on placeholders that return either `true` or `false` such as `%kingdoms_pacifist%`. While seeing those words are sufficient to convey the
+meaning, it's still a little too format, and it's not international. One special language entry is `enabled` and `disabled` which is used instead of these values. When the value is `true`, it uses the `enabled` language entry and when `false`, it uses the `disabled` language entry. By default, `enabled` is a green ✔ and `disabled` is a red ❌
+
 #### Examples:
 
 `%kingdoms_short_members%` - `%kingdoms_fancy_bank%` - `%kingdoms_roman_rank_priority%`
