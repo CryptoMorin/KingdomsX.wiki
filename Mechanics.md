@@ -180,8 +180,8 @@ One last thing that you need to do is to make the GUI for the turret itself. The
 
 I also recommend checking out [Battle Drones](https://www.spigotmc.org/resources/81850/) a really cool plugin similar to turrets, but they fly around like your pet.
 
-### Here's an example of a custom turret we created:
-It's going to be called the `Wizard` turret, so in the `Turrets` folder we'll create a fille named `wizard.yml`.\
+### Custom turret example
+**Here's an example of a custom turret we created:** It's going to be called the `Wizard` turret, so in the `Turrets` folder we'll create a fille named `wizard.yml`.\
 The name of this file is symbolic, but it makes the most sense to be called the same as the turret. We're also going to be using the name of this file later.
 
 The goal of this turret will be to give buffs to nearby kingdom members and allies, and the only turret type that can do such thing is `healing`. That's why we're going to copy the contents of the `healing.yml` turret into our `wizard.yml` and use it as a template for our new turret.
