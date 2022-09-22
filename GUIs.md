@@ -43,6 +43,9 @@ slots: [Number] ; 0 - 53 # When this option is used, the same item will be place
 posx:   Number  ; 1 - 9
 posy:   Number  ; 1 - 6
 
+perform-action: Boolean # If the option has special meaning, then when this option is set (it's intended to be set to "false" but any value works),
+                        # then it'll act like other decorative option. Meaning when clicked on, it'll do nothing.
+
 alias Sound:   for Text # https://github.com/CryptoMorin/KingdomsX/wiki/Config
 alias Command: for Text # https://github.com/CryptoMorin/KingdomsX/wiki/Config
 ```
