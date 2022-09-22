@@ -12,8 +12,10 @@ type: Text # If no rows is specified, a type will be used. You can see all the t
            # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html
 message: Text # Message that the player receives when this GUI opens.
 disallow-creative: Boolean # Whether this GUI can be opened in creative mode or not.
-interactable: [Number] # Interactable slots of this GUI. If it only contains one slot and that number is lower than zero,
-                       # then the list will act as a blacklist.
+interactable: [Number] or 'empty' # Interactable slots of this GUI. If it only contains one slot and that number is lower than zero,
+            # then the list will act as a blacklist.
+            # When set to "empty" all slots that don't have an option defined for them will be interactable. Meaning even if you did put
+            # an item in one of these slots, that slot is no longer empty, but it's still "empty" in the sense that it has no option for that slot.
 ```
 
 #### Item Options
