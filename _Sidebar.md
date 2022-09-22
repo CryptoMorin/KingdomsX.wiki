@@ -13,7 +13,6 @@
   * [Admins](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#admins)
 * [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions)
 * [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders)
-  * [Short & Fancy Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#short--fancy-placeholders)
   * [Players](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#players)
   * [Kingdoms](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms)
   * [Nations](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations)
