@@ -513,6 +513,8 @@ Event | Description
 `ExtractorCollectEvent` | When a player collects resource points of an extractor by opening its GUI or using [/k extractor](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-extractor) command.
 `OutpostPurchaseItemEvent` | When a player purchases an item from an [Outpost structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structures).
 `WarpPadTeleportEvent` | When a player teleports to another structure using [Warp Pad structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#warp-pad).
+`KingdomPacifismStateChangeEvent` | When a player changes the pacifism state of the kingdom through nexus.
+`GroupShieldPurchaseEvent` | When a player purchases a shield for their kingdom through nexus settings.
 
 ___
 <br>
