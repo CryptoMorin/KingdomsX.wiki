@@ -174,7 +174,7 @@ ___
 # Placeholders
  
 ### Players
-Placeholder | Description
+                             Placeholder                             | Description
 --- | ---
 `%kingdoms_chat_channel%` | Your current chat channel name.
 `%kingdoms_joined%` | The time that you joined your kingdom.
@@ -206,7 +206,7 @@ Placeholder | Description
 
 ___
 ### Kingdoms
-Placeholder | Description
+                               Placeholder                               | Description
 --- | ---
 `%kingdoms_name%` | Your kingdom name.
 `%kingdoms_lore%` | Your kingdom lore that can be set and removed using [/k lore](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-lore)
@@ -245,7 +245,7 @@ Placeholder | Description
 
 ___
 ### Nations
-Placeholder | Description
+                               Placeholder                               | Description
 --- | ---
 `%kingdoms_nation%` | Your kingdom's nation name.
 `%kingdoms_nation_kingdoms%` | The amount of kingdoms that are in your nation.
@@ -277,6 +277,6 @@ ___
 ### Server-wide Placeholders
 These placeholders can be used with no context. They don't require a player, kingdom, nation and etc.
 
-Placeholder | Description
---- | ---
-`%kingdoms_top:at pos=<position>, of=<placeholder>%` | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top:at pos=5, of=name%` (or `%kingdoms_top 5 name%`) would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot.
+|                                      Placeholder                                      | Description |
+|------|---|
+| `%kingdoms_top:at pos=<position>, of=<placeholder>%`                            | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top:at pos=5, of=name%` (or `%kingdoms_top 5 name%`) would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot. |
