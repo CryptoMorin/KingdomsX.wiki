@@ -475,6 +475,9 @@ Event | Description
 --- | ---
 `KingdomCreateEvent` | Called when a kingdom is created via test /k create (`Kingdom(UUID id, UUID king)` constructor)
 `KingdomDisbandEvent` | Called when a kingdom is disbanded either from /k disband, taxes or inactivities. (`Kingdom#disband()`)
+`KingdomKingChangeEvent` | When the king of the kingdom changes.
+`PlayerRankChangeEvent` | When a player is demoted/promoted.
+`KingdomInviteEvent` | When a player invites another player to the kingdom.
 `KingdomRelationshipChangeEvent` | Called when a kingdom relationship changes from commands. (`Kingdom#acceptRelationShipRequest(...)`
 `KingdomSetHomeEvent` | Called when a player sets/changes their kingdom home (`Kingdom#setHome()`)
 `OpenProtectedBlockEvent` | Called when a player opens a protected block using protection signs.
@@ -515,6 +518,8 @@ Event | Description
 `WarpPadTeleportEvent` | When a player teleports to another structure using [Warp Pad structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#warp-pad).
 `KingdomPacifismStateChangeEvent` | When a player changes the pacifism state of the kingdom through nexus.
 `GroupShieldPurchaseEvent` | When a player purchases a shield for their kingdom through nexus settings.
+`MailSendEvent` | When a player sends a mail to another kingdom or replies to another player.
+`RankCreateEvent`, `RankDeleteEvent`, `RankNameChangeEvent`, `RankColorChangeEvent`, `RankSymbolChangeEvent`, `RankPriorityChangeEvent`, `RankMaxClaimsChangeEvent`, `RankMaterialChangeEvent` | These are called when a player changes the ranks through nexus **Ranks & Permissions** section.
 
 ___
 <br>
