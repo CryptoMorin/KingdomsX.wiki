@@ -147,7 +147,7 @@ Kingdoms will always use the default values for these missing options, but if yo
 
 The easiest and most convenient way is always deleting the file and letting Kingdoms regenerate it, containing the new features. This, however, becomes an issue if you made changes to the file and don't want to lose them. In this case only a manual update is a viable solution.
 
-Kingdoms' default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
+Kingdoms' default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
 
 ### 🔶 **As of Kingdoms v1.13.2, the plugin features an automatic config updater! Please refer [here](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater) for more info.**
 
