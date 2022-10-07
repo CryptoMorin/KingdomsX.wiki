@@ -1,6 +1,5 @@
 Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
-Unlike language files, they don't automatically add new options since their 100% customizable.\
-If your conditional GUI options are not changing that means your Java version is JRE instead of JDK.
+Unlike language files, they don't automatically add new options since their 100% customizable.
 
 [How to read this documentation?](https://github.com/CryptoMorin/XSeries/wiki/YA-WORD)
 
