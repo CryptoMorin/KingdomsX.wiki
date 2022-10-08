@@ -1,8 +1,8 @@
-### System Requirements
-
 Installing the plugin is quite easy. It's the same as any other plugin. Simply just put the downloaded file inside your `plugins` folder. Your plugins folder should be in the same folder where your server JAR file and other files like `eula.txt`, `ops.json`, `bukkit.yml`, `logs` and etc are. If you don't see the folder or any of those files, run the server once and it should generate the files.
 
 If you put the plugin's file while the server is running, you need to restart the server.
+
+### System Requirements
 
 While the plugin doesn't have any dependencies that you need to download manually, it does need internet connection for the first time you run the plugin. It also needs internet connection for additional optional content.
 - **Java** - 1.8 or above.
