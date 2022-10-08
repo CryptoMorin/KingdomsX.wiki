@@ -1,6 +1,10 @@
 ### System Requirements
 
-Installing the plugin is quite easy. It's the same as any other plugin. While the plugin doesn't have any dependencies that you need to download manually, it does need internet connection for the first time you run the plugin. It also needs internet connection for additional optional content.
+Installing the plugin is quite easy. It's the same as any other plugin. Simply just put the downloaded file inside your `plugins` folder. Your plugins folder should be in the same folder where your server JAR file and other files like `eula.txt`, `ops.json`, `bukkit.yml`, `logs` and etc are. If you don't see the folder or any of those files, run the server once and it should generate the files.
+
+If you put the plugin's file while the server is running, you need to restart the server.
+
+While the plugin doesn't have any dependencies that you need to download manually, it does need internet connection for the first time you run the plugin. It also needs internet connection for additional optional content.
 - **Java** - 1.8 or above.
 - **Minecraft Edition:** This plugin is only compatible with [Minecraft Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition) the plugin will/can't make no attempt to support other editions that are linked by other softwares.
 - **Server Version** - The plugin is compatible with 1.9+ up to the latest version that is supported is on the Spigot page, but only for the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version. You'll get **all** the plugin features only on the **latest Minecraft version** that the plugin supports.
