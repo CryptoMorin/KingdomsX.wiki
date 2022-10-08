@@ -476,6 +476,8 @@ Event | Description
 `KingdomCreateEvent` | Called when a kingdom is created via test /k create (`Kingdom(UUID id, UUID king)` constructor)
 `KingdomDisbandEvent` | Called when a kingdom is disbanded either from /k disband, taxes or inactivities. (`Kingdom#disband()`)
 `KingdomKingChangeEvent` | When the king of the kingdom changes.
+`KingdomRenameEvent` | When a kingdom is renamed with [/k rename](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-rename) or by other means.
+`NationRenameEvent` | When a nation is renamed with `/k nation rename` or by other means.
 `PlayerRankChangeEvent` | When a player is demoted/promoted.
 `KingdomInviteEvent` | When a player invites another player to the kingdom.
 `KingdomRelationshipChangeEvent` | Called when a kingdom relationship changes from commands. (`Kingdom#acceptRelationShipRequest(...)`
