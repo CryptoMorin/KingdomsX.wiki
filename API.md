@@ -462,8 +462,10 @@ All the main kingdom objects support metadata:
 * Land
 * Kingdom
 * Nation
+* Mails
+* KingdomItem
 
-Metadata is simply a map with the key as a string and the value as an object.\
+Metadata is simply a map with the key as a [Namespace](https://github.com/CryptoMorin/KingdomsX/wiki/API#namespace) and the value as an object.\
 To modify this map, use `getMetadata()` method. Some custom data objects might not be stored correctly. Please check your data once to see if the data is stored the way you expected or it might lead to some data corruptions.
 
 ___
