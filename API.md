@@ -460,7 +460,7 @@ ___
 
 # Metadata
 It's similar to Bukkit's metadata except it's specifically made for kingdoms and **stays** after restarts.\
-All the main kingdom objects support metadata:
+All the main kingdom objects support metadata (which inherit the `KingdomsObject` class):
 * KingdomPlayer
 * Land
 * Kingdom
@@ -470,6 +470,19 @@ All the main kingdom objects support metadata:
 
 Metadata is simply a map with the key as a [Namespace](https://github.com/CryptoMorin/KingdomsX/wiki/API#namespace) and the value as an object.\
 To modify this map, use `getMetadata()` method. Some custom data objects might not be stored correctly. Please check your data once to see if the data is stored the way you expected or it might lead to some data corruptions.
+
+So as a simple example, to save an int to a kingdom, you can use the following:
+```java
+// You should preferrably only use a single namespace for all your data.
+private static final META_NS = new Namespace("MyPlugin", "LEVEL");
+
+Kingdom kingdom = ...;
+kingdom.getMetadata().put(META_NS, new StandardKingdomMetadata(10));
+
+// Retrieve the value:
+KingdomMetadata data = kingdom.getMetadata().get(META_NS);
+int lvl = data.asInt();
+```
 
 ___
 <br>
