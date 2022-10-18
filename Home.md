@@ -8,6 +8,7 @@ The wiki is simplified with common English words when possible to make it easier
 
 You can report bugs both here and on the discord server. It's the same for feature requests.
 
+___
 ### Premium
 Kingdoms plugin is technically free. You can get a free copy from the Discord server like mentioned in the Spigot page.\
 The only reason it's not free on Spigot is to avoid people who do not read descriptions/wikis and those who leave misleading reviews blindly without asking for support or asking for unreasonable features.\
@@ -18,10 +19,7 @@ Some people might say it deserves to be premium because of its quality, however 
 I will not add people manually to Spigot's plugin buyer list for any reason.\
 Just telling me that you enjoy the plugin really motivates me even more to keep improving it with new features.
 
-### Credits
-Kingdoms plugin is an independent plugin made by just a single developer. I code kingdoms in my free time, I'll fix all the bugs (that are possible to fix), but I'm not confident that'll be able to add all of your features.\
-Unfortunately if you're a developer and want to help, the plugin is not open source right now, but you can always contact me to discuss the features that you want added.
-
+___
 ### Support
 Just like mentioned in the [*Credits*](https://github.com/CryptoMorin/KingdomsX/wiki#Credits) section, kingdom is only maintained by a single developer. The support team is mostly made of a few volunteers. I'll try my best to help and guide you to get what you're after, but you'll have to have a intermediate understanding of English language and knowledge of Minecraft servers, configs and plugins in order for me to help you.
 
@@ -32,3 +30,8 @@ There's a reason plugin has concise and helpful error messages and the wiki is w
 Before asking for support, make sure to read [troubleshooting](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting) section, if you were unable to resolve your issue, you can ask for help in [Discord](https://discord.gg/cKsSwtt), [Spigot's Discussions sections](https://www.spigotmc.org/threads/435368/) or [GitHub Issues](https://github.com/CryptoMorin/KingdomsX/issues). None of them takes priority over the other, but generally, people are more willing to help in the Discord Server.
 
 **I do not provide private support.** There are exceptions to this rule for friends and major/game-breaking bugs, but generally privately contacting staff about any kind of support (such as questions, suggestions or bug reports) will be either rejected or ignored. For exceptional situations tickets system are used instead.
+
+___
+### Contributors
+Kingdoms plugin is an independent plugin made by just a single developer, Crypto Morin. I code kingdoms in my spare time and fix all the bugs (that are possible to fix), but I'm not confident that'll be able to add all of your features.\
+Unfortunately if you're a developer and want to help, the plugin is not open source *right now*, but you can always contact me to discuss the features that you want added.
