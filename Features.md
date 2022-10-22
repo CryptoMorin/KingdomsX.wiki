@@ -91,6 +91,8 @@ There are many conditioned formats for kingdoms such as whether the player has a
 
 The same for join and leave messages. These are to show different messages for kingdoms that are in the same kingdom.
 
+By default the plugin also disables [Minecraft chat reporting](https://help.minecraft.net/hc/en-us/articles/7149823936781-Player-Reporting-in-Minecraft-Java-Edition), however if you wanted a more advanced plugin that specializes in this exact topic, you should check out [AntiPopup](https://www.spigotmc.org/resources/103782/) plugin.
+
 # [Customization](https://github.com/CryptoMorin/KingdomsX/wiki/Config)
 Kingdoms is extremely customizable in different aspects, allowing server owners to make unique mechanics and provide plugin developers with an easy API to implement their own features.\
 The plugin even provides different ways to make it easier for server owners to use these features.
