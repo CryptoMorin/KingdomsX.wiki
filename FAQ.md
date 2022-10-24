@@ -51,7 +51,11 @@ They're probably in creative mode. Players cannot do that because they'll be abl
 If you like an admin to bypass this, give them `kingdoms.creative.pickup` permission.
 
 ## Why aren't my turrets shooting?
-Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
+
+* Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
+* Make sure you're kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom)
+* Make sure turrets aren't disabled in that chunk by a Regulator structure.
+* Make sure you're not vanished, in God mode, creative mode, opped or in admin mode.
 
 # Creating custom turrets
 Kingdoms comes with several powerful turrets by default, but also allows server owners to create their own custom ones. All the turret configuration files are located in the `Turrets` folder.
@@ -194,7 +198,7 @@ SafeZones and WarZones are an old Factions concept that provide basic protection
 * **SafeZone:** Players cannot PvP or build in these regions. Usually the spawn it self.
 * **WarZone:** Players can PvP, but can't build in these regions. Usually set _around_ the spawn. (Some plugins also had the option to enable PvP even between friendly players in these zones, but it was rarely used)
 
-Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard)  (which also requires [WorldEdit](https://dev.bukkit.org/projects/worldedit)) and therefore there is no reason for Kingdoms to support such features.
+Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard)  (which also requires [WorldEdit](https://dev.bukkit.org/projects/worldedit)) and therefore there is no reason for Kingdoms to support such features. However kingdoms does support this plugin. It prevents players from claiming in WorldGuard regions entirely.
 
 If you want the basic SafeZone/WarZone system you can do that with a feature called [template regions](https://worldguard.enginehub.org/en/latest/regions/priorities/#template-regions) and [inheritance](https://worldguard.enginehub.org/en/latest/regions/priorities/#inheritance).
 
