@@ -44,15 +44,7 @@ Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 
 
 ## How do I change the language?
 
-1. Stop your server completely.
-
-2. Go to `config.yml` and look for [lang](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L87-L88) option.
-
-3. Read the line above that option. You will see different language names with two letters next to them. For example, Spanish is `es` and German is `de`, find your language and replace `en` with those two letters.
-
-4. Start your server again.
-
-5. If you see any language errors or untranslated messages, that's because these are all provided unofficially by the community and we can't fix them. For more info read [languages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#language-file) section of the wiki.
+Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
 
 ## Why players can't pickup turret and structure items?
 They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
@@ -72,7 +64,7 @@ Kingdoms comes with several powerful turrets by default, but also allows server 
 5. In `guis` -> `<lang>` -> `turrets` create a new YML file that is named exactly the same as in step 1. This will be the GUI shown when you right-click the turret after it's been placed, containing upgrade, ammo and buttons for other options.
 6. Copy one of the guis of existing turret (eg. `arrow.yml`) and paste it into your new file. Configure it to your liking.
 
-Please refer [here](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#making-custom-turrets) for a much detailed explanation and a pre-created custom turret that you can use for your server.
+Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#making-custom-turrets) section for a more detailed explanation and an example custom turret that you can use for your server.
 
 # Regulator structures don't refill turret ammo automatically
 In order for a turret to be refilled, there are a few conditions:
