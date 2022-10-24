@@ -202,7 +202,7 @@ SafeZones and WarZones are an old Factions concept that provide basic protection
 * **SafeZone:** Players cannot PvP or build in these regions. Usually the spawn it self.
 * **WarZone:** Players can PvP, but can't build in these regions. Usually set _around_ the spawn. (Some plugins also had the option to enable PvP even between friendly players in these zones, but it was rarely used)
 
-Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard) and therefore there is no reason for Kingdoms to support such features.
+Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard)  (which also requires [WorldEdit](https://dev.bukkit.org/projects/worldedit)) and therefore there is no reason for Kingdoms to support such features.
 
 If you want the basic SafeZone/WarZone system you can do that with a feature called [template regions](https://worldguard.enginehub.org/en/latest/regions/priorities/#template-regions) and [inheritance](https://worldguard.enginehub.org/en/latest/regions/priorities/#inheritance).
 
@@ -220,7 +220,7 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 # You may want to add more flags, but add it to the safezone.
 ```
 
-Now using [WorldEdit](https://dev.bukkit.org/projects/worldedit) **//wand** command [select an area](https://worldedit.enginehub.org/en/latest/quickstart/#making-selections). Almost in all cases, you'd want to protect all blocks from underground up to sky when selecting WorldGuard regions. Instead of actually finding the corners of both ends manually which is almost impossible, you can use [//exapnd vert](https://worldedit.enginehub.org/en/latest/commands/#command-//expand) command to expand your current selection from the lowest y in the world to the highest y. After completing your selection, you can make a new region with `/rg create <name>` and `/rg setparent <name> warzone|safezone` to make that region inherit flags from our defined region templates.\
+Now using WorldEdit's [//wand](https://worldedit.enginehub.org/en/latest/commands/#command-//wand) command [select an area](https://worldedit.enginehub.org/en/latest/quickstart/#making-selections). Almost in all cases, you'd want to protect all blocks from underground up to sky when selecting WorldGuard regions. Instead of actually finding the corners of both ends manually which is almost impossible, you can use [//exapnd vert](https://worldedit.enginehub.org/en/latest/commands/#command-//expand) command to expand your current selection from the lowest y in the world to the highest y. After completing your selection, you can make a new region with [/rg create <name>](https://worldguard.enginehub.org/en/latest/regions/commands/#define) and [/rg setparent <name> warzone|safezone](https://worldguard.enginehub.org/en/latest/regions/commands/#parent) to make that region inherit flags from our defined region templates.\
 Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick-start/) for more information.
 
 # MythicMobs Champions
