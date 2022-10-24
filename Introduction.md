@@ -20,11 +20,17 @@ Players may get more claims in different ways, these are controlled by some fact
 * Claims given to specific kingdoms with the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier)
 
 ### Pacifism & Shields
-Kingdoms can choose to be pacifist or not, they're not pacifist by default. A pacifist kingdom cannot invade and cannot be invaded.\
+Pacifism is a kingdom state (nations can't be pacifists) which forces a friendly relation between all other kingdoms. Meaning it cannot invade other kingdoms, nor can it be invaded. They cannot PvP and [Siege Cannons](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#siege-cannon) will not damage their lands.
+
+Kingdoms can choose to be **pacifist** or an **aggressor** (non-pacifist) when they create a kingdom. They can change this later from their nexus settings menu.\
 Kingdoms cannot go in pacifist mode after a certain amount of time after their last invasion.\
-Whether you're pacifist or not, you can also purchase shields from the nexus settings to stop kingdoms from invading you. New purchased shields will add to your kingdom time shield if any is active.\
-Shields costs and duration can be modified from `guis -> structures -> nexus -> settings -> shields`\
+Whether you're pacifist or not, you can also purchase shields from the nexus settings to stop kingdoms from invading you. New purchased shields will add to your kingdom time shield if any is active. Shields can also be destroyed by [Siege Cannons](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#siege-cannon)\
+Shields costs and duration can be modified from [`guis -> structures -> nexus -> settings -> shields`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/guis/en/structures/nexus/settings/shields.yml#L9-L10)\
 It's preferred to remove the pacifism (by removing the option for the GUI) and use shields only. This will encourage and motivate player to earn more resource points to keep their kingdom safe. New kingdoms will get a free shield for few days to prepare.
+
+* [Pacifism options](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/invasions.yml#L93-L109)
+* [Shield Options](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/invasions.yml#L111-L119)
+* There are also other options in other sections that are related to pacifism and shields, specially for [Mass Wars](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars)
 
 ### Resource Points
 Commonly abbreviated to "RP", resource points are kingdoms main currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
@@ -42,9 +48,10 @@ Regeneration boost only works for eating regeneration, not any other regeneratio
 
 
 ### Might
-Kingdom and nation ranks are determined by their might (/k top and /k nation top). Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations` -> `might`\
-The default equation has resource points and the member count as its main factors. It's recommended to use `+` operator to keep this number low.\
-When taxes are being collected (during the daily-checks-interval), the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amounts in `config.yml` -> `top-kingdoms` or `top-nations` -> `rewards`
+Kingdom and nation [/k top & /k nation top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) ranks are determined by their might. Might is a math equations which can be found in [`config.yml` -> `top-kingdoms` or `top-nations` -> `might`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/config.yml#L359)
+
+The default equation has resource points and the member count as its main factors. It's recommended to keep this number as a sum (avoid using multiplications if possible) to keep this number as low as possible.\
+When taxes are being collected (during the daily-checks-interval), the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amounts in [`config.yml` -> `top-kingdoms` or `top-nations` -> `rewards`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/config.yml#L370-L374)
 
 ### Nexus
 A nexus block is a [structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structure) that is the most important thing in your kingdom. These are some kind of "virtual" structures, meaning they don't have an item, they won't drop an item when broken, can be placed as many times as you want using [/k nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus-open) command and they will be removed automatically once a land is unclaimed or invaded.\
