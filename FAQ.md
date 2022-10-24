@@ -182,9 +182,9 @@ If you want to keep the default items and just modify their prices, simply chang
 Items being sold here must have the item key beginning with the `sell` prefix, otherwise it will not work. Remove (or modify) the existing items and configure your own ones and you're ready to go.
 
 # How to disable a command?
-All the commands can be disabled and managed in `commands.yml`.\
+All the commands can be disabled and managed in [commands.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/commands.yml).\
 You can disable a command by simply adding `disabled: true` option to the command yourself.\
-Let's say you want to disable `fly` command. Find it in the config and replace it with the following:
+Let's say you want to disable [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) command. [Find it](https://github.com/CryptoMorin/KingdomsX/blob/7717882fabb50f9e2834e4372a60e0d4bb857fc7/core/src/main/resources/commands.yml#L186-L188) in the config and replace it with the following:
 ```yml
 fly:
   disabled: true
