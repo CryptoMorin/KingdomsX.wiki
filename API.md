@@ -9,10 +9,7 @@ You need to replace `version` with the version on [Spigot](https://www.spigotmc.
 The version specified in this page is considered to be the most up to date version with the latest API version that's guaranteed to be on Maven. Other versions are 90% not going to be available.
 
 ```yml
-# NOTE: Due to the recent changes to the project, I'm currently unable to upload the latest
-# version to Maven, however the latest version of the API is v1.14, not the version below.
-# So you have to install it locally for now.
-version: 1.13.9
+version: 1.14.15.3-SNAPSHOT
 ```
 
 **Maven**
