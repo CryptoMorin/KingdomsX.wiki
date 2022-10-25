@@ -22,7 +22,7 @@ These options are used under the item names which are under `options` entry of G
 All the text options in items support color codes and placeholders.\
 Some people might find the following information hard to understand. If you have a question for any options below, ask me.
 
-For the general options used to create items which is even used outside of GUIs, refer to [this](https://github.com/CryptoMorin/XSeries/wiki/XItemStack/) documentation.
+**For the general options used to create items which is even used outside of GUIs, refer to [this](https://github.com/CryptoMorin/XSeries/wiki/XItemStack/) documentation.**
 
 Other options that are specific to GUIs:
 
