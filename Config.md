@@ -285,3 +285,45 @@ message-entry:
 
   message: "I'm a complex message, but notice how I don't need the @ anymore to be counted as one"
 ```
+
+___
+### Item Matchers
+
+Some options in configs require an item to be matched in order for the item to be used. This includes accepting certain special items for resource points, as siege cannon and warp pad fuels and etc.
+
+While their syntax is very similar to the original [item](https://github.com/CryptoMorin/XSeries/wiki/XItemStack) options, they don't support all of their options, however have a few new special values.
+
+```rb
+name: StringCheckerOptions # The name of the item.
+lore: StringCheckerOptions # The lore of the item.
+material: Text # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+custom-model-data: Number # The 1.14 custom data models feature.
+
+enchants: [Enchant]
+class Enchant
+  EnchantmentName: EnchantmentLevelCondition # The level of the enchantment.
+end
+
+alias StringCheckerOptions: for Text
+  "CONTAINS:..." # Any lore line must contain the given text (case-insensitive)
+  or "REGEX:..." # Any lore line must match with the given RegEx.
+  or Text        # Any lore line must match exactly with this text
+
+alias EnchantmentLevelCondition: for Text 
+  Condition # With the placeholder "lvl" -> https://github.com/CryptoMorin/KingdomsX/wiki/GUIs#conditional
+  or *      # Meaning any level is acceptable as long as the item has the enchantment.
+  or Number # The exact number (same as "lvl == number" condition)
+```
+
+Example:
+```yml
+cool-thing:
+  name: "REGEX:Awesome Sword \(\d+\)"
+  lore: "CONTAINS:best sword"
+  material: NETHERITE_SWORD
+  custom-model-data: 40065
+  enchants:
+    SHARPNESS: *
+    UNBREAKING: 3
+    FIRE_ASPECT: 2 <= lvl < 5
+```
