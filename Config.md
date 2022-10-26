@@ -293,6 +293,8 @@ Some options in configs require an item to be matched in order for the item to b
 
 While their syntax is very similar to the original [item](https://github.com/CryptoMorin/XSeries/wiki/XItemStack) options, they don't support all of their options, however have a few new special values.
 
+Once an option is defined for an item matcher, the item must have that property, otherwise the matching will fail. Other properties that are not defined here will be ignored.
+
 ```rb
 name: StringCheckerOptions # The name of the item.
 lore: StringCheckerOptions # The lore of the item.
@@ -304,7 +306,9 @@ class Enchant
   EnchantmentName: EnchantmentLevelCondition # The level of the enchantment.
 end
 
-# NBTName is a dot separated name of the path to the NBT value.
+# NBTName is a dot separated name of the path to the NBT value. The names are something that most plugins will not document
+# since they're not used by server admins most of the time. Although you shouldn't be using them either when other options
+# are available, they're the most reliable options as it relies on hidden internal data.
 nbt: NBTName -> StringCheckerOptions
 
 alias StringCheckerOptions: for Text
