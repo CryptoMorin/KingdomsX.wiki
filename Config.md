@@ -304,6 +304,9 @@ class Enchant
   EnchantmentName: EnchantmentLevelCondition # The level of the enchantment.
 end
 
+# NBTName is a dot separated name of the path to the NBT value.
+nbt: NBTName -> StringCheckerOptions
+
 alias StringCheckerOptions: for Text
   "CONTAINS:..." # Any lore line must contain the given text (case-insensitive)
   or "REGEX:..." # Any lore line must match with the given RegEx.
@@ -325,5 +328,8 @@ cool-thing:
   enchants:
     SHARPNESS: *
     UNBREAKING: 3
-    FIRE_ASPECT: 2 <= lvl < 5
+    FIRE_ASPECT: 2 <= lvl < 
+  nbt:
+    "Kingdoms.Structure": 'siege-cannon'
+    "Kingdoms.Mail.Subject": 'CONTAINS:war'
 ```
