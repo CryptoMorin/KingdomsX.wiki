@@ -255,6 +255,8 @@ nation:
   aliases: [ community, civilization, civil ]
 ```
 
+This FAQ is a specific version of [How to disable a command](#how-to-disable-a-command).
+
 # How do I disable turrets?
 On rare occasions, some people want to use Kingdoms for its mechanics without turrets.
 
