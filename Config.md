@@ -330,7 +330,7 @@ cool-thing:
   material: NETHERITE_SWORD
   custom-model-data: 40065
   enchants:
-    SHARPNESS: *
+    SHARPNESS: '*' # You need to surround it with quotes.
     UNBREAKING: 3
     FIRE_ASPECT: 2 <= lvl < 6
   nbt:
