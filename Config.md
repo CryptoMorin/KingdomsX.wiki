@@ -332,7 +332,7 @@ cool-thing:
   enchants:
     SHARPNESS: *
     UNBREAKING: 3
-    FIRE_ASPECT: 2 <= lvl < 
+    FIRE_ASPECT: 2 <= lvl < 6
   nbt:
     "Kingdoms.Structure": 'siege-cannon'
     "Kingdoms.Mail.Subject": 'CONTAINS:war'
