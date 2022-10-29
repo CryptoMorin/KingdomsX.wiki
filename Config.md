@@ -298,7 +298,7 @@ Once an option is defined for an item matcher, the item must have that property,
 ```rb
 name: StringCheckerOptions # The name of the item.
 lore: StringCheckerOptions # The lore of the item.
-material: Text # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+material: StringCheckerOptions # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 custom-model-data: Number # The 1.14 custom data models feature.
 
 enchants: [Enchant]
