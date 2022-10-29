@@ -21,7 +21,7 @@ Just telling me that you enjoy the plugin really motivates me even more to keep 
 
 ___
 ### Support
-Just like mentioned in the [*Credits*](https://github.com/CryptoMorin/KingdomsX/wiki#Credits) section, kingdom is only maintained by a single developer. The support team is mostly made of a few volunteers. I'll try my best to help and guide you to get what you're after, but you'll have to have a intermediate understanding of English language and knowledge of Minecraft servers, configs and plugins in order for me to help you.
+Just like mentioned in the [*Contributors*](https://github.com/CryptoMorin/KingdomsX/wiki#Contributors) section, kingdom is only maintained by a single developer. The support team is mostly made of a few volunteers. I'll try my best to help and guide you to get what you're after, but you'll have to have a intermediate understanding of English language and knowledge of Minecraft servers, configs and plugins in order for me to help you.
 
 For example, I can't help you if you don't know the simple process of updating the plugin or if you don't know how your server's file management system works, how to save configs correctly and etc.
 
