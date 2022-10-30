@@ -3,7 +3,7 @@ All the config files are automatically reloaded, please read [here](https://gith
 Config files are not translatable but the language file and all the GUIs are.\
 Config files don't automatically add new options for outdated configs, they use the default option if an option is missing.
 
-Kingdoms configs aren't completely YAML compliant, for more info, refer to [YAML]() section
+Kingdoms configs aren't completely YAML compliant, for more info, refer to [YAML](#yaml) section
 
 All the configs except GUIs (due to the reasons specified in the following link) support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater).
 
@@ -128,8 +128,29 @@ first-option:
 
 This puts all the options from `common-settings` but uses ` name: "&2Open"` instead of `name: "Enabled"`
 
+This also works with lists but with a slightly different format:
+```yml
+list1: &list
+ - 1
+ - 2
+
+list2:
+ - 0
+ - <: *list
+ - 3
+
+# Gives you
+list2:
+ - 0
+ - 1
+ - 2
+ - 3
+```
+
 Kingdoms also adds a special syntax called alias functions. It's a more advanced form of aliases which allows you to build your own options.\
-A great useful example is ...
+A great practical example can be found in the default [misc-upgrades GUI](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/guis/en/structures/nexus/misc-upgrades.yml#L5-L39). Again to be clear the name `[fn-misc]` isn't important at all, but this format is chosen to avoid conflict. However the name `fn-misc` is important since all yaml functions should start with `fn-` prefix. This option takes 3 arguments of any type which can later be used inside the returned value. It's kinda similar to how [Haskell](https://www.haskell.org/) works. The only important note here is that list parameters can be used inside of lists here without needing to do the `- <: *argument` thing. They automatically expand the list (Note that this only works with list-like lores, not when using the `|` format lores).
+
+You can see how the function is [called](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/guis/en/structures/nexus/misc-upgrades.yml#L44-L47) here. Just like section merging but with a normal yaml list after it.
 
 ___
 ### Boss Bars
