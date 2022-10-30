@@ -15,7 +15,7 @@ All the language entries support:
 * Line Breaks **\n** (It also keeps the color for the next line.)
 * [Complex Messages](https://github.com/CryptoMorin/KingdomsX/wiki/Config#complex-messages) (90% of the non-GUI messages)
 * Internal & External [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders)
-* Complete Removal (by setting the message to `~` or `null`)
+* Complete Removal (by setting the message to `~` or `null`) Setting a message option to `~` or `null` will not send that message, however if you set it to `""` it'll still send an empty line.
 * If `prefix` option is enabled in config, you can use `NOPREFIX|` at the beginning of a message to exclude it, or if the option is disabled, you can use `PREFIX|` to use the prefix for that specific message.
 
 All community translations are welcomed. You can also improve existing translations. You can translate the language file and all the GUIs located in the `guis` folder, but plugin configs are not translatable.\
