@@ -163,7 +163,7 @@ You can see both of them in this image:
   * `flags` A list of cool visual side-effects. You can find all the flags [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarFlag.html).
 
 ___
-### Math Equations
+# Math
   * Note that these rules apply to all the math equations in any configs.
   * Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^`, etc...
     * `/` You should know this one! It's the division operator. Fractional numbers!
