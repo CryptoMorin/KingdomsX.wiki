@@ -1,9 +1,8 @@
-Plugin configuration files are split into separate files to organize options. The main config is `config.yml` for sure.\
-All the config files are automatically reloaded, please read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading).\
+Plugin configuration files are split into separate files to organize options. All the config files are [automatically reloaded](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading).\
 Config files are not translatable but the language file and all the GUIs are.\
-Config files don't automatically add new options for outdated configs, they use the default option if an option is missing.
+Config files don't [automatically add new options](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater) for outdated configs, they use the default option if an option is missing.
 
-Kingdoms configs aren't completely YAML compliant, for more info, refer to [YAML](#yaml) section
+Kingdoms configs aren't completely [YAML](https://yaml.org/) compliant, for more info, refer to [YAML](#yaml) section
 
 All the configs except GUIs (due to the reasons specified in the following link) support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater).
 
