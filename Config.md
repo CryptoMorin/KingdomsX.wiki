@@ -1,8 +1,8 @@
 Plugin configuration files are split into separate files to organize options. All the config files are [automatically reloaded](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading).\
 Config files are not translatable but the language file and all the GUIs are.\
 Kingdoms configs aren't completely [YAML](https://yaml.org/) compliant, for more info, refer to [YAML](#yaml) section.\
-All the configs except GUIs (due to the reasons specified in the following link) support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater). When the auto updater is disabled, the plugin tries to use the default value.
-For information specific to language files, refer to [Languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.\
+All the configs except GUIs (due to the reasons specified in the following link) support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater). When the auto updater is disabled, the plugin tries to use the default value.\
+For information specific to language files, refer to [Languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
 
 Most of the config options are explained in their config, however here we'll take a look at some basic and advanced features that Kingdoms plugin allows you to use for the config options.
 * Most numeric options can be disabled by setting their value to 0 (or lower) unless specified otherwise. This disables any side effects that the option might have (such as sending messages)
