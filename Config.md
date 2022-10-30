@@ -263,47 +263,6 @@ The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB
 This plugin also offers backwards compatible hex colors with pre-1.16 version. It has a simple built-in system which tries to find the closest color to the hex color. It'll give you a white color if it's not possible to approximate a solid color from the given hex color.
 
 ___
-### Messages
-Plugin supports Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
-This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
-
-You can now use `hover:{}` anywhere in the message.
-The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside them. Note that every space (or any other character) before and after the separators `;` are also displayed in the message (except for the Action, read below for more details)!
-
-* **Chat Message:** The message shown in the chat like the normal messages.
-* **Hover Message:** The message shown when you hover on `Chat Message` in the chat using your cursor.
-* **Action:** The action performed when you click on `Chat Message` in the chat.
-  * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead as if the player sent this message normally themselves.
-  * **Suggestions:** Put the text in player's chat box. Instead of `/` you have to use `|`
-  * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `@`
-
-**Example:** `&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
-
-There's another form of complex messages supported in the language file. If one of the language entries is a _section_ instead of just _text_, you'll be able to benefit from several features:
-```yml
-# before
-message-entry: "Hello I'm a normal complex message"
-
-# after
-message-entry:
-  # Sound played to the player when the message is sent.
-  sound: BLOCK_NOTE_BLOCK_BASS, 1, 1
-
-  # Actionbar shown to the player for a short period of time ~3 seconds
-  actionbar: "I support colors and placeholders too."
-
-  # Refer to titles section below to learn how these work.
-  titles:
-    title: "I support colors and placeholders as well"
-    subtitle: "Me too"
-    fade-in: 30
-    stay: 15
-    fade-out: 30
-
-  message: "I'm a complex message, but notice how I don't need the @ anymore to be counted as one"
-```
-
-___
 ### Item Matchers
 
 Some options in configs require an item to be matched in order for the item to be used. This includes accepting certain special items for resource points, as siege cannon and warp pad fuels and etc.
