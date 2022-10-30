@@ -10,6 +10,9 @@ and then use [/k reload](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#
 
 The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section.
 
+___
+## Messages
+
 All the language entries support:
 * Chat Colors and [1.16 Hex Colors](https://github.com/CryptoMorin/KingdomsX/wiki/Config#116-hex-colors)
 * Line Breaks **\n** (It also keeps the color for the next line.)
@@ -17,6 +20,49 @@ All the language entries support:
 * Internal & External [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders)
 * Complete Removal (by setting the message to `~` or `null`) Setting a message option to `~` or `null` will not send that message, however if you set it to `""` it'll still send an empty line.
 * If `prefix` option is enabled in config, you can use `NOPREFIX|` at the beginning of a message to exclude it, or if the option is disabled, you can use `PREFIX|` to use the prefix for that specific message.
+
+Plugin supports Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
+This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
+
+You can now use `hover:{}` anywhere in the message.
+The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside them. Note that every space (or any other character) before and after the separators `;` are also displayed in the message (except for the Action, read below for more details)!
+
+* **Chat Message:** The message shown in the chat like the normal messages.
+* **Hover Message:** The message shown when you hover on `Chat Message` in the chat using your cursor.
+* **Action:** The action performed when you click on `Chat Message` in the chat.
+  * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead as if the player sent this message normally themselves.
+  * **Suggestions:** Put the text in player's chat box. Instead of `/` you have to use `|`
+  * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `@`
+
+**Example:** `&2Hey hello hover:{&cthis;&2Jeff;Hello Jeff!} &2is my name.\nCome hover:{&emeet;&2Click To Meet\nmaybe not.;/tp Jeff} &2me here. hover:{&lphone number;&2Click to copy;|911} &2my hover:{&9website;&cClick To Open;url:https://www.nasa.gov/}`
+
+There's another form of complex messages supported in the language file. If one of the language entries is a _section_ instead of just _text_, you'll be able to benefit from several features:
+```yml
+# before
+message-entry: "Hello I'm a normal complex message"
+
+# after
+message-entry:
+  # Sound played to the player when the message is sent.
+  sound: BLOCK_NOTE_BLOCK_BASS, 1, 1
+
+  # Actionbar shown to the player for a short period of time ~3 seconds
+  actionbar: "I support colors and placeholders too."
+
+  # Refer to titles section below to learn how these work.
+  titles:
+    title: "I support colors and placeholders as well"
+    subtitle: "Me too"
+    fade-in: 30
+    stay: 15
+    fade-out: 30
+
+  message: "I'm a complex message, but notice how I don't need the @ anymore to be counted as one"
+```
+
+
+___
+## Translations
 
 All community translations are welcomed. You can also improve existing translations. You can translate the language file and all the GUIs located in the `guis` folder, but plugin configs are not translatable.\
 Here are some rules when translating the plugin. These rules apply to GUI translations as well.
