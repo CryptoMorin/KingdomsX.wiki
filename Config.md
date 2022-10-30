@@ -207,17 +207,17 @@ Let's say there's an option for the max number of members that can join your kin
 max-members: 10
 ```
 
-Obviously this doesn't look really fun because a kingdom can only have 10 members no matter how big it is, so for this option, we're going to spice things up a little and use a math expression. So how would we write this? We can use the [%kingdoms_max_members%](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) placeholder as our variable that the equation is going to be solved for and `%kingdoms_lands%` as a factor for the equation. Let's say we want kingdoms to have `2 members` for every `one land` that they claimed.
+Obviously this doesn't look really fun because a kingdom can only have 10 members no matter how big it is, so for this option, we're going to spice things up a little and use a math expression. We can use the [%kingdoms_max_members%](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) placeholder as our variable that the equation is going to be solved for and `%kingdoms_lands%` as a factor for the equation. Let's say we want kingdoms to have `2 members` for every `one land` that they claimed.
 ```yml
 max-members: %kingdoms_max_members% = %kingdoms_lands% * 2
 ```
 
-While this looks logical, it's just redundant. If you look at the option name, it's already named `max-members` so it's like you're writing
+While this looks logical, it's just redundant. If you look at the option name, it's already named `max-members`, so it's like you're writing
 ```hs
 maxMembers = maxMembers = lands * 2
 ```
 
-if this was on paper, so the important point is that **the option name itself is the variable that we're solving**. We can rewrite this as:
+The point is that **the option name itself is the variable that we're solving**. We can rewrite this as:
 ```yml
 max-members: %kingdoms_lands% * 2
 ```
