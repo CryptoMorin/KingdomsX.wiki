@@ -679,7 +679,7 @@ Enables permanent mode for a kingdom. Permanent mode is a mode that can only be 
 ___
 #### `/k admin track`
 This very special command tells you the path of certain language entries when the messages are sent to you and path of GUI configs when you open one.\
-For example to know where the extractor GUI config is, you have to enable this command and find an extractor to open its GUI or if you want to know where **/k help** command messages are coming from just run the command.
+For example, to know where the extractor GUI config is, you have to enable this command and find an extractor to open its GUI or if you want to know where **/k help** command messages are coming from just run the **/k help** command while language tracking is enabled.
 
 ___
 #### `/k admin purge`
