@@ -861,34 +861,53 @@ if (tag != null) return;// It's a turret.
 // If it ever passed the above check then I don't know what the hell you did to the item.
 ```
 
-#### Invasions
+# Invasions
 Checking if a player is invading or an entity is a champion.
 ```java
-Entity entity = ...;
+Entity entity;
 if (entity.hasMetadata(Invasion.METADATA)) {
    if (entity instanceof Player) // invader
    else // champion
 }
+
+// Or more easily for players
+KingdomPlayer kp;
+kp.isInvading()
 ```
 
-Getting the land under attack.
+Getting invasions
 ```java
 // From players:
 Player player = ...;
 KingdomPlayer kp = KingdomPlayer.getKingdomPlayer(player);
-Land land = kp.getInvading();
+Invasion invasion = kp.getInvasion();
 
 // From entity (champions):
 Entity entity = ...;
-Land land = Invasion.getInvasion(entity);
+Invasion invasion = Invasion.getInvasion(entity);
+
+Land mainLand = invasion.getOriginLand();
 ```
 
 Getting invasion stuff from land.
 ```java
 Land land = ...;
-Invasion invasion = land.getInvasion();
+Invasion invasion = land.getInvasions().get(invaderKingdomId);
 if (invasion.getChampion().isValid()) invasion.end(KingdomInvadeEndEvent.InvasionResult.TIMES_UP);
 ```
+
+As you can see an invasion session is described by an `Invasion` class. This class holds all possible information about an invasion. A standard type of invasions are plunder invasions which is handled by `Plunder` class which extends `Invasion`.
+
+In order to start an invasion manually, you can use the following code:
+```java
+KingdomPreInvadeEvent event = InvasionFactory.standardInvasion(land, acceptedLands, player, ransackMode);
+if (event.isCancelled()) return;
+Invasion invasion = event.getInvasion();
+
+// The KingdomInvadeEvent gets called when the cooldown of standardInvasion is ended.
+```
+
+You can use `InvasionFactory` to access a variety of different helpful tools regarding invasions since the `standardInvasion()` method and its more raw version `prepareInvasion()` method almost perform no checks such as shield, pacifism, invasion costs and etc that the [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) command does.
 
 #### Champion Abilities
 Replacing an ability for champions (you cannot create a new one)
