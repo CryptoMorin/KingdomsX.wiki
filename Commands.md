@@ -346,7 +346,11 @@ Sets the language of each individual player. For more information see [languages
 
 ___
 #### `/k invade`
+**Syntax:** `/k invade [ransack]`\
 Invade another kingdom's land. You need to have `INVADE` kingdom permission to use this.
+
+**Options:**
+* `[ransack]` If specified, the invasion will only reward the player according to this [option](https://github.com/CryptoMorin/KingdomsX/blob/02ae5b98111161a4dda037905045cc80154415d8/core/src/main/resources/invasions.yml#L65-L69), but doesn't take the invaded land. Ransack invasions also have their own [costs](https://github.com/CryptoMorin/KingdomsX/blob/02ae5b98111161a4dda037905045cc80154415d8/core/src/main/resources/invasions.yml#L58-L60).
 
 ___
 #### `/k kick <member>`
