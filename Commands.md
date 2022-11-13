@@ -659,6 +659,10 @@ Gives you the kingdom item with the specified name and amount.
 * `/k admin item turret heatbeam 3`
 * `/k admin item structure powercell`
 
+___
+#### `/k admin item editor`
+
+Opens an advanced GUI editor for items. This command is mostly meant to be used in addition to [/k admin gui](#k-admin-gui) for creating GUIs, but it can also be used as a general item editor. It will edit the item in your current hand or make a template item if you're not holding anything. It can support a variety of item properties including the name, lore, custom model data, attributes, material and NBT.
 
 ___
 #### `/k admin gui`
