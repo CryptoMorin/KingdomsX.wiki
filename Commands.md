@@ -647,10 +647,10 @@ Injects an amount of resource points the item you're holding is worth into the i
 
 ___
 #### `/k admin item`
-**Syntax:** `/k admin item <turret | structure> <style> [amount]`\
+**Syntax:** `/k admin item <"turret" | "structure"> <style> [amount]`\
 Gives you the kingdom item with the specified name and amount.
 **Options:**
-* `<turrets | structures>` Whether the item is going to be a turret or a structure.
+* `<"turret" | "structure">` Whether the item is going to be a turret or a structure (without the quotes.)
 * `<style>` The style name of this kingdom item which is the same name of the config file for turrets in `Turrets` folder and the structure section name of structures in `structures.yml`
 * `[amount]` The amount of the item given or 1 by default.
 
