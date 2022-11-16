@@ -140,3 +140,14 @@ For support refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#suppor
 
 #### Easter Eggs
 The plugin contains some very rare easter eggs. There are some that only people with access to the config files can figure out, others are accessible by all players. These easter eggs aren't documented, but they're not harmful in any way, but of course some of them can restrict the way players interact with certain features in-game, but they're extremely insignificant.
+
+# Feature Cycles
+
+Kingdoms suggestions are added to the plugin in a specific order. Most suggestions are discussed and accepted in the discord server, but these features will not be added gradually to the plugin.
+
+Once there are no bug reports (even minor bugs, unless they're extremely insignificant like a simple grammar issue with the English language file) left for at least **a month**, the **feature update cycle** will be started. During this cycle, all suggestions will be implemented which usually takes up to _a month_.
+
+During feature cycles, no bugs will be fixed (even major ones) until the first beta version out. This is why there is a long delay for bug reports before feature cycles start. All users are warned in the discord server about when feature cycles start.\
+Bugs are mostly fixed weekly outside of feature cycles unless they're major bugs. 
+
+For the general stability of the plugin versions refer to [stability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#Stability) section.
