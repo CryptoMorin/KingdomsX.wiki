@@ -3,10 +3,7 @@ Language files automatically add new entries to their list, however they don't r
 
 All supported language files can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages) however the plugin doesn't come with any of these languages (except English of course) pre-installed. You'd have to use [/k admin languagepacks](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks) command in order to download them.
 
-The plugin can display information based on each individual player's preferred supported language using [/k language](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) command. The plugin will attempt to detect the client's locale and automatically assign a language for them, but if they're using a modded client or their client's language isn't supported by the plugin, the option below will be used instead.
-
-You can change the language by changing `lang` option in `config.yml` to one of the supported language codes (specified above the option)
-and then use [/k reload](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-reload) command.
+The plugin can display information based on each individual player's preferred supported language using [/k language](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) command. The plugin will attempt to detect the client's locale and automatically assign a language for them, but if they're using a modded client or their client's language isn't supported by the plugin, the [`lang` option in `config.yml`](https://github.com/CryptoMorin/KingdomsX/blob/0f9ec65d4909a328116418335e838ec7f12cf6c1/core/src/main/resources/config.yml#L106-L122) will be used instead (please read the comment above the option carefully when changing it.)
 
 The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section.
 
