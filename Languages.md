@@ -1,4 +1,4 @@
-Kingdoms is an international plugin. The default language file is `en.yml` which is not saved in the plugin, it's generated automatically.\
+Kingdoms is an international plugin. The default language file is `en.yml` which is not saved in the plugin, it's generated automatically.
 
 All supported language files can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages) however the plugin doesn't come with any of these languages pre-installed (except English of course.) You'd have to use [/k admin languagepacks](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks) command in order to download them.
 
