@@ -28,7 +28,7 @@ The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action
 * **Chat Message:** The message shown in the chat like the normal messages.
 * **Hover Message:** The message shown when you hover on `Chat Message` in the chat using your cursor.
 * **Action:** The action performed when you click on `Chat Message` in the chat.
-  * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead as if the player sent this message normally themselves.
+  * **Commands:** Execute a command or send a message in chat. Not using a `/` slash will send a chat message instead as if the player sent this message normally themselves. (**Note:** As of Minecraft 1.19.1, due to the new [chat reporting system](https://help.minecraft.net/hc/en-us/articles/7149823936781-Player-Reporting-in-Minecraft-Java-Edition) the client now ignores chat message actions. Meaning it won't work for sending raw messages.)
   * **Suggestions:** Put the text in player's chat box. Instead of `/` you have to use `|`
   * **URL:** Open a link in the player's browser (with their consent after they've been prompted by a message on their screen). Instead of `/` you have to use `@`
 
