@@ -433,6 +433,23 @@ You can also take advantage of this system and instead of allowing overclaiming 
 
 You can enable the power system from `powers.yml` config.
 
+Since the plugin wasn't designed with power in mind by default, you have to actually add power information somewhere for players to see. Adding it to [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show) command is the best choice. You can use `%kingdoms_power%` and `%kingdoms_kingdom_power%` [placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) for that.
+
+```yml
+# Note that there are two message entries, "message" and "admin", you should edit both. And make sure you're not editing "/k nation show"
+message: |
+  ...
+  &7| {$p}Kingdom Power{$sep}: {$s}%kingdoms_fancy_kingdom_power%
+  ...
+
+# We show individual player's power under their hover message inside /k show
+# Do the same for offline-prefix
+online-prefix: |
+  ...
+  {$p}Power{$sep}: {$s}%kingdoms_fancy_power%
+  ...
+```
+
 ___
 <br>
 
