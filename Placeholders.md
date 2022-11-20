@@ -187,7 +187,7 @@ ___
 `%kingdoms_land:info name=<placeholder>%` | Gets the kingdom's information of the current land that the player is standing on. For example to get the resource points of the kingdom which owns the current land, `%kingdoms_land:info name=resource_points%`
 `%kingdoms_claims%` | Amount of claims the kingdom has. This number can be higher than `%kingdoms_claims%` in various situations.
 `%kingdoms_max_claims%` | Maximum amount of claims a kingdom can have.
-`%kingdoms_power%` | Your power amount.
+`%kingdoms_power%` | Player's [power](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#power) amount.
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
 `%kingdoms_rank_color%` | Your kingdom's rank color.
@@ -226,7 +226,7 @@ ___
 `%kingdoms_lands%` | Your kingdom land count.
 `%kingdoms_distance_from_core%` | The player's distance (in blocks) from their kingdom's `core`. The core is either nexus if set, or home otherwise (or the default value if none is set) If the player is in another world, [distance-from-core-other-world](https://github.com/CryptoMorin/KingdomsX/blob/d55c27dbeaedaf9a4fa5d87524d9551e785d1508/core/src/main/resources/config.yml#L310) equation is used instead. This is mostly useful for regulating claiming costs while allowing disconnected claims.
 `%kingdoms_avg_lands_distance%` | The average distance of your lands from your nexus or home (in order or 0 if none is set) This placeholder is measured in chunk distance (not block distance) and is mostly useful for taxes.
-`%kingdoms_kingdom_power%` | Your kingdom's total power.
+`%kingdoms_kingdom_power%` | Your kingdom's total [power](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#power) amount.
 `%kingdoms_max_lands%` | Kingdom max land count.
 `%kingdoms_shield_since%` | Time that you activated your kingdom shield.
 `%kingdoms_shield_time%` | Your kingdom shield duration.
