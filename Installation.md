@@ -78,7 +78,7 @@ Only compatible with the latest version of the plugins mentioned below (except W
 Also, the v7 support adds a flag called `claimable` which allows anyone to claim in that region.
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel. Also used for announcements such as invasions.
 * **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs.
-* **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets.
+* **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets (ones who their owner's kingdom has `turret ceasefire` relationship attribute with the kingdom that the turret belongs to.)
 * **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economy like Kingdoms and Nations bank. It's also used for some prices like claiming a land. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
 * **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
 * **[LuckPerms](https://www.spigotmc.org/resources/28140/):** Adds custom [context](https://luckperms.net/wiki/Context) for permissions.
