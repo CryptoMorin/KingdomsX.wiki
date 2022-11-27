@@ -59,18 +59,21 @@ Almost everything in your kingdom can be accessed and modified from your nexus s
 If another non-ally kingdom mines your nexus, it'll take a certain amount of resource points from your kingdom, so it's important to cover your nexus properly.
 Nexus settings can be changed from `config.yml` -> `nexus`. There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.
 
-### Relations
-In Kingdoms you can have the following relationship with another kingdom:
+## Relationships
+Relationships are a way for kingdoms/nations to define certain rules for a group of kingdoms/nations. Players can't have these relationships with each, but when we talk about that, we're talking about their kingdoms' relationship:
 * **Self:** You won't see this in-game. It's for config and API purposes. It's basically indicating that the target kingdom is yours.
-* **Neutral:** You have no special relationship with this kingdom, or the target land or player doesn't belong to a kingdom.
-* **Nation:** You're in the same nation with this kingdom without an individual relationship.
+* **Neutral:** You have no special relationship with this kingdom, or the target land/player doesn't belong to a kingdom.
+* **Nation:** You're in the same nation with this kingdom without an individual relationship (e.g. you didn't `/k ally` them.).
 * **Ally:** You're allies with this kingdom.
-* **Enemy:** You're enemies with this kingdom.
+* **Truce:** You're truce with this kingdom (which has lower access level than allies.)
+* **Enemy:** You're enemies with this kingdom (by default, this is purely cosmetic.)
 
-If you're in the same nation with a kingdom, you can still have an individual relationship with them. You can change this behaviour by changing `prioritize-kingdom-relations` and `allow-relations-between-nation-kingdoms` in relations.yml
+If you're in the same nation as another kingdom, you can still have an individual relationship with them. You can change this behavior by changing `prioritize-kingdom-relations` and `allow-relations-between-nation-kingdoms` in relations.yml
 
-Each relation has certain **attributes** that can change how kingdoms can interact with each other. Kingdoms can also have custom relation attributes. You can manage your kingdom's relation attribute by going to your nexus settings.\
-One important thing to know is that the relation settings only apply to the kingdom itself, it won't change for other kingdoms that have a relationship with the kingdom. For example if you have `ceasefire` attribute off for allies, but your allies have it on, you can attack any of your ally members, but they cannot fight back until they disable that attribute for allies as well.
+
+### Relationship Attributes
+Each relation has certain **attributes** that can change how kingdoms/nations can interact with each other. Kingdoms can also have custom relation attributes. You can manage your kingdom's relation attribute by going to your nexus settings.\
+One important thing to know is that the relationship attributes work as an "agreement" system. Depending on the attribute, both kingdoms need to have it or if one of them doesn't have it, it won't work. For example, if you have `ceasefire` attribute off for allies, but your allies have it on, your allies can still PvP you too as well. This it to prevent unavoidable situations where one side suddenly changes an attribute and the other side will be unable to fight. Or for example, if one of the kingdoms don't have `manage structures` attribute, then none of them can manage structures of each other.
 
 ### Ranks
 Kingdom rank settings can be changed in `ranks.yml` file. These ranks are customizable by default. Each rank have its own unique **node** and **priority**, but other options such as the **name**, **color**, **symbol**, **material** and **max claims** can be the same. Nations are the same and use the same settings from `ranks.yml`
