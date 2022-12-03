@@ -53,10 +53,12 @@ If you like an admin to bypass this, give them `kingdoms.creative.pickup` permis
 
 ## Why aren't my turrets shooting?
 
-* Make sure your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
-* Make sure you're kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom)
-* Make sure turrets aren't disabled in that chunk by a Regulator structure.
-* Make sure you're not vanished, in God mode, creative mode, opped or in admin mode.
+Make sure:
+* Your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
+* You're kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom)
+* Turrets aren't disabled in that chunk by a Regulator structure.
+* You're not vanished, in God mode, creative mode, opped, in admin mode, invulnerable, etc.
+* Plugins that disable other plugins per world of world management plugins are known to cause issues for turrets. Multiverse should work fine, but if you're experiencing these issues, you should first remove these plugins and test turrets without them to confirm.
 
 # Creating custom turrets
 Kingdoms comes with several powerful turrets by default, but also allows server owners to create their own custom ones. All the turret configuration files are located in the `Turrets` folder.
