@@ -327,14 +327,14 @@ ___
 ### Why are kingdom guards not spawning?
 
 Make sure:
-* You're not opped, in admin mode, god mode, vanished, invulnerable and etc.
-* You're not using invisibility potion (unless wearing armor)
-* The player doesn't have any guards following it. (They might not see it due to being too far away, but that still counts)
+* You're not opped, in admin mode, god mode, vanished, invulnerable, etc.
+* You're not using invisibility potion (unless wearing armor.)
+* The player doesn't have any guards following it. (They might not see it due to being too far away, but that still counts.)
 * Kingdoms is not disabled in that world (which is unlikely.)
-* The land that the player is entering is claimed and belongs to an enemy kingdom meaning the player doesn't have **turret ceasefire** or **ceasefire** relation attributes with.
-* The land that the player is entering doesn't belong to a pacifist kingdom.
+* The land that the player is entering is claimed and belongs to an enemy kingdom. Meaning the player doesn't have **turret ceasefire** _or_ **ceasefire** [relation attributes](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relationship-attributes) with.
+* The land that the player is entering doesn't belong to a [pacifist kingdom](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields).
 * The player isn't in a pacifist kingdom.
 * The player must walk between the chunks to trigger guard spawning. (For example, going from wilderness to the land of that kingdom.)
-* The kingdom that the land belongs to, upgraded both **nexus guards** and **normal guards** (and those upgrades should be enabled in the config)
+* The kingdom that the land belongs to, upgraded _both_ **nexus guards** and **normal guards** (and those upgrades should be enabled in both kingdom misc upgrade settings and the config.)
 * If the player is getting a message similar to "kingdom guards are spawning around you...", but you don't see any mobs, that means it's a plugin conflict.
 * There are no errors in the console (including warning messages from the plugin regarding guards.)
