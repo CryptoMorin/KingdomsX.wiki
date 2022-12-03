@@ -153,12 +153,12 @@ Kingdoms will always use the default values for these missing options, but if yo
 
 The easiest and most convenient way is always deleting the file and letting Kingdoms regenerate it, containing the new features. This, however, becomes an issue if you made changes to the file and don't want to lose them. In this case only a manual update is a viable solution.
 
-Kingdoms' default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
+Kingdoms default configuration files are kept up to date with latest changes and can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources). You can either update your files using [GitHub's commit history](https://github.com/CryptoMorin/KingdomsX/commits/master) or by using a tool such as [Diffchecker](https://www.diffchecker.com/) and comparing your files with the default ones. Simply add the missing values under correct sections and configure them to your preferences.
 
 ### 🔶 **As of Kingdoms v1.13.2, the plugin features an automatic config updater! Please refer [here](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater) for more info.**
 
 # How can I change max claims a kingdom can have?
-This can be done by going to `claims.yml` and modifying the [`max-claims`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/claims.yml#L144-L147) option. By default it uses an equation and is set to scale depending on various factors, such as kingdoms' members. You can use [kingdom](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) and [nation](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations) placeholders here, as well as math operations and functions.
+This can be done by going to `claims.yml` and modifying the [`max-claims`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/claims.yml#L144-L147) option. By default it uses an equation and is set to scale depending on various factors, such as kingdom's members. You can use [kingdom](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#kingdoms) and [nation](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#nations) placeholders here, as well as math operations and functions.
 
 Here's a quick rundown of how the calculation is done, using a kingdom with two players in it and the default equation as an example:
 ```yaml
@@ -177,7 +177,7 @@ In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0` = `2 * 5` = 
 Go to `guis` -> `<lang>` -> `structures` -> `outpost.yml`. Here you'll find some predefined items, along with their prices and other standard [GUI options](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs).\
 If you want to keep the default items and just modify their prices, simply change the [`cost`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L12) option for each of them (_remember to update the lore to display your newly changed price!_). You can also edit the item being sold under a special section called [`item`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L13-L15) which follows the [XItemStack](https://github.com/CryptoMorin/XSeries/wiki/XItemStack) formatting rules.
 
-Items being sold here must have the item key beginning with the [`sell-`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L6) prefix, otherwise it will not work. Remove (or modify) the existing items and configure your own ones and you're ready to go.
+Items being sold here must have the item key beginning with the [`sell-`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L6) prefix, otherwise it will not work. Remove of modify the existing items and configure your own and you're set to go.
 
 # How to disable a command?
 All the commands can be disabled and managed in [commands.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/commands.yml).\
