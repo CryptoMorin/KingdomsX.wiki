@@ -166,10 +166,10 @@ max-claims:
   # Worlds can have different limits, "default" is used for any world name that is not specified here.
   default: "((kingdoms_members + kingdoms_nation_kingdoms) * 5) + kingdoms_max_lands_modifier + max_claims"
 ```
-* `kingdoms_members` = `2`, since we only have two members in the kingdom.
-* `kingdoms_nation_kingdoms` = `0`, as we're not in a nation.
+* `kingdoms_members` = `2`, in this example, we only have two members in the kingdom.
+* `kingdoms_nation_kingdoms` = `0`, as we're not in a nation. If we were in one, it'd be the amount of kingdoms in the nation (not the total amount of players in the nation.)
 * `kingdoms_max_land_modifier` = `0`, as we don't have any extra lands given by admins from the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
-* `max_claims` = `0`. This is a special placeholder for the `max-claims` misc upgrade which can be found in `misc-upgrades.yml`. Since we didn't purchase any additional lands in `Nexus` -> `Misc Upgrades` -> `Max Claims`, it's `0`. Another simpler way to increase max claims would be to change the `scaling` for this upgrade as it uses a simpler equation.
+* `max_claims` = `0`. This is a special placeholder for the `max-claims` misc upgrade which can be found in [`misc-upgrades.yml`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/misc-upgrades.yml#L195-L201). Since we didn't purchase any additional lands in `Nexus` -> `Misc Upgrades` -> `Max Claims`, it's `0`. Another simpler way to increase max claims would be to change the `scaling` for this upgrade as it uses a simpler equation.
 
 In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0` = `2 * 5` = `10`.
 
@@ -177,7 +177,7 @@ In conclusion, our claiming limit would be: `((2 + 0) * 5) + 0 + 0` = `2 * 5` = 
 Go to `guis` -> `<lang>` -> `structures` -> `outpost.yml`. Here you'll find some predefined items, along with their prices and other standard [GUI options](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs).\
 If you want to keep the default items and just modify their prices, simply change the [`cost`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L12) option for each of them (_remember to update the lore to display your newly changed price!_). You can also edit the item being sold under a special section called [`item`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L13-L15) which follows the [XItemStack](https://github.com/CryptoMorin/XSeries/wiki/XItemStack) formatting rules.
 
-Items being sold here must have the item key beginning with the [`sell-`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L6) prefix, otherwise it will not work. Remove of modify the existing items and configure your own and you're set to go.
+Items being sold here must have the item key beginning with the [`sell-`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L6) prefix, otherwise it will not work. Remove or modify the existing items and configure your own and you're set to go.
 
 # How to disable a command?
 All the commands can be disabled and managed in [commands.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/commands.yml).\
