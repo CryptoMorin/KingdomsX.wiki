@@ -344,7 +344,7 @@ Make sure:
 
 # Network issues with language packs & addons
 
-Your network might be restricted for where your server is located. Very few countries block `www.github.com` (this website that you're reading this right now.) Such as China's stupid ass [Great Wall](https://en.wikipedia.org/wiki/Great_Firewall). You might want to use a "legal VPN" for your server or just switch server locations entirely to solve this issue, but that's not always possible.\
+Your internet connection might be restricted for where your server is located. Very few countries block `www.github.com` (this website that you're reading this right now.) Such as China's stupid ass [Great Wall](https://en.wikipedia.org/wiki/Great_Firewall). You might want to use a "legal VPN" for your server or just switch server locations entirely to solve this issue, but that's not always possible.\
 There's a manual process which you can install language packs & addons, but you'd still need to have access to `www.github.com` in order to download the files!
 
 #### Addons
@@ -353,10 +353,10 @@ This one is very simple. Download the addon you want from [here](https://github.
 
 #### Language Packs
 
-This ones a little harder. First make sure that your server is offline. You need to do all this while your server isn't running.\
-Go to [languages repository](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages) and select the language you want to install. Those words might be confusing, you have to know your country's [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, China's code is `zh`. So we're going to be downloading that one. Click on it and it'll show you some other files. You need to download these files. Now, GitHub unfortunately doesn't have an official way to download certain folders only, so we're going to have to use a third-party website such as [download-directory.github.io](https://download-directory.github.io/). In the box, paste the link of your preferred language. Since we clicked Chinese (zh), the link would look something like `https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages/zh`. After pasting the link, click `Enter`. It'll now start downloading the folders for you. After a few seconds it should prompt you to download a zip. Accept the download. Unzip the files into a folder.
+This ones a little harder. First make sure that your server is offline. You need to do all this while your **server isn't running**.\
+Go to [languages repository](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages) and select the language you want to install. Those words might be confusing, you have to know your country's [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, China's code is `zh`. So we're going to be downloading that one. Click on it and it'll show you some other files. You need to download these files. Now, GitHub unfortunately doesn't have an official way to download certain folders only, so we're going to have to use a third-party website such as [download-directory.github.io](https://download-directory.github.io/). In the box, paste the link of your preferred language. Since we clicked Chinese (zh), the link would look something like `https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages/zh`. After pasting the link in the box, click `Enter` on your keyboard. It'll now start getting the folders for you. After a few seconds it should prompt you to download a zip file. Accept the download.
 
-Paste the files in `plugins/Kingdoms/repository/languages/zh` folder (create the folders if they don't exist).\
+Unzip the files in `plugins/Kingdoms/repository/languages/zh` folder (create the folders if they don't exist).\
 Next we need to edit a special file called `globals.yml` (again, create the file if it doesn't exist). And depending on if the file exists or not, we need to add this option to it:
 
 ```yml
@@ -373,4 +373,7 @@ languages:
   ...
 ```
 
+If there are other options present in the file, do not remove them. They're not that important, but it'll reset some cached data such as when to perform taxes, mass wars, etc. All those timers will reset if you delete them.
+
+That's it! Start the server and make sure there are no errors in the console (except the internet connection ones.) Now you should be able to see your installed languages in [/k lang](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) GUI.\
 You can repeat the same process for other languages. You could also download the whole languages folder if you want to add them all.
