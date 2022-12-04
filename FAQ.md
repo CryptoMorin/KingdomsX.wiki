@@ -30,6 +30,7 @@
 * [IllegalStateException: zip file closed](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#illegalstateexception-zip-file-closed)
 * [How to disable resource points withdraw/deposit](#how-to-disable-resource-points-withdrawdeposit)
 * [Why are kingdom guards not spawning?](#why-are-kingdom-guards-not-spawning)
+* [Network issues with language packs & addons](#network-issues-with-language-packs--addons)
 ___
 
 ## (Why) Can I get the plugin for free?
@@ -340,3 +341,36 @@ Make sure:
 * The kingdom that the land belongs to, upgraded _both_ **nexus guards** and **normal guards** (and those upgrades should be enabled in both kingdom misc upgrade settings and the config.)
 * If the player is getting a message similar to "kingdom guards are spawning around you...", but you don't see any mobs, that means it's a plugin conflict.
 * There are no errors in the console (including warning messages from the plugin regarding guards.)
+
+# Network issues with language packs & addons
+
+Your network might be restricted for where your server is located. Very few countries block `www.github.com` (this website that you're reading this right now.) Such as China's stupid ass [Great Wall](https://en.wikipedia.org/wiki/Great_Firewall). You might want to use a "legal VPN" for your server or just switch server locations entirely to solve this issue, but that's not always possible.\
+There's a manual process which you can install language packs & addons, but you'd still need to have access to `www.github.com` in order to download the files!
+
+#### Addons
+
+This one is very simple. Download the addon you want from [here](https://github.com/CryptoMorin/KingdomsX/tree/master/addons) and put it in your `plugins` folder like a normal plugin, and that's it!
+
+#### Language Packs
+
+This ones a little harder. First make sure that your server is offline. You need to do all this while your server isn't running.\
+Go to [languages repository](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages) and select the language you want to install. Those words might be confusing, you have to know your country's [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, China's code is `zh`. So we're going to be downloading that one. Click on it and it'll show you some other files. You need to download these files. Now, GitHub unfortunately doesn't have an official way to download certain folders only, so we're going to have to use a third-party website such as [download-directory.github.io](https://download-directory.github.io/). In the box, paste the link of your preferred language. Since we clicked Chinese (zh), the link would look something like `https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages/zh`. After pasting the link, click `Enter`. It'll now start downloading the folders for you. After a few seconds it should prompt you to download a zip. Accept the download. Unzip the files into a folder.
+
+Paste the files in `plugins/Kingdoms/repository/languages` folder (create the folders if they don't exist).\
+Next we need to edit a special file called `globals.yml` (again, create the file if it doesn't exist). And depending on if the file exists or not, we need to add this option to it:
+
+```yml
+languages:
+  zh: master
+```
+
+Multiple languages would look like:
+```yml
+languages:
+  zh: master
+  de: master
+  pl: master
+  ...
+```
+
+You can repeat the same process for other languages. You could also download the whole languages folder if you want to add them all.
