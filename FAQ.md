@@ -356,7 +356,7 @@ This one is very simple. Download the addon you want from [here](https://github.
 This ones a little harder. First make sure that your server is offline. You need to do all this while your server isn't running.\
 Go to [languages repository](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages) and select the language you want to install. Those words might be confusing, you have to know your country's [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, China's code is `zh`. So we're going to be downloading that one. Click on it and it'll show you some other files. You need to download these files. Now, GitHub unfortunately doesn't have an official way to download certain folders only, so we're going to have to use a third-party website such as [download-directory.github.io](https://download-directory.github.io/). In the box, paste the link of your preferred language. Since we clicked Chinese (zh), the link would look something like `https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages/zh`. After pasting the link, click `Enter`. It'll now start downloading the folders for you. After a few seconds it should prompt you to download a zip. Accept the download. Unzip the files into a folder.
 
-Paste the files in `plugins/Kingdoms/repository/languages` folder (create the folders if they don't exist).\
+Paste the files in `plugins/Kingdoms/repository/languages/zh` folder (create the folders if they don't exist).\
 Next we need to edit a special file called `globals.yml` (again, create the file if it doesn't exist). And depending on if the file exists or not, we need to add this option to it:
 
 ```yml
