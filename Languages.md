@@ -4,9 +4,9 @@ All supported language files can be viewed [here](https://github.com/CryptoMorin
 
 The plugin can display information based on each individual player's preferred supported language using [/k language](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) command. The plugin will attempt to detect the client's locale and automatically assign a language for them, but if they're using a modded client or their client's language isn't supported by the plugin, the [`lang` option in `config.yml`](https://github.com/CryptoMorin/KingdomsX/blob/0f9ec65d4909a328116418335e838ec7f12cf6c1/core/src/main/resources/config.yml#L106-L122) will be used instead (please read the comment above the option carefully when changing it.)
 
-Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead. Language entries don't have any explanation, they're mostly easy to understand. If you couldn't find the usage for an entry, you can always ask.
+Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead. Language entries don't have any explanation, they're mostly easy to understand. If you couldn't find the usage for an entry, you can always ask or use the [/k admin track](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-track) command.
 
-The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section.
+The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The grouping names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section in more detail.
 
 ___
 ## Messages
