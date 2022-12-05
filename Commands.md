@@ -396,6 +396,15 @@ Sign up as a candidate for the election. The statement that you set, will appear
 Opens a GUI which allows kingdom members to vote for available candidates. Members can only vote for one person.
 
 ___
+#### `/k challenge`
+**Syntax:** `/k challenge <kingdom>`
+
+When challenges are [enabled](https://github.com/CryptoMorin/KingdomsX/blob/d4f9e9279535d10ec80fb012b099c3971e935d94/core/src/main/resources/invasions.yml#L508), kingdoms need to send a war declaration warning in advance before being able to [/k invade](#k-invade) them. The kingdom who wants to challenge another kingdom can choose the amount of preparation time before the other kingdom can be invaded. Each kingdom must challenge the kingdom that they want to invade individually. Once the challenge preparation time has ended, the invader kingdom has [6hrs](https://github.com/CryptoMorin/KingdomsX/blob/d4f9e9279535d10ec80fb012b099c3971e935d94/core/src/main/resources/invasions.yml#L512) to invade any of the other kingdom's lands. Once the time is over, they'd have to challenge them again and wait.
+
+**Options:**
+* `<kingdom>` The kingdom you want to challenge.
+
+___
 #### `/k visualize`
 Settings related to land visualizers and indicators.
 If no argument is specified, this will show the land indicators and the title of the kingdom.
