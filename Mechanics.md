@@ -423,15 +423,21 @@ ___
 **Note:** Not to be confused with [powercell structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structures) or [powerups](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#powerups)\
 This is the same as the old Factions power system which is not enabled by default.
 
-**Power** is a number for each player in a faction that automatically increases over time. It's like a little mini currency. The faction can claim lands with the <ins>total number of powers</ins> from the faction members, so factions themselves don't have any power, the power comes from the members and nothing else. Players lose power when they die and when they're inactive for more than a day.
+**Power** is a number for each player in a faction that automatically increases over time. It's like a little mini-currency. The faction can claim lands with the <ins>total number of powers</ins> from the faction members, so factions themselves don't have any power, the power comes from the members and nothing else. Players lose power when they die and when they're inactive for more than a day. Of course there's a maximum amount of power each member can have.
 
-For example, let's say me and you are both in the same Faction. I have 10 power and you have 5 power. Let's say each land needs 5 power, so the faction can claim a total of 3 lands (`10+5 = 15` -> `15/5 = 3`).
-If your faction loses power more than it can hold lands, in our previous example, the faction claimed 3 lands, but I died a few times and now I only have 5 power (you still have your 5) the faction will have 1 extra claim. Because it can only hold 2 claims with **5+5=10** power.
-What other factions can do is that they can simply [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) one of your faction lands. This is called **overclaiming**.
+For example, let's say me and you are both in the same Faction. I have 2 power and you have 1 power, so the faction can claim a total of 3 lands.
+If your faction loses power more than its [max claims equation](https://github.com/CryptoMorin/KingdomsX/blob/d4f9e9279535d10ec80fb012b099c3971e935d94/core/src/main/resources/claims.yml#L144-L147) other people can **overclaim** your lands. Let's assume that the max claims for our faction is also 3 (the default equation is completely unrelated to powers, but this is just an example). In our previous example, the faction claimed 3 lands, but I died once and now I only have 1 power (you still have your 1) the faction will have 1 extra claim that's holding. Because it can only hold 3 claims based on the max claims equation.
+What other factions can do is that they can simply [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) one of your faction lands (any of them, it doesn't matter which.) This is called **overclaiming**. 
+
+<details>
+  <summary>Fun way for chemistry students</summary>
+  
+> If you're a chemistry student, just remember that our atom (our faction) is unstable due to having an extra electron and wants to lose one of its electrons (claims) to become stable. Only that this special atom that we have, doesn't lose electrons from its valence shell (from outermost claims), but it can even lose them from any of its orbitals.
+</details>
 
 You can also take advantage of this system and instead of allowing overclaiming straight with /k claim, allow them to invade the faction instead [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade)
 
-You can enable the power system from `powers.yml` config.
+You can enable the power system from [`powers.yml`](https://github.com/CryptoMorin/KingdomsX/blob/d4f9e9279535d10ec80fb012b099c3971e935d94/core/src/main/resources/powers.yml#L56) config.
 
 Since the plugin wasn't designed with power in mind by default, you have to actually add power information somewhere for players to see. Adding it to [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show) command is the best choice. You can use `%kingdoms_power%` and `%kingdoms_kingdom_power%` [placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) for that.
 
