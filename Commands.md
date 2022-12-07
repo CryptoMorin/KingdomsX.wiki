@@ -676,7 +676,7 @@ Opens an advanced GUI editor for items. This command is mostly meant to be used 
 ___
 #### `/k admin gui`
 
-This command enables GUI mode. When the GUI mode is enabled, opening any kind container (chests, dispenser, hoppers etc) will parse that container as a GUI config. The parsed GUI will be saved as `parsed-gui-<num>.yml` in Kingdoms plugin folder. This command also uses smart analysis for stacked items or items that are meant to decorative, however it's only a great config as a start, you'll still have to change their name and lore yourself later on in the config.
+This command enables GUI mode. When the GUI mode is enabled, opening any kind container (chests, dispenser, hoppers, etc) will parse that container as a GUI config. The parsed GUI will be saved as `plugins/Kingdoms/parsed-gui-<num>.yml`. This command also uses smart analysis for stacked items or items that are meant to be decorative for a better human friendly configuration file, however it's only a great config as a start, you'll still have to change their name and lore yourself later on in the config. You can use this command with [/k admin item editor](#k-admin-item-editor) for more advanced in-game editing.
 
 ___
 #### `/k admin pacifism`
