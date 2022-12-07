@@ -168,8 +168,8 @@ ___
   * Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^`, etc...
     * `/` You should know this one! It's the division operator. Fractional numbers!
     * `%` in computers, this is called `modulo` which is basically the `remainder` of a division. For example, `4 / 3` has a remainder of `1` so `4 % 3` is `1` and `4 / 2` has a remainder of `0` so `4 % 2` is `0`
-    * `*` in computers mean `multiply`
-    * `^` in computers usually refer to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
+    * `*` in computers means `multiply`
+    * `^` in computers usually refers to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
     * They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
   * [Placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations. For more info, visit the linked wiki. The compiler also interprets boolean placeholders. Returning `1` for `true` and `0` for `false`. This can be used with conditional functions.
   * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate) command.
@@ -237,12 +237,30 @@ max-members: min(kingdoms_lands * 2, 50)
 Now even if a kingdom claimed 100 lands (`100 * 2 = 200`) they'll only have 50 max members, because that's what the `min()` function is doing.\
 [Functions](https://en.wikipedia.org/wiki/Function_(mathematics)) are just like normal math functions `f(x)` the only difference is that their name is a little more obvious.
 
-`min(x, y)` function is really simple. It says I'll take both `x` and `y` inputs and give you the minimum of the two values as the output. So for example `min(3, 1)` gives you `1` obviously because `1 < 3`
+`min(x, y)` function is really simple. It says I'll take both `x` and `y` inputs and give you the minimum of the two values as the output. So for example `min(3, 1)` gives you `1` obviously because `1 < 3`\
+For you math students out there, the equivalent mathematical definition would look like:
+
+```math
+min(x, \: y) =
+  \begin{cases}
+    x  & \quad x <= y\
+    y  & \quad x > \;\;\; y
+  \end{cases}
+```
 
 This is where things get juicier. You could also choose different numbers based on different conditions. Let's say you wanted `max-members` to be **10** if the kingdom has less than 10 lands, **35** if it has less than 20 lands, **50** if it has less than 30 lands and if none of those conditions match, just give them 100 lands (here we know that they definitely have more than 30 lands based on the previously failed conditions)\
 The solution to this isn't really pretty, but it is what it is:
 ```yml
 max-members: lt(kingdoms_lands, 10, 10, lt(kingdoms_lands, 20, 30, lt(kingdoms_lands, 30, 50, 100))
+```
+
+The math definition for `lt` function:
+```math
+lt(x, \: y, \: z, \: u) =
+  \begin{cases}
+    z  & \quad x < \;\;\; y\
+    u  & \quad x >= y
+  \end{cases}
 ```
 
 These functions are conditional functions which you can read more about them above. There's nothing new about them except their functionality of course. These functions just happen to take another function as their parameter.
