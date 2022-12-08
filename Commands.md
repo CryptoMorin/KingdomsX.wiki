@@ -194,7 +194,7 @@ Opens the resource point converter GUI from the nexus remotely.
 <br>
 
 3. `/k resourcepoints transfer <"kingdom" | "nation"> <amount>`\
-Transfers resource points from your kingdom/nation to your kingdom/nation. This is not used for transferring resource points to other kingdom/nations. You should use [/k donate](#k-donate) command for that instead.\
+Transfers resource points from your kingdom/nation to your kingdom/nation. This is not used for transferring resource points to other kingdom/nations. You should use [/k donate](#k-donate) command for that instead.
 * `<"kingdom" | "nation">`
   * `kingdom` Transfer resource points to your kingdom from your nation.
   * `nation` Transfer resource points to your nation from your kingdom.
