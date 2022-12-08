@@ -263,7 +263,7 @@ lt(x, \: y, \: z, \: u) =
   \end{cases}
 ```
 
-These functions are conditional functions which you can read more about them above. There's nothing new about them except their functionality of course. These functions just happen to take another function as their parameter.
+These functions are conditional functions which you can read more about them above. There's nothing new about them except their functionality of course. In this example, the function just happen to take another function as its parameter. Because they still return a number as their output which can be used as an input for another function and that's all it matters. If you remember, this is an example of [function composition](https://en.wikipedia.org/wiki/Function_composition). (Holy shit, Math just got useful!)
 
 The plugin provides a lot more operators and functions that you can use, but most of the time you don't need to use them all.
 
