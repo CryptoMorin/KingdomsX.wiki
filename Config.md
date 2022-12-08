@@ -243,8 +243,8 @@ For you math students out there, the equivalent mathematical definition would lo
 ```math
 min(x, \: y) =
   \begin{cases}
-    x  & \quad x <= y\
-    y  & \quad x > \;\;\; y
+    x  & ;\quad x <= y\
+    y  & ;\quad x > \;\;\; y
   \end{cases}
 ```
 
@@ -258,8 +258,8 @@ The math definition for `lt` function:
 ```math
 lt(x, \: y, \: z, \: u) =
   \begin{cases}
-    z  & \quad x < \;\;\; y\
-    u  & \quad x >= y
+    z  & ;\quad x < \;\;\; y\
+    u  & ;\quad x >= y
   \end{cases}
 ```
 
