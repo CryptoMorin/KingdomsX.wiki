@@ -178,20 +178,27 @@ You need to have `WITHDRAW` permission to take money from your kingdom's bank.\
 * `<amount>` The amount of money to take from or put to your account.
 
 ___
-#### `/k resourcepoints`
-**Syntax:** `/k resourcepoints <deposit/withdraw/transfer/converter> [kingdom/nation] <amount>`
-Put, take or transfer resource points from your kingdom.
-You need to have `WITHDRAW` permission to take or transfer resource points.\
-**Options:**
-* `<deposit/withdraw/transfer>`
+### `/k resourcepoints`
+
+1. `/k resourcepoints converter`\
+Opens the resource point converter GUI from the nexus remotely.
+
+<br>
+
+2. `/k resourcepoints <"deposit" | "withdraw"> <amount>`
+* `<deposit | withdraw>`
   * `deposit` Convert your money to resource points.
   * `withdraw` Convert your kingdom's resource points to money.
-  * `transfer` Transfer your kingdom's resource points to your nation's and vice versa.
-  * `converter` Opens the resource point converter GUI from the nexus remotely.
-* `[kingdom/nation]`
+* `<amount>` The amount of resource points.
+
+<br>
+
+3. `/k resourcepoints transfer <"kingdom" | "nation"> <amount>`\
+Transfers resource points from your kingdom/nation to your kingdom/nation. This is not used for transferring resource points to other kingdom/nations. You should use [/k donate](#k-donate) command for that instead.\
+* `<"kingdom" | "nation">`
   * `kingdom` Transfer resource points to your kingdom from your nation.
   * `nation` Transfer resource points to your nation from your kingdom.
-* `<amount>` The amount of resource points.
+* `<amount>` The amount of resource points to transfer.
 
 ___
 #### `/k sell`
@@ -302,7 +309,8 @@ ___
 Disbands your kingdom and all the lands and members will be lost. Only the kingdom king can do this.
 
 ___
-#### `/k donate <kingdom> <amount>`
+#### `/k donate`
+**Syntax:** `/k donate <kingdom> <amount>`\
 Donate resource points to another kingdom. You need to have `WITHDRAW` kingdom permission to use this.\
 **Options:**
 * `<kingdom>` The kingdom that you want to donate resource points to.
