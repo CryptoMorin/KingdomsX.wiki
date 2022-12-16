@@ -279,4 +279,6 @@ These placeholders can be used with no context. They don't require a player, kin
 
 |                                      Placeholder                                      | Description |
 |------|---|
+| `%kingdoms_masswar_isrunning%` | This is a boolean placeholder
+| `%kingdoms_masswar_time%` | If [Mass War](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) is running, this gives the time left until the event ends and if it's not running, it gives the time before the event begins.
 | `%kingdoms_top:at pos=<position>, of=<placeholder>%`                            | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top:at pos=5, of=name%` (or `%kingdoms_top 5 name%`) would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot. |
