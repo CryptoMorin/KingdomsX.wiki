@@ -98,3 +98,12 @@ options:
 ```
 
 If you're looking for something similar, but for math equations, you should search for `Conditional functions` in the [config](https://github.com/CryptoMorin/KingdomsX/wiki/Config) section.
+
+### Custom UI
+
+You can change the overall layout of each GUI by using [ItemsAdder](https://www.spigotmc.org/resources/73355/) plugin. You can refer to [this guide](https://itemsadder.devs.beer/plugin-usage/adding-content/guis) that explains how this works. You can use the placeholders inside the `title` option of each GUI.
+
+If your GUI's image is a bit off (not centered on the screen), first try removing the offset completely. If it didn't work, try setting a high number to offset like `-10` so you can see the title underneath. If the title has weird characters like `□` or `�` that means you have to regenerate your pack. If that didn't work, try clearing your cache with [/iacleancache](https://itemsadder.devs.beer/plugin-usage/commands) command.
+
+> **Note**
+> Make sure you're using the latest version of ItemsAdder. The weird characters are usually caused by versions older than v3.3.0
