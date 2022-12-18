@@ -31,6 +31,7 @@
 * [How to disable resource points withdraw/deposit](#how-to-disable-resource-points-withdrawdeposit)
 * [Why are kingdom guards not spawning?](#why-are-kingdom-guards-not-spawning)
 * [Network issues with language packs & addons](#network-issues-with-language-packs--addons)
+* [Named entity died console spam](#named-entity-died-console-spam)
 ___
 
 ## (Why) Can I get the plugin for free?
@@ -377,3 +378,14 @@ If there are other options present in the file, do not remove them. They're not 
 
 That's it! Start the server and make sure there are no errors in the console (except the internet connection ones.) Now you should be able to see your installed languages in [/k lang](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) GUI.\
 You can repeat the same process for other languages. You could also download the whole languages folder if you want to add them all.
+
+# Named entity died console spam
+
+<img lazy align="right" alt="Showing the option in spigot.yml" src="https://user-images.githubusercontent.com/25098093/208304618-d2c1ccf3-927e-4199-9d95-b4f9caefaa32.png">
+
+If you're getting a message similar to:
+> [15:10:36 INFO]: Named entity EntitySkeleton['Nexus Guard [Apothicas]'/81338, uuid='4f058b11-a511-4259-84a4-4bbe4acb3468', l='ServerLevel[world]', x=840.80, y=69.00, z=-1161.48, cpos=[52, -73], tl=2340, v=true] died: Nexus Guard [Apothicas] was slain by Badsinger_69
+
+This is an annoying Spigot debugging feature which is enabled by default, and happens when you kill something that has a custom name. Custom names here mean the name tag you see above your kingdom guard/champion zombies.
+
+To fix this, you can go to `spigot.yml` -> `settings` -> `log-named-deaths` and set it to `false`.
