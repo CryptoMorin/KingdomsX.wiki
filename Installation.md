@@ -100,7 +100,7 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 * **[JetMinions](https://www.spigotmc.org/resources/59972/):** A way for players to place minions that perform different tasks, such as mining ores. These resources can be automatically put into a linked chest nearby. It prevents players from placing these minions in unfriendly lands.
 * **[CombatLogX](https://www.spigotmc.org/resources/31689/):** Prevents friendly-fire based on relation attributes.
 * **[DeluxeCombat](https://www.spigotmc.org/resources/63970/):** Prevents friendly-fire based on relation attributes.
-* **[ApiaEnvoy](https://www.spigotmc.org/resources/58795/):** Scheduled envoys, and flare envoys with cosmetics (fireworks, holograms, etc). I'm not sure it has to do with Kingdoms tho. Probably prevents deploying envoy flares on claimed lands?
+* **[ApiaEnvoy](https://www.spigotmc.org/resources/58795/):** Scheduled envoys, and flare envoys with cosmetics (fireworks, holograms, etc). I'm not sure what it has to do with Kingdoms tho. Probably prevents deploying envoy flares on claimed lands?
 
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
