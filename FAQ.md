@@ -85,7 +85,7 @@ In order for a turret to be refilled, there are a few conditions:
 Check if they have enough fuel.
 
 # Duplicated Chat
-This either means that you have another chat plugin installed or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
+This either means that you have another chat plugin installed, you're getting an error in your console, or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
 
 If you want to continue using Kingdoms chat system, simply delete your other chat plugin (e.g. **EssentialsChat**, **HeroChat** or if you're using **CMI** you have to disable the chat functionality from their config which for CMI is in config.yml; search for `ModifyChatFormat` option and set it to false.)
 
