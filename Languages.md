@@ -19,6 +19,14 @@ All the language entries support:
 * Complete Removal (by setting the message to `~` or `null`) Setting a message option to `~` or `null` will not send that message, however if you set it to `""` it'll still send an empty line.
 * If [`prefix` option is enabled in config](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/config.yml#L37), you can use `NOPREFIX|` at the beginning of a message to exclude it, or if the option is disabled, you can use `PREFIX|` to use the prefix for that specific message.
 
+
+<details>
+  <summary>Fun Fact About ~</summary>
+  
+The tilde character `~` was originally written over an omitted letter in medieval scribes. That's why it was chosen to be an alternative for `null` in [YAML](http://yaml.org/spec/1.2-old/spec.html#id2805071).
+  
+</details>
+
 Plugin supports Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
 This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
 
