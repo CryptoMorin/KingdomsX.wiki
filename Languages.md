@@ -24,6 +24,8 @@ All the language entries support:
   <summary>Fun Fact About ~</summary>
   
 The tilde character `~` was originally written over an omitted letter in medieval scribes. That's why it was chosen to be an alternative for `null` in [YAML](http://yaml.org/spec/1.2-old/spec.html#id2805071).
+
+Note that in YAML, in general, quoted "\~", '\~', 'null', "null" are interpreted as literal text, not null values. So be careful not to use quotes.
   
 </details>
 
