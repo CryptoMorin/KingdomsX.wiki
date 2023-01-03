@@ -13,7 +13,7 @@ If we wanted a more technical definition of a placeholder, in its core placehold
 Sometimes placeholder names are longer than just one word, like `%kingdoms_nation_kingdoms%` which are separated by underscores.\
 Almost all plugins that you use separate names with an underscore too.
 
-Note that the only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example, kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions and etc which I explained further into the wiki.
+Note that the only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example, kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions, etc which I explained further into the wiki.
 
 **What do placeholders do?**\
 Almost 99% percent of the time placeholders only replace text with no side effects, but rarely they'll also have side effects.\
@@ -30,14 +30,14 @@ Here's a list of [placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI
 
 There are two ways you can use placeholders defined by other plugins with this plugin. Some plugins like Kingdoms don't require any additional setup while other plugins have a separate package that PlaceholderAPI will download for you to use. For more information about downloading packages refer to [Expansion Cloud](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Expansion-cloud) guide.
 
-PlaceholderAPI and most plugins will not yell at your if it finds a placeholder that doesn't know how to translate, it instead leaves it be without replacing it at all. Kingdoms however, will yell at you if it doesn't recognize a placeholder of its own (not the placeholder of other plugins)
+PlaceholderAPI and most plugins will not yell at you if it finds a placeholder that doesn't know how to translate, it instead leaves it be without replacing it at all. Kingdoms however, will yell at you if it doesn't recognize a placeholder of its own (not the placeholder of other plugins)
 
 **I've seen a lot of placeholders with one word before.**\
-If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, these are standalone placeholders provided by plugins themselves. PlaceholderAPI doesn't handle these placeholders. For example kingdoms has two universal standalone placeholders `%player%` and `%displaynane%`. The former just shows the player name and the later shows the player name including any rank (permission plugin) prefix/suffix.
+If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, these are standalone placeholders provided by plugins themselves. PlaceholderAPI doesn't handle these placeholders. For example, KingdomsX has two universal standalone placeholders `%player%` and `%displaynane%`. The former just shows the player name and the later shows the player name including any rank (permission plugin) prefix/suffix.
 
 <br>
 
-**Important:** Always remember that if a placeholder is displayed correctly when used in `/papi parse me <placeholder>` command (e.g. `/papi parse me My kingdom is %kingdoms_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder.
+**Important:** Always remember that if a placeholder is displayed correctly when used in `/papi parse me <placeholder>` command (e.g. `/papi parse me My kingdom is %kingdoms_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder (unless you're using it within KingdomsX itself). This usually either means that you didn't install the placeholder package for the placeholder you're trying to use, or the plugin that you're using placeholders in doesn't support PlaceholderAPI plugin.
 
 <br>
 
