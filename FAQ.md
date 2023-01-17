@@ -31,6 +31,7 @@
 * [How to disable resource points withdraw/deposit](#how-to-disable-resource-points-withdrawdeposit)
 * [Why are kingdom guards not spawning?](#why-are-kingdom-guards-not-spawning)
 * [Network issues with language packs & addons](#network-issues-with-language-packs--addons)
+* [Forcing the same language for all users](#forcing-the-same-language-for-all-users)
 * [Named entity died console spam](#named-entity-died-console-spam)
 ___
 
@@ -378,6 +379,12 @@ If there are other options present in the file, do not remove them. They're not 
 
 That's it! Start the server and make sure there are no errors in the console (except the internet connection ones.) Now you should be able to see your installed languages in [/k lang](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) GUI.\
 You can repeat the same process for other languages. You could also download the whole languages folder if you want to add them all.
+
+# Forcing the same language for all users
+
+By default, the plugin is international. What that means is that it automatically checks for player's client language and if it's [supported](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages), it will automatically display all Kingdoms messages in that language for them. If their language isn't supported, the plugin will automatically use the default plugin language set under the [`lang`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L108-L124) option in `config.yml`.
+
+Some people may want to change this behavior and automatically force the same language for all new players, despite their client language settings. To do so, go to `config.yml`, find the option [`force-lang`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L126-L127) and set it to `true`.
 
 # Named entity died console spam
 
