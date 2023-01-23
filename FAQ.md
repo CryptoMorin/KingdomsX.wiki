@@ -32,6 +32,7 @@
 * [Why are kingdom guards not spawning?](#why-are-kingdom-guards-not-spawning)
 * [Network issues with language packs & addons](#network-issues-with-language-packs--addons)
 * [Forcing the same language for all users](#forcing-the-same-language-for-all-users)
+* [How do I disable pacifism?](#how-do-i-disable-pacifism)
 * [Named entity died console spam](#named-entity-died-console-spam)
 ___
 
@@ -385,6 +386,15 @@ You can repeat the same process for other languages. You could also download the
 By default, the plugin is international. What that means is that it automatically checks for player's client language and if it's [supported](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages), it will automatically display all Kingdoms messages in that language for them. If their language isn't supported, the plugin will automatically use the default plugin language set under the [`lang`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L108-L124) option in `config.yml`.
 
 Some people may want to change this behavior and automatically force the same language for all new players, despite their client language settings. To do so, go to `config.yml`, find the option [`force-lang`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L126-L127) and set it to `true`. This way, all Kingdoms messages will be shown using the language file specified in the `lang` option for all players.
+
+# How do I disable pacifism?
+
+There are two steps to do in order to disable the ability for kingdoms to become pacifist.
+
+First, we want to disable the GUI prompt asking the player whether they want to be a pacifist or aggressor kingdom when creating a new kingdom. Go to [`config.yml` -> `creation` -> `kingdoms` -> `show-kingdom-type-gui`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L941-L942) and set it to `false`.
+
+Lastly, we want to prevent players from switching to pacifist mode in their Nexus Settings. To do so, we're simply going to **remove** the `pacifism` button from the Nexus Settings GUI located in `guis` -> `<lang>` -> `structures` -> `nexus` -> `settings` -> `settings.yml`, as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/guis/structures/nexus/settings/settings.yml#L81-L94).
+
 # Named entity died console spam
 
 <img lazy align="right" alt="Showing the option in spigot.yml" src="https://user-images.githubusercontent.com/25098093/208304618-d2c1ccf3-927e-4199-9d95-b4f9caefaa32.png">
