@@ -108,7 +108,7 @@ Channels: {"global": "...", "console": "Console Channel ID"}
 ```
 Then restart the server.
 
-But for some unknown reasons, this feature doesn't work for some people. We still don't know why.\
+:warning: For some unknown reasons, this feature doesn't work for some people. We still don't know why.\
 Before anything, please make sure you didn't change anything in `chat.yml` and you're not getting any errors in your console.
 
 There are many ways to fix this, each have their own disadvantages.\
