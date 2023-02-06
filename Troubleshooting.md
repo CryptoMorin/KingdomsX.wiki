@@ -15,6 +15,7 @@ Before reporting bugs, let's make sure about a few things.
 * Check if your issue is related to a broken/outdated config file.
 * Some corrupted data errors automatically fix themselves after occurring once. They usually come with a message before the error. These issues can only be caused by manually modifying data files, force stopping the server or server crashes.
 * Due to the nature of [compilers](https://github.com/CryptoMorin/KingdomsX/wiki/Features#compilers) design system, some plugin errors are actually made for server owners to understand them. Make sure to actually read the error message first. The useful messages are *typically* the first 2 messages in the whole error.
+* Check the [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ) to see if your issue has been answered there.
 
 ### Reporting
 * Explain your issue, don't just leave the error unless you're sure that it's self-explanatory.
@@ -47,18 +48,18 @@ You need to explain reproduction steps in detail. Specially when it involves oth
 For example if you tell me:
 > This happens when I right-clicked the item and my Nexus GUI opened.
 
-Ignoring what "this" refers to, the first issue here is that the context is missing a lot. What item did you right click exactly? How did this item have the ability to open the nexus GUI?\
+Ignoring what "this" refers to, the first issue here is that a lot of context is missing. What item did you right-click exactly? How did this item have the ability to open the nexus GUI?\
 After rewording it a little, the reporter now says:
 > I'm using [ChestCommands](https://dev.bukkit.org/projects/chest-commands) to open the nexus GUI.
 
-But the question still remains. How can the item actually open the nexus GUI? Well, in this case, it's very obvious from the plugin's name. Any moron can guess that it opens "chests" (GUIs) with "commands" and the command that can open Nexus GUI remotely is [/k nexus open](), but developers don't like this kind of guessing game or start reading the entire plugin's description/wiki just to find this little piece of information. So, a complete useful sentence will be:
-> I use ChestCommands plugin which allows me to bind **/k nexus open** command to a certain item and it executes that command when I right-click that item. When I right-click that item and it opens my Nexus GUI, this happens.
+But the question still remains. How can the item actually open the nexus GUI? Well, in this case, it's very obvious from the plugin's name. Any moron can guess that it opens "chests" (GUIs) with "commands" and the command that can open Nexus GUI remotely is [/k nexus open](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus), but developers don't like this kind of guessing game or start reading the entire plugin's description/wiki just to find this little piece of information. So, a complete useful sentence will be:
+> I use ChestCommands plugin which allows me to bind any command, such as **/k nexus open** to a certain item and it executes that command when I right-click that item. When I right-click that item, it opens my Nexus GUI, and that's where this issue happens.
 
 ___
-Not all reproduction steps are useful. I need steps that actually **contribute** to the issue. For example if you tell me:
+Not all reproduction steps are useful. I need steps that actually **contribute** to the issue. For example, if you tell me:
 > /k nexus command doesn't open any GUI after dying, re-spawning and going to the server's spawn
 
-and the actual issue is:
+and the actual issue being:
 > /k nexus command doesn't open any GUI after dying and re-spawning
 
 the fact that "you went to the server's spawn" doesn't change anything. The issue still occurs if you don't go there, thus that doesn't contribute to the reproduction steps and is a waste of time for both people who reported it and people testing it.
