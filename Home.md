@@ -11,9 +11,10 @@ You can report bugs both here and on the discord server. It's the same for featu
 ___
 ### Premium
 Kingdoms plugin is technically free. You can get a free copy from the Discord server like mentioned in the Spigot page.\
+The discord versions and the spigot versions have <ins>**no difference**</ins> whatsoever.\
 The only reason it's not free on Spigot is to avoid people who do not read descriptions/wikis and those who leave misleading reviews blindly without asking for support or asking for unreasonable features. No, this isn't considered buying good reviews, it's a way to prevent people who leave a review based on an issue they encountered and they didn't ask for support, or asked for support, but didn't cooperate and allow people to leave reviews based on features and efficiency of a working software. Yes, I know this doesn't solve the issue for people who have the money, and I don't expect everyone to leave a 5 star review, but I expect a review to include trying to solve issues with the support team.
 
-You can consider this as a way of donating to me. The discord versions and the spigot versions have <ins>**no difference**</ins> whatsoever.\
+You can consider this as a way of donating to me.\
 People who did not buy the plugin will not get any sort of prioritization and there will be no discrimination in how they're treated or given support. Do not misunderstand this statement. It's not "Thank you for buying, now fuck off", it's merely saying there's no discrimination between people who bought the plugin and people who didn't. You'll be given equal support, feature acceptance and bug fix priorities.
 
 Some people might say it deserves to be premium because of its quality, however I'm having some issues with PayPal, so even the money that comes from you buying the plugin on Spigot doesn't go to my wallet, but don't worry, the money goes to the right place.\
