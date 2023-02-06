@@ -95,7 +95,7 @@ All options related to elections can be changed in [config.yml](https://github.c
 <br>
 
 # Nations
-A nation is a group of kingdoms that share the same relation attributes. They're made as a replacement for kingdom relations, however having a relation with another kingdom outside of the nation is still possible. Nations are quite similar to kingdoms except they don't have any upgrades.
+A nation (rarely referred to as a **civilization**) is a group of kingdoms that share the same relation attributes. They're made as a replacement for kingdom relations, however having a relation with another kingdom outside of the nation is still possible. Nations are quite similar to kingdoms except they don't have any upgrades.
 The kingdom that created the nation, is called the **capital**. The king of the capital is the king of the nation.\
 Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.\
 Nations use the same options as kingdoms option for almost 70% of the settings in configs.
