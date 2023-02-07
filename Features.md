@@ -59,9 +59,12 @@ The option to enable this feature can be found in [`config.yml` -> `updates` -> 
 Plugin GUIs are 100% customizable with conditional JavaScript support which almost no plugin has.\
 GUI types, slot, sounds, messages, interactable slots, advanced item properties and etc... can be changed for each GUI.
 
-# [Land Indicators](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-togglepermanent)
+# [Chunk Indicators](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-togglepermanent)
 When changing lands and claiming the plugin uses fake blocks to show the chunk borders. How blocks are shown for each kingdom relation and their design can be changed via the config.\
 There is also an option to disable this or make it permanent for per player.
+
+# Land Restoration
+The plugin can store a chunk's information inside a very compact file in order to restore that chunk once it has been unclaimed. The chunk snapshot is taken once a chunk is claimed, and restored and deleted once it has been unclaimed. The restoration process is divided between chunks in an interval to prevent server lag.
 
 # Backups
 The plugin automatically takes a backup every day and saves them to the **Backups** folder inside Kingdoms folder.\
