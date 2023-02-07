@@ -75,19 +75,21 @@ The plugin is not compatible with ANY *mods* at all.\
 Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallows claiming in regions by default. Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. The only difference between v6 and v7 support is that v7 support is extremely more optimized (from kingdoms plugin side) than v6
-Also, the v7 support adds a flag called `claimable` which allows anyone to claim in that region.
+Also, the v7 support adds a flag called `claimable` which allows anyone to claim in that region, and a `kingdoms-friendly-fire` flag which enables PvP between everyone regardless of their relationship.
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel. Also used for announcements such as invasions.
 * **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs.
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets (ones who their owner's kingdom has `turret ceasefire` relationship attribute with the kingdom that the turret belongs to.)
+* **[MCPet](https://www.spigotmc.org/resources/97628/):** Same purpose as the pet plugin above.
 * **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economy like Kingdoms and Nations bank. It's also used for some prices like claiming a land. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
 * **[AuthMe](https://www.spigotmc.org/resources/6269/):** Checking for online kingdom members limit before invading. (The enemy members can join as one of the invaded kingdom members without logging in)
 * **[LuckPerms](https://www.spigotmc.org/resources/28140/):** Adds custom [context](https://luckperms.net/wiki/Context) for permissions.
   * `territory`: Permissions only apply when players are in a certain territory. It can either be `wilderness` or one of the relationship names (`ally`, `enemy`, `truce`, `neutral` and `self`)
   * `hasKingdom`: Permissions only apply if the player has a kingdom.
 * **[BlueMap](https://www.spigotmc.org/resources/83557/)** - **[Dynmap](https://www.spigotmc.org/resources/274/) - [squaremap](https://github.com/jpenilla/squaremap) - [Pl3xMap](https://github.com/NeumimTo/Pl3xMap):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings. This exists as a separate [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) which you can download.
-* **[MythicMobs](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers.
+* **[MythicMobs v4 & v5](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
 * **[Slimefun](https://github.com/Slimefun/Slimefun4):** Prevents the plugin items such as _Explosive Pickaxes_ from breaking turret and structure items. Due to how their system is designed, not all kingdoms options are compatible with them.
+* **[ProjectKorra](https://www.spigotmc.org/resources/2734/):** This is meant to be and was originally something that ProjectKorra devs had to add, but they couldn't maintain the plugin due to "constant changes to the API", so I accepted to make a built-in support. It prevents players from using _bendings_ in unfriendly lands.
 
 #### Plugins that support Kingdoms
 * **[BetterRTP](https://www.spigotmc.org/resources/36081/):** Prevents people from getting teleported in middle of another kingdom.
@@ -101,6 +103,9 @@ Also, the v7 support adds a flag called `claimable` which allows anyone to claim
 * **[CombatLogX](https://www.spigotmc.org/resources/31689/):** Prevents friendly-fire based on relation attributes.
 * **[DeluxeCombat](https://www.spigotmc.org/resources/63970/):** Prevents friendly-fire based on relation attributes.
 * **[ApiaEnvoy](https://www.spigotmc.org/resources/58795/):** Scheduled envoys, and flare envoys with cosmetics (fireworks, holograms, etc). I'm not sure what it has to do with Kingdoms tho. Probably prevents deploying envoy flares on claimed lands?
+* **[SurvivalTop](https://www.spigotmc.org/resources/96737/):** A wealth calculation plugin which considers player, lands and kingdom information.
+* **[SlimeGlue](https://github.com/Xzavier0722/SlimeGlue):** SlimeGlue is a [Slimefun](https://github.com/Slimefun/Slimefun4) addon which target to improve the compatibility with other plugins. This was the old compatibility addon, newer versions of Kingdoms already have built-in Slimefun support.
+* **[BossShopPro](https://www.spigotmc.org/resources/222/):** Adds support for purchasing items with resource points.
 
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
