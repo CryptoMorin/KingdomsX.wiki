@@ -132,3 +132,18 @@ This is a tree showing how the overall tax collection process works. Note that t
 [//]: # "Afk: New chart, solid background version: https://i.imgur.com/7JXBvbo.png | https://i.imgur.com/CKhGUhC.png"
 [//]: # "24/1/2022 Crypto Morin: https://i.imgur.com/nNxf7IH.png"
 ![Kingdoms Taxes](https://i.imgur.com/nNxf7IH.png)
+
+# Terminology
+### Players
+Term | Description
+--- | ---
+**Group** | A `Kingdom` or a `Nation`
+**Civilization** | Rarely used to refer to [nations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations)
+**Kingdom Item** | A `Turret` or a `Structure`
+**Chunk** | A 16x16 portion of the world that consists of all y values. Not all chunks are **lands**.
+**Land** | Any chunk that contains kingdom data. Not all lands are **claims**
+**Claim** | Any land that is claimed by a kingdom.
+**Relationship** | A [relationship](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relationships) between two kingdoms and nations. If used for players, it usually means the relationship between their kingdoms.
+**Relationship Attribute** | [relationship attribute](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relationship-attributes)
+**Hidden Kingdom/Nation** | A kingdom which has enabled the "hidden" option inside their nexus settings which prevents them from being shown in [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) and [Map Viewers addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons).
+**Permanent Kingdom/Nation** | A kingdom/nation that's permanent, will not get disbanded due to insufficient balance to pay server/nation taxes. These groups generally can't get disbanded in any way, unless by admins. The decision whether a group should be permanent is decided by admins too which is controlled from [/k admin permanent](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-permanent) command.
