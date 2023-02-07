@@ -37,7 +37,7 @@ If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, t
 
 <br>
 
-**Important:** Always remember that if a placeholder is displayed correctly when used in `/papi parse me <placeholder>` command (e.g. `/papi parse me My kingdom is %kingdoms_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder (unless you're using it within KingdomsX itself). This usually either means that you didn't install the placeholder package for the placeholder you're trying to use, or the plugin that you're using placeholders in doesn't support PlaceholderAPI plugin.
+**Important:** Always remember that if a placeholder is displayed correctly when used in `/papi parse me <placeholder>` command (e.g. `/papi parse me My kingdom is %kingdoms_kingdom_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder (unless you're using it within KingdomsX itself). This usually either means that you didn't install the placeholder package for the placeholder you're trying to use, or the plugin that you're using placeholders in doesn't support PlaceholderAPI plugin.
 
 <br>
 
@@ -80,15 +80,15 @@ Value | Short | Fancy | Roman
 
 ___
 ## Default Placeholders
-Most placeholders will depend on a certain context to get their information from. For example `%kingdoms_name%` or `%kingdoms_lore%` will need you to be in a kingdom to get its name and lore, otherwise there is no kingdom to get its name or lore. For this reason, instead of having the plugin yell at you with a big error, the concept of default placeholders come into play.
+Most placeholders will depend on a certain context to get their information from. For example `%kingdoms_kingdom_name%` or `%kingdoms_lore%` will need you to be in a kingdom to get its name and lore, otherwise there is no kingdom to get its name or lore. For this reason, instead of having the plugin yell at you with a big error, the concept of default placeholders come into play.
 
 If you don't have a kingdom, all the text (string) placeholder will output an empty text (no spaces) and all the number placeholders will give 0 with a few exceptions. These can be changed in `config.yml` placeholder section.
 
 ___
 ## Placeholder Formats
 
-Normally when you use a placeholder like `%kingdoms_name%` you get the kingdom's name or an empty text if the player doesn't have a kingdom.
-Now let's say you wanted to decorate this text and do something like `[%kingdoms_name%]` this looks great when the player has a kingdom, but it'll show `[]` for players with no kingdom.
+Normally when you use a placeholder like `%kingdoms_kingdom_name%` you get the kingdom's name or an empty text if the player doesn't have a kingdom.
+Now let's say you wanted to decorate this text and do something like `[%kingdoms_kingdom_name%]` this looks great when the player has a kingdom, but it'll show `[]` for players with no kingdom.
 
 To solve this issue placeholder formats are defined in config:
 ```yml
@@ -176,7 +176,7 @@ ___
 ### Players
                              Placeholder                             | Description
 --- | ---
-`%kingdoms_chat_channel%` | Your current chat channel name.
+`%kingdoms_lang%` | Gives back the native name of the language that the player is using.
 `%kingdoms_joined%` | The time that you joined your kingdom.
 `%kingdoms_resource_points%` | Your kingdom's resource points.
 `%kingdoms_last_donation_time%` | Last time you donated resource points to your kingdom. This is changed by the option in `config.yml` -> `resource-points` -> `last-donation-duration`
@@ -188,6 +188,13 @@ ___
 `%kingdoms_claims%` | Amount of claims the kingdom has. This number can be higher than `%kingdoms_claims%` in various situations.
 `%kingdoms_max_claims%` | Maximum amount of claims a kingdom can have.
 `%kingdoms_power%` | Player's [power](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#power) amount.
+`%kingdoms_has_kingdom%` | A boolean placeholder if the player is in a kingdom or not.
+`%kingdoms_is_spy%` | A boolean placeholder if the player is [/k admin spy]()
+`%kingdoms_is_sneak_mode%`| A boolean placeholder if the player is [/k sneakmode]()
+`%kingdoms_is_admin%` | A boolean placeholder if the player is in [/k admin toggle]()
+`%kingdoms_is_flying%` | A boolean placeholder if the player is using [/k admin fly]()
+`%kingdoms_is_pvp%` | A boolean placeholder if the player has [/k pvp]() enabled.
+`%kingdoms_is_invading%` | A boolean placeholder if the player is [/k invade]()
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
 `%kingdoms_rank_color%` | Your kingdom's rank color.
@@ -201,14 +208,19 @@ ___
 `%kingdoms_nation_rank_priority%` | Your nation's rank priority. 0 is king and the maximum number is the member rank.
 `%kingdoms_map_width%` | Your [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) width which is customizable.
 `%kingdoms_map_height%` | Your [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) height which is customizable.
-`%kingdoms_mails_total%` | The total number of [mails](https://github.com/CryptoMorin/KingdomsX/wiki/Mails) that your kingdom has received and sent.
-
+`%kingdoms_chat_channel%` | Your chat channel's node. The chat channel node are the key entry names inside `chat.yml`
+`%kingdoms_chat_channel_name%` | Your chat channel's displayname.
+`%kingdoms_chat_channel_short%` | Your chat channel's short (usually a one-lettered) name.
+`%kingdoms_chat_channel_color%` | Your chat channel's color.
+`%kingdoms_land:info name=placeholder%` | Retrieves information about the owner kingdom of the land that the player is standing on.
+`%kingdoms_distance_from_core%` | The player's distance (in blocks) from their kingdom's `core`. The core is either nexus if set, or home otherwise (or the default value if none is set) If the player is in another world, [distance-from-core-other-world](https://github.com/CryptoMorin/KingdomsX/blob/d55c27dbeaedaf9a4fa5d87524d9551e785d1508/core/src/main/resources/config.yml#L310) equation is used instead. This is mostly useful for regulating claiming costs while allowing disconnected claims.
+`%kingdoms_land_relation%` | The relationship between the land's owner kingdom and the player's kingdom. `WILDERNESS` if unclaimed, or `SELF`, `NEUTRAL`, `TRUCE`, `ALLY` or `ENEMY` otherwise.
 
 ___
 ### Kingdoms
                                Placeholder                               | Description
 --- | ---
-`%kingdoms_name%` | Your kingdom name.
+`%kingdoms_kingdom_name%` | Your kingdom name.
 `%kingdoms_lore%` | Your kingdom lore that can be set and removed using [/k lore](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-lore)
 `%kingdoms_tag%` | Your kingdom tag that can be set and removed using [/k tag](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tag)
 `%kingdoms_top_position%` | Your kingdom's position in [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) leaderboard.
@@ -216,15 +228,15 @@ ___
 `%kingdoms_max_members%` | Your kingdom max members count.
 `%kingdoms_online_members%` | Your kingdom online members count.
 `%kingdoms_offline_members%` | Your kingdom offline members count.
-`%kingdoms_flag%` | Kingdom flag URL for Dynmap.
-`%kingdoms_color%` | Kingdom HTML hex color code.
+`%kingdoms_member:sum of=math%` | Gives back the sum of the **math** operation which supports placeholders applied to each member in the kingdom. (functions aren't supported here)
+`%kingdoms_kingdom_flag%` | Kingdom flag URL for Dynmap.
+`%kingdoms_kingdom_color%` | Kingdom HTML hex color code.
 `%kingdoms_king%` | Your kingdom king name.
 `%kingdoms_might%` | Your kingdom might count.
 `%kingdoms_since%` | The date your kingdom was created in `year-month-day` format.
 `%kingdoms_home%` | Your kingdom home location.
 `%kingdoms_nexus%` | Your kingdom nexus location.
 `%kingdoms_lands%` | Your kingdom land count.
-`%kingdoms_distance_from_core%` | The player's distance (in blocks) from their kingdom's `core`. The core is either nexus if set, or home otherwise (or the default value if none is set) If the player is in another world, [distance-from-core-other-world](https://github.com/CryptoMorin/KingdomsX/blob/d55c27dbeaedaf9a4fa5d87524d9551e785d1508/core/src/main/resources/config.yml#L310) equation is used instead. This is mostly useful for regulating claiming costs while allowing disconnected claims.
 `%kingdoms_avg_lands_distance%` | The average distance of your lands from your nexus or home (in order or 0 if none is set) This placeholder is measured in chunk distance (not block distance) and is mostly useful for taxes.
 `%kingdoms_kingdom_power%` | Your kingdom's total [power](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#power) amount.
 `%kingdoms_max_lands%` | Kingdom max land count.
@@ -233,8 +245,14 @@ ___
 `%kingdoms_shield_time_left%`| Kingdom shield time left.
 `%kingdoms_bank%` | Kingdom bank money.
 `%kingdoms_ranks%` | Kingdom rank count.
-`%kingdoms_pacifist%` | `true` if pacifism mode is enabled for this kingdom, otherwise `false`.
-`%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins from the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
+`%kingdoms_is_pacifist%` | A boolean placeholder, `true` if pacifism mode is enabled for this kingdom, otherwise `false`.
+`%kingdoms_is_permanent%` | A boolean placeholder if the kingdom is permanent.
+`%kingdoms_is_hidden%` | A boolean placeholder if the kingdom is hidden.
+`%kingdoms_home_is_public%` A boolean placeholder if the kingdom's home is publicly available to everyone.
+`%kingdoms_requires_invite%` | A boolean placeholder if the kingdom requires an invitation from the players in order to join.
+`%kingdoms_mails_total%` | The total number of [mails](https://github.com/CryptoMorin/KingdomsX/wiki/Mails) that your kingdom has received and sent.
+`%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins from the [/k admin maxLandModifier](https://github.com
+/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
 `%kingdoms_server_kingdom_tax%` | The amount of money your kingdom has to pay to server for taxes.
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
@@ -242,12 +260,13 @@ ___
 `%kingdoms_turrets_total%` | Total number of structures in kingdom.
 `%kingdoms_structures:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_structures powercell%`
 `%kingdoms_turrets:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_turrets arrow%`
+`%kingdoms_total_war_points%` | **Peace Treaties Addon** the sum of all the war points a kingdom has for other kingdoms.
 
 ___
 ### Nations
                                Placeholder                               | Description
 --- | ---
-`%kingdoms_nation%` | Your kingdom's nation name.
+`%kingdoms_nation_name%` | Your kingdom's nation name.
 `%kingdoms_nation_kingdoms%` | The amount of kingdoms that are in your nation.
 `%kingdoms_nation_spawn%` | Your kingdom's nation spawn location.
 `%kingdoms_nation_bank%` | Kingdom bank money balance.
@@ -270,8 +289,10 @@ If you're using these placeholders from PlaceholderAPI you need to add `rel_` at
 
 Placeholder | Description
 --- | ---
+`%kingdoms_relation%` | The relationship between two players/kingdoms. `SELF`, `NEUTRAL`, `ALLY`, `TRUCE` or `ENEMY`
 `%kingdoms_relation_name%` | The relation name defined in `relations.yml` between your kingdoms.
 `%kingdoms_relation_color%` | The relation color defined in `relations.yml` between your kingdoms.
+`%kingdoms_war_points%` | **Peace Treaties Addon** the War Points a kingdom has against the other kingdom.
 
 ___
 ### Server-wide Placeholders
@@ -279,6 +300,6 @@ These placeholders can be used with no context. They don't require a player, kin
 
 |                                      Placeholder                                      | Description |
 |------|---|
-| `%kingdoms_masswar_isrunning%` | This is a boolean placeholder
+| `%kingdoms_masswar_is_running%` | This is a boolean placeholder
 | `%kingdoms_masswar_time%` | If [Mass War](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) is running, this gives the time left until the event ends and if it's not running, it gives the time before the event begins.
 | `%kingdoms_top:at pos=<position>, of=<placeholder>%`                            | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top:at pos=5, of=name%` (or `%kingdoms_top 5 name%`) would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot. |
