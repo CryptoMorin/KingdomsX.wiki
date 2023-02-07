@@ -189,12 +189,12 @@ ___
 `%kingdoms_max_claims%` | Maximum amount of claims a kingdom can have.
 `%kingdoms_power%` | Player's [power](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#power) amount.
 `%kingdoms_has_kingdom%` | A boolean placeholder if the player is in a kingdom or not.
-`%kingdoms_is_spy%` | A boolean placeholder if the player is [/k admin spy]()
-`%kingdoms_is_sneak_mode%`| A boolean placeholder if the player is [/k sneakmode]()
-`%kingdoms_is_admin%` | A boolean placeholder if the player is in [/k admin toggle]()
-`%kingdoms_is_flying%` | A boolean placeholder if the player is using [/k admin fly]()
-`%kingdoms_is_pvp%` | A boolean placeholder if the player has [/k pvp]() enabled.
-`%kingdoms_is_invading%` | A boolean placeholder if the player is [/k invade]()
+`%kingdoms_is_spy%` | A boolean placeholder if the player is [/k admin spy](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-spy)
+`%kingdoms_is_sneak_mode%`| A boolean placeholder if the player is [/k sneak](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-sneak)
+`%kingdoms_is_admin%` | A boolean placeholder if the player is in [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode).
+`%kingdoms_is_flying%` | A boolean placeholder if the player is using [/k admin fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly)
+`%kingdoms_is_pvp%` | A boolean placeholder if the player has [/k pvp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp) enabled.
+`%kingdoms_is_invading%` | A boolean placeholder if the player is [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade)
 `%kingdoms_rank_node%` | Your kingdom's rank node.
 `%kingdoms_rank_name%` | Your kingdom's rank name.
 `%kingdoms_rank_color%` | Your kingdom's rank color.
@@ -245,10 +245,10 @@ ___
 `%kingdoms_shield_time_left%`| Kingdom shield time left.
 `%kingdoms_bank%` | Kingdom bank money.
 `%kingdoms_ranks%` | Kingdom rank count.
-`%kingdoms_is_pacifist%` | A boolean placeholder, `true` if pacifism mode is enabled for this kingdom, otherwise `false`.
-`%kingdoms_is_permanent%` | A boolean placeholder if the kingdom is permanent.
-`%kingdoms_is_hidden%` | A boolean placeholder if the kingdom is hidden.
-`%kingdoms_home_is_public%` A boolean placeholder if the kingdom's home is publicly available to everyone.
+`%kingdoms_is_pacifist%` | A boolean placeholder, `true` if [pacifism mode](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields) is enabled for this kingdom, otherwise `false`.
+`%kingdoms_is_permanent%` | A boolean placeholder if the kingdom is [permanent](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#terminology).
+`%kingdoms_is_hidden%` | A boolean placeholder if the kingdom is [hidden](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#terminology).
+`%kingdoms_home_is_public%` | A boolean placeholder if the kingdom's home is publicly available to everyone.
 `%kingdoms_requires_invite%` | A boolean placeholder if the kingdom requires an invitation from the players in order to join.
 `%kingdoms_mails_total%` | The total number of [mails](https://github.com/CryptoMorin/KingdomsX/wiki/Mails) that your kingdom has received and sent.
 `%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins from the [/k admin maxLandModifier](https://github.com
