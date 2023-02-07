@@ -64,8 +64,16 @@ These are only useful for very small numbers (1 to 4000) if they're used for low
 
 #### Boolean Placeholders
 
-Works on placeholders that return either `true` or `false` such as `%kingdoms_pacifist%`. While seeing those words are sufficient to convey the
+`bool` Works on placeholders that return either `true` or `false` such as `%kingdoms_pacifist%`. While seeing those words are sufficient to convey the
 meaning, it's still a little too format, and it's not international. One special language entry is `enabled` and `disabled` which is used instead of these values. When the value is `true`, it uses the `enabled` language entry and when `false`, it uses the `disabled` language entry. By default, `enabled` is a green ✔ and `disabled` is a red ❌
+
+#### Time Placeholders
+
+`time` Can be used on any number placeholder to turn it into the time formatter as specified inside each language file's `time-formatter` entry.
+
+#### Date Placeholders
+
+`date` Can be used on any number placeholder to turn it into the date formatter as specified inside each language file's `date-formatter` entry.
 
 #### Examples:
 
@@ -77,6 +85,7 @@ Value | Short | Fancy | Roman
 12330.34 | 12.3K | 12,330.34 | Error
 42345234 | 42.3M | 42,345,234 | Error
 
+Using these numbers on a time, date or a boolean modifier will give you back nonsensical results because those numbers weren't designed for these modifiers.
 
 ___
 ## Default Placeholders
@@ -251,8 +260,7 @@ ___
 `%kingdoms_home_is_public%` | A boolean placeholder if the kingdom's home is publicly available to everyone.
 `%kingdoms_requires_invite%` | A boolean placeholder if the kingdom requires an invitation from the players in order to join.
 `%kingdoms_mails_total%` | The total number of [mails](https://github.com/CryptoMorin/KingdomsX/wiki/Mails) that your kingdom has received and sent.
-`%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins from the [/k admin maxLandModifier](https://github.com
-/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
+`%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins from the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
 `%kingdoms_server_kingdom_tax%` | The amount of money your kingdom has to pay to server for taxes.
 `%kingdoms_nation_tax%` | The amount of money your kingdom has to pay to your nation for taxes.
 `%kingdoms_kingdom_tax%` | The amount of money your kingdom has to pay for taxes. This is the same as `%kingdoms_server_kingdom_tax%` if the kingdom is not in a nation, or `%kingdoms_nation_tax%` if the kingdom is in a nation.
