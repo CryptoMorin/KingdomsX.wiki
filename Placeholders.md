@@ -268,7 +268,7 @@ ___
 `%kingdoms_turrets_total%` | Total number of structures in kingdom.
 `%kingdoms_structures:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_structures powercell%`
 `%kingdoms_turrets:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_turrets arrow%`
-`%kingdoms_total_war_points%` | **Peace Treaties Addon** the sum of all the war points a kingdom has for other kingdoms.
+`%kingdoms_total_war_points%` | [**Peace Treaties Addon**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) The sum of all the war points a kingdom has for other kingdoms.
 
 ___
 ### Nations
@@ -300,7 +300,7 @@ Placeholder | Description
 `%kingdoms_relation%` | The relationship between two players/kingdoms. `SELF`, `NEUTRAL`, `ALLY`, `TRUCE` or `ENEMY`
 `%kingdoms_relation_name%` | The relation name defined in `relations.yml` between your kingdoms.
 `%kingdoms_relation_color%` | The relation color defined in `relations.yml` between your kingdoms.
-`%kingdoms_war_points%` | **Peace Treaties Addon** the War Points a kingdom has against the other kingdom.
+`%kingdoms_war_points%` | [**Peace Treaties Addon**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) The War Points a kingdom has against the other kingdom.
 
 ___
 ### Server-wide Placeholders
