@@ -47,7 +47,7 @@ Kingdoms supports its own placeholders without needing a placeholder plugin. It 
 
 Before you get started, as a reminder, you can test all the chat features using the [/k admin test](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-test) command.
 
-## Placeholders Modifiers
+## Placeholder Modifiers
 Kingdoms has a very unique feature for showing numeric placeholders. These features can also be used via PlaceholderAPI.\
 Placeholder modifiers are a single word used after the placeholder id and before the placeholder name.\
 **Format:** `%kingdoms_<modifier>_<placeholder>%`
