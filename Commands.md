@@ -5,7 +5,7 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 * /kingdom
 * /k
 
-All the command names and aliases are customizable in `commands.yml` config. It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
+All the command names and aliases are customizable inside language files. With their entries being `commands.[groups].name` and `commands.[groups].description` and `commands.[groups].aliases` (Aliases are separated by space.) It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
 ```yml
 aliases:
   icanhasbukkit:
@@ -18,7 +18,7 @@ aliases:
 
 <br>
 
-If you want to disable a command entirely, it's recommended that you disable it via `commands.yml` config instead of removing the permission.\
+If you want to disable a command entirely, it's recommended that you disable it via [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/core/src/main/resources/config.yml#L266-L289) instead of removing the permission.\
 Also, it's possible to disable commands per WorldGuard region, for example if you don't want players to use [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) in certain regions, you can use the command `/rg flag <region> blocked-cmds k_fly`
 
 You can read about command permissions on the [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) page.\
@@ -28,6 +28,8 @@ Command options (arguments) are either in **<>** or **[]**
 * `[optional]` - This argument **can** be used in the command.
 The parameter names that are possible to be used in that specific parameter, are separated with **/** (e.g. `<first/second/third/...>`)\
 All these rules mostly follow the [official Minecraft command syntax](https://minecraft.fandom.com/wiki/Commands#Command_guide).
+
+Nation commands are not mentioned here since their purpose are quite similar to the kingdoms' commands.
 
 ## Tab Completion
 When you're writing a command such as `/k cla` you'll notice that the plugin will suggest a few commands with a small box above your chat box. To use one of the suggested commands, you can use the [Tab key](https://en.wikipedia.org/wiki/Tab_key) to navigate through this list and select one of the suggestions without writing the full command yourself. The plugin takes advantage of the new Minecraft command system and provides a very smart tab completion system. Unlike other plugins, this plugin will go through multiple analysis of your message and suggest the best matches that it can find. This robust system saves your players from going through the help page one by one just to find a command.
@@ -354,11 +356,12 @@ Sets the language of each individual player. For more information see [languages
 
 ___
 #### `/k invade`
-**Syntax:** `/k invade [ransack]`\
 Invade another kingdom's land. You need to have `INVADE` kingdom permission to use this.
 
-**Options:**
-* `[ransack]` If specified, the invasion will only reward the player according to this [option](https://github.com/CryptoMorin/KingdomsX/blob/02ae5b98111161a4dda037905045cc80154415d8/core/src/main/resources/invasions.yml#L65-L69), but doesn't take the invaded land. Ransack invasions also have their own [costs](https://github.com/CryptoMorin/KingdomsX/blob/02ae5b98111161a4dda037905045cc80154415d8/core/src/main/resources/invasions.yml#L58-L60).
+___
+### `/k ransack`
+
+Same as **/k invade** with the difference that after a successful invasion, the lands are not transferred to the winner, however extra bonuses are gained from invading the kingdom. These include more money and resource points.
 
 ___
 #### `/k kick <member>`
@@ -437,8 +440,24 @@ Set your land indicators markers type. The difference between this and the [F3+G
     * `Vertical` Vertical fake particles that are displayed at the chunk borders.
 
 ___
+#### `/k requestJoin`
+**Syntax:** /k requestJoin _<kingdom>_
 
-**Nation commands are pretty much the same as kingdom's.**
+Requests the specified kingdom to join their kingdom.
+
+#### `/k joinRequests`
+
+Anyone with **INVITE** permission will be able to open this GUI which shows a list of players who have requested your kingdom to join you. You can deny or accept their request here.
+
+#### `/k inviteCodes`
+
+Invite codes are physical produced invitation papers that any player can use to join the kingdom that produced them. You can add, remove and produce papers from this GUI.
+
+#### `/k merge`
+**Syntax:** /k merge _<kingdom>_
+
+Requests the specified kingdom to have your kingdom merged with them. It's important to note that the kingdom that requested the merge first will get **merged into the other** kingdom and not the other way around. When your kingdom gets merged to another kingdom, all their members, lands, resource points and bank money will be transferred. Your upgrade levels will be transferred only if they're higher than the other kingdom's upgrade levels.
+
 
 
 ___
