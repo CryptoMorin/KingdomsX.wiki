@@ -481,6 +481,8 @@ KingdomMetadata data = kingdom.getMetadata().get(META_NS);
 int lvl = data.asInt();
 ```
 
+A full example of registering a functioning metadata and using it can be found [here](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/data/WarPoints.kt).
+
 ___
 <br>
 
@@ -536,7 +538,11 @@ Event | Description
 `KingdomPacifismStateChangeEvent` | When a player changes the pacifism state of the kingdom through nexus.
 `GroupShieldPurchaseEvent` | When a player purchases a shield for their kingdom through nexus settings.
 `MailSendEvent` | When a player sends a mail to another kingdom or replies to another player.
+`PlayerChangeChatChannelEvent` | When a player switches channels using [/k c <channel>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-chat) command.
+`GroupServerTaxPayEvent` | When a group pays server taxes. Not kingdom or nation taxes.
 `RankCreateEvent`, `RankDeleteEvent`, `RankNameChangeEvent`, `RankColorChangeEvent`, `RankSymbolChangeEvent`, `RankPriorityChangeEvent`, `RankMaxClaimsChangeEvent`, `RankMaterialChangeEvent` | These are called when a player changes the ranks through nexus **Ranks & Permissions** section.
+
+All kingdom events support metadata which uses **Namespace**. This can be helpful for including arbitrary information inside events for later uses by other plugins.
 
 ___
 <br>
@@ -698,6 +704,32 @@ From previous examples:
 | RelationAttribute | `new Namespace("PluginName", "SHOOT")` | `PluginName:shoot` | [relations.yml](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/relations.yml#L82-L92) |
 | AuditLog | `new Namespace("PluginName", "LAND_CHANGE")` | `PluginName:land-change` | [logs.yml GUI](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/guis/en/structures/nexus/logs.yml#L7) |
 
+**Note:** If you registered a namespace'd value to the plugin, make sure that you call `Kingdoms.get().signalFullSave()` on your `onDisable()`.
+
+___
+<br>
+
+# Addons
+
+Addons are no different than normal plugins, however sometimes these isolated softwares are purely designed for kingdoms plugin. If you made a compatbility addon for kingdoms, you can ask me to add it too!
+
+First, you'd need to implement the `Addon` class from kingdoms. This is usually done in the same class that `JavaPlugin` is extended.\
+Before going deeper in the features, there are already many open source addons like [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java) and [Outposts](https://github.com/CryptoMorin/KingdomsX/blob/master/outposts/src/main/java/org/kingdoms/outposts/OutpostAddon.java) that you can take a look at.
+
+First of all, you need to be registering all your Namespace'd values [onLoad](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L42-L61) because you cannot register them later.
+
+Another important thing is to look if the plugin was [correctly enabled](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L65-L69)
+
+You can register new configs like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/PeaceTreatyConfig.java) and optionally register them for file watchers like [this](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L82-L89).\
+If you want to complete your config suite, you can optionally add new config validators for config schemas if you have any new data like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/CustomConfigValidators.java).
+
+A **very very important** thing to remember is that you need to call **signalDisable()** on your [onDisable()](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L95-L99) if you've registered namespace'd values in the plugin. If you don't do this the plugin can't correctly save data.
+
+If you want to register new placeholders to the plugin, you can do so like [this](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/data/PeaceTreaties.kt#L86-L105), enums are a pretty easy and common way to register placeholders, even tho they'll never be used within the code itself, if you don't like that approach, all you need to do is to register placeholders using **KingdomsPlaceholder.of(name, defaultValue, translator)** function which ultimately implements **KingdomsPlaceholder** class and registers it with `KingdomsPlaceholder.register(instance)`.
+
+Finally if you have a main plugin and you want to make an addon for kingdoms compatibility, you can register the addon as an available downloadable content using `new AddonRepository(pluginInstance, name, path, metaFileURL, description).register()` where `name` is any displayname and `path` is the data node (it's not a file or URL path) and `metaFileURL` points to a `URL` which must point to an accessible `.yml` file containing addon information like [this one](https://github.com/CryptoMorin/KingdomsX/blob/master/addons/addon-meta.yml). A direct URL to that file for example would be `new URL("https://raw.githubusercontent.com/CryptoMorin/KingdomsX/master/addons/addon-meta.yml")`\
+If you don't have a main plugin, you can simply ask me to add your addon information to the original addon-meta file, but that'd require me to update it every time a new version is out.
+
 ___
 <br>
 
@@ -830,21 +862,40 @@ Nation nation = kingdom.getNation();
 nation.payTaxes(kingdom);
 ```
 
-#### Placing Turrets
-Same process for structures.
+#### Placing KingdomItems
 ```java
 Block block = ...;
 SimpleLocation location = new SimpleLocation(block);
 
+TurretStyle turretStyle = TurretRegistry.getStyle("arrow");
+StructureStyle structureStyle = StructureRegistry.getStyle("powercell");
+
 // You can leave the kp and nbt data as null if you don't have it.
 Land land = location.toSimpleChunkLocation().getLand();
-Turret turret = type.getType().build(type, location, kp, nbt);
+Turret turret = turretStyle.getType().build(type, location, kp, nbt);
+Structure structure = structureStyle.getType().build(type, location, kp, nbt);
 
 land.getTurrets().put(location, turret);
-turret.spawnHologram(land.getKingdom());
+land.getStructures().put(location, structure);
+
+turret.spawnHolograms(land.getKingdom());
+structure.spawnHolograms(land.getKingdom());
 ```
 
-#### Kingdom Items
+#### Removing KingdomItems
+```java
+# This can be aquired using Land#getStructures() or Land#getTurrets()
+KingdomItem<?> kingdomItem = ...;
+
+KingdomItemRemoveContext context = new KingdomItemRemoveContext(); # All the properties are optional.
+context.setCause(event); # If this was caused by another event
+context.setPlayer(kp); # If a player caused this item to be removed.
+context.dropsItem(false); # If the item should be dropped after being removed.
+context.modifier(Consumer<KingdomItemBreakEvent<?>>) # Usually used for modifying the metadata of the event being firing it.
+kingdomItem.remove(context);
+```
+
+#### KingdomItems from ItemStack
 ```java
 ItemStack item = ...;
 NBTWrappers.NBTTagCompound nbt = ItemNBT.getTag(item);
