@@ -89,3 +89,4 @@ Permission | Description
 `kingdoms.command.vault.others` | Permission for [/k vault <kingdom>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-vault)
 `kingdoms.command.pvp.others` | Permission for [/k pvp <player>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp)
 `kingdoms.command.seak.others` | Permission for [/k seak <player>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-sneak)
+`kingdoms.see.others.holograms` | When holograms are enabled to be seen only by friendly players, this feature allows admins to bypass this.
