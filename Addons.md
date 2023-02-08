@@ -7,6 +7,7 @@ If you're running a server and you want to download addons, you can view everyth
 Available Addons:
 * [**Outposts**](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
 * **Map Viewers:** Adds support for kingdom icons and makers. For more information check the [compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility) section.
+* [**Peace Treaties**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties)
 
 If you're a developer, and you want to make an addon for kingdoms, visit the [Addons API section]()\
 Note that you shouldn't be looking to make an `addon` if you simply just want to add compatibility for kingdoms to your plugin. In that case just refer the the [API](https://github.com/CryptoMorin/KingdomsX/wiki/API) page in general.
