@@ -65,10 +65,8 @@ These breaking config changes don't happen often. They happen mostly after major
 If you're updating to an unstable version, you should read [stability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#stability) section for more information before updating.
 
 ### Uninstallation
-Kingdoms plugin can't be removed from your server safely if structures or turrets are used. The turret and structure blocks and holograms will stay in the world.\
+Kingdoms plugin can't be removed from your server safely if structures or turrets are used. The turret and structure blocks and items will stay in the world and in players' inventories.\
 So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
-
-If you for some reasons dismissed this warning or wanted to reuse the same world, you have to remove all structures and turrets one by one and remove their hologram by standing near them and using [/k admin hologram](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-hologram) command. For example `/k admin hologram 5`
 
 <br>
 
