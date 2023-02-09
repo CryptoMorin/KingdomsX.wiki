@@ -1,7 +1,7 @@
 Kingdoms aims to provide a lot more core features than other plugins such as Factions and Towny. Kingdoms is mostly for PvP servers, but you can still enjoy the plugin core features without the PvP mechanics. Although the most fun comes from the PvP part.
 
 Below is a brief list of the plugin's main features. This is just an overview of the main features, for specific details please refer to the main section for that specific topic in the wiki.
-
+u
 **Note that not all features are available for older server versions.** Kingdoms is developed to make the most use of latest Minecraft features. If technically possible, such features are added for outdated server versions too.
 
 # [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
@@ -42,6 +42,8 @@ The only downside of this feature is that **it does not keep the comments that y
 
 This system will not change GUIs at all, because GUIs are completely customizable. The plugin can't know whether a new option that was added in a new update was removed by you manually or not. Or whether an existing option was changed by you manually or not.\
 Default and up to date GUI configs can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/guis/en). You should make your own changes where necessary.
+
+This also has a config migration system where various tasks are performed on different configs depending on your last updated version. For technical reasons, if you should know, not having a `globals.yml` file will make the plugin consider your Kingdoms setup as a "fresh" setup and will not perform any config migration tasks. Sometimes config migrations can be as extreme as deleting an entire config file or as simple as relocating an option or setting it back to its default value.
 
 The auto config updater will not try to update options that had their meaning/format changed in newer versions.
 ```yml
