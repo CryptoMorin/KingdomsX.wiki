@@ -582,7 +582,10 @@ Test the unique features of the plugin [message system](https://github.com/Crypt
 
 ___
 #### `/k admin hologram`
-**Syntax:** `/k admin hologram <radius>`\
+**Syntax:** `/k admin hologram <radius>`
+
+**Note:** This command is useless as of `v1.15.3` since the holograms are "fake". Even if you get duplicated holograms, it can be fixed with a simple relog or in worst case it's a simple bug that needs to be fixed.
+
 Remove bugged structure and turret holograms for any reason (such as force stops and server crashes) in a given radius.
 This won't affect normal [armor stands](https://minecraft.fandom.com/wiki/Armor_Stand) or holograms that are not **markers** (you don't really need to understand what a marker hologram is, but it might remove non-kingdoms related holograms by other plugins when used near them.)\
 **Options:**
