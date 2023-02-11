@@ -34,6 +34,9 @@ During the time you wait for timings to gather information, the best thing you c
 Note that the only part of the plugin that is known to be laggy is turrets. The rest of the plugin is completely optimized using the latest techniques (unless it's a bug) If you increased your turret limit per land or changed their settings in Turrets folder unreasonably, I cannot help.\
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
 
+You can also use [spark](https://www.spigotmc.org/resources/57242/) which is considered a much better alternative to the normal Paper timings.\
+Also, [flags.sh](https://flags.sh/) website has nothing to do with all this, but it's a nice Aikar's flags generator.
+
 ### Reproduction Steps
 Most errors are straight-forward for many developers, but sometimes there might be no errors at all or you might be asked to provide **reproduction steps** in order for a developer to help you. No, this doesn't mean that they want you to show them a step by step guide on how to fuck them. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server installation with the latest version of the plugin and server software with no other plugin installed, unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
 
