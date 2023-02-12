@@ -1,8 +1,8 @@
-Kingdoms aims to provide a lot more core features than other plugins such as Factions and Towny. Kingdoms is mostly for PvP servers, but you can still enjoy the plugin core features without the PvP mechanics. Although the most fun comes from the PvP part.
+Kingdoms aims to provide a lot of more core features than other plugins such as Factions and Towny and in a more customizable way. Kingdoms is mostly for PvP servers, but you can still enjoy the plugin core features without the PvP mechanics. Although the most fun comes from the PvP part.
 
 Below is a brief list of the plugin's main features. This is just an overview of the main features, for specific details please refer to the main section for that specific topic in the wiki.
-u
-**Note that not all features are available for older server versions.** Kingdoms is developed to make the most use of latest Minecraft features. If technically possible, such features are added for outdated server versions too.
+
+**Note that not all features are available for older server versions.** Kingdoms is developed to make the most use of latest Minecraft features. If technically possible and convenient, such features are added for outdated server versions as well.
 
 # [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
 Kingdoms is mostly known for its PvP features such as the invasion and turrets system.
