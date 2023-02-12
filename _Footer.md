@@ -1,4 +1,1 @@
-Hi test
-* one 
-* two
-* three
+[Terminology](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#terminology) **-** [Spigot](https://www.spigotmc.org/resources/kingdomsx.77670/) **-** [Discord](https://discord.gg/cKsSwtt)
