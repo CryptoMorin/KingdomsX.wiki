@@ -270,7 +270,6 @@ ___
 `%kingdoms_turrets:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_turrets arrow%`
 `%kingdoms_total_war_points%` | [**Peace Treaties Addon**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) The sum of all the war points a kingdom has for other kingdoms.
 `%kingdoms_kingdom_upgrade:level type=name, of=name%` | Gets the upgrade level of one of the kingdom's upgrade. The **type** parameter can be `misc`, `powerup` or `champion` and the **of** parameter is the name of the upgrade such as `damage_boost` or `anti_explosion`
-``
 
 ___
 ### Nations
