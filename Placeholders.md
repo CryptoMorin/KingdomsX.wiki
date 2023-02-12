@@ -269,6 +269,8 @@ ___
 `%kingdoms_structures:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_structures powercell%`
 `%kingdoms_turrets:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_turrets arrow%`
 `%kingdoms_total_war_points%` | [**Peace Treaties Addon**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) The sum of all the war points a kingdom has for other kingdoms.
+`%kingdoms_kingdom_upgrade:level type=name, of=name%` | Gets the upgrade level of one of the kingdom's upgrade. The **type** parameter can be `misc`, `powerup` or `champion` and the **of** parameter is the name of the upgrade such as `damage_boost` or `anti_explosion`
+``
 
 ___
 ### Nations
@@ -288,7 +290,7 @@ ___
 `%kingdoms_nation_shield_time%` | Your nation shield duration.
 `%kingdoms_nation_shield_time_left%`| Nation shield time left.
 `%kingdoms_nation:sum of=<placeholder>%` | Used to sum any number property of the nation's kingdom members. For example to sum all the resource points that are in this nation, (not including the resource points of the nation itself) `%kingdoms_nation:sum of=resource_points%`
-
+`%kingdoms_nation_zone:info name=ph%` | Gets information about the nation zone that the player is standing on. E.g. `%kingdoms_nation_zone:info name=kingdom_name%` This information is sometimes ambiguous, because multiple nation zones can overlap.
 
 ___
 ### Relational Placeholders
