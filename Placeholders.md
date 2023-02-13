@@ -192,7 +192,6 @@ ___
 `%kingdoms_last_donation_amount%` | The total donations you made during your last donation time.
 `%kingdoms_total_donations%` | Your total resource points donations to your kingdom.
 `%kingdoms_tax%` | The amount of money you have to pay to your kingdom.
-`%kingdoms_territory%` | The kingdom name of the current player land, otherwise the default value.
 `%kingdoms_land:info name=<placeholder>%` | Gets the kingdom's information of the current land that the player is standing on. For example to get the resource points of the kingdom which owns the current land, `%kingdoms_land:info name=resource_points%`
 `%kingdoms_claims%` | Amount of claims the kingdom has. This number can be higher than `%kingdoms_claims%` in various situations.
 `%kingdoms_max_claims%` | Maximum amount of claims a kingdom can have.
