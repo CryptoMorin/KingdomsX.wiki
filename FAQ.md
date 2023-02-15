@@ -33,6 +33,7 @@
 * [Network issues with language packs & addons](#network-issues-with-language-packs--addons)
 * [Forcing the same language for all users](#forcing-the-same-language-for-all-users)
 * [How do I disable pacifism?](#how-do-i-disable-pacifism)
+* [What are conditional variables?](#what-are-conditional-variables)
 * [Named entity died console spam](#named-entity-died-console-spam)
 ___
 
@@ -394,6 +395,30 @@ There are two steps to do in order to disable the ability for kingdoms to become
 First, we want to disable the GUI prompt asking the player whether they want to be a pacifist or aggressor kingdom when creating a new kingdom. Go to [`config.yml` -> `creation` -> `kingdoms` -> `show-kingdom-type-gui`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L941-L942) and set it to `false`.
 
 Lastly, we want to prevent players from switching to pacifist mode in their Nexus Settings. To do so, we're simply going to **remove** the `pacifism` button from the Nexus Settings GUI located in `guis` -> `<lang>` -> `structures` -> `nexus` -> `settings` -> `settings.yml`, as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/guis/structures/nexus/settings/settings.yml#L81-L94).
+
+# What are conditional variables?
+
+Conditional variables are used to display certain outputs based on whether certain conditions are met. You can find and define them in [`config.yml` -> `variables`](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L464-L479). By default, they're used to color the player's chat messages based on their permissions in [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/chat.yml#L16-L82) and also to define the kingdom/nation prefixes in chat. If a player is a member of some kingdom, they'll have a prefix in chat - otherwise, there's no prefix to display so it will be "hidden". 
+
+You can also define your own conditional variables in the config.yml. As an example, we're going to modify the default `groupColor` variable to include more permission levels:
+```yaml
+groupColor:
+  perm_color_admin: '&6' # if player has permission "color.admin", the groupColor placeholder will output "&6" depending on where it's used
+  perm_color_vip: '&a' # else if player has permission "color.vip", outputs "&a"
+  perm_color_amazing: '&b' # else if player has permission "color.amazing", outputs "&b"
+  else: '&r' # if none of the above conditions are met, will output "&r"
+```
+In the next example, we'll define a conditional variable that will be used to display the player's health in different colors.
+```yaml
+# PlaceholderAPI placeholders can be used to check the conditions too!
+# This example uses the %player_health% placeholder from the PlaceholderAPI's "Player" expansion
+# Notice that % symbols aren't used for the placeholder when creating conditions.
+playerHealth: # name of the variable
+  'player_health == 20': '&aPerfect!' # if it's equal to 20
+  'player_health >= 10 && player_health <= 19': '&eOkay.' # if it's between 10 and 19, including those numbers
+  else: '&cBad!' # if it's any other case (below 10, since we previously covered all the possible values)
+```
+To use these conditional variables in messages, simply use `{$<name>}`, where `<name>` is the actual name of the variable you defined (eg. `{$playerHealth}`). They can also be used in other plugins that support conditional placeholders using the PlaceholderAPI format: `%var_<name>%` (eg. `%var_playerHealth%`).
 
 # Named entity died console spam
 
