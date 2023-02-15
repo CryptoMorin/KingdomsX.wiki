@@ -421,7 +421,7 @@ playerHealth: # name of the variable
   'player_health >= 10 && player_health <= 19': '&eOkay.' # if it's between 10 and 19, including those numbers
   else: '&cBad!' # if it's any other case (below 10, since we previously covered all the possible values)
 ```
-To use these conditional variables in messages, simply use `{$<name>}`, where `<name>` is the actual name of the variable you defined (eg. `{$playerHealth}`). They can also be used in other plugins that support conditional placeholders using the PlaceholderAPI format: `%var_<name>%` (eg. `%var_playerHealth%`).
+To use these conditional variables in messages, simply use `{$<name>}`, where `<name>` is the actual name of the variable you defined (eg. `{$playerHealth}`). However they cannot be used through PlaceholderAPI for other plugins. This feature is for Kingdoms only.
 
 # Named entity died console spam
 
