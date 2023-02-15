@@ -1,7 +1,23 @@
 These are the special Kingdom mechanics other than the simple claiming stuff.
 
 # Invasion
-Invading a kingdom is the only way to capture a land that belongs to another kingdom. The main point of invading a kingdom is to loot their stuff. If you use a plugin like [Minepacks](https://www.spigotmc.org/resources/19286/) with unlimited storage, it'll destroy the whole purpose of the invasion mechanics. So make sure to limit these functionalities.
+Invading a kingdom is the only way to capture a land that belongs to another kingdom which can be initiated by executing [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) while standing on the [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that you like to invade.
+
+There are many many factors that can prevent you from invading a land. This includes:
+* [Newbie kingdom protection](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L946)
+* [Shields & Pacifism](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields)
+* **Strength Comparison:** This mostly depend on how many members, lands, structures and turrets you have. If you're significantly stronger, you'll not be able to invade weaker kingdoms, but weaker kingdoms can invade stronger kingdoms.
+* [Relationship](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relationships)
+* [Mass Wars](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) (Some servers only allow invasions during Mass Wars)
+* **CLAIM** and **INVADE** [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#ranks).
+* Creative mode, vanish, god mode, etc.
+* Simultaneous Invasions
+* Being invaded by another kingdom
+* Being required to [challenge](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-challenge) the kingdom.
+* Invasion cooldowns
+* Insufficient resource points or money
+
+The main point of invading a kingdom is to loot their stuff. If you use a plugin like [Minepacks](https://www.spigotmc.org/resources/19286/) with unlimited storage, it'll destroy the whole purpose of the invasion mechanics. So make sure to limit these functionalities.
 You need to be in a kingdom and have enough resource points to invade a kingdom. There are also many other conditions that you'll occasionally have to deal with.
 
 ## Preparing
@@ -25,7 +41,7 @@ Champions support MythicMobs and you can also change your champion type in your 
 * You're not allowed to interact with certain blocks.
 
 ## Ways to End Invasion
-* One of the defender members with permission uses /k surrender.
+* One of the defender members with permission uses [/k surrender](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-surrender).
 * The attacker does /k surrender
 * The attacker logs out.
 * The attacker dies in any way.
