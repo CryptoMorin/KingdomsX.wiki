@@ -408,6 +408,9 @@ groupColor:
   perm_color_amazing: '&b' # else if player has permission "color.amazing", outputs "&b"
   else: '&r' # if none of the above conditions are met, will output "&r"
 ```
+When defining your conditions, the **order of them is important**. Let's say that in the example above `perm_color_amazing` is put above `perm_color_admin`. Assuming that most admins are also "amazing" (have the permission `color.amazing` as well as `color.admin`), the placeholder will show the output of the `perm_color_amazing` condition because it matched it first.\
+Also, every conditional variable **must have** an `else` option defined. If there's nothing "else" that you want to display, simply set it to `''`, but keep in mind that it has to be defined nonetheless.
+
 In the next example, we'll define a conditional variable that will be used to display the player's health in different colors.
 ```yaml
 # PlaceholderAPI placeholders can be used to check the conditions too!
