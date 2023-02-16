@@ -187,19 +187,17 @@ If you want to keep the default items and just modify their prices, simply chang
 Items being sold here must have the item key beginning with the [`sell-`](https://github.com/CryptoMorin/KingdomsX/blob/a042fe7a271ac55f11f3aee4378602046a448acd/core/src/main/resources/guis/en/structures/outpost.yml#L6) prefix, otherwise it will not work. Remove or modify the existing items and configure your own and you're set to go.
 
 # How to disable a command?
-All the commands can be disabled and managed in [commands.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/commands.yml).\
-You can disable a command by simply adding `disabled: true` option to the command yourself.\
-Let's say you want to disable [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) command. [Find it](https://github.com/CryptoMorin/KingdomsX/blob/7717882fabb50f9e2834e4372a60e0d4bb857fc7/core/src/main/resources/commands.yml#L186-L188) in the config and replace it with the following:
+All the commands can be disabled and managed in [`config.yml` -> `commands`](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L266-L289).\
+You can disable a command by simply adding it to the list with the `disabled: true` option added to it.\
+Let's say you want to disable the [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) command. Simply go to the `commands` section, and disable it with the following format:
 ```yml
-fly:
-  disabled: true
-  name: fly
-  aliases: [ flight ]
+  fly:
+    disabled: true
 ```
-It's important to put the spaces before `disabled: true` or it won't work.\
-This will cause doing `/k fly` to show the default _unknown command_ error message.
+It's important to have the correct spacing before the command name and the `disabled: true` part, just like when you're editing any other `.yml` file.\
+This will cause doing `/k fly` to show the default _unknown command_ error message, as if it never existed.
 
-This also works with grouping commands. Meaning you can disable `/k nation` or `/k admin` and its sub-commands by just adding this option to the parent command.
+This also works with grouping commands, meaning that you can disable `/k nation` or `/k admin` and all of its sub-commands just by disabling the parent (main) command.
 
 # How do I set SafeZone/WarZone?
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
