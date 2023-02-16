@@ -194,7 +194,7 @@ Let's say you want to disable the [/k fly](https://github.com/CryptoMorin/Kingdo
   fly:
     disabled: true
 ```
-It's important to have the correct spacing before the command name and the `disabled: true` part, just like when you're editing any other `.yml` file.\
+It's important to have the correct spacing before the command name and the `disabled: true` part, just like when you're editing any other `.yml` file. When you're done, don't forget to reload the plugin using `/k reload`.\
 This will cause doing `/k fly` to show the default _unknown command_ error message, as if it never existed.
 
 This also works with grouping commands, meaning that you can disable `/k nation` or `/k admin` and all of its sub-commands just by disabling the parent (main) command.
