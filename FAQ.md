@@ -199,6 +199,8 @@ This will cause doing `/k fly` to show the default _unknown command_ error messa
 
 This also works with grouping commands, meaning that you can disable `/k nation` or `/k admin` and all of its sub-commands just by disabling the parent (main) command.
 
+On a sidenote, if you're getting a message similar to `[KingdomsX] Unknown command for /k help order: fly` after disabling a command, that means that the plugin is trying to display a command on `/k help` which is disabled. Simply scroll down to the [`help` -> `order`](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L297-L302) section, just under the current `commands` section and remove it from the list.
+
 # How do I set SafeZone/WarZone?
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
 
