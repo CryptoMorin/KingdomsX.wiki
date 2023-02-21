@@ -34,6 +34,7 @@
 * [Forcing the same language for all users](#forcing-the-same-language-for-all-users)
 * [How do I disable pacifism?](#how-do-i-disable-pacifism)
 * [What are conditional variables?](#what-are-conditional-variables)
+* [Allowing claims in WorldGuard protected regions](#allowing-claims-in-worldguard-protected-regions)
 * [Named entity died console spam](#named-entity-died-console-spam)
 ___
 
@@ -422,6 +423,10 @@ playerHealth: # name of the variable
   else: '&cBad!' # if it's any other case (below 10, since we previously covered all the possible values)
 ```
 To use these conditional variables in messages, simply use `{$<name>}`, where `<name>` is the actual name of the variable you defined (eg. `{$playerHealth}`). However they cannot be used through PlaceholderAPI for other plugins. This feature is for Kingdoms only.
+
+# Allowing claims in WorldGuard protected regions
+
+By default, Kingdoms doesn't allow players to claim areas protected by WorldGuard. Some people, due to various reasons, want to override this behavior. Kingdoms registers the `claimable` flag to WorldGuard which can be used to allow claiming. Simply use `/rg flag <region name> claimable allow` and player's will be able to use `/k claim` in the specified protected region. You have to set this flag to `allow` for every protected region in which you wish to have claiming enabled.
 
 # Named entity died console spam
 
