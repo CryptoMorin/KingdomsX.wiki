@@ -50,6 +50,7 @@ Permission | Description
 `kingdoms.command.<command>.bypass.disabled-worlds` | Bypass disabled worlds for a certain command.
 `kingdoms.land.build.place` | Place blocks in other kingdom's lands.
 `kingdoms.land.build.break` | Break blocks in other kingdom's lands.
+`kingdoms.land.bypass.creative` | Allow players to walk in lands that are owned by kingdoms without **CEASEFIRE** relationship attribute.
 `kingdoms.land.interact` | Interact and use blocks in other kingdom's lands.
 `kingdoms.(structures \| turrets).build.place` | Place structures/turrets in any (claimed) land.
 `kingdoms.(structures \| turrets).build.break` | Break structures/turrets in any land.
