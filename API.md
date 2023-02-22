@@ -9,7 +9,7 @@ You need to replace `version` with the version on [Spigot](https://www.spigotmc.
 The version specified in this page is considered to be the most up to date version with the latest API version that's guaranteed to be on Maven. Other versions are 90% not going to be available.
 
 ```yml
-version: 1.14.15.3-SNAPSHOT
+version: 1.15.4.2-SNAPSHOT
 ```
 
 **Maven**
@@ -42,6 +42,10 @@ All the objects have optimized `equals` and `hashCode` methods that can be used,
 
 You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
 90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with [Nullability Annotations](https://www.jetbrains.com/help/idea/nullable-and-notnull-annotations.html).
+
+___
+
+The plugin also has some extension functions that eases the process of obtaining kingdom objects and they can all be found in `KingdomsBukkitExtensions.kt` file. However note that this file also contains other extensions that are just for ease of working with Bukkit objects themselves as well, mostly for `UUID`s.
 
 # Basics
 
