@@ -427,7 +427,7 @@ To use these conditional variables in messages, simply use `{$<name>}`, where `<
 
 # Allowing claims in WorldGuard protected regions
 
-By default, Kingdoms doesn't allow players to claim areas protected by WorldGuard. Some people, due to various reasons, want to override this behavior. Kingdoms registers the `claimable` flag to WorldGuard which can be used to allow claiming. Simply use `/rg flag <region name> claimable allow` and players will be able to use `/k claim` in the specified protected region. You have to set this flag to `allow` for every protected region in which you wish to have claiming enabled.
+By default, Kingdoms doesn't allow players to claim areas protected by WorldGuard. Some people, due to various reasons, want to override this behavior. Kingdoms registers the `kingdoms-claimable` flag to WorldGuard which can be used to allow claiming. Simply use `/rg flag <region name> kingdoms-claimable allow` and players will be able to use `/k claim` in the specified protected region. You have to set this flag to `allow` for every protected region in which you wish to have claiming enabled.
 
 # Allowing PvP for all players in WorldGuard protected regions
 Members of the same kingdom and allies by default can't PvP each other unless both of the players that are trying to PvP enable [`/k pvp`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp). This becomes an issue if you're creating a PvP arena, or some kind of server event where you want to allow all players to be able to fight each other, regardless of their relation. Kingdoms registers the `kingdoms-friendly-fire` to WorldGuard which allows such behavior. To enable it, simply use `/rg flag <region name> kingdoms-friendly-fire allow`.
