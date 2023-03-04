@@ -255,14 +255,12 @@ Generally speaking, nations are the useful if your server has a lot of active pl
 The general logic in those situations is that you want more smaller kingdoms, rather than a few big ones, as that would result in most action between players. There are also many [advantages](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations) to joining a nation.
 
 **The easiest way to disable nations** is to disable the main `/k nation` command. That way players won't be able to use any nation commands, and will never be able to create, join or use nations.\
-Go to `commands.yml` and find the [`nation` section](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/commands.yml#L293-L295). Simply add the `disabled: true` option to the command and you're done!
+Go to `config.yml` and find the [`commands` section](https://github.com/CryptoMorin/KingdomsX/blob/28bbf9750fed34243c433b81f93c9def66b806ce/core/src/main/resources/config.yml#L378-L403). Simply add the `nation` command with the option `disabled: true`, restart the server and you're done!
 
 The final result should look something like:
 ```yaml
-nation:
-  disabled: true
-  name: nation
-  aliases: [ community, civilization, civil ]
+  nation:
+    disabled: true
 ```
 
 This FAQ is a specific version of [How to disable a command](#how-to-disable-a-command).
