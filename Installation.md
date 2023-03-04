@@ -75,7 +75,10 @@ The plugin is not compatible with ANY *mods* at all.\
 Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallows claiming in regions by default. Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. The only difference between v6 and v7 support is that v7 support is extremely more optimized (from kingdoms plugin side) than v6
-Also, the v7 support adds a flag called `kingdoms-claimable` which allows anyone to claim in that region, `kingdoms-friendly-fire` flag which enables PvP between everyone regardless of their relationship, and a `kingdoms-damage-champion` which allows players to damage the champion in regions where mob damage is disabled.
+Also, the v7 support adds a few new flags called:
+  * `kingdoms-claimable` Allows anyone to claim in that region.
+  * `kingdoms-friendly-fire` flag which enables PvP between everyone regardless of their relationship.
+  * `kingdoms-damage-champion` which allows players to damage the champion in regions where mob damage is disabled.
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel. Also used for announcements such as invasions.
 * **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs.
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets (ones who their owner's kingdom has `turret ceasefire` relationship attribute with the kingdom that the turret belongs to.)
