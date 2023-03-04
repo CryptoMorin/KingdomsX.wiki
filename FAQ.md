@@ -39,7 +39,7 @@
 * [Named entity died console spam](#named-entity-died-console-spam)
 ___
 
-## (Why) Can I get the plugin for free?
+# (Why) Can I get the plugin for free?
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
 
 # Support for 1.8 and lower versions
@@ -50,15 +50,15 @@ The only reason 1.9 and versions above are supported is because they're just eas
 If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
 Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses a little more resource is because of the newly added features which is completely normal. This little increase in resource usage is extremely insignificant compared to versions above 1.12
 
-## How do I change the language?
+# How do I change the language?
 
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
 
-## Why players can't pickup turret and structure items?
+# Why players can't pickup turret and structure items?
 They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
 If you like an admin to bypass this, give them `kingdoms.creative.pickup` permission.
 
-## Why aren't my turrets shooting?
+# Why aren't my turrets shooting?
 
 Make sure:
 * Your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
@@ -332,8 +332,7 @@ resourcepoints:
 
 Secondly, we also need to remove it from the resource points converter GUI. Go to the [GUI config](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/resource-points-converter.yml#L10-L34) and delete that text (note don't remove the `info` option between the two options) and that should remove it from the GUI.
 
-___
-### Why are kingdom guards not spawning?
+# Why are kingdom guards not spawning?
 
 Make sure:
 * You're not opped, in admin mode, god mode, vanished, invulnerable, etc.
