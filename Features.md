@@ -6,7 +6,7 @@ Below is a brief list of the plugin's main features. This is just an overview of
 
 # Multiple database support
 
-Kingdoms supports a variety of different popular databases such as [SQLite](https://www.sqlite.org/), [H2](https://www.h2database.com/html/main.html), [MySQL](https://www.mysql.com/), [MariaDB](https://mariadb.org/), [PostgreSQL](https://www.postgresql.org/) and [MongoDB](https://www.mongodb.com/).
+Kingdoms supports a variety of different popular databases such as [JSON](https://www.json.org/json-en.html), [YAML](https://yaml.org/) (these two are not considered proper "databases"), [SQLite](https://www.sqlite.org/), [H2](https://www.h2database.com/html/main.html), [MySQL](https://www.mysql.com/), [MariaDB](https://mariadb.org/), [PostgreSQL](https://www.postgresql.org/) and [MongoDB](https://www.mongodb.com/).
 
 It defines different settings to configure the optimal connection for your server in different environments. It also supports external database backup dumping if your server allows that. It takes advantage of the most optimal data types for increased performance and efficient usage of the database space.
 
