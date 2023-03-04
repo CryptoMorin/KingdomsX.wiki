@@ -4,6 +4,12 @@ Below is a brief list of the plugin's main features. This is just an overview of
 
 **Note that not all features are available for older server versions.** Kingdoms is developed to make the most use of latest Minecraft features. If technically possible and convenient, such features are added for outdated server versions as well.
 
+# Multiple database support
+
+Kingdoms supports a variety of different popular databases such as [SQLite](https://www.sqlite.org/), [H2](https://www.h2database.com/html/main.html), [MySQL](https://www.mysql.com/), [MariaDB](https://mariadb.org/), [PostgreSQL](https://www.postgresql.org/) and [MongoDB](https://www.mongodb.com/).
+
+It defines different settings to configure the optimal connection for your server in different environments. It also supports external database backup dumping if your server allows that. It takes advantage of the most optimal data types for increased performance and efficient usage of the database space.
+
 # [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
 Kingdoms is mostly known for its PvP features such as the invasion and turrets system.
 Invading a kingdom is a way to get another kingdom's land.
