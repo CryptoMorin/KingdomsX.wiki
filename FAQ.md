@@ -36,6 +36,7 @@
 * [What are conditional variables?](#what-are-conditional-variables)
 * [Allowing claims in WorldGuard protected regions](#allowing-claims-in-worldguard-protected-regions)
 * [Allowing PvP for all players in WorldGuard protected regions](#allowing-pvp-for-all-players-in-worldguard-protected-regions)
+* [Regulating the status between strong and weak kingdoms](#regulating-the-status-between-strong-and-weak-kingdoms)
 * [Named entity died console spam](#named-entity-died-console-spam)
 ___
 
@@ -428,6 +429,23 @@ By default, Kingdoms doesn't allow players to claim areas protected by WorldGuar
 
 # Allowing PvP for all players in WorldGuard protected regions
 Members of the same kingdom and allies by default can't PvP each other unless both of the players that are trying to PvP enable [`/k pvp`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp). This becomes an issue if you're creating a PvP arena, or some kind of server event where you want to allow all players to be able to fight each other, regardless of their relation. Kingdoms registers the `kingdoms-friendly-fire` to WorldGuard which allows such behavior. To enable it, simply use `/rg flag <region name> kingdoms-friendly-fire allow`.
+
+# Regulating the status between strong and weak kingdoms
+
+Kingdoms has a mechanism to prevent "strong" kingdoms from invading and enemying "weak" ones. This is useful if you want to prevent any gameplay imbalances where big and strong kingdoms are dominating the newer and smaller ones.\
+A kingdom is considered to be strong if it meets any of the conditions defined in [`invasions.yml` -> `strength-comparison`](https://github.com/CryptoMorin/KingdomsX/blob/28bbf9750fed34243c433b81f93c9def66b806ce/core/src/main/resources/invasions.yml#L11-L14).
+
+The default equation uses several conditions to check whether a kingdom is considered to be "strong".\
+The kingdom trying to invade/enemy is the primary context of this inequation and the kingdom being enemy'd/invaded (that has `other` in the placeholders) is the secondary context:
+```yaml
+strength-comparison: |
+  (kingdoms_structures_total - kingdoms_other_structures_total > 50) ||
+  (kingdoms_turrets_total - kingdoms_other_turrets_total > 100) ||
+  (kingdoms_claims - kingdoms_other_claims > 50)
+```
+
+Note that all of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong".\
+If you want to disable this mechanic, simply set `strength-comparison: false`.
 
 # Named entity died console spam
 
