@@ -444,7 +444,7 @@ strength-comparison: |
   (kingdoms_claims - kingdoms_other_claims > 50)
 ```
 
-Note that all of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong".\
+Note that all of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong" or "too weak", depending on the context.\
 If you want to disable this mechanic, simply set `strength-comparison: false`.
 
 # Named entity died console spam
