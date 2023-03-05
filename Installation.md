@@ -108,7 +108,7 @@ Also, the v7 support adds a few new flags called:
 * **[ApiaEnvoy](https://www.spigotmc.org/resources/58795/):** Scheduled envoys, and flare envoys with cosmetics (fireworks, holograms, etc). I'm not sure what it has to do with Kingdoms tho. Probably prevents deploying envoy flares on claimed lands?
 * **[SurvivalTop](https://www.spigotmc.org/resources/96737/):** A wealth calculation plugin which considers player, lands and kingdom information.
 * **[SlimeGlue](https://github.com/Xzavier0722/SlimeGlue):** SlimeGlue is a [Slimefun](https://github.com/Slimefun/Slimefun4) addon which target to improve the compatibility with other plugins. This was the old compatibility addon, newer versions of Kingdoms already have built-in Slimefun support.
-* **[BossShopPro](https://www.spigotmc.org/resources/222/):** Adds support for purchasing items with resource points.
+* **[BossShopPro](https://github.com/promcteam/BossShopPro):** Adds support for purchasing items with resource points. (Note that the one on [spigot](https://www.spigotmc.org/resources/222/) isn't updated and to actually use the latest stable version, you'd have to build the linked GitHub project manually.)
 
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
