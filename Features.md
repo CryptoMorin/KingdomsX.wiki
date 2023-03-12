@@ -142,7 +142,7 @@ Kingdoms is the first Minecraft plugin that runs on "compilers". This means that
 
 When settings are validated during server startup, it'll warn you in the console if settings are using an invalid value or even fail to load the plugin completely for crucial options. This helps server owners to identify most issues before players encounter them. Some of these validations are strict and server owners might not like them. This validation can sometimes even help owners and give them hints on how they can solve the problem.
 
-Validating settings during server startup allows the plugin to heavily optimize options being used. For example turrets use math equations for most of them options. If the equation is parsed by the plugin every time, it can slow down things a lot.
+Validating settings during server startup allows the plugin to heavily optimize options being used. For example turrets use math equations for most of their options. If the equation is parsed by the plugin every time, it can slow down things a lot.
 
 # Others
 Kingdoms plugin is heavily optimized and provides different options to adjust its behavior for big servers.\
