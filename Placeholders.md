@@ -117,12 +117,30 @@ In above `%` is a shorthand for the current placeholder.
 ___
 ## Macros
 
-Macros are basically just custom defined placeholders that work only in Kingdoms plugin. They're defined by [variables](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L256) option in config.yml (for historical reasons) and can be used by two formats:
-
-* `%var_<name>%`
-* `{$<name>}`
+Macros are basically just custom defined placeholders that work only in Kingdoms plugin. They're defined by [variables](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L256) option in config.yml (for historical reasons) and can be used with `{$<name>}` format.
 
 where `<name>` is the name of the macro which is case-insensitive. These messages are also translated like normal messages, you can use colors and placeholders in them. This is mostly useful to stop repeating the same thing over and over again and allows you to change its text for multiple places faster by just changing a single option which helps by allowing you to easily follow primary/secondary [color theory](https://elementor.com/blog/color-theory-web-design/) for your messages.
+
+Another set of macros can be defined per language. Which is under their `variables` section. Unlike the config.yml macros, these macros do not support conditional options, however both of these macro types can have other macros defined in them. So if you want a conditional macro for each language, define the condition in your config.yml then define the translatable message as separate macros in each language file and use the macro name in the the config.yml macro.
+
+```yml
+# config.yml
+variables:
+  enabled:
+    enabled: '&8[&2{$enabled_lang}&8]'
+  # ^^^^^^^ Note that the condition here used is a variable named "enabled" this is usually the variable defined inside GUIs
+  # per option when they're toggled or not. Another way to better demonstrate this would be to define the condition like this instead:
+  # 'enabled == true': '&8[&2{$enabled_lang}&8]'
+    else: '&8[&4{$disabled_lang}&8]'
+```
+```yml
+# languages/en.yml
+variables:
+  enabled_lang: 'Enabled'
+  disabled_lang: 'Disabled'
+```
+
+Note that you should give macros defined in config.yml and language files different names as they will override each other.
 
 ___
 ## Color Back Reference
