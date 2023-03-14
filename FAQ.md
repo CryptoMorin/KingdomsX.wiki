@@ -307,6 +307,8 @@ Why not just use `&2` and `&6` color codes? They're certainly easier to use, but
 
 That's just one advantage of using macros. Another advantage is simply you don't have to repeat the same thing over and over again in configs.
 
+Read the [relevant section](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#macros) for more info.
+
 # IllegalStateException: zip file closed
 
 If you get this error that means the JAR file you've downloaded is corrupted. You simply need to redownload the JAR file in order for it to work. If redownloading doesn't help, it's likely that your browser or another software is preventing the file from being downloaded correctly.
