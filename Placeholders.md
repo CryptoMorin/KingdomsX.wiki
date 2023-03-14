@@ -132,6 +132,8 @@ variables:
   # per option when they're toggled or not. Another way to better demonstrate this would be to define the condition like this instead:
   # 'enabled == true': '&8[&2{$enabled_lang}&8]'
     else: '&8[&4{$disabled_lang}&8]'
+  # ^^^^^ this is a keyword that can be used for all conditions in the plugin, which basically
+  # means "do this if other conditions failed" Note that the order of conditions are important.
 ```
 ```yml
 # languages/en.yml
