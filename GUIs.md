@@ -53,25 +53,7 @@ alias Command: for Text # https://github.com/CryptoMorin/KingdomsX/wiki/Config
 
 #### Conditional
 GUI items use a simple logical-relational evaluator to change item appearance depending on a condition.
-You can certain item properties by using `condition` option and putting each under a custom condition name.
-
-Supported operations:
-Symbol | Description
---- | ---
-`!` | Negation. E.g. `!test` will be `false` if `test` is `true` and vice versa.
-`==` | Checks if two numbers are equal.
-`!=` | Checks if two numbers are _not_ equal.
-`>` | Checks if a number is greater than a number.
-`<` | Checks if a number is less than a number.
-`>=` | Checks if a number is greater than or equals to a number.
-`<=` | Checks if a number is less than or equal to a number.
-`&&` | Checks if both conditions are true.
-`\|\|` | Checks if either conditions are true.
-
-Condition options support placeholders of course, but just like math equations, you have to omit the `%`s when writing them.
-
-All conditional options also support a special placeholder that checks whether the player has a permission. The format is `perm_<permission>` where `<permission>` is the same as the permission text that you use in permission plugins, but instead of being separated by dots, they're separated by underscores. E.g. `kingdoms.command.show` would be `perm_kingdoms_command_show` and just like all the other placeholders in condition options, this one doesn't need to be surrounded by `%`s either.
-
+You can define certain item properties by using `condition` option and putting each under a custom condition name. These conditions follow the general [config conditions](https://github.com/CryptoMorin/KingdomsX/wiki/Config#conditions) rules.
 
 Example:
 ```yml
