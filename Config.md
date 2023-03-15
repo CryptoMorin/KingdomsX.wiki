@@ -268,6 +268,30 @@ These functions are conditional functions which you can read more about them abo
 The plugin provides a lot more operators and functions that you can use, but most of the time you don't need to use them all.
 
 ___
+# Conditions
+
+Conditions are used across the plugin to perform an action when a condition is true. Conditions tend to follow the basic syntax for [conditionals](https://en.wikipedia.org/wiki/Conditional_(computer_programming)) in most programming languages, specially Java.
+
+An example of what a condition looks like: `kingdoms_kingdom_is_pacifist && kingdoms_members > 30`
+Conditions use placeholders and special operators called **logical operators** (just like arithmetic operators such as `+`, `-`, etc.)
+
+Logical Operator Symbol | Description
+--- | ---
+`!` | Negation. E.g. `!test` will be `false` if `test` is `true` and vice versa.
+`==` | Checks if two numbers are equal.
+`!=` | Checks if two numbers are _not_ equal.
+`>` | Checks if a number is greater than a number.
+`<` | Checks if a number is less than a number.
+`>=` | Checks if a number is greater than or equals to a number.
+`<=` | Checks if a number is less than or equal to a number.
+`&&` | Checks if both conditions are true.
+`\|\|` | Checks if either conditions are true.
+
+Condition options support placeholders of course, but just like math equations, you have to omit the `%`s when writing them.
+
+All conditional options also support a special placeholder that checks whether the player has a permission. The format is `perm_<permission>` where `<permission>` is the same as the permission text that you use in permission plugins, but instead of being separated by dots, they're separated by underscores. E.g. `kingdoms.command.show` would be `perm_kingdoms_command_show` and just like all the other placeholders in condition options, this one doesn't need to be surrounded by `%`s either.
+
+___
 ### 1.16 Hex Colors
 You can use the new [1.16 custom hex colors](https://minecraft.gamepedia.com/Formatting_codes).
 There are various formats to use hex colors. We'll go through them all. Note that all the formats below are case-insensitive.
