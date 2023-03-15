@@ -272,7 +272,7 @@ ___
 
 Conditions are used across the plugin to perform an action when a condition is true. Conditions tend to follow the basic syntax for [conditionals](https://en.wikipedia.org/wiki/Conditional_(computer_programming)) in most programming languages, specially Java.
 
-An example of what a condition looks like: `kingdoms_kingdom_is_pacifist && kingdoms_members > 30`
+An example of what a condition looks like: `kingdoms_kingdom_is_pacifist && kingdoms_members > 30`\
 Conditions use placeholders and special operators called **logical operators** (just like arithmetic operators such as `+`, `-`, etc.)
 
 Logical Operator Symbol | Description
