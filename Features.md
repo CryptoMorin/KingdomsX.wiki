@@ -30,7 +30,7 @@ Interactive means you can hover over messages to show a lore, just like items in
 The kingdoms map is also interactive, meaning you don't have to use complicated symbols to show different things on the map. Just hovering on an element will tell you the information. You can even claim a land from interacting with the map! Map sizes can also be changed per player with a limit.
 
 # Update Checkers
-Kingdoms have an async update checker. Updating the plugin is quite easy and new options for language files will be automatically added.\
+Kingdoms has an async update checker. Updating the plugin is quite easy and new options for language files will be automatically added.\
 Other config options that are missing from the config will use the default values to prevent errors.
 
 # Auto Config Updater
