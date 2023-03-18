@@ -101,7 +101,7 @@ Also, the v7 support adds a few new flags called:
 * **[EcoEnchants](https://www.spigotmc.org/resources/79573/):** Prevents enchantments that can destroy blocks from destroying kingdom related blocks when used by an enemy player.
 * **[DeadlyDisasters](https://www.spigotmc.org/resources/100918/):** A plugin that simulates realistic disasters, specially if you live in London, but kingdom lands are an exception to these disasters because the government taxes the inhabitants, including the animals.
 * **[Plan](https://www.spigotmc.org/resources/32536/):** A multi-platform player analytics plugin which tracks resource point donations, power, the amount of players who have kingdoms/nations/flags, etc.
-* **[ComplexTurrets](https://www.spigotmc.org/threads/515168/):** Kingdoms already has a quite advanced built-in turret system, but if you still prefer this plugin, it prevents players from placing/breaking turrets in other kingdoms' lands.
+* **[ComplexTurrets](https://www.spigotmc.org/threads/515168/) | [LaserTurrets](https://www.spigotmc.org/resources/105494/):** Kingdoms already has a quite advanced built-in turret system, but if you still prefer this plugin, it prevents players from placing/breaking turrets in other kingdoms' lands.
 * **[JetMinions](https://www.spigotmc.org/resources/59972/):** A way for players to place minions that perform different tasks, such as mining ores. These resources can be automatically put into a linked chest nearby. It prevents players from placing these minions in unfriendly lands.
 * **[CombatLogX](https://www.spigotmc.org/resources/31689/):** Prevents friendly-fire based on relation attributes.
 * **[DeluxeCombat](https://www.spigotmc.org/resources/63970/):** Prevents friendly-fire based on relation attributes.
