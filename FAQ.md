@@ -23,6 +23,7 @@
 * [MythicMob Champions](#mythicmobs-champions)
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [How do I disable turrets?](#how-do-i-disable-turrets)
+* [How do I disable certain structures?](#how-do-i-disable-certain-structures)
 * [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
 * [I removed some Turrets/Structures using WorldEdit but the hologram stayed?](#i-removed-some-turretsstructures-using-worldedit-but-the-hologram-stayed)
@@ -271,6 +272,12 @@ On rare occasions, some people want to use Kingdoms for its mechanics without tu
 
 To disable them, go to `turrets.yml` and set `enabled: false`. Now that the turret functionalities are disabled, you still need to remove them from the Nexus GUI, so that people can't pointlessly buy them.\
 Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole `turrets` section (as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/nexus.yml#L46-L55)). By doing so, you are actually removing the button that opens the menu for buying turrets, so that there's no way for players to obtain them.
+
+# How do I disable certain structures?
+
+The easiest way to disable some structure is to simply remove the option from buying the structure from the Nexus GUI.\
+Let's say that you wanted to disable the Warp Pad structure. You'd simply go to `guis` -> `lang` -> `structures` -> `nexus` -> `structures.yml` and remove the button which allows the purchase of this structure (as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/03cab101deaf94cbccfce49e2a385f1e13816174/core/src/main/resources/guis/structures/nexus/structures.yml#L47-L58) for example).\
+Keep in mind that you're simply preventing players from buying certain structures in the future - meaning that any already bought or placed ones will still continue to function unless they're manually removed from the world.
 
 # Console is getting spammed with detected file changes messages without me doing anything?
 
