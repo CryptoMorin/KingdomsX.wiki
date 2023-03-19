@@ -76,7 +76,7 @@ Note that unlike soldiers, kingdom guards will not spawn if even a single guard 
 Structures are stationary blocks that provide different functions in kingdoms.\
 Previously each land could only have a single structure, but now you can have multiple. Note that a single land still cannot contain both kingdom and nation nexus.
 
-* [**Nexus:**](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus) The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using (/k nexus)[https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus] command. Related config settings for nexus can be found in `config.yml` -> `nexus`
+* [**Nexus:**](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus) The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using [/k nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus) command. Related config settings for nexus can be found in `config.yml` -> `nexus`
 * **Powercell:** Protects 3x3 lands around the powercell land from invasions. This means that invaders will have to invade powercell lands first before invading the 3x3 lands around them (if they're claimed).
   * If the land is surrounded by walls, check if the kingdom has anti-explosion misc upgrade.
   * Check if the land has caves surrounding it so you can invade underground.
