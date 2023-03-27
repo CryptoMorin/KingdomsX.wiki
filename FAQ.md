@@ -39,6 +39,7 @@
 * [Allowing PvP for all players in WorldGuard protected regions](#allowing-pvp-for-all-players-in-worldguard-protected-regions)
 * [Regulating the status between strong and weak kingdoms](#regulating-the-status-between-strong-and-weak-kingdoms)
 * [Named entity died console spam](#named-entity-died-console-spam)
+* [External Databases](#external-databases)
 ___
 
 # (Why) Can I get the plugin for free?
@@ -468,3 +469,17 @@ If you're getting a message similar to:
 This is an annoying Spigot debugging feature which is enabled by default, and happens when you kill something that has a custom name. Custom names here mean the name tag you see above your kingdom guard/champion zombies.
 
 To fix this, you can go to `spigot.yml` -> `settings` -> `log-named-deaths` and set it to `false`.
+
+# External Databases
+
+If you're having issues connecting to your SQL database (MySQL, MariaDB or PostreSQL) make sure:
+* You're using the correct username, password (obviously.)
+* You're using the correct address. In most cases, just typing the server's IP is enough, you don't need to explicitly type the port. Surround the address in quotes just to make sure.
+* You're using the correct storage method. Sometimes people mistakenly use MySQL method for MariaDB databases and it might even work, but it'll be quite buggy.
+* The user you chose has `grant all on minecraft.* to user;` permission (assuming that the database name is **minecraft**)
+* The user is connecting from a host that has access to the database. When a new user is created, you can specify the hostname, if it's not specified, the user can connect from any IP. To make sure that this is not the issue set the users hostname to `%` using `UPDATE mysql.user SET Host='%' WHERE User='username';` Or even better, just create a new user with no hostname specified.
+* Changing the default connection settings, specially the timeout settings might cause these issues.
+* For some other issues you can also visit [LuckPerms SQL errors](https://luckperms.net/wiki/Storage-system-errors) page.
+
+Note that this only applies to external SQL databases. Meaning SQLite and H2 don't have these issues.\
+You could also try using [MySQL Workbench](https://www.mysql.com/products/workbench/) (for MySQL and MariaDB) or [pgAdmin](https://www.pgadmin.org/) (for PostreSQL) which are advanced interactive tools that help you connect to your database so you can make sure it's not a server or plugin issue.
