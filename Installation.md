@@ -95,7 +95,7 @@ Also, the v7 support adds a few new flags called:
 * **[ProjectKorra](https://www.spigotmc.org/resources/2734/):** This is meant to be and was originally something that ProjectKorra devs had to add, but they couldn't maintain the plugin due to "constant changes to the API", so I accepted to make a built-in support. It prevents players from using _bendings_ in unfriendly lands.
 
 #### Plugins that support Kingdoms
-* **[BetterRTP](https://www.spigotmc.org/resources/36081/):** Prevents people from getting teleported in middle of another kingdom.
+* **[BetterRTP](https://www.spigotmc.org/resources/36081/) | [Random Teleport](https://www.spigotmc.org/resources/76021/):** Prevents people from getting teleported in middle of another kingdom.
 * **[FactionsTop](https://www.spigotmc.org/resources/20661/):** Provides different ways to represent top kingdoms.
 * **[SubSide's KoTH](https://www.spigotmc.org/resources/63842/) or [Benzimmer's KoTH](https://www.spigotmc.org/resources/6832/):** Kingdoms already has a built-in KoTH system called [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts) and is quite advanced, but if you for some reasons want this plugin, they're also compatible.
 * **[EcoEnchants](https://www.spigotmc.org/resources/79573/):** Prevents enchantments that can destroy blocks from destroying kingdom related blocks when used by an enemy player.
