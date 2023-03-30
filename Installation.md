@@ -23,7 +23,8 @@ Kingdoms default settings are designed in a way that most owners would prefer. A
 The plugin is pretty much just Plug and Play for the latest Minecraft version. It might need a few tweaks for older versions as not all features are available in older versions. Not doing so can even result in errors.\
 Each config option is explained in its file, join the discord server if you have any questions.
 
-Note that kingdoms does not have any dependencies or any official add-ons. All the features in the plugin are included in the main JAR. It does support a few other plugins, but these are merely for compatibility and doesn't directly make any new features available for Kingdoms plugin itself.
+Note that Kingdoms does not have any dependencies. All core features of the plugin are included in the main JAR. It does support a few other plugins, but these are merely for compatibility and don't directly make any new features available for Kingdoms plugin itself.\
+The plugin, however, has a few official addons which add extra features to it. Refer to the [Addons page](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) for more info.
 
 It is important to disable certain features that you want to disable before publishing your server since disabling them after the plugin started to save players data can cause errors or even data corruptions.\
 One example is that you can't disable a structure/turret type (or more technically referred to as a "style") since they're already placed and removing them doesn't remove the block or hologram from the world and the plugin will start yelling at you because it doesn't know how to handle them.
