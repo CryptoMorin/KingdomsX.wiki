@@ -241,7 +241,7 @@ ___
 `%kingdoms_chat_channel_short%` | Your chat channel's short (usually a one-lettered) name.
 `%kingdoms_chat_channel_color%` | Your chat channel's color.
 `%kingdoms_distance_from_core%` | The player's distance (in blocks) from their kingdom's `core`. The core is either nexus if set, or home otherwise (or the default value if none is set) If the player is in another world, [distance-from-core-other-world](https://github.com/CryptoMorin/KingdomsX/blob/d55c27dbeaedaf9a4fa5d87524d9551e785d1508/core/src/main/resources/config.yml#L310) equation is used instead. This is mostly useful for regulating claiming costs while allowing disconnected claims.
-`%kingdoms_land_relation%` | The relationship between the land's owner kingdom and the player's kingdom. `WILDERNESS` if unclaimed, or `SELF`, `NEUTRAL`, `TRUCE`, `ALLY` or `ENEMY` otherwise.
+`%kingdoms_land_relation%` | The relationship between the land's owner kingdom and the player's kingdom. `WILDERNESS` if unclaimed, or `SELF`, `NEUTRAL`, `TRUCE`, `ALLY` or `ENEMY` otherwise. This is not intended to be directly shown to players, but to be used inside conditions.
 
 ___
 ### Kingdoms
@@ -317,7 +317,7 @@ If you're using these placeholders from PlaceholderAPI you need to add `rel_` at
 Placeholder | Description
 --- | ---
 `%kingdoms_relation%` | The relationship between two players/kingdoms. `SELF`, `NEUTRAL`, `ALLY`, `TRUCE` or `ENEMY`
-`%kingdoms_relation_name%` | The relation name defined in `relations.yml` between your kingdoms.
+`%kingdoms_relation_name%` | The relation name defined in your language file (`relations -> <name> -> name` path).
 `%kingdoms_relation_color%` | The relation color defined in `relations.yml` between your kingdoms.
 `%kingdoms_war_points%` | [**Peace Treaties Addon**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) The War Points a kingdom has against the other kingdom.
 
