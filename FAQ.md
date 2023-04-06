@@ -35,8 +35,7 @@
 * [Forcing the same language for all users](#forcing-the-same-language-for-all-users)
 * [How do I disable pacifism?](#how-do-i-disable-pacifism)
 * [What are conditional variables?](#what-are-conditional-variables)
-* [Allowing claims in WorldGuard protected regions](#allowing-claims-in-worldguard-protected-regions)
-* [Allowing PvP for all players in WorldGuard protected regions](#allowing-pvp-for-all-players-in-worldguard-protected-regions)
+* [Managing the custom WorldGuard flags added by Kingdoms](#managing-the-custom-worldguard-flags-added-by-kingdoms)
 * [Regulating the status between strong and weak kingdoms](#regulating-the-status-between-strong-and-weak-kingdoms)
 * [Named entity died console spam](#named-entity-died-console-spam)
 * [External Databases](#external-databases)
@@ -435,12 +434,16 @@ playerHealth: # name of the variable
 ```
 To use these conditional variables in messages, simply use `{$<name>}`, where `<name>` is the actual name of the variable you defined (eg. `{$playerHealth}`). However they cannot be used through PlaceholderAPI for other plugins. This feature is for Kingdoms only.
 
-# Allowing claims in WorldGuard protected regions
-
+# Managing the custom WorldGuard flags added by Kingdoms
+### Allowing claims in WorldGuard protected regions
 By default, Kingdoms doesn't allow players to claim areas protected by WorldGuard. Some people, due to various reasons, want to override this behavior. Kingdoms registers the `kingdoms-claimable` flag to WorldGuard which can be used to allow claiming. Simply use `/rg flag <region name> kingdoms-claimable allow` and players will be able to use `/k claim` in the specified protected region. You have to set this flag to `allow` for every protected region in which you wish to have claiming enabled.
 
-# Allowing PvP for all players in WorldGuard protected regions
+### Allowing PvP for all players in WorldGuard protected regions
 Members of the same kingdom and allies by default can't PvP each other unless both of the players that are trying to PvP enable [`/k pvp`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp). This becomes an issue if you're creating a PvP arena, or some kind of server event where you want to allow all players to be able to fight each other, regardless of their relation. Kingdoms registers the `kingdoms-friendly-fire` to WorldGuard which allows such behavior. To enable it, simply use `/rg flag <region name> kingdoms-friendly-fire allow`.
+
+### Disallowing damaging the Champion in WorldGuard protected regions
+When invading, players can damage the Champion everywhere on the map. This can become an issue if a claim that's near a WorldGuard region is being invaded, since players could potentially lure the champion into the WorldGuard region, which possibly has PvP or mob damage disabled. This would mean that they would be able to freely damage the champion without any threat from the defending kingdom's players.\
+To solve this issue, Kingdoms registers the `kingdoms-damage-champion` flag to WorldGuard. Use `/rg flag <region name> kingdoms-damage-champion deny` to disallow players from damaging champions in certain WorldGuard regions. This means that they could still lure the champion into the protected region, but they'll be unable to do anything to it.
 
 # Regulating the status between strong and weak kingdoms
 
