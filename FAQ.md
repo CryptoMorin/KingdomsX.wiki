@@ -443,7 +443,7 @@ Members of the same kingdom and allies by default can't PvP each other unless bo
 
 ### Disallowing damaging the Champion in WorldGuard protected regions
 When invading, players can damage the Champion everywhere on the map. This can become an issue if a claim that's near a WorldGuard region is being invaded, since players could potentially lure the champion into the WorldGuard region, which possibly has PvP or mob damage disabled. This would mean that they would be able to freely damage the champion without any threat from the defending kingdom's players.\
-To solve this issue, Kingdoms registers the `kingdoms-damage-champion` flag to WorldGuard. Use `/rg flag <region name> kingdoms-damage-champion deny` to disallow players from damaging champions in certain WorldGuard regions. This means that they could still lure the champion into the protected region, but they'll be unable to do anything to it.
+To solve this issue, Kingdoms registers the `kingdoms-damage-champion` flag to WorldGuard. Use `/rg flag <region name> kingdoms-damage-champion deny` to disallow players from damaging champions in certain WorldGuard regions. This would mean that, while they could still lure the champion into the protected region, they would be unable to do any harm to it.
 
 # Regulating the status between strong and weak kingdoms
 
