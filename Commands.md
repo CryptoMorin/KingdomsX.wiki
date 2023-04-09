@@ -167,8 +167,8 @@ Changes your kingdom [nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Intro
 
 ___
 #### `/k vault`
-**Syntax:** `/k nexus [kingdom]`\
-Opens your kingdom chest. Opening others chest requires `kingdoms.command.vault.others` permission.
+**Syntax:** `/k vault [kingdom]`\
+Opens your kingdom's chest directly. Opening others chest requires `kingdoms.command.vault.others` permission.
 
 ___
 #### `/k bank`
