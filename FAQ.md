@@ -1,7 +1,7 @@
 ### Table of Contents
 * [(Why) Can I get the plugin for free?](#why-can-i-get-the-plugin-for-free)
 * [Support for 1.8 and lower versions](#support-for-18-and-lower-versions)
-* [Supported server versions by the plugin](#supported-server-versions-by-the-plugins)
+* [Supported server versions by the plugin](#supported-server-versions-by-the-plugin)
 * [How do I change the language](#how-do-i-change-the-language)
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
