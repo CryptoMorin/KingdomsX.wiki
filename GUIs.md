@@ -1,5 +1,5 @@
 Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
-Unlike language files, they don't automatically add new options since their 100% customizable.
+Unlike language files, they don't automatically add new options since they're 100% customizable.
 
 [How to read this documentation?](https://github.com/CryptoMorin/XSeries/wiki/YA-WORD)
 
