@@ -366,7 +366,7 @@ Make sure:
 
 # Network issues with language packs & addons
 
-Your internet connection might be restricted for where your server is located. Very few countries block `www.github.com` (this website that you're reading this right now.) Such as China's stupid ass [Great Wall](https://en.wikipedia.org/wiki/Great_Firewall). You might want to use a "legal VPN" for your server or just switch server locations entirely to solve this issue, but that's not always possible.\
+Your internet connection might be restricted for where your server is located. Very few countries block `www.github.com` (this website where you're reading this right now), such as China's stupid ass [Great Wall](https://en.wikipedia.org/wiki/Great_Firewall). You might want to use a "legal VPN" for your server or just switch server locations entirely to solve this issue, but that's not always possible.\
 There's a manual process which you can install language packs & addons, but you'd still need to have access to `www.github.com` in order to download the files!
 
 #### Addons
