@@ -333,8 +333,7 @@ This rarely happens when you download JAR file, specially when your download is 
 
 # How to disable resource points withdraw/deposit
 
-First you need to disable the [/k resourcepoints withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands. Refer to [this section](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) on how to disable commands.\
-Essentially, go to `config.yml` and under the [commands](https://github.com/CryptoMorin/KingdomsX/blob/26881f7e1353b280f3a4e0d0171f5cefb43af8b7/core/src/main/resources/config.yml#L386-L411) section add:
+First you need to disable [/k resourcepoints withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands (refer to [this section](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) on how to disable commands). Essentially, go to `config.yml` and under the [commands](https://github.com/CryptoMorin/KingdomsX/blob/26881f7e1353b280f3a4e0d0171f5cefb43af8b7/core/src/main/resources/config.yml#L386-L411) section add:
 ```yml
   resourcepoints:
     commands:
