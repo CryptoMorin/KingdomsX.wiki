@@ -333,18 +333,15 @@ This rarely happens when you download JAR file, specially when your download is 
 
 # How to disable resource points withdraw/deposit
 
-First you need to disable the [/k resourcepoints withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints). Refer to this [this section](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) on how to disable commands. So go to [commands.yml](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/commands.yml#L204-L211) and change it to:
+First you need to disable the [/k resourcepoints withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands. Refer to [this section](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) on how to disable commands.\
+Essentially, go to `config.yml` and under the [commands](https://github.com/CryptoMorin/KingdomsX/blob/26881f7e1353b280f3a4e0d0171f5cefb43af8b7/core/src/main/resources/config.yml#L386-L411) section add:
 ```yml
-resourcepoints:
-  aliases: [ rp, resourcepoint ]
-  commands:
-    transfer:
-      disabled: true
-    transit: ~ # This is between nations and kingdoms, we don't need to disable it.
-    withdraw:
-      disabled: true
-    converter:
-      aliases: [ convert ]
+  resourcepoints:
+    commands:
+      withdraw:
+        disabled: true
+      deposit:
+        disabled: true
 ```
 
 Secondly, we also need to remove it from the resource points converter GUI. Go to the [GUI config](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/resource-points-converter.yml#L10-L34) and delete that text (note don't remove the `info` option between the two options) and that should remove it from the GUI.
