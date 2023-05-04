@@ -214,6 +214,16 @@ This also works with grouping commands, meaning that you can disable `/k nation`
 
 On a sidenote, if you're getting a message similar to `[KingdomsX] Unknown command for /k help order: fly` after disabling a command, that means that the plugin is trying to display a command on `/k help` which is disabled. Simply scroll down to the [`help` -> `order`](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L297-L302) section, just under the current `commands` section and remove it from the list.
 
+### Disabling sub-commands
+Some commands, like `/k rp` for example, have their own sub-commands (`/k rp deposit`, `/k rp withdraw`, etc). To disable such commands, the format is a bit different than the previously mentioned one.\
+In the following example, we're going to be disabling the `/k rp deposit` command:
+```yml
+  resourcepoints:      # <-- main command
+    commands:          # <-- note this part
+      deposit:         # <-- sub-command you're disabling
+        disabled: true
+```
+
 # How do I set SafeZone/WarZone?
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
 
@@ -333,7 +343,7 @@ This rarely happens when you download JAR file, specially when your download is 
 
 # How to disable resource points withdraw/deposit
 
-First you need to disable [/k resourcepoints withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands (refer to [this section](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) on how to disable commands). Essentially, go to `config.yml` and under the [commands](https://github.com/CryptoMorin/KingdomsX/blob/26881f7e1353b280f3a4e0d0171f5cefb43af8b7/core/src/main/resources/config.yml#L386-L411) section add:
+First you need to disable [/k resourcepoints withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands (refer to [this section](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) on how to disable commands). Essentially, go to `config.yml` and under the [`commands`](https://github.com/CryptoMorin/KingdomsX/blob/26881f7e1353b280f3a4e0d0171f5cefb43af8b7/core/src/main/resources/config.yml#L386-L411) section add:
 ```yml
   resourcepoints:
     commands:
