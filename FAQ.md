@@ -40,6 +40,7 @@
 * [Regulating the status between strong and weak kingdoms](#regulating-the-status-between-strong-and-weak-kingdoms)
 * [Named entity died console spam](#named-entity-died-console-spam)
 * [External Databases](#external-databases)
+* [Top kingdoms placeholders](#top-kingdoms-placeholders)
 ___
 
 # (Why) Can I get the plugin for free?
