@@ -505,13 +505,13 @@ This placeholder is one of the most complicated and advanced placeholders in the
 
 The general syntax for this placeholder is `%kingdoms_top:at pos=<position>, of=<placeholder>%`\
 All we have to change is the `<position>` and the `<placeholder>` parts. Everything else stays the same.\
-The `<position>` is an integer and refers to the kingdom in that position. The number starts from 1, that kingdom has the highest [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#might). The `<placeholder>` can be any kingdom placeholder, for example `name`
+The `<position>` is an integer and refers to the kingdom in that position. The number starts from 1, that kingdom has the highest [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#might). The `<placeholder>` can be any kingdom placeholder, for example `kingdom_name`
 
-For example, `%kingdoms_top:at pos=5, of=name%` gives you the name of the 5th kingdom in `/k top`. You might notice that we didn't use the `kingdoms_` prefix or percent signs for the `%kingdoms_name%` inside our placeholder, that's how you're supposed to use them.
+For example, `%kingdoms_top:at pos=5, of=kingdom_name%` gives you the name of the 5th kingdom in `/k top`. You might notice that we didn't use the `kingdoms_` prefix or percent signs for the `%kingdoms_kingdom_name%` inside our placeholder, that's how you're supposed to use them.
 
 So if we wanted to recreate `/k top` for the top 5 kingdoms, we would use:
-* `&81. &2%kingdoms_top:at pos=1, of=name% &8- &6%kingdoms_top:at pos=1, of=might%`
-* `&82. &2%kingdoms_top:at pos=2, of=name% &8- &6%kingdoms_top:at pos=2, of=might%`
-* `&83. &2%kingdoms_top:at pos=3, of=name% &8- &6%kingdoms_top:at pos=3, of=might%`
-* `&84. &2%kingdoms_top:at pos=4, of=name% &8- &6%kingdoms_top:at pos=4, of=might%`
-* `&85. &2%kingdoms_top:at pos=5, of=name% &8- &6%kingdoms_top:at pos=5, of=might%`
+* `&81. &2%kingdoms_top:at pos=1, of=kingdom_name% &8- &6%kingdoms_top:at pos=1, of=might%`
+* `&82. &2%kingdoms_top:at pos=2, of=kingdom_name% &8- &6%kingdoms_top:at pos=2, of=might%`
+* `&83. &2%kingdoms_top:at pos=3, of=kingdom_name% &8- &6%kingdoms_top:at pos=3, of=might%`
+* `&84. &2%kingdoms_top:at pos=4, of=kingdom_name% &8- &6%kingdoms_top:at pos=4, of=might%`
+* `&85. &2%kingdoms_top:at pos=5, of=kingdom_name% &8- &6%kingdoms_top:at pos=5, of=might%`
