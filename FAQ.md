@@ -207,6 +207,7 @@ Let's say you want to disable the [/k fly](https://github.com/CryptoMorin/Kingdo
   fly:
     disabled: true
 ```
+This particular example is added to the config by default [here](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L413-L414).\
 It's important to have the correct spacing before the command name and the `disabled: true` part, just like when you're editing any other `.yml` file. When you're done, don't forget to reload the plugin using `/k reload`.\
 This will cause doing `/k fly` to show the default _unknown command_ error message, as if it never existed.
 
@@ -223,6 +224,8 @@ In the following example, we're going to be disabling the `/k rp deposit` comman
       deposit:         # <-- sub-command you're disabling
         disabled: true
 ```
+
+You can see this example in the [default config](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L419-L424).
 
 # How do I set SafeZone/WarZone?
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
@@ -276,14 +279,7 @@ Generally speaking, nations are the useful if your server has a lot of active pl
 The general logic in those situations is that you want more smaller kingdoms, rather than a few big ones, as that would result in most action between players. There are also many [advantages](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations) to joining a nation.
 
 **The easiest way to disable nations** is to disable the main `/k nation` command. That way players won't be able to use any nation commands, and will never be able to create, join or use nations.\
-Go to `config.yml` and find the [`commands` section](https://github.com/CryptoMorin/KingdomsX/blob/28bbf9750fed34243c433b81f93c9def66b806ce/core/src/main/resources/config.yml#L378-L403). Simply add the `nation` command with the option `disabled: true`, restart the server and you're done!
-
-The final result should look something like:
-```yaml
-  nation:
-    disabled: true
-```
-
+Find [this section](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L416-L417) in the config.yml and set `disabled` to `true`
 This FAQ is a specific version of [How to disable a command](#how-to-disable-a-command).
 
 # How do I disable turrets?
@@ -499,3 +495,22 @@ If you're having issues connecting to your SQL database (MySQL, MariaDB or Postr
 
 Note that this only applies to external SQL databases. Meaning SQLite and H2 don't have these issues.\
 You could also try using [MySQL Workbench](https://www.mysql.com/products/workbench/) (for MySQL and MariaDB) or [pgAdmin](https://www.pgadmin.org/) (for PostreSQL) which are advanced interactive tools that help you connect to your database so you can make sure it's not a server or plugin issue.
+
+# Top kingdoms placeholders
+
+If you're looking for a way to show what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) command is showing but in other places (most commonly holograms), then you can use the [%kingdoms_top%](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#server-wide-placeholders) functional placeholder.
+
+This placeholder is one of the most complicated and advanced placeholders in the plugin and has a unique syntax. Before anything, you to know that where you want to use these placeholders, must support PlaceholderAPI and secondly it must support refreshing and re-reading the placeholders to show updated values (whether its a hologram or the scoreboard, which most modern plugins support.)
+
+The general syntax for this placeholder is `%kingdoms_top:at pos=<position>, of=<placeholder>%`\
+All we have to change is the `<position>` and the `<placeholder>` parts. Everything else stays the same.\
+The `<position>` is an integer and refers to the kingdom in that position. The number starts from 1, that kingdom has the highest [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#might). The `<placeholder>` can be any kingdom placeholder, for example `name`
+
+For example, `%kingdoms_top:at pos=5, of=name%` gives you the name of the 5th kingdom in `/k top`. You might notice that we didn't use the `kingdoms_` prefix or percent signs for the `%kingdoms_name%` inside our placeholder, that's how you're supposed to use them.
+
+So if we wanted to recreate `/k top` for the top 5 kingdoms, we would use:
+* `&81. &2%kingdoms_top:at pos=1, of=name% &8- &6%kingdoms_top:at pos=1, of=might%`
+* `&81. &2%kingdoms_top:at pos=2, of=name% &8- &6%kingdoms_top:at pos=2, of=might%`
+* `&81. &2%kingdoms_top:at pos=3, of=name% &8- &6%kingdoms_top:at pos=3, of=might%`
+* `&81. &2%kingdoms_top:at pos=4, of=name% &8- &6%kingdoms_top:at pos=4, of=might%`
+* `&81. &2%kingdoms_top:at pos=5, of=name% &8- &6%kingdoms_top:at pos=5, of=might%`
