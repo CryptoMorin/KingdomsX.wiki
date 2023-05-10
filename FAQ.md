@@ -511,7 +511,7 @@ For example, `%kingdoms_top:at pos=5, of=name%` gives you the name of the 5th ki
 
 So if we wanted to recreate `/k top` for the top 5 kingdoms, we would use:
 * `&81. &2%kingdoms_top:at pos=1, of=name% &8- &6%kingdoms_top:at pos=1, of=might%`
-* `&81. &2%kingdoms_top:at pos=2, of=name% &8- &6%kingdoms_top:at pos=2, of=might%`
-* `&81. &2%kingdoms_top:at pos=3, of=name% &8- &6%kingdoms_top:at pos=3, of=might%`
-* `&81. &2%kingdoms_top:at pos=4, of=name% &8- &6%kingdoms_top:at pos=4, of=might%`
-* `&81. &2%kingdoms_top:at pos=5, of=name% &8- &6%kingdoms_top:at pos=5, of=might%`
+* `&82. &2%kingdoms_top:at pos=2, of=name% &8- &6%kingdoms_top:at pos=2, of=might%`
+* `&83. &2%kingdoms_top:at pos=3, of=name% &8- &6%kingdoms_top:at pos=3, of=might%`
+* `&84. &2%kingdoms_top:at pos=4, of=name% &8- &6%kingdoms_top:at pos=4, of=might%`
+* `&85. &2%kingdoms_top:at pos=5, of=name% &8- &6%kingdoms_top:at pos=5, of=might%`
