@@ -36,6 +36,8 @@ You can download the plugin for free on the [Discord](https://discord.gg/cKsSwtt
 
 If you're seeing that a beta version is not specified in the version field above, that's because you generally shouldn't add support for any software that's in beta version, including Kingdoms since the API is subject to a lot of changes during that time. Of course this means that you might have to update the support once the version is stable, but that has its own disadvantages. If you wish to do so, then you'll have to temporarily add Kingdoms as a local dependency, which is quite easy with Gradle (it's also possible with Maven, but a little harder). For more information about beta versions, please refer to [stability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#stability) section.
 
+You may also want to take a look at multi-plugin APIs such as [FactionsBridge](https://github.com/CallumJohnson/FactionsBridge) which supports a variety of group and land management plugins.
+
 ___
 
 All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
