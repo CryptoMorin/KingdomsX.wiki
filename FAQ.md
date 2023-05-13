@@ -201,7 +201,7 @@ Items being sold here must have the item key beginning with the [`sell-`](https:
 # How to disable a command?
 All the commands can be disabled and managed in [`config.yml` -> `commands`](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L266-L289).\
 You can disable a command by simply adding it to the list with the `disabled: true` option added to it.\
-The commands specified here must be the command's main node name, and not the translated ones (which can be obtained by doing `/k admin cmd`). They're usually shown on `/k help` without the `/k` part in front (eg. `/k nexus` is just `nexus`).
+The commands specified here must be the command's main node name, and not the translated ones (which you can see using [/k admin command](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-command) command). They're usually shown on `/k help` without the `/k` part in front (eg. `/k nexus` is just `nexus`).
 
 Let's say you want to disable the [/k fly](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-fly) command. Simply go to the `commands` section, and disable it with the following format:
 ```yml
