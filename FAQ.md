@@ -501,7 +501,7 @@ You could also try using [MySQL Workbench](https://www.mysql.com/products/workbe
 
 If you're looking for a way to show what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) command is showing but in other places (most commonly holograms), then you can use the [%kingdoms_top%](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#server-wide-placeholders) functional placeholder.
 
-This placeholder is one of the most complicated and advanced placeholders in the plugin and has a unique syntax. Before anything, you to know that where you want to use these placeholders, must support PlaceholderAPI and secondly it must support refreshing and re-reading the placeholders at intervals to show updated values (whether it's a hologram or a scoreboard, which most modern plugins support.)
+This placeholder is one of the most complicated and advanced placeholders in the plugin and has a unique syntax. Before anything, where you want to use these placeholders, must support PlaceholderAPI and secondly it must support refreshing and re-reading the placeholders at intervals to show updated values (whether it's a hologram or a scoreboard, which most modern plugins support.)
 
 The general syntax for this placeholder is `%kingdoms_top:at pos=<position>, of=<placeholder>%`\
 All we have to change is the `<position>` and the `<placeholder>` parts. Everything else stays the same.\
