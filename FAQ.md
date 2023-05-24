@@ -364,7 +364,7 @@ Make sure:
 * The player isn't in a pacifist kingdom.
 * The player must walk between the chunks to trigger guard spawning. (For example, going from wilderness to the land of that kingdom.)
 * The kingdom that the land belongs to, upgraded _both_ **nexus guards** and **normal guards** (and those upgrades should be enabled in both kingdom misc upgrade settings and the config.)
-* If the player is getting a message similar to "kingdom guards are spawning around you...", but you don't see any mobs, that means it's a plugin conflict.
+* If the player is getting a message similar to "kingdom guards are spawning around you...", but you don't see any mobs, that means it's a [plugin conflict](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#plugin-conflict).
 * There are no errors in the console (including warning messages from the plugin regarding guards.)
 
 # Network issues with language packs & addons
