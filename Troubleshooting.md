@@ -24,6 +24,25 @@ Before reporting bugs, let's make sure about a few things.
 * Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in [/ver](https://bukkit.fandom.com/wiki/CraftBukkit_Commands#Bukkit_Commands_and_Permissions) command)
 * If something is not working without a console error, the reproduction steps from scratch are needed, not when it happens all of the sudden. I cannot help you if you don't provide reproduction steps.
 
+### Plugin Conflict
+
+A plugin conflict means that two or more plugins are defining a set of behaviors that is not compatible with each other and this incompatibility can lead to different issues. In simpler words, it's when a plugin does something that breaks something else in another plugin.
+
+[Software conflicts]() are a general issue and can happen between different types of softwares. This conflict can happen between plugin-plugin, mod-mod and even plugin-mod (which is highly probable conflict.)
+
+Here are some examples regarding to kingdoms plugin specifically:
+* Installing both kingdoms and another faction plugin will not work because kingdoms will not know which chunks are considered to be claimed by the other plugin and vice versa (the faction plugin doesn't know which lands are claimed by kingdoms) to prevent them from being claimed again.
+* Installing a mob limiter/anti-lag plugin it's possible that it'll prevent kingdom guards/soldiers from spawning.
+* Installing a chat plugin while having kingdoms global chat formatting enabled can result in duplicate chats.
+* Mods and plugins inherently use different systems and they're bound to conflict at some point.
+
+##### Identifying conflicting plugin
+
+1. Remove all plugins except kingdoms to confirm that it's a plugin conflict.
+2. Remove 50% of the plugins (except kingdoms of course)
+  * If the issue is solved that means the problematic plugin is in that removed 50% so remove all plugins and put those 50% of the plugins that you removed then repeat _step 2_
+  * If the issue not solved, that means the problematic plugin is in the remaining 50% so repeat _step 2_ again.
+
 ### Timings
 If you're experiencing lag in your server, you need to get a timings report. I do not accept Spigot timings as it's not really helpful. Using [Paper](https://papermc.io/) timings is a better way.
 
