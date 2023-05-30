@@ -25,6 +25,7 @@
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [How do I disable turrets?](#how-do-i-disable-turrets)
 * [How do I disable certain structures?](#how-do-i-disable-certain-structures)
+* [How to disable champions?](#how-to-disable-champions)
 * [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
 * [I removed some Turrets/Structures using WorldEdit but the hologram stayed?](#i-removed-some-turretsstructures-using-worldedit-but-the-hologram-stayed)
@@ -416,6 +417,26 @@ There are two steps to do in order to disable the ability for kingdoms to become
 First, we want to disable the GUI prompt asking the player whether they want to be a pacifist or aggressor kingdom when creating a new kingdom. Go to [`config.yml` -> `creation` -> `kingdoms` -> `show-kingdom-type-gui`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L941-L942) and set it to `false`.
 
 Lastly, we want to prevent players from switching to pacifist mode in their Nexus Settings. To do so, we're simply going to **remove** the `pacifism` button from the Nexus Settings GUI located in `guis` -> `<lang>` -> `structures` -> `nexus` -> `settings` -> `settings.yml`, as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/guis/structures/nexus/settings/settings.yml#L81-L94).
+
+# How to disable champions?
+
+There is no single option to disable ["champions"](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#champion), what you want to do is to disable [invasions](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#invasion) as a whole. There are many features linked to this process, and you need to disable them individually if you want the best free-invasion experience.\
+Before disabling invasions as a whole, take a look at the alternative invading method called [Plunders](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#plunders).
+
+1. You need to [disable the following commands](#how-to-disable-a-command):
+* [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands)
+* [/k surrender](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-surrender) (Optional)
+* [/k challenge](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-challenge) (Optional)
+* [/k teleport](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-teleport) (Optional)
+* [/k ransack](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-ransack) (Optional)
+
+2. You need to remove the [option to upgrade champions](https://github.com/CryptoMorin/KingdomsX/blob/8a0e375cdde0486e8a45fa56a2c0898d992269f0/core/src/main/resources/guis/structures/nexus/nexus.yml#L169-L176) from your nexus.
+
+3. Disable [Mass Wars](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) since they're only used for invasions.
+
+4. Some [misc-upgrades are invasion related](https://github.com/CryptoMorin/KingdomsX/blob/8a0e375cdde0486e8a45fa56a2c0898d992269f0/core/src/main/resources/guis/structures/nexus/misc-upgrades.yml#L125-L146), so you should remove the option to prevent players from upgrading them.
+
+> **Note:** For the GUI options above, you can additionally reposition the options to make them look better in the GUI and make sure they're [synced across all languages' GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs#synchronizing-guis).
 
 # What are conditional variables?
 
