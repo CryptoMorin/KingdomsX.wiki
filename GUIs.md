@@ -1,6 +1,10 @@
 Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
 Unlike language files, they don't automatically add new options since they're 100% customizable.
 
+### Synchronizing GUIs
+
+Since GUIs are edited individually for each language, syncing them after changing an option manually might be hard, you can take a look at this [experimental option](https://github.com/CryptoMorin/KingdomsX/blob/8a0e375cdde0486e8a45fa56a2c0898d992269f0/core/src/main/resources/config.yml#L80-L100) to sync GUIs.
+
 [How to read this documentation?](https://github.com/CryptoMorin/XSeries/wiki/YA-WORD)
 
 #### Main Options
