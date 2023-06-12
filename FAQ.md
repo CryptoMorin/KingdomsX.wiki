@@ -57,7 +57,7 @@ Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 
 
 # Supported server versions by the plugin
 The plugin is compatible with Minecraft 1.9+ versions, up to the latest version that is mentioned on the Spigot page, but only for the latest server version of that minor update.\
-As of now, the following server versions are supported: `1.20`, `1.19.4`, `1.18.2`, `1.17.1`, `1.16.5`, `1.15.2`, `1.14.4`, `1.13.2`, `1.12.2`, `1.11.2`, `1.10.2` and `1.9.4`.\
+As of now, the following server versions are supported: `1.20.1`, `1.20`, `1.19.4`, `1.18.2`, `1.17.1`, `1.16.5`, `1.15.2`, `1.14.4`, `1.13.2`, `1.12.2`, `1.11.2`, `1.10.2` and `1.9.4`.\
 Note that some plugin features might only work on the latest released Minecraft version.\
 Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#system-requirements) section for more plugin installation information.
 
