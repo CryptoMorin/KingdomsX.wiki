@@ -749,3 +749,5 @@ ___
 Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' [CHKDSK](https://en.wikipedia.org/wiki/CHKDSK) which stands for _check disk_. They are also magical commands that fix your hard drive issues.
 
 While it cannot fix all your issues, it certainly can fix a lot of them. Note that you should definitely take a backup if you're using a world management plugin such as **Multiverse** as they don't load worlds properly sometimes and it can lead to the plugin deleting lands that are not corrupted.
+
+This command first loads all your data. Including all nation, kingdom, land, player, mails, etc data and then performs checkup operations on them. For this reason, it's definitely recommended to restart the server after the operation is finished to prevent [memory hog](https://www.ldoceonline.com/dictionary/memory-hog). This is only an issue with huge servers, small servers won't be affected.
