@@ -90,6 +90,7 @@ This also includes situations when the developer asks you about a specific thing
 
 # Data Corruption
 
+It's a [common issue](https://en.wikipedia.org/wiki/Data_corruption) not just with Kingdoms or Minecraft but with a lot of other software.\
 Sometimes server owners don't properly shut down their servers by using the shut down button on their panel or using the standard `/stop` command. Or sometimes their server just crashes entirely due to some plugin, lack of resources, etc. Or sometimes they manually change data or important settings that can break things. This leads to a serious issue in which data isn't properly saved and synchronized. When someone **force stops** the server (by closing the terminal window or killing the process) or the server crashes, no plugin has any time to react to save itself. It's like shooting someone in the head and expecting them to do something about it. This isn't the matrix... Or is it?
 
 Some of these issues include:
