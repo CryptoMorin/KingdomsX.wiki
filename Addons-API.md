@@ -33,7 +33,7 @@ public final class MyDataCheckup extends CommandAdminFSCK.CheckupHandler {
     
     @Override
     public void handle(@NotNull CommandAdminFSCK.CheckupProcessor checkupProcessor) {
-        for (Kingdom kingdom : checkupProcessor.getDataCenter().getKingdomManager().peekAllData()) {
+        for (Kingdom kingdom : checkupProcessor.getDataCenter().getKingdomManager().getLoadedData()) { // Everything is already loaded.
             if (something == null) {
                 checkupProcessor.addEntry(new StaticMessenger("{$c}Something is corrupted!"), settings -> {
                     settings.raw("broken", something);
