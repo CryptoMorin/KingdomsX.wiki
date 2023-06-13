@@ -742,3 +742,10 @@ If you're having internet connection issues with installing language packs, chec
 ___
 #### `/k admin addons`
 Install, uninstall or update an [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons).
+
+___
+#### `/k admin fsck`
+
+Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' _CHKDSK_ which stands for _check disk_. They are also magical commands that fix your hard drive issues.
+
+While it cannot fix all your issues, it certainly can fix a lot of them. Note that you should definitely take a backup if you're using a world management plugin such as **Multiverse** as they don't load worlds properly sometimes and it can lead to the plugin deleting lands that are not corrupted.
