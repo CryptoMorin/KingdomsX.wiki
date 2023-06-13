@@ -87,3 +87,21 @@ and the actual issue being:
 the fact that "you went to the server's spawn" doesn't change anything. The issue still occurs if you don't go there, thus that doesn't contribute to the reproduction steps and is a waste of time for both people who reported it and people testing it.
 
 This also includes situations when the developer asks you about a specific thing and only want an answer related to that specific thing. Having additional information isn't necessarily going to annoy the developer, it's just that it might be a waste of time, specially for you. This mostly happens with yes-no questions.
+
+# Data Corruption
+
+Sometimes server owners don't properly shut down their servers by using the shut down button on their panel or using the standard `/stop` command. Or sometimes their server just crashes entirely due to some plugin, lack of resources, etc. Or sometimes they manually change data or important settings that can break things. This leads to a serious issue in which data isn't properly saved and synchronized. When someone **force stops** the server (by closing the terminal window or killing the process) or the server crashes, no plugin has any time to react to save itself. It's like shooting someone in the head and expecting them to do something about it. This isn't the matrix... Or is it?
+
+Some of these issues include:
+* Worlds being deleted or renamed. Kingdoms will get confused because it had data in a certain world, but now it cannot find it.
+* Data fails to synchronize:
+  * A kingdom thinks a player is their member, but the player data contradicts it, saying that they're not.
+  * A kingdom thinks a land is claimed, but the land data contradicts it, saying that it doesn't belong to that kingdom.
+  * A structure/turret is placed, but the block was broken and Kingdoms data wasn't saved, but the World data was. It leads to invisible structures.
+* The data file itself was corrupted due to not having enough space, not completing the file write operation, other IO failures, etc.
+* Data being changed manually in an attempt to fix an error to cause even more issues.
+* Deleting certain settings that the existing data relies on. For example deleting a [turret style config file](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/Turrets) while there are some turrets with that same style placed around the world.
+
+Some of these issues can be avoided in case of a system failure if you use a proper [database method](https://github.com/CryptoMorin/KingdomsX/blob/b7feed6dd539a58a2be515215d2011c85bf5b0a3/core/src/main/resources/config.yml#L162-L186) like `H2` (which is the default), but older versions of the plugin only had JSON, which couldn't proper deal with these issues.
+
+In order to fix these issues, a magical command was added called [/k admin fsck]().
