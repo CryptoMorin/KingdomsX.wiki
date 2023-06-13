@@ -23,6 +23,8 @@ If you don't have a main plugin, you can simply ask me to add your addon informa
 
 This is a completely optional component, but recommended to implement. Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) first for more info. This adds a way to process data when the command is executed so you can do your own corrections for your own addon.
 
+Additionally, you might want to implement a `ChunkEditingHandler` instead if you wish to perform operations on chunk block/entity data.
+
 ```java
 public final class MyDataCheckup extends CommandAdminFSCK.CheckupHandler {
     private static final MyDataCheckup INSTANCE = new MyDataCheckup();
@@ -35,7 +37,7 @@ public final class MyDataCheckup extends CommandAdminFSCK.CheckupHandler {
     public void handle(@NotNull CommandAdminFSCK.CheckupProcessor checkupProcessor) {
         for (Kingdom kingdom : checkupProcessor.getDataCenter().getKingdomManager().getLoadedData()) { // Everything is already loaded.
             if (something == null) {
-                checkupProcessor.addEntry(new StaticMessenger("{$c}Something is corrupted!"), settings -> {
+                checkupProcessor.addEntry(new StaticMessenger("{$c}Something is corrupted! %broken%"), settings -> {
                     settings.raw("broken", something);
                 });
             }
