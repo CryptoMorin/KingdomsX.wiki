@@ -1,5 +1,7 @@
 Addons are no different than normal plugins, however sometimes these isolated softwares are purely designed for kingdoms plugin. If you made a compatbility addon for kingdoms, you can ask me to add it too!
 
+This page only contains information about API that is mostly not found in a normal plugin, so a lot of other information is on the [main API page](https://github.com/CryptoMorin/KingdomsX/wiki/API) instead.
+
 First, you'd need to implement the `Addon` class from kingdoms. This is usually done in the same class that `JavaPlugin` is extended.\
 Before going deeper in the features, there are already many open source addons like [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java) and [Outposts](https://github.com/CryptoMorin/KingdomsX/blob/master/outposts/src/main/java/org/kingdoms/outposts/OutpostAddon.java) that you can take a look at.
 
@@ -19,7 +21,7 @@ If you don't have a main plugin, you can simply ask me to add your addon informa
 
 # FSCK Checkup Handlers
 
-This is completely optional, but recommended to implement. Please read [/k admin fsck]() first for more info. This adds a way to process data when the command is run so you can do your own corrections for your own addon.
+This is completely optional, but recommended to implement. Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) first for more info. This adds a way to process data when the command is run so you can do your own corrections for your own addon.
 
 ```java
 public final class MyDataCheckup extends CommandAdminFSCK.CheckupHandler {
