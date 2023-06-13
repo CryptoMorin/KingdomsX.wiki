@@ -21,7 +21,7 @@ If you don't have a main plugin, you can simply ask me to add your addon informa
 
 # FSCK Checkup Handlers
 
-This is completely optional, but recommended to implement. Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) first for more info. This adds a way to process data when the command is run so you can do your own corrections for your own addon.
+This is a completely optional component, but recommended to implement. Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) first for more info. This adds a way to process data when the command is executed so you can do your own corrections for your own addon.
 
 ```java
 public final class MyDataCheckup extends CommandAdminFSCK.CheckupHandler {
