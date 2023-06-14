@@ -755,3 +755,9 @@ While it cannot fix all your issues, it certainly can fix a lot of them. Note th
 This command first loads all your data. Including all nation, kingdom, land, player, mails, etc data and then performs checkup operations on them. For this reason, it's definitely recommended to restart the server after the operation is finished to prevent [memory hog](https://www.ldoceonline.com/dictionary/memory-hog). This is only an issue with huge servers, small servers won't be affected.
 
 Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add their own checks to fix possible issues with their own data. If you're a developer and want to do this, check [Addons API](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers) page.
+
+Based on the situation, this command may take these actions if necessary:
+* Disband a kingdom or nation.
+* Unclaim a land.
+* Kick a player out of a kingdom.
+* Remove, turrets, structures and protection signs.
