@@ -753,3 +753,5 @@ Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Trou
 While it cannot fix all your issues, it certainly can fix a lot of them. Note that you should definitely take a backup if you're using a world management plugin such as **Multiverse** as they don't load worlds properly sometimes and it can lead to the plugin deleting lands that are not corrupted.
 
 This command first loads all your data. Including all nation, kingdom, land, player, mails, etc data and then performs checkup operations on them. For this reason, it's definitely recommended to restart the server after the operation is finished to prevent [memory hog](https://www.ldoceonline.com/dictionary/memory-hog). This is only an issue with huge servers, small servers won't be affected.
+
+Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add their own checks to fix possible issues with their own data. If you're a developer and want to do this, check [Addons API](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers) page.
