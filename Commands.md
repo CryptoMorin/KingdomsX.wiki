@@ -759,5 +759,6 @@ Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add thei
 Based on the situation, this command may take these actions if necessary:
 * Disband a kingdom or nation.
 * Unclaim a land.
-* Kick a player out of a kingdom.
-* Remove, turrets, structures and protection signs.
+* Kick a player out of their kingdom.
+* Remove turrets, structures and protection signs.
+* Change the king/capital of a kingdom/nation as a result of the previous actions.
