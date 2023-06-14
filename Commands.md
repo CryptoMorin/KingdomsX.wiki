@@ -745,6 +745,8 @@ Install, uninstall or update an [addon](https://github.com/CryptoMorin/KingdomsX
 
 ___
 #### `/k admin fsck`
+**Syntax:** `/k admin fsck ["chunkOperations"]`
+* `["chunkOperations"]`: When used, chunk operations are performed. What chunk operation means is anything that requires loading the chunks. This includes checking if the block for turrets/structures or signs for protected blocks are present. Since these operations load chunks, they consumer a lot of CPU and RAM. However it's completely asynchronous if you're using Paper.
 
 Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' [CHKDSK](https://en.wikipedia.org/wiki/CHKDSK) which stands for _check disk_. They are also magical commands that fix your hard drive issues.
 
