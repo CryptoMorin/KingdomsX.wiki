@@ -6,13 +6,10 @@ The API will definitely change if needed without hesitation, so some plugins mig
 Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`\
 You need to replace `version` with the version on [Spigot](https://www.spigotmc.org/resources/77670/) in the following:
 
-~~The version specified in this page is considered to be the most up to date version with the latest API version that's guaranteed to be on Maven. Other versions are 90% not going to be available.~~
-
-> **⚠️** $\textcolor{orange}{\textbf{Important}}$\
-> Currently there are some issues with Kingdom's Gradle configuration that the maven repository do not accept. And the latest version cannot be uploaded to maven central. So please consider importing the plugin locally until this issue is resolved. 
+The version specified in this page is considered to be the most up to date version with the latest API version that's guaranteed to be on Maven. Other versions are 90% not going to be available.
 
 ```yml
-version: 1.15.4.2-SNAPSHOT
+version: 1.16.8.1.1
 ```
 
 **Maven**
