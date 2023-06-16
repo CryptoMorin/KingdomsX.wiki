@@ -2,7 +2,7 @@
 * [(Why) Can I get the plugin for free?](#why-can-i-get-the-plugin-for-free)
 * [Support for 1.8 and lower versions](#support-for-18-and-lower-versions)
 * [Supported server versions by the plugin](#supported-server-versions-by-the-plugin)
-* [How do I change the language](#how-do-i-change-the-language)
+* [How do I change the language?](#how-do-i-change-the-language)
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
 * [Creating custom turrets](#creating-custom-turrets)
@@ -63,7 +63,7 @@ Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki
 
 # How do I change the language?
 
-Kingdoms supports a variety of translations that are entirely made by the community and can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages). However, the plugin doesn't come with any of those languages pre-installed (except English which is the default), meaning that you have to manually install them. To do so, simply use the `[/k admin languagepacks](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks)` command and download your language pack.
+Kingdoms supports a variety of translations that are entirely made by the community and can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages). However, the plugin doesn't come with any of those languages pre-installed (except English which is the default), meaning that you have to manually install them. To do so, simply use the [`/k admin languagepacks`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks) command and download your language pack.
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section for more information regarding languages.
 
 Additionally, since the plugin is international by default, you can also force the same language for all users. Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#forcing-the-same-language-for-all-users) FAQ section for more information regarding that.
