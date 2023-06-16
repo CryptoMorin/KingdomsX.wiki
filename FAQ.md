@@ -63,7 +63,10 @@ Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki
 
 # How do I change the language?
 
-Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
+Kingdoms supports a variety of translations that are entirely made by the community and can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages). However, the plugin doesn't come with any of those languages pre-installed (except English which is the default), meaning that you have to manually install them. To do so, simply use the `[/k admin languagepacks](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks)` command and download your language pack.
+Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section for more information regarding languages.
+
+Additionally, since the plugin is international by default, you can also force the same language for all users. Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#forcing-the-same-language-for-all-users) FAQ section for more information regarding that.
 
 # Why players can't pickup turret and structure items?
 They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
