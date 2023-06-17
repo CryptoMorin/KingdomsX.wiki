@@ -66,7 +66,9 @@ Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki
 Kingdoms supports a variety of translations that are entirely made by the community and can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages). However, the plugin doesn't come with any of those languages pre-installed (except English which is the default), meaning that you have to manually install them. To do so, simply use the [`/k admin languagepacks`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks) command and download your language pack.
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section for more information regarding languages.
 
-Additionally, since the plugin is international by default, you can also force the same language for all users. Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#forcing-the-same-language-for-all-users) FAQ section for more information regarding that.
+Since the plugin is international by default, if it detects a player's client language that's also installed on the server, it will automatically show messages in that language. Otherwise, it will fall back to the language specified under the [`lang`](https://github.com/CryptoMorin/KingdomsX/blob/8254cb37d5e05a231f4e931a04cd8d1d7a2d4384/core/src/main/resources/config.yml#L108-L124) option in `config.yml`. Players can also manually set their language (out of the installed ones) with the [`/k language`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) command.
+
+Additionally, you can also force the same language for all users. Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#forcing-the-same-language-for-all-users) FAQ section for more information regarding that.
 
 # Why players can't pickup turret and structure items?
 They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
