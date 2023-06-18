@@ -120,7 +120,9 @@ If you've decided to use another chat plugin, you might also want to play around
 
 Kingdoms will automatically send messages to DiscordSRV since the default chat handler cannot handle complex features such as hover messages and it hides private kingdom chats.
 
-:warning: For some unknown reasons, this feature doesn't work for some people. We still don't know why.\
+
+> ⚠️ $\textcolor{orange}{\textbf{Important}}$\
+> For some unknown reasons, this feature doesn't work for some people. We still don't know why.\
 Before anything, please make sure you didn't change anything in `chat.yml` and you're not getting any errors in your console.
 
 If you're getting the error `The channel ... cannot be used because it's not specified in DiscordSRV ...` that means the channel that you're using in one of [these config options](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/chat.yml#L165-L178) is not specified in [DiscordSRV's 'channels' option](https://github.com/DiscordSRV/DiscordSRV/blob/819b02508abe8879cfc2a513fc6cea383b70b5c5/src/main/resources/config/en.yml#L30). Most likely you already added the `$main` channel (which is the default chat channel used to send global messages), but not the `$console` channel which is the default console channel of course. This is needed, because in order to send [webhook-enabled messages](https://github.com/DiscordSRV/DiscordSRV/blob/819b02508abe8879cfc2a513fc6cea383b70b5c5/src/main/resources/config/en.yml#L80) (if that option is enabled) the channel needs to be specified there to work.\
