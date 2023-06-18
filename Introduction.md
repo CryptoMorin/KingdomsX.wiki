@@ -41,7 +41,10 @@ You can get **one** resource point for every **5 non-special items** you put in 
 
 All of these behaviors can be changed in `resource-points.yml` config. You can also make additional items with certain properties (name, lore and etc) to have more worth. You can also give players certain predefined items using [/k give]().
 
-Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/). Read this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#resource-points) for more information.
+Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/) which can be controlled using [/k bank](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-bank). Read this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#resource-points) for more information.
+
+However you can exchange between the main currency and resource points using [/k rp withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands.
+
 ### Powerups
 Powerups are common boosters (such as damage boost, damage reduction, arrow damage boost and regeneration boost) that only work when you're standing in your land. It doesn't matter where your target is standing or where your arrow landed.\
 Regeneration boost only works for eating regeneration, not any other regeneration such as the natural regeneration.
