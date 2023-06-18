@@ -169,6 +169,7 @@ Processor | Description
 --- | ---
 `KingdomsChatProcessor` | Sending messages to specific channels from certain players.
 `KingdomItemHologramProcessor` | Showing holograms to players for KingdomItems.
+`LanguagePackDownloader` | Installs/Updates language packs with an advanced fast retrying system.
 `CheckupProcessor` | For [/k admin fsck] processors. Check the [CheckupProcessor API section](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers).
 `ConditionProcessor` | Simple class for processing conditional options with variable handling.
 `PvPManager.canFight()` | Returns a boolean if two players can fight or not.
