@@ -150,7 +150,7 @@ Term | Description
 **Land** | Any chunk that contains kingdom data. Not all lands are **claims**
 **Claim** | Any land that is claimed by a kingdom.
 **Relationship** | A [relationship](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relationships) between two kingdoms and nations. If used for players, it usually means the relationship between their kingdoms.
-**Relationship Attribute** | [relationship attribute](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relationship-attributes)
+[**Relationship Attribute**](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#relationship-attributes) | Permissions of allies, truces, etc.
 **Hidden Kingdom/Nation** | A kingdom which has enabled the "hidden" option inside their nexus settings which prevents them from being shown in [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map) and [Map Viewers addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons).
 **Permanent Kingdom/Nation** | A kingdom/nation that's permanent, will not get disbanded due to insufficient balance to pay server/nation taxes. These groups generally can't get disbanded in any way, unless by admins. The decision whether a group should be permanent is decided by admins too which is controlled from [/k admin permanent](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-permanent) command.
 [**Admin Mode**](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) | Basically the **/op** of kingdoms plugin.
