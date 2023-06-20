@@ -162,3 +162,13 @@ During feature cycles, no bugs will be fixed (even major ones) until the first b
 Bugs are mostly fixed weekly outside of feature cycles unless they're major bugs (in which case a hotfix is usually released). 
 
 For the general stability of the plugin versions refer to [stability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#Stability) section.
+
+# Disadvantages
+
+There are disadvantages compared to other factions plugins:
+
+Kingdoms is by no means a "simple" plugin if you decide to change things. You might think this contradicts the ["Plug & Play"](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#setup) statement, but it's applicable to people who are fine with how things work by default. Running a server by itself is by no means an easy task, and Kingdom's isn't just a plugin. You can think of it as an installer with 10000 Next buttons.
+
+Since there are many many features in the plugin, and the plugin's internals are being improved constantly, things that are working before might begin to break and they have to be fixed again. Kingdoms will never be a 100% stable software, because I always intend to keep improving it, and change will cause other issues. These changes can cause some config options to be moved, deleted or changed.
+
+While you might encounter these issues when using Kingdoms, there are many command utilities to help you with that. Also, Kingdoms has the most comprehensive and complete wiki you'll ever find.
