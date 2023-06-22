@@ -42,6 +42,7 @@
 * [Named entity died console spam](#named-entity-died-console-spam)
 * [External Databases](#external-databases)
 * [Top kingdoms placeholders](#top-kingdoms-placeholders)
+* [How to enable ender pearls?](#how-to-enable-ender-pearls)
 ___
 
 # (Why) Can I get the plugin for free?
@@ -543,3 +544,12 @@ So if we wanted to recreate `/k top` for the top 5 kingdoms, we would use:
 * `&83. &2%kingdoms_top:at pos=3, of=kingdom_name% &8- &6%kingdoms_top:at pos=3, of=might%`
 * `&84. &2%kingdoms_top:at pos=4, of=kingdom_name% &8- &6%kingdoms_top:at pos=4, of=might%`
 * `&85. &2%kingdoms_top:at pos=5, of=kingdom_name% &8- &6%kingdoms_top:at pos=5, of=might%`
+
+# How to enable ender pearls
+
+The only way to disable "Your ender pearl landed in an enemy kingdom!" restriction is to just completely remove the anti-trample misc-upgrade which you can do by removing this text from the [GUI file](https://github.com/CryptoMorin/KingdomsX/blob/49e606d578bbbfa86826f71979b871c6843ac607/core/src/main/resources/guis/structures/nexus/misc-upgrades.yml#L69-L87).
+
+However, this doesn't affect kingdoms that already upgraded that
+If you want to disable the upgrade for existing kingdoms, you can disable the option in [misc-upgrades.yml](https://github.com/CryptoMorin/KingdomsX/blob/fd13d48b06bebeb96925272b0b98aa2392d17aae/core/src/main/resources/misc-upgrades.yml#L55-L56)
+
+In future updates misc-upgrades will be much more customizable.
