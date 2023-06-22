@@ -110,7 +110,7 @@ Benefits of joining a nation:
 * Nation shield can be used for all the kingdoms.
 * National Chat `/k chat nation`
 * National Ranks
-* [Nation Zones](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations)
+* [Nation Zones](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nation-zones)
 
 **Disadvantages**
 * If your nation doesn't have a shield, players can invade any of the member kingdoms even if they have an active shield individually.
