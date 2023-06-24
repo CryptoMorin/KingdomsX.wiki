@@ -19,6 +19,10 @@ interactable: [Number] or 'empty' # Interactable slots of this GUI. If it only c
             # then the list will act as a blacklist.
             # When set to "empty" all slots that don't have an option defined for them will be interactable. Meaning even if you did put
             # an item in one of these slots, that slot is no longer empty, but it's still "empty" in the sense that it has no option for that slot.
+
+open-conditions:
+  "A condition": "The message that gets sent if that condition is true"
+  "Another condition": "The message that gets sent if that condition is true"
 ```
 
 #### Item Options
