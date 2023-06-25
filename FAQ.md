@@ -69,6 +69,8 @@ The plugin is partly open sourced already. No, I will not give you the source co
 
 Now that's out of the way, I'm planning to make the plugin open source, but there is no ETA. For more information, you can also check [this post in the Discord](https://discord.com/channels/429132410748141579/706756061264085033/1092904296422588496). I cannot disclose any information about why I don't want to publish the full source code right now. It's no big deal secret, but I just don't want to argue with people about my reasoning on this specific subject that I've argued a lot about before.
 
+And lastly I'm sorry that this specific section of the FAQ sounds harsh. I just wanted to make it clear and concise. If you were linked to this FAQ entry, please don't take it personally. A lot of people asked for the source code before, and that's totally fine, my answer was no, but if you want to argue with me about it, that's what makes me mad >:c
+
 # How do I change the language?
 
 Kingdoms supports a variety of translations that are entirely made by the community and can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages). However, the plugin doesn't come with any of those languages pre-installed (except English which is the default), meaning that you have to manually install them. To do so, simply use the [`/k admin languagepacks`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks) command and download your language pack.
