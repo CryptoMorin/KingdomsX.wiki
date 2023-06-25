@@ -2,6 +2,7 @@
 * [(Why) Can I get the plugin for free?](#why-can-i-get-the-plugin-for-free)
 * [Support for 1.8 and lower versions](#support-for-18-and-lower-versions)
 * [Supported server versions by the plugin](#supported-server-versions-by-the-plugin)
+* [Source Code](#source-code)
 * [How do I change the language?](#how-do-i-change-the-language)
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
@@ -61,6 +62,12 @@ The plugin is compatible with Minecraft 1.9+ versions, up to the latest version 
 As of now, the following server versions are supported: `1.20.1`, `1.20`, `1.19.4`, `1.18.2`, `1.17.1`, `1.16.5`, `1.15.2`, `1.14.4`, `1.13.2`, `1.12.2`, `1.11.2`, `1.10.2` and `1.9.4`.\
 Note that some plugin features might only work on the latest released Minecraft version.\
 Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#system-requirements) section for more plugin installation information.
+
+# Source Code
+
+The plugin is partly open sourced already. No, I will not give you the source code even if you offer me a million dollars, the answer is going to be no. For literally any other reasons, or offers the answer will be [**no**](https://www.fluentu.com/blog/no-in-different-languages/). If you have any suggestions or would like to report a bug, you can do what everyone else does and report it.
+
+Now that's out of the way, I'm planning to make the plugin open source, but there is no ETA. For more information, you can also check [this post in the Discord](https://discord.com/channels/429132410748141579/706756061264085033/1092904296422588496). I cannot disclose any information about why I don't want to publish the full source code right now. It's no big deal secret, but I just don't want to argue with people about my reasoning on this specific subject that I've argued a lot about before.
 
 # How do I change the language?
 
