@@ -766,3 +766,18 @@ Based on the situation, this command may take these actions if necessary:
 * Kick a player out of their kingdom.
 * Remove turrets, structures and protection signs.
 * Change the king/capital of a kingdom/nation as a result of the previous actions.
+
+
+___
+#### `/k admin forEach`
+**Syntax:** `/k admin forEach contextType=<"playersInKingdom" | "kingdomsInNation"> context=< kingdom name | nation name> command=<command> [condition=condition]`
+* `contextType`:
+  * `playersInKingdom`: Executes the command against each player inside the given kingdom.
+  * `kingdomsInNation`: Executes the command against each kingdom inside a nation.
+* `context`: If **contextType** is `playersInKingdom`, this must be the kingdom name or if it's `kingdomsInNation` it must be a nation name which both can be fetched using `%kingdoms_kingdom_name%` and `%kingdoms_nation_name%` placeholders.
+* `command`: The command to be executed. The command here must begin with "CONSOLE:" prefix.
+* `condition`: Optional condition to check for each entry and execute the command only if the condition is met for each entry.
+
+Examples:
+* Give `kingdoms.permission` permission to all players in a kingdom: `"/k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command=\"CONSOLE:lp user %player% permission unset kingdoms.permission\""`
+* Give 10 resource points to all kingdoms in a nation if the kingdom has more than 10 members: `"/k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command=\"CONSOLE:k admin rp %kingdoms_kingdom_name% add 10\"" condition="kingdoms_members > 10"`
