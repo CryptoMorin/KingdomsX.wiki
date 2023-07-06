@@ -62,6 +62,7 @@ optionis:
  ...
  custom-misc-upgrade: # We just reused the same name as it is
    name: "&2My Custom Misc Upgrade"
+   material: DIAMOND_BLOCK
    lore: |
      &7Gives you cool permissions
    posx: x
