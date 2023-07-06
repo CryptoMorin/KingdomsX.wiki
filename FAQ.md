@@ -392,7 +392,7 @@ There's a manual process which you can install language packs & addons, but you'
 
 #### Addons
 
-This one is very simple. Download the addon you want from [here](https://github.com/CryptoMorin/KingdomsX/tree/master/addons) and put it in your `plugins` folder like a normal plugin, and that's it!
+Download the addon you want from [here](https://github.com/CryptoMorin/KingdomsX/tree/master/addons) and put it in your `plugins` folder like a normal plugin, and restart the server.
 
 #### Language Packs
 
