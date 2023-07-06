@@ -307,11 +307,13 @@ This plugin also offers backwards compatible hex colors with pre-1.16 version. I
 ___
 ### Item Matchers
 
-Some options in configs require an item to be matched in order for the item to be used. This includes accepting certain special items for resource points, as siege cannon and warp pad fuels and etc.
+Some options in configs require an item to be matched in order for the item to be used. This includes accepting certain special items for resource points, siege cannon and warp pad fuels, etc.
 
-While their syntax is very similar to the original [item](https://github.com/CryptoMorin/XSeries/wiki/XItemStack) options, they don't support all of their options, however have a few new special values.
+While their syntax is very similar to the original [item](https://github.com/CryptoMorin/XSeries/wiki/XItemStack) options, they don't support all of their options, however they have a few new special values.
 
-Once an option is defined for an item matcher, the item must have that property, otherwise the matching will fail. Other properties that are not defined here will be ignored.
+Once an option is defined for an item matcher, the item must have that property, otherwise the matching will fail. Other properties that are not defined here will be ignored. Which means if you only define a "name" option, even if the item has lore, enchants, etc, it will only check if the name of the item matches correctly.
+
+**[How to read this documentation?](https://github.com/CryptoMorin/XSeries/wiki/YA-WORD)**
 
 ```rb
 name: StringCheckerOptions # The name of the item.
