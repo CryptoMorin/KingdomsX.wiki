@@ -45,4 +45,10 @@ Here we chose `kingdoms.misc.custom.x`, but really, it could be any permission! 
 6. Make the default group inherit our newly created group: `/lp group default parent add kingdoms`\
 This will allow all permissions to automatically use this group no matter what. Now, you might be asking, doesn't this give them the permissions right away whether they have the upgrade or not, or even in a kingdom at all? No, it doesn't because we used contextual permissions which is basically a way of saying "you only have this permission if a certain condition is met" and those conditions being our contexts.
 
+If your higher groups (donators ranks, mod, admin, etc) don't inherit the `default` group for some reasons, you also have to add them to these groups too.
+
+7. Finally we can verify that it works: `/lp user <player> permission check kingdoms.misc.custom.1`
+
+We can also check what's the current context of the player using `/lp user <player> info`
+
 Note that contextual permissions are not that perfect. If you for whatever reason needed to check these permission for a player that's offline, it won't work correctly due to performance issues from LuckPerms side.
