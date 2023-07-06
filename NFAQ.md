@@ -69,3 +69,19 @@ optionis:
    posy: y
  ...
 ```
+
+**9. Bonus Step:** Upgrade Trees & Commands
+
+You can make another upgrade to be only enabled if a certain condition is met, this works for all upgrades as well. Let's say we only want someone to upgrade this permission if they upgraded `max members` to the maximum level and they have at least 10 members.
+
+```yml
+custom-misc-upgrade:
+  enabled: true
+  can-be-disabled: true
+  max-level: 3
+  condition:
+    "{kingdoms_kingdom_upgrade:level type=misc, of=MAX_MEMBERS} < 10": "miscupgrades.required.max-members"
+    "kingdoms_members < 10": "miscupgrades.required.members"
+```
+
+Here the keys are conditions and the values are paths to the entry to the error message to send to that player and prevent them from upgrading it if that condition is met. These entries are not defined by default and it can be any entry. You have to add them to your language files like en.yml
