@@ -52,3 +52,19 @@ If your higher groups (donators ranks, mod, admin, etc) don't inherit the `defau
 We can also check what's the current context of the player using `/lp user <player> info`
 
 Note that contextual permissions are not that perfect. If you for whatever reason needed to check these permission for a player that's offline, it won't work correctly due to performance issues from LuckPerms side.
+
+8. Add it to the GUI so players can actually upgrade it.
+Just adding it to the `misc-upgrade.yml` is not enough, we need to manually open a slot for it inside [misc-upgrades.yml GUI](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/guis/structures/nexus/misc-upgrades.yml)
+
+The GUI's layout is designed to look nice with the default amount of upgrades. So if you want to add it, you should reposition all options.
+```yml
+optionis:
+ ...
+ custom-misc-upgrade: # We just reused the same name as it is
+   name: "&2My Custom Misc Upgrade"
+   lore: |
+     &7Gives you cool permissions
+   posx: x
+   posy: y
+ ...
+```
