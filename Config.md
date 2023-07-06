@@ -150,7 +150,7 @@ You can see how the function is [called](https://github.com/CryptoMorin/Kingdoms
 
 ___
 ### Boss Bars
-Boss bars are the progress bars that you usually see on the top of your screen when fighting [withers](https://minecraft.fandom.com/wiki/Wither) and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon).\
+Boss bars are the progress bars that you usually see on the top of your screen when fighting [withers](https://minecraft.fandom.com/wiki/Wither) and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_Dragon). You can test different values using the [/bossbar vanilla command](https://minecraft.fandom.com/wiki/Commands/bossbar).\
 You can see both of them in this image:
 
 ![BossBar](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0f/HealthBarComparison.png)
@@ -161,6 +161,10 @@ You can see both of them in this image:
   * `color` The color of the bar. You can find all the colors [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html).
   * `style` The style of the bar. Bars can be either a solid line just like the ones shown in the image above, or segmented with indicators that divide the bar with small vertical lines. You can find all the styles [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarStyle.html).
   * `flags` A list of cool visual side-effects. You can find all the flags [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarFlag.html).
+
+Styles:\
+![Solid](https://i.imgur.com/priRDh2.png)
+![Segmented](https://imgur.com/xO5WtnO.png)
 
 ___
 # Math
