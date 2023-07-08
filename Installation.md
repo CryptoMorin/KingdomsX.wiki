@@ -81,7 +81,7 @@ Also, the v7 support adds a few new flags called:
   * `kingdoms-friendly-fire` Whether PvP is enabled between everyone, despite their relationship (defaults to `deny`).
   * `kingdoms-damage-champion` Whether players can damage the champion in a region (defaults to `allow`).
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel. Also used for announcements such as invasions.
-* **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs.
+* **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs. No manual setup is necessary.
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets (ones who their owner's kingdom has `turret ceasefire` relationship attribute with the kingdom that the turret belongs to.)
 * **[MCPet](https://www.spigotmc.org/resources/97628/):** Same purpose as the pet plugin above.
 * **[Vault](https://www.spigotmc.org/resources/34315/):** For taxes and economy like Kingdoms and Nations bank. It's also used for some prices like claiming a land. Don't forget that you need to have an economy plugin (like Essentials) for this to work.
@@ -90,7 +90,7 @@ Also, the v7 support adds a few new flags called:
   * `territory`: Permissions only apply when players are in a certain territory. It can either be `wilderness` or one of the relationship names (`ally`, `enemy`, `truce`, `neutral` and `self`)
   * `hasKingdom`: Permissions only apply if the player has a kingdom.
 * **[BlueMap](https://www.spigotmc.org/resources/83557/)** - **[Dynmap](https://www.spigotmc.org/resources/274/) - [squaremap](https://github.com/jpenilla/squaremap) - [Pl3xMap](https://github.com/NeumimTo/Pl3xMap):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings. This exists as a separate [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) which you can download.
-* **[MythicMobs v4 & v5](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers.
+* **[MythicMobs v4 & v5](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers. Here's a [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#mythicmobs-champions) how to do it.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
 * **[Slimefun](https://github.com/Slimefun/Slimefun4):** Prevents the plugin items such as _Explosive Pickaxes_ from breaking turret and structure items. Due to how their system is designed, not all kingdoms options are compatible with them.
 * **[ProjectKorra](https://www.spigotmc.org/resources/2734/):** This is meant to be and was originally something that ProjectKorra devs had to add, but they couldn't maintain the plugin due to "constant changes to the API", so I accepted to make a built-in support. It prevents players from using _bendings_ in unfriendly lands.
