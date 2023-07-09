@@ -21,6 +21,7 @@ Most of the config options are explained in their config, however here we'll tak
 * Surprisingly one thing that some people don't know, is that you can use **Ctrl + F** to search for something in a file. This is useful for searching for config options or language entries. If you didn't know this, Google **Ctrl + Z** and **Ctrl + R** as well.
 * Most of the config options in the config that represent a time, support time suffixes. The default time suffix is seconds. Please also note that most of the cooldown options in the config are temporary, meaning that the timer will reset after server restarts. Some time suffixes:
   * You might see some config options that only support [ticks](https://minecraft.gamepedia.com/Tick). In Minecraft each second is **20 ticks**.
+  * `ms`, `millisec`, `millisecs`, `millisecond`, `milliseconds` (**Note:** Due to the tick-based nature of Minecraft, not all options use this accurately)
   * `s`, `sec`, `secs`, `second`, `seconds`
   * `m`, `min`, `mins`, `minutes`, `minutes`
   * `h`, `hr`, `hrs`, `hour`, `hours`
