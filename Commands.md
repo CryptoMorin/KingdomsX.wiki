@@ -769,6 +769,8 @@ Based on the situation, this command may take these actions if necessary:
 * Duplicated kings, unknown ranks, rank priority issues. Changing ranks.
 * Remove relationships.
 
+API wise, this command will not call any event for changing data.
+
 ___
 #### `/k admin forEach`
 **Syntax:** `/k admin forEach contextType=<"playersInKingdom" | "kingdomsInNation"> context=< kingdom name | nation name> command=<command> [condition=condition]`
