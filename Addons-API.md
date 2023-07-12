@@ -32,9 +32,17 @@ public final class MyDataCheckup extends CheckupHandler {
     static {
         CheckupHandler.addCheckupHandler(INSTANCE);        
     }
+
+    MyDataCheckup() {
+      // Another way to handle data which only works Kingdom, Nation and KingdomPlayer
+      // This is simply to prevent prevent looping the data again and just using the main root used by FSCK.
+      addPredefinedHandlers(Kingdom.class, kingdom -> {
+        if (something == null) ...
+      });
+    }
     
     @Override
-    public void handle(@NotNull CommandAdminFSCK.CheckupProcessor checkupProcessor) {
+    public void handle(@NotNull CheckupProcessor checkupProcessor) {
         for (Kingdom kingdom : checkupProcessor.getDataCenter().getKingdomManager().getLoadedData()) { // Everything is already loaded.
             if (something == null) {
                 checkupProcessor.addEntry(new StaticMessenger("{$c}Something is corrupted! %broken%"), settings -> {
