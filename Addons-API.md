@@ -44,7 +44,8 @@ public final class MyDataCheckup extends CheckupHandler {
     
     @Override
     public void handle(@NotNull CheckupProcessor checkupProcessor) {
-        for (Kingdom kingdom : checkupProcessor.getDataCenter().getKingdomManager().getLoadedData()) { // Everything is already loaded.
+        KingdomsDataCenter dataCenter = checkupProcessor.getDataCenter();
+        for (Kingdom kingdom : dataCenter.getKingdomManager().getLoadedData()) { // Everything is already loaded.
             if (something == null) {
                 checkupProcessor.addEntry(MSG, settings -> {
                     settings.raw("broken", something);
