@@ -158,6 +158,7 @@ Processor | Description
 `ClaimProcessor` | Used for claiming lands.
 `UnclaimProcessor` | Used for unclaiming lands.
 `BuildingProcessor` | Used for placing/breaking blocks.
+`InteractProcessor` | For use/interact.
 
 These processors implement `KingdomsProcessor`:
 * **process():** Processes the issue and sees if there's any issue.
