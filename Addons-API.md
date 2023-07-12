@@ -26,11 +26,11 @@ This is a completely optional component, but recommended to implement. Please re
 Additionally, you might want to implement a `ChunkEditingHandler` instead if you wish to perform operations on chunk block/entity data.
 
 ```java
-public final class MyDataCheckup extends CommandAdminFSCK.CheckupHandler {
+public final class MyDataCheckup extends CheckupHandler {
     private static final MyDataCheckup INSTANCE = new MyDataCheckup();
     
     static {
-        CommandAdminFSCK.addCheckupHandler(INSTANCE);        
+        CheckupHandler.addCheckupHandler(INSTANCE);        
     }
     
     @Override
