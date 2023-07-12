@@ -43,7 +43,9 @@ ___
 All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
 
 You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
-90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with [Nullability Annotations](https://www.jetbrains.com/help/idea/nullable-and-notnull-annotations.html).
+90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with [Nullability Annotations](https://www.jetbrains.com/help/idea/nullable-and-notnull-annotations.html) and JetBrains annotations to help programmers.
+
+Certain methods of some classes begin with the word `unsafe` which should not be used and are usually for allowing to modify collections or maps that are designed to not be directly modified or changing values while bypassing checks. These methods are for internal usage only and you should absolutely not even call them at all unless you know what you're doing.
 
 ___
 
