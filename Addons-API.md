@@ -28,6 +28,7 @@ Additionally, you might want to implement a `ChunkEditingHandler` instead if you
 ```java
 public final class MyDataCheckup extends CheckupHandler {
     private static final MyDataCheckup INSTANCE = new MyDataCheckup();
+    private static final Messenger MSG = new StaticMessenger("{$c}Something is corrupted! %broken%");
     
     static {
         CheckupHandler.addCheckupHandler(INSTANCE);        
@@ -45,7 +46,7 @@ public final class MyDataCheckup extends CheckupHandler {
     public void handle(@NotNull CheckupProcessor checkupProcessor) {
         for (Kingdom kingdom : checkupProcessor.getDataCenter().getKingdomManager().getLoadedData()) { // Everything is already loaded.
             if (something == null) {
-                checkupProcessor.addEntry(new StaticMessenger("{$c}Something is corrupted! %broken%"), settings -> {
+                checkupProcessor.addEntry(MSG, settings -> {
                     settings.raw("broken", something);
                 });
             }
