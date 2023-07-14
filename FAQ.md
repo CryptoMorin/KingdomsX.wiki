@@ -88,10 +88,10 @@ If you like an admin to bypass this, give them `kingdoms.creative.pickup` permis
 
 Make sure:
 * Your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
-* You're kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom)
+* Your kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom)
 * Turrets aren't disabled in that chunk by a Regulator structure.
 * You're not vanished, in God mode, creative mode, opped, in admin mode, invulnerable, etc.
-* If your kingdom is a pacifist, turrets placed will not shoot any players.
+* If your kingdom is pacifist, turrets placed in your kingdom will not shoot any players.
 * Turrets don't shoot pacifist players.
 * Some turrets such as healing, psionic and soldier only target players.
 * Turrets generally do not target animals, water mobs and NPCs.
