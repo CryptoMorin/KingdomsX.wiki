@@ -91,6 +91,10 @@ Make sure:
 * You're kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom)
 * Turrets aren't disabled in that chunk by a Regulator structure.
 * You're not vanished, in God mode, creative mode, opped, in admin mode, invulnerable, etc.
+* If your kingdom is a pacifist, turrets placed will not shoot any players.
+* Turrets don't shoot pacifist players.
+* Some turrets such as healing, psionic and soldier only target players.
+* Turrets generally do not target animals, water mobs and NPCs.
 * Plugins that disable other plugins per world of world management plugins are known to cause issues for turrets. Multiverse should work fine, but if you're experiencing these issues, you should first remove these plugins and test turrets without them to confirm.
 
 # Creating custom turrets
