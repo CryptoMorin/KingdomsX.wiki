@@ -22,11 +22,11 @@ custom-misc-upgrade: # The name here will be important later for permissions and
 
 2. Make a new permission group using [/lp creategroup kingdoms](https://luckperms.net/wiki/General-Commands#lp-creategroup-name-weight-displayname). This is where all kingdom related permissions will be defined. It's mostly for organization purposes.
 
-3. We need to install [ExtraContexts](https://github.com/LuckPerms/ExtraContexts) official LuckPerms addon to work with PlaceholderAPI oriented contexts.
+3. We need to install [ExtraContexts](https://github.com/LuckPerms/ExtraContexts) official LuckPerms addon to work with [PlaceholderAPI](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders)-oriented contexts.
 
 4. Enable placeholder API support in [ExtraContexts config.yml](https://github.com/LuckPerms/ExtraContexts/blob/f554d7170ff9c94bf0d12fa64713f4071f0d0437/src/main/resources/config.yml#L45-L47) and add the a new placeholder for the misc upgrade:
 ```yml
-placeholderapi: false
+placeholderapi: true
 placeholderapi-placeholders:
   allowflight: "%player_allow_flight%"
   customMiscUpgrade: "%kingdoms_kingdom_upgrade:level type=misc, of=CUSTOM_MISC_UPGRADE%"
