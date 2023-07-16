@@ -88,14 +88,15 @@ If you like an admin to bypass this, give them `kingdoms.creative.pickup` permis
 
 Make sure:
 * Your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
-* Your kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom)
+* Your kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom) Or the opposite for friendly turrets such as healing turrets.
 * Turrets aren't disabled in that chunk by a Regulator structure.
-* You're not vanished, in God mode, creative mode, opped, in admin mode, invulnerable, etc.
+* You're not vanished, in God mode, creative mode, opped, in admin mode, invulnerable, etc. (Yes, even healing turrets are affected by them)
 * If your kingdom is pacifist, turrets placed in your kingdom will not shoot any players.
 * Turrets don't shoot pacifist players.
 * Some turrets such as healing, psionic and soldier only target players.
 * Turrets generally do not target animals, water mobs and NPCs.
 * Plugins that disable other plugins per world of world management plugins are known to cause issues for turrets. Multiverse should work fine, but if you're experiencing these issues, you should first remove these plugins and test turrets without them to confirm.
+* If they all look fine, do `/k admin debug toggle` to enable debug more. Then look at the turret that isn't working with your mouse and do `/k admin debug turret`. You'll now begin to see messages which you can send to the developers to diagnose the issue.
 
 # Creating custom turrets
 Kingdoms comes with several powerful turrets by default, but also allows server owners to create their own custom ones. All the turret configuration files are located in the `Turrets` folder.
