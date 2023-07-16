@@ -96,7 +96,7 @@ Make sure:
 * Some turrets such as healing, psionic and soldier only target players.
 * Turrets generally do not target animals, water mobs and NPCs.
 * Plugins that disable other plugins per world of world management plugins are known to cause issues for turrets. Multiverse should work fine, but if you're experiencing these issues, you should first remove these plugins and test turrets without them to confirm.
-* If they all look fine, do `/k admin debug toggle` to enable debug more. Then look at the turret that isn't working with your mouse and do `/k admin debug turret`. You'll now begin to see messages which you can send to the developers to diagnose the issue.
+* If they all look fine, do `/k admin debug toggle` to enable debug mode. Then look at the turret that isn't working with your mouse and do `/k admin debug turret`. You'll now begin to see messages which you can send to the developers to diagnose the issue.
 
 # Creating custom turrets
 Kingdoms comes with several powerful turrets by default, but also allows server owners to create their own custom ones. All the turret configuration files are located in the `Turrets` folder.
