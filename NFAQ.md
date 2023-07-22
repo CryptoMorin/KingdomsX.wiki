@@ -45,7 +45,7 @@ We only added 3 of them, because the max level is 3. If you want more levels, go
 6. Make the default group inherit our newly created group: `/lp group default parent add kingdoms`\
 This will allow all permissions to automatically use this group no matter what. Now, you might be asking, doesn't this give them the permissions right away whether they have the upgrade or not, or even in a kingdom at all? No, it doesn't because we used contextual permissions which is basically a way of saying "you only have this permission if a certain condition is met" and those conditions being our contexts.
 
-If your higher groups (donators ranks, mod, admin, etc) don't inherit the `default` group for some reasons, you also have to add them to these groups too.
+If your higher groups (donator ranks, mod, admin, etc) don't inherit the `default` group for some reasons, you also have to add them to these groups too.
 
 7. Finally we can verify that it works: `/lp user <player> permission check kingdoms.misc.custom.1`
 
@@ -58,8 +58,7 @@ Just adding it to the `misc-upgrade.yml` is not enough, we need to manually open
 
 The GUI's layout is designed to look nice with the default amount of upgrades. So if you want to add it, you should reposition all options.
 ```yml
-optionis:
- ...
+options:
  custom-misc-upgrade: # We just reused the same name as it is
    name: "&2My Custom Misc Upgrade"
    material: DIAMOND_BLOCK
@@ -67,7 +66,6 @@ optionis:
      &7Gives you cool permissions
    posx: x
    posy: y
- ...
 ```
 
 **9. Bonus Step:** Upgrade Trees & Commands
