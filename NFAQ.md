@@ -68,6 +68,8 @@ options:
    posy: y
 ```
 
+Also to translate the name shown in chat for `%upgrade%` placeholder, you can add it to your language file `upgrades -> misc -> custom-misc-upgrade -> name`
+
 **9. Bonus Step:** Upgrade Trees & Commands
 
 You can make another upgrade to be only enabled if a certain condition is met, this works for all upgrades as well. Let's say we only want someone to upgrade this permission if they upgraded `max members` to the maximum level and they have at least 10 members.
