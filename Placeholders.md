@@ -2,18 +2,15 @@ First let's answer what is a `placeholder` exactly since the official [Placehold
 
 The word `placeholder` is a simple English word, however I'll try to explain it in Minecraft context specifically. A placeholder is simply a text that gets replaced by another text in a message.
 
-For example, in this message `My kingdom's name is %kingdoms_kingdom_name%.` the placeholder `%kingdoms_kingdom_name%` gets replaced by the name of the player's kingdom. It's like variable `x` in math that gets replaced by a number. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to, and the message usually (**but not always**) _belongs to_ the person who receives that message.
+For example, in this message `My kingdom's name is %kingdoms_name%.` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. It's like variable `x` in math that gets replaced by a number. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to, and the message usually (**but not always**) _belongs to_ the person who receives that message.
 
 If we wanted a more technical definition of a placeholder, in its core placeholders are made out of at least 3 main components.\
 **Format:** `%<identifier>_<name>%`
 * A placeholder is always surrounded by two [percent signs](https://en.wikipedia.org/wiki/Percent_sign). Anything between these percent signs including the percent signs themselves will be replaced by something else.
 * The `identifier` which is a name to group a list of placeholders together to prevent conflicts. The identifier is always similar to the plugin name. For this plugin, KingdomsX, it's `kingdoms`
-* The `name` of the placeholder which is separated by an underscore from the identifier. In our previous example, it was `kingdom_name` (There's also a `%kingdoms_nation_name%` for the nation name of course!)
-
-Sometimes placeholder names are longer than just one word, like `%kingdoms_nation_kingdoms%` which are separated by underscores.\
-Almost all plugins that you use separate names with an underscore too.
-
-Note that the only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example, kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions, etc which I explained further into the wiki.
+* The `name` of the placeholder which is separated by an underscore from the identifier. In our previous example, it was `name` 
+  * Sometimes placeholder names are longer than just one word, like `%kingdoms_nation_name%` which are separated by underscores. Almost all plugins that you use separate names with an underscore too.
+  * The only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example, kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions, etc which I explained further into the wiki.
 
 **What do placeholders do?**\
 Almost 99% percent of the time placeholders only replace text with no side effects, but rarely they'll also have side effects.\
