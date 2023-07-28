@@ -768,6 +768,7 @@ Based on the situation, this command may take these actions if necessary:
 * Change the king/capital of a kingdom/nation as a result of the previous actions.
 * Duplicated kings, unknown ranks, rank priority issues. Changing ranks.
 * Remove relationships.
+* Removes disabled kingdom upgrades and increases upgrade levels that are lower than the default.
 
 API wise, this command will not call any event for changing data.
 
