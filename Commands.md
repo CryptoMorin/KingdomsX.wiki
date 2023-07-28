@@ -744,12 +744,14 @@ ___
 Install, uninstall or update an [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons).
 
 ___
-#### `/k admin fsck`
-**Syntax:** `/k admin fsck ["chunkOperations" | "fix"]`
+#### `/k admin FSCK`
+**Syntax:** `/k admin FSCK ["chunkOperations" | "fix"]`
 * `chunkOperations`: When used, chunk operations are performed. What chunk operation means is anything that requires loading the chunks. This includes checking if the block for turrets/structures or signs for protected blocks are present. Since these operations load chunks, they consume a lot of CPU and RAM. However, it's completely asynchronous if you're using Paper.
-* "fix": By default this command doesn't change any data. It just reports you what needs to be changed. By using this argument the plugin will actually try and change/remove data.
+* `fix`: By default this command doesn't change any data. It just reports you what needs to be changed. By using this argument the plugin will actually try and change/remove data.
 
 Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' [CHKDSK](https://en.wikipedia.org/wiki/CHKDSK) which stands for _check disk_. They are also magical commands that fix your hard drive issues. While it cannot fix all your issues, it certainly can fix a lot of them.
+
+Note that the argument can be mixed: `/k admin FSCK chunkOperations fix`
 
 > :warning: $\textcolor{orange}{\textbf{Important}}$\
 > You should definitely take a **backup** from kingdom data files, specially if you're using a world management plugin such as **Multiverse** as they don't load worlds properly sometimes and it can lead to the plugin deleting lands that are not corrupted. Although you're safe if you don't use the **fix** argument, once that argument is used, it'll change or remove things that were not reported before in very rare cases.
