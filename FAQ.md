@@ -87,6 +87,7 @@ If you like an admin to bypass this, give them `kingdoms.creative.pickup` permis
 # Why aren't my turrets shooting?
 
 Make sure:
+* It takes up to 1 minute after the server is fully loaded for turrets to load.
 * Your turrets have enough ammo. You can buy ammo for your turret by right-clicking them and pressing the ammo button.
 * Your kingdom isn't friendly with the kingdom that the turret belongs to (more specifically, it shouldn't have a `TURRET_CEASEFIRE` attribute with your kingdom) Or the opposite for friendly turrets such as healing turrets.
 * Turrets aren't disabled in that chunk by a Regulator structure.
