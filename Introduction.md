@@ -136,7 +136,11 @@ This is a tree showing how the overall tax collection process works. Note that t
 [//]: # "24/1/2022 Crypto Morin: https://i.imgur.com/nNxf7IH.png"
 ![Kingdoms Taxes](https://i.imgur.com/nNxf7IH.png)
 
+<details> 
+  <summary>IRS</summary>
+
 We're required by the [IRS](https://en.wikipedia.org/wiki/Internal_Revenue_Service) (at a gun point to my dog's head) to inform you that this is not an accurate portrayal of how taxes work in real life. Please visit this *"extremely helpful"* article at [www.usa.gov](https://www.usa.gov/file-taxes) for more information if you'd not like to end up in **/k jail**. God bless America.
+</details>
 
 # Terminology
 ### Players
