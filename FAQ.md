@@ -9,6 +9,7 @@
 * [Creating custom turrets](#creating-custom-turrets)
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
 * [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points)
+* [Ranged Global Channel](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#ranged-global-channel)
 * [Duplicated Chat](#duplicated-chat)
 * [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
@@ -120,6 +121,25 @@ In order for a turret to be refilled, there are a few conditions:
 
 # Extractors aren't producing any resource points
 Check if they have enough fuel.
+
+# Ranged Global Channel
+
+If you want `/k c g` global channel to be `/k c r` by default, you can easily do that by copying ranged channel configuration into the global one.\
+The ranged channel uses a special [recipient condition](https://github.com/CryptoMorin/KingdomsX/blob/791223ea68e73b994052013ee8dffc2adf4a3279/core/src/main/resources/chat.yml#L83). Global channel doesn't have any condition, anyone can see (be a recipient of) this channel. You can simply copy this condition to the [global config](https://github.com/CryptoMorin/KingdomsX/blob/791223ea68e73b994052013ee8dffc2adf4a3279/core/src/main/resources/chat.yml#L18-L34), so it'd look something like:
+
+```yml
+  global: # this is the channel's ID
+    recipients-condition: "kingdoms_is_spy || (0 <= distance <= 50)"
+    color: '&f'
+
+    # The rest of the config...
+```
+
+As you can see above, by default, the range is 50 blocks, you can change that number.
+
+You might also want to delete `/k c r` entirely now. You can do that by deleting [this entire section](https://github.com/CryptoMorin/KingdomsX/blob/791223ea68e73b994052013ee8dffc2adf4a3279/core/src/main/resources/chat.yml#L82-L94).
+
+Finally you should `/k reload` to apply the changes.
 
 # Duplicated Chat
 This either means that you have another chat plugin installed, you're getting an error in your console, or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
