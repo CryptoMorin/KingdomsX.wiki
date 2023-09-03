@@ -6,7 +6,7 @@ You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threa
 
 ### Before Reporting
 Before reporting bugs, let's make sure about a few things.
-* You're using Java 8 or 11 (16 for 1.17+). Any Java version above Java 8 should work, but not necessarily.
+* You're using Java 8 or 11 (16 for Minecraft 1.17+). Any Java version above Java 8 should work, but not necessarily.
 * Make sure you're not in [Admin Mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) or have [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) (or op) that can bypass specific limits.
 * You're using the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version.
 * Make sure you're using the latest dev-build which is accessible in the discord server. The version on the Spigot is also the latest dev-build most of the times. This might cause other [instability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#stability) issues.
