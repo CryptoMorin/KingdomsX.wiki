@@ -75,8 +75,7 @@ So if you're planning to remove Kingdoms, be prepared to reset your world and pl
 The plugin is not compatible with ANY *mods* at all.\
 Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
-* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallows claiming in regions by default. Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. The only difference between v6 and v7 support is that v7 support is extremely more optimized (from kingdoms plugin side) than v6
-Also, the v7 support adds a few new flags called:
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallows claiming in regions by default. Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. Doesn't disable `/k fly` if the player enters a region that allows flight using [WorldGuard Extra Flags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/). Supports both WorldGuard v6 and v7.
   * `kingdoms-claimable` Whether anyone can claim in a region (defaults to `deny`).
   * `kingdoms-friendly-fire` Whether PvP is enabled between everyone, despite their relationship (defaults to `deny`).
   * `kingdoms-damage-champion` Whether players can damage the champion in a region (defaults to `allow`).
