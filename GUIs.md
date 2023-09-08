@@ -47,7 +47,7 @@ alias GUIInteractionType: for Text
   TAKE_ONLY # The player can only take the item that was put by the GUI from this slot.
 
 # The position(s) of the item.
-slot:   Number  ; 0 - 53
+slot:   Number  ; 0 - 53 # See https://i.imgur.com/gK9plGo.png
 slots: [Number] ; 0 - 53 # When this option is used, the same item will be placed in multiple slots.
 posx:   Number  ; 1 - 9
 posy:   Number  ; 1 - 6
