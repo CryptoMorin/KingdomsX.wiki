@@ -6,7 +6,6 @@
 * [How do I change the language?](#how-do-i-change-the-language)
 * [Why players can't pickup turret and structure items?](#why-players-cant-pickup-turret-and-structure-items)
 * [Why aren't my turrets shooting?](#why-arent-my-turrets-shooting)
-* [Creating custom turrets](#creating-custom-turrets)
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
 * [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points)
 * [Ranged Global Channel](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#ranged-global-channel)
@@ -99,19 +98,6 @@ Make sure:
 * Turrets generally do not target animals, water mobs and NPCs.
 * Plugins that disable other plugins per world of world management plugins are known to cause issues for turrets. Multiverse should work fine, but if you're experiencing these issues, you should first remove these plugins and test turrets without them to confirm.
 * If they all look fine, do `/k admin debug toggle` to enable debug mode. Then look at the turret that isn't working with your mouse and do `/k admin debug turret`. You'll now begin to see messages which you can send to the developers to diagnose the issue.
-
-# Creating custom turrets
-Kingdoms comes with several powerful turrets by default, but also allows server owners to create their own custom ones. All the turret configuration files are located in the `Turrets` folder.
-
-**The basic workflow for creating a new turret is as follows:**
-1. Begin by creating a new YML file for your turret in the `Turrets` folder.
-2. Copy the configuration of one of the existing turrets (from `arrow.yml` for example) and paste it into your new one.
-3. Modify the settings to make your new turret unique.
-4. Make your turret available for purchase in the Nexus by adding it to the GUI in `guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`. Simply copy one of the purchase buttons for other turrets and use it for your new one. Make sure that the button is named the same as in step 1 (without the .yml part; see example for [arrow](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/turrets.yml#L6) turret), and don't forget to change the `posx` and `posy` so it doesn't overlap existing items.
-5. In `guis` -> `<lang>` -> `turrets` create a new YML file that is named exactly the same as in step 1. This will be the GUI shown when you right-click the turret after it's been placed, containing upgrade, ammo and buttons for other options.
-6. Copy one of the guis of existing turret (eg. `arrow.yml`) and paste it into your new file. Configure it to your liking.
-
-Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#making-custom-turrets) section for a more detailed explanation and an example custom turret that you can use for your server.
 
 # Regulator structures don't refill turret ammo automatically
 In order for a turret to be refilled, there are a few conditions:
