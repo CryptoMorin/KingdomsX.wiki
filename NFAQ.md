@@ -3,9 +3,23 @@
 But we're here to answer them anyways.
 
 ### Table of Contents
+* [Creating custom turrets](#creating-custom-turrets)
 * [Making custom misc upgrades](#making-custom-misc-upgrades)
 
 ___
+
+# Creating custom turrets
+Kingdoms comes with several powerful turrets by default, but also allows server owners to create their own custom ones. All the turret configuration files are located in the `Turrets` folder.
+
+**The basic workflow for creating a new turret is as follows:**
+1. Begin by creating a new YML file for your turret in the `Turrets` folder.
+2. Copy the configuration of one of the existing turrets (from `arrow.yml` for example) and paste it into your new one.
+3. Modify the settings to make your new turret unique.
+4. Make your turret available for purchase in the Nexus by adding it to the GUI in `guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`. Simply copy one of the purchase buttons for other turrets and use it for your new one. Make sure that the button is named the same as in step 1 (without the .yml part; see example for [arrow](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/turrets.yml#L6) turret), and don't forget to change the `posx` and `posy` so it doesn't overlap existing items.
+5. In `guis` -> `<lang>` -> `turrets` create a new YML file that is named exactly the same as in step 1. This will be the GUI shown when you right-click the turret after it's been placed, containing upgrade, ammo and buttons for other options.
+6. Copy one of the guis of existing turret (eg. `arrow.yml`) and paste it into your new file. Configure it to your liking.
+
+Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#making-custom-turrets) section for a more detailed explanation and an example custom turret that you can use for your server.
 
 # Making custom misc upgrades
 
