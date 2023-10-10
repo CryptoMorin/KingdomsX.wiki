@@ -60,7 +60,7 @@ Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 
 # Supported server versions by the plugin
 The plugin is compatible with Minecraft 1.9+ versions, up to the latest version that is mentioned on the Spigot page, but only for the latest server version of that minor update. As of now, the following server versions are supported:
 
-**Release** | **Latest supported**
+**Release** | **Supported version**
 :---: | :---:
 **1.20** | 1.20.2
 **1.19** | 1.19.4
