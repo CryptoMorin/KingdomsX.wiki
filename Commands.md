@@ -338,6 +338,7 @@ Things that prevent kingdom flight from being disabled:
 * When you are in creative or spectator mode.
 * When the nearby enemies are in creative or spectator mode.
 * If you're op or have one of the kingdom flight bypass [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#other-permissions).
+* Going from your land to a WorldGuard region that allows flying using ExtraWorldGuardFlags plugin.
 
 Your flight will not be disabled instantly by default, you'll be given a few seconds before returning and if you fail to do this or do this but instantly go again, your flight will be disabled.
 
