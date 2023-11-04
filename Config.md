@@ -182,6 +182,9 @@ ___
   * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
   * Some options rarely support equations for time formats. In these equations you can represent the time by surrounding it with square brackets. E.g. `lvl * [1 day]`
   * **Special Functions:**
+    * **time()** Gets the current time in milliseconds (since [unix epoch](https://en.wikipedia.org/wiki/Unix_time)).
+    * **max(a, b, c, ...)** Returns the greatest number from all the given arguments.
+    * **min(a, b, c, ...)** Returns the smallest number from all the given arguments.
     * **random(min, max)** Get a random decimal number between the given minimum and the maximum numbers.
     * **randInt(min, max)** Get a random integer number between the given minimum and the maximum numbers.
     * **whatPercentOf(x, y)** Finds X is What % of Y which is equivalent to `(x / y) * 100`
@@ -189,6 +192,8 @@ ___
     * **naturalSum(n)** Calculates the [natural sum](https://en.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF) from 1 to the given number.
     * **reverse(n)** Returns the value obtained by reversing the order of the bits in the two's complement binary representation of the specified number.
     * **reverseBytes(n)** Returns the value obtained by reversing the order of the bytes in the two's complement representation of the specified number.
+    * **hash(n)** Returns the hashcode of the argument.
+    * **identityHash(n)** Returns the identity hashcode of the argument.
     * Conditional functions:
       * **eq(var1, var2, var3, var4)** Gives `var3` if `var1` is _equal to_ `var2`, otherwise it'll give `var4`
       * **ne(var1, var2, var3, var4)** Gives `var3` if `var1` is _not equal to_ `var2`, otherwise it'll give `var4`
