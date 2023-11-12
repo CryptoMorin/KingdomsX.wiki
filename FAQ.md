@@ -295,6 +295,7 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 
 /rg flag safezone pvp deny
 /rg flag safezone build deny
+/rg flag safezone kingdoms-claimable deny # Don't allow claiming in these zones.
 /rg flag warzone pvp allow   # override flag
 # You may want to add more flags, but add it to the safezone.
 ```
