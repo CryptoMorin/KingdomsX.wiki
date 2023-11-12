@@ -745,6 +745,10 @@ ___
 Install, uninstall or update an [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons).
 
 ___
+#### `/k admin migrate database`
+Will change the database type of the plugin safely. It will not touch the existing data inside `data` folder unless necessary, however it will create a backup inside Kingdoms folder if migrating from a JSON/YAML database and delete the database folders because of file extension conflicts. This command will not do anything to unrelated data such as Chunk Snapshots that have their own data formats.
+
+___
 #### `/k admin FSCK`
 **Syntax:** `/k admin FSCK ["chunkOperations" | "fix"]`
 * `chunkOperations`: When used, chunk operations are performed. What chunk operation means is anything that requires loading the chunks. This includes checking if the block for turrets/structures or signs for protected blocks are present. Since these operations load chunks, they consume a lot of CPU and RAM. However, it's completely asynchronous if you're using Paper.
@@ -757,7 +761,7 @@ Note that the argument can be mixed: `/k admin FSCK chunkOperations fix`
 > :warning: $\textcolor{orange}{\textbf{Important}}$\
 > You should definitely take a **backup** from kingdom data files, specially if you're using a world management plugin such as **Multiverse** as they don't load worlds properly sometimes and it can lead to the plugin deleting lands that are not corrupted. Although you're safe if you don't use the **fix** argument, once that argument is used, it'll change or remove things that were not reported before in very rare cases.
 
-This command first loads all your data. Including all nation, kingdom, land, player, mails, etc data and then performs checkup operations on them. For this reason, it's definitely recommended to restart the server after the operation is finished to prevent [memory hog](https://www.ldoceonline.com/dictionary/memory-hog). This is only an issue with huge servers, small servers won't be affected.
+This command first loads all your data. Including all nation, kingdom, land, player, mails, etc data and then performs checkup operations on them. For this reason, it's definitely recommended to restart the server after the operation is finished to prevent [memory hog](https://www.ldoceonline.com/dictionary/memory-hog). This is only an issue with huge servers, small servers won't be affected. However this also makes subsequent execution of the command perform faster.
 
 Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add their own checks to fix possible issues with their own data. If you're a developer and want to do this, check [Addons API](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers) page.
 
