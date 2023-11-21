@@ -417,7 +417,7 @@ Make sure:
 
 # Network issues with language packs & addons
 
-Your internet connection might be restricted for where your server is located. Very few countries block `www.github.com` (this website where you're reading this right now), such as China's stupid ass [Great Wall](https://en.wikipedia.org/wiki/Great_Firewall). You might want to use a "legal VPN" for your server or just switch server locations entirely to solve this issue, but that's not always possible. There are also other issues such as being on a shared hosting and if by pure chance you end up in a node that multiple people use Kingdoms plugin, and they're all downloading language packs too, in which case your server's IP will be blocked by GitHub for a short period of time.
+Your internet connection might be restricted for where your server is located. Very few countries block `www.github.com` (this website where you're reading this right now), such as China's [Great Wall](https://en.wikipedia.org/wiki/Great_Firewall). You might want to use a "legal VPN" for your server or just switch server locations entirely to solve this issue, but that's not always possible. There are also other issues such as being on a shared hosting and if by pure chance you end up in a node that multiple people use Kingdoms plugin, and they're all downloading language packs too, in which case your server's IP will be blocked by GitHub for a short period of time.
 There's a manual process which you can install language packs & addons, but you'd still need to have access to `www.github.com` in order to download the files!
 
 #### Addons
