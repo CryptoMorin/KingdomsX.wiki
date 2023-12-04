@@ -36,7 +36,7 @@ public final class MyDataCheckup extends CheckupHandler {
 
     MyDataCheckup() {
       // Another way to handle data which only works for Kingdom, Nation, KingdomPlayer, Land and Mail.
-      // This is simply to prevent prevent looping the data again and just using the main root used by FSCK.
+      // This is simply to prevent looping the data again and using the main loop used by the default FSCK.
       addPredefinedHandlers(Kingdom.class, kingdom -> {
         if (something == null) ...
       });
