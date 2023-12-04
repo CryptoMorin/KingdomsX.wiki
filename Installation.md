@@ -110,7 +110,7 @@ Only compatible with the latest version of the plugins mentioned below (except W
 * **[SurvivalTop](https://www.spigotmc.org/resources/96737/):** A wealth calculation plugin which considers player, lands and kingdom information.
 * **[SlimeGlue](https://github.com/Xzavier0722/SlimeGlue):** SlimeGlue is a [Slimefun](https://github.com/Slimefun/Slimefun4) addon which target to improve the compatibility with other plugins. This was the old compatibility addon, newer versions of Kingdoms already have built-in Slimefun support.
 * **[BossShopPro](https://www.spigotmc.org/resources/104824/):** Adds support for purchasing items with resource points.
-* **[Dungeons](https://modrinth.com/plugin/dungeons)** Doesn't generate dungeons in kingdom claims.
+* **[Dungeons](https://modrinth.com/plugin/dungeons):** Doesn't generate dungeons in kingdom claims.
 
 Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
