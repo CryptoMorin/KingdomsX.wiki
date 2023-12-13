@@ -62,7 +62,7 @@ The plugin is compatible with Minecraft 1.9+ versions, up to the latest version 
 
 **Release** | **Supported version**
 :---: | :---:
-**1.20** | 1.20.2
+**1.20** | 1.20.4
 **1.19** | 1.19.4
 **1.18** | 1.18.2
 **1.17** | 1.17.1
