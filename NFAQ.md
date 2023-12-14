@@ -5,6 +5,7 @@ But we're here to answer them anyways.
 ### Table of Contents
 * [Creating custom turrets](#creating-custom-turrets)
 * [Making custom misc upgrades](#making-custom-misc-upgrades)
+* [Version History](#version-history)
 
 ___
 
@@ -99,3 +100,13 @@ custom-misc-upgrade:
 ```
 
 Here the keys are conditions and the values are paths to the entry to the error message to send to that player and prevent them from upgrading it if that condition is met. These entries are not defined by default and it can be any entry. You have to add them to your language files like en.yml
+
+# Version History
+
+This is for archive purposes only.
+
+**Minecraft Version** | **Latest Plugin Version**
+:---: | :---:
+**1.20.1** | 1.16.14.1.1
+**1.20.2** | 1.16.18
+**1.20.4** | 1.16.18
