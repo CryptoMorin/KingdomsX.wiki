@@ -47,7 +47,7 @@ But this is not always the case.
 The only downside of this feature is that **it does not keep the comments that you added yourself** because it simply doesn't know whether the comments you added yourself were removed as a result of being obsolete from the previous version or if you wanted to keep it here.
 
 This system will not change GUIs at all, because GUIs are completely customizable. The plugin can't know whether a new option that was added in a new update was removed by you manually or not. Or whether an existing option was changed by you manually or not.\
-Default and up to date GUI configs can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/guis/en). You should make your own changes where necessary.
+Default and up to date GUI configs can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/guis). You should make your own changes where necessary.
 
 This also has a config migration system where various tasks are performed on different configs depending on your last updated version. For technical reasons, if you should know, not having a `globals.yml` file will make the plugin consider your Kingdoms setup as a "fresh" setup and will not perform any config migration tasks. Sometimes config migrations can be as extreme as deleting an entire config file or as simple as relocating an option or setting it back to its default value.
 
