@@ -457,15 +457,16 @@ Invite codes are physical produced invitation papers that any player can use to 
 #### `/k merge`
 **Syntax:** /k merge _<kingdom>_
 
-Requests the specified kingdom to have your kingdom merged with them. It's important to note that the kingdom that requested the merge first will get **merged into the other** kingdom and not the other way around. When your kingdom gets merged to another kingdom, all their members, lands, resource points and bank money will be transferred. Your upgrade levels will be transferred only if they're higher than the other kingdom's upgrade levels.
+Requests the specified kingdom to have your kingdom merged with them. It's important to note that the kingdom that requested the merge first will get **merged into the other** kingdom and not the other way around. When your kingdom gets merged to another kingdom, all your members, lands, resource points and bank money will be transferred to the other kingdom. Your upgrade levels will be transferred only if they're higher than the other kingdom's upgrade levels.
 
+If there are issues while merging on either side, you'll be warned. These issues are usually related to limits, such as member limit, land limit, etc.
 
 
 ___
 ## Admins
 
 #### `/k reload`
-Reloads the plugin completely. Please read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading) as well.
+Reloads the plugin completely, including configs, GUIs and language files. Some options will not be updated properly with this command and require a full server restart. Please read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading) as well.
 
 ___
 #### `/k updates`
