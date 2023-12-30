@@ -54,6 +54,8 @@ Here we used a complicated [functional placeholder](https://github.com/CryptoMor
 * `/lp group kingdoms permission set kingdoms.misc.custom.2 true customMiscUpgrade=2`
 * `/lp group kingdoms permission set kingdoms.misc.custom.3 true customMiscUpgrade=3`
 
+![image](https://github.com/CryptoMorin/KingdomsX/assets/25098093/fc5a4903-6149-4769-819a-1e712914ba6d)
+
 Here we chose `kingdoms.misc.custom.x`, but really, it could be any permission! `customMiscUpgrade` is the context which relies on a single integer.\
 We only added 3 of them, because the max level is 3. If you want more levels, go back to step 1 and change the `max-level` option.
 
@@ -61,6 +63,8 @@ We only added 3 of them, because the max level is 3. If you want more levels, go
 This will allow all permissions to automatically use this group no matter what. Now, you might be asking, doesn't this give them the permissions right away whether they have the upgrade or not, or even in a kingdom at all? No, it doesn't because we used contextual permissions which is basically a way of saying "you only have this permission if a certain condition is met" and those conditions being our contexts, i.e. `customMiscUpgrade=x`
 
 If your higher groups (donator ranks, mod, admin, etc) don't inherit the `default` group for some reasons, you also have to add them to these groups too.
+
+![image](https://github.com/CryptoMorin/KingdomsX/assets/25098093/7986f745-e140-4f37-ba4c-4a81b90585bb)
 
 7. Finally we can verify that it works: `/lp user <player> permission check kingdoms.misc.custom.1`
 
