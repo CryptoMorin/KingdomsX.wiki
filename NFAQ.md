@@ -5,6 +5,7 @@ But we're here to answer them anyways.
 ### Table of Contents
 * [Creating custom turrets](#creating-custom-turrets)
 * [Making custom misc upgrades](#making-custom-misc-upgrades)
+* [Database Issues](#database-issues)
 * [Version History](#version-history)
 
 ___
