@@ -3,7 +3,7 @@ Anyone with basic Java knowledge can use the API.\
 The API will definitely change if needed without hesitation, so some plugins might break after API updates.
 
 ### Getting Started
-Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`\
+Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 
 The version specified in this page is considered to be the most up to date version with the latest API version that's guaranteed to be on Maven. Other newer versions are 90% not going to be available.
 
@@ -478,14 +478,15 @@ So as a simple example, to save an int to a kingdom, you can use the following:
 private static final META_NS = new Namespace("MyPlugin", "LEVEL");
 
 Kingdom kingdom = ...;
-kingdom.getMetadata().put(META_NS, new StandardKingdomMetadata(10));
+KingdomMetadataHandler metaInt = new StandardKingdomMetadataHandler(META_NS);
+kingdom.getMetadata().put(metaInt, new StandardKingdomMetadata(10));
 
 // Retrieve the value:
-KingdomMetadata data = kingdom.getMetadata().get(META_NS);
-int lvl = data.asInt();
+StandardKingdomMetadata data = (StandardKingdomMetadata) kingdom.getMetadata().get(META_NS);
+int lvl = data.asInt(); // If the data types don't match, an error will be thrown.
 ```
 
-A full example of registering a functioning metadata and using it can be found [here](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/data/WarPoints.kt).
+A full example of registering a functioning metadata and using it can be found [here](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/data/WarPoints.kt) which uses advanced metadata handlers instead of the simple standard handler.
 
 ___
 <br>
