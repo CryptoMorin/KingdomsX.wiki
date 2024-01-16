@@ -487,6 +487,7 @@ int lvl = data.asInt(); // If the data types don't match, an error will be throw
 ```
 
 A full example of registering a functioning metadata and using it can be found [here](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/data/WarPoints.kt) which uses advanced metadata handlers instead of the simple standard handler.
+Don't forget to call `signalDisable()` after registering a custom metadata handler. This is not needed for the standard metadata handler.
 
 ___
 <br>
@@ -709,7 +710,7 @@ From previous examples:
 | RelationAttribute | `new Namespace("PluginName", "SHOOT")` | `PluginName:shoot` | [relations.yml](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/relations.yml#L82-L92) |
 | AuditLog | `new Namespace("PluginName", "LAND_CHANGE")` | `PluginName:land-change` | [logs.yml GUI](https://github.com/CryptoMorin/KingdomsX/blob/fae73be8c0912575e4d1374e61a7b163c226884b/core/src/main/resources/guis/en/structures/nexus/logs.yml#L7) |
 
-**Note:** If you registered a namespace'd value to the plugin, make sure that you call `Kingdoms.get().signalFullSave()` on your `onDisable()`.
+**Note:** If you registered a custom namespace'd value to the plugin, make sure that you call `Kingdoms.get().signalFullSave()` on your `onDisable()` or if you're using an addon, you can simply call `signalDisable()` from the class that implemented the Addon interface.
 
 ___
 <br>
