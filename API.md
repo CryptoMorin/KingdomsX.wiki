@@ -165,6 +165,27 @@ These processors implement `KingdomsProcessor`:
 * **getIssue():** If there is an issue. This is a `Messenger`, but should not be used directly. You should use `sendIssue()` instead as Messengers themselves rely on variables for inside the messages. sendIssue() will take care of those variables which was saved during `process()`.
 * **finalizeProcess():** Should be called only if **isSucessful()** is true. This is when there is no issue with performing an action, but certain things have to be changed based on the plugin configuration. Such as [build charges](https://github.com/CryptoMorin/KingdomsX/blob/8254cb37d5e05a231f4e931a04cd8d1d7a2d4384/core/src/main/resources/claims.yml#L174-L191) or [claiming costs](https://github.com/CryptoMorin/KingdomsX/blob/8254cb37d5e05a231f4e931a04cd8d1d7a2d4384/core/src/main/resources/claims.yml#L215-L217).
 
+E.g. Modifying the `ClaimProcessor`. There are variety of methods that you can override, in this example we used `initialChecks`. In kingdoms processor, when a messenger is returned, it indicates an issue and the message is sent to the player that performed the action if any.
+```java
+public final class CustomClaimProcessor extends ClaimProcessor {
+    public static void register() { // Call this on your onEnable()
+        ClaimProcessor.setBuilder(CustomClaimProcessor::new);
+    }
+
+    protected CustomClaimProcessor(SimpleChunkLocation chunk, KingdomPlayer kp, Kingdom kingdom) {
+        super(chunk, kp, kingdom);
+    }
+
+    @Override
+    protected Messenger initialChecks() {
+        if (kingdom.getMembers().size() > 100) {
+            return new StaticMessenger("&cKingdoms with more than 100 members cannot claim lands.");
+        }
+        return null; // There are no issues.
+    }
+}
+```
+
 There are some unstandard/undocumented processors that differ in how they work:
 
 Processor | Description
