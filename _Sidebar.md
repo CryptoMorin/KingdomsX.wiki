@@ -3,9 +3,12 @@
 * [Installation](https://github.com/CryptoMorin/KingdomsX/wiki/Installation)
   * [Setup](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#setup)
   * [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
-  * [Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
 * [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ)
 * [NFAQ](https://github.com/CryptoMorin/KingdomsX/wiki/NFAQ)
+
+* [Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
+  * [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
+  * [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties)
 
 # Basics
 * [Introduction](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction)
@@ -23,7 +26,6 @@
 
 # Advanced
 * [Protection Signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection-Signs)
-* [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
 * [Mails](https://github.com/CryptoMorin/KingdomsX/wiki/Mails)
 * [Mechanics](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics)
   * [Invasion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Invasion)
