@@ -5,7 +5,6 @@
   * [Compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility)
 * [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ)
 * [NFAQ](https://github.com/CryptoMorin/KingdomsX/wiki/NFAQ)
-
 * [Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
   * [Outposts](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts)
   * [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties)
