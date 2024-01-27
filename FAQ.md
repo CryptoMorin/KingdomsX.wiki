@@ -9,6 +9,7 @@
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
 * [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points)
 * [Ranged Global Channel](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#ranged-global-channel)
+* [Essentials/CMI Nickname in chat](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ/essentialscmi-nickname-in-chat)
 * [Duplicated Chat](#duplicated-chat)
 * [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
@@ -62,7 +63,8 @@ The plugin is compatible with Minecraft 1.9+ versions, up to the latest version 
 
 The latest Kingdoms version supports the following Minecraft versions: 1.20.4, 1.20.2, 1.20.1, 1.19.4, 1.18.2, 1.17.1, 1.16.5, 1.14.4, 1.13.2, 1.12.2, 1.11.2, 1.10.2 and 1.9.4. Support is only provided for the latest plugin version, we can't continue to provide support for outdated versions.
 
-Note that some plugin features might only work on the latest released Minecraft version. Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#system-requirements) section for more plugin installation information.
+> [!NOTE] 
+> Some plugin features might only work on the latest released Minecraft version. Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#system-requirements) section for more plugin installation information.
 
 # Source Code
 
@@ -128,6 +130,12 @@ You might also want to delete `/k c r` entirely now. You can do that by deleting
 
 Finally you should `/k reload` to apply the changes.
 
+# Essentials/CMI Nickname in chat
+
+In order to make Essentials or CMI custom nicknames work for kingdoms chat you'd have to:
+- In Essentials' config.yml make sure that both `change-displayname` and `add-prefix-suffix` options are enabled. Restart the server or do `/ess reload`
+- Replace all `%displayname%` with `%pure-displayname%` in Kingdoms' [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/chat.yml)
+
 # Duplicated Chat
 This either means that you have another chat plugin installed, you're getting an error in your console, or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
 
@@ -146,7 +154,7 @@ If you've decided to use another chat plugin, you might also want to play around
 Kingdoms will automatically send messages to DiscordSRV since the default chat handler cannot handle complex features such as hover messages and it hides private kingdom chats.
 
 
-> ⚠️ $\textcolor{orange}{\textbf{Important}}$\
+> [!IMPORTANT]
 > For some unknown reasons, this feature doesn't work for some people. We still don't know why.\
 Before anything, please make sure you didn't change anything in `chat.yml` and you're not getting any errors in your console.
 
@@ -337,7 +345,9 @@ The behavior is mainly affected by your text editor. It can range from double re
 For example, Vim and Sublime are known to cause duplicate saves, but the plugin tries to ignore these duplicates.
 
 To disable automatic file reloads, open your `config.yml`, find the `automatic-config-reloads` option and set it to `false`.\
-Note that a server restart is required in order to make the option work.
+
+> [!NOTE]
+> A server restart is required in order to make the option work.
 
 # I disabled mob spawning in the Regulator but mobs still spawn?
 
@@ -469,7 +479,8 @@ Before disabling invasions as a whole, take a look at the alternative invading m
 
 4. Some [misc-upgrades are invasion related](https://github.com/CryptoMorin/KingdomsX/blob/8a0e375cdde0486e8a45fa56a2c0898d992269f0/core/src/main/resources/guis/structures/nexus/misc-upgrades.yml#L125-L146), so you should remove the option to prevent players from upgrading them.
 
-> **Note:** For the GUI options above, you can additionally reposition the options to make them look better in the GUI and make sure they're [synced across all languages' GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs#synchronizing-guis).
+> [!NOTE]
+> For the GUI options above, you can additionally reposition the options to make them look better in the GUI and make sure they're [synced across all languages' GUIs](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs#synchronizing-guis).
 
 # What are conditional variables?
 
@@ -523,8 +534,9 @@ strength-comparison: |
   (kingdoms_claims - kingdoms_other_claims > 50)
 ```
 
-Note that all of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong" or "too weak", depending on the context.\
-If you want to disable this mechanic, simply set `strength-comparison: false`.
+> [!NOTE]
+> All of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong" or "too weak", depending on the context.\
+> If you want to disable this mechanic, simply set `strength-comparison: false`.
 
 # Named entity died console spam
 
@@ -548,8 +560,9 @@ If you're having issues connecting to your SQL database (MySQL, MariaDB or Postr
 * Changing the default connection settings, specially the timeout settings might cause these issues.
 * For some other issues you can also visit [LuckPerms SQL errors](https://luckperms.net/wiki/Storage-system-errors) page.
 
-Note that this only applies to external SQL databases. Meaning SQLite and H2 don't have these issues.\
-You could also try using [MySQL Workbench](https://www.mysql.com/products/workbench/) (for MySQL and MariaDB) or [pgAdmin](https://www.pgadmin.org/) (for PostreSQL) which are advanced interactive tools that help you connect to your database so you can make sure it's not a server or plugin issue.
+> [!NOTE]
+> This only applies to external SQL databases. Meaning SQLite and H2 don't have these issues.\
+> You could also try using [MySQL Workbench](https://www.mysql.com/products/workbench/) (for MySQL and MariaDB) or [pgAdmin](https://www.pgadmin.org/) (for PostreSQL) which are advanced interactive tools that help you connect to your database so you can make sure it's not a server or plugin issue.
 
 # Top kingdoms placeholders
 
