@@ -13,7 +13,7 @@ If we wanted a more technical definition of a placeholder, in its core placehold
   * The only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example, kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions, etc which I explained further into the wiki.
 
 > [!NOTE]
-> Certain placeholders don't have underscored separated namespacing, these placeholders are technically valid by **PlaceholderAPI** technical definitions but are pretty much discouraged. Kingdoms currently doesn't support these kinds of placeholders.
+> Certain placeholders don't have underscored separated namespacing, these placeholders are technically valid by **PlaceholderAPI** technical definitions but are pretty much discouraged, and there are only a few of them (4 or 5 of them published). Kingdoms currently doesn't support these kinds of placeholders.
 
 **What do placeholders do?**\
 Almost 99% percent of the time placeholders only replace text with no side effects, but rarely they'll also have side effects.\
