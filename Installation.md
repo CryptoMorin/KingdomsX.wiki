@@ -1,6 +1,7 @@
 Installing the plugin is quite easy. It's the same as any other plugin. Simply just put the downloaded file inside your `plugins` folder. Your plugins folder should be in the same folder where your server JAR file and other files like `eula.txt`, `ops.json`, `bukkit.yml`, `logs` and etc are. If you don't see the folder or any of those files, run the server once and it should generate the files.
 
-If you put the plugin's file while the server is running, you need to restart the server for it to become enabled. Force enabling the plugin with PlugMan or any other plugin loader will cause issues.
+> [!NOTE]
+> If you put the plugin's file while the server is running, you need to restart the server for it to become enabled. Force enabling the plugin with PlugMan or any other plugin loader will cause issues.
 
 ### System Requirements
 
@@ -40,7 +41,10 @@ You can delete the files, but if you're going to do that, delete all of them. Th
 You can move these files when you're moving kingdoms folder, they'll continue to work correctly.
 
 ### Reloading
-<ins>**NEVER use /reload command or PlugMan**</ins>\
+
+> [!CAUTION]
+> <ins>**NEVER use /reload command or PlugMan**</ins> with KingdomsX installed.
+
 For 90% of the changes in the configs, you do not need to do anything. Yes, you heard that right. The plugin will automatically reload the specific file that you made changes too.\
 However some complicated changes might need a plugin reload ([/k reload](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-reload)) or even a server restart.\
 Almost 99% of the features can be reloaded properly using **/k reload** command.\
@@ -48,9 +52,11 @@ Please note that the automatic reload performance is much better than the comman
 These automatic reloads can take up to **5 seconds** until it detects the changes.\
 If an option requires a restart to change, it's commented above them.
 
-For the reasons above, kingdoms will disable **/reload** and any **PlugMan** command that tries to interfere with kingdoms plugin permanently and you cannot disable this restriction.
+> [!IMPORTANT]
+> For the reasons above, kingdoms will disable **/reload** and any **PlugMan** command that tries to interfere with kingdoms plugin permanently and you cannot disable this restriction.
 
-Note that automatic updates are generally unreliable on Linux machines due to how Java implemented it. I cannot fix this, but you can disable this feature in the config if you're experiencing abnormal behaviors, but it should work properly on Windows. 
+> [!NOTE]
+> Note that automatic updates are generally unreliable on Linux machines due to how Java implemented it. I cannot fix this, but you can disable this feature in the config if you're experiencing abnormal behaviors, but it should work properly on Windows. 
 On Linux its behavior can range from double reloads, no reloads or even infinite reloads.\
 Also, this behavior is affected by your text editor, whether you're on Windows or Linux. For example, Vim and Sublime are known to cause duplicate, saves, but the plugin tries to ignore these duplicates.
 
@@ -72,8 +78,11 @@ So if you're planning to remove Kingdoms, be prepared to reset your world and pl
 <br>
 
 ### Compatibility
-The plugin is not compatible with ANY *mods* at all.\
-Only compatible with the latest version of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
+
+> [!CAUTION]
+> The plugin is not compatible with ANY *mods* at all.
+
+Only compatible with the <ins>latest version</ins> of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
 * **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallows claiming in regions by default. Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. Doesn't disable `/k fly` if the player enters a region that allows flight using [WorldGuard Extra Flags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/). Supports both WorldGuard v6 and v7.
   * `kingdoms-claimable` Whether anyone can claim in a region (defaults to `deny`).
@@ -112,7 +121,8 @@ Only compatible with the latest version of the plugins mentioned below (except W
 * **[BossShopPro](https://www.spigotmc.org/resources/104824/):** Adds support for purchasing items with resource points.
 * **[Dungeons](https://modrinth.com/plugin/dungeons):** Doesn't generate dungeons in kingdom claims.
 
-Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
+> [!IMPORTANT] 
+> Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
 
 I'm not responsible for any kind of bugs caused by incompatibility with other plugins. I might fix some of them.
 
