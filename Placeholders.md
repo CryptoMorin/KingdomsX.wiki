@@ -34,7 +34,7 @@ If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, t
 
 <br>
 
-> :warning: $\textcolor{orange}{\textbf{Important}}$\
+> [!IMPORTANT] 
 > Always remember that if a placeholder is displayed correctly when used in [/papi parse me <placeholder>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parse) command (e.g. `/papi parse me My kingdom is %kingdoms_kingdom_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder (unless you're using it within KingdomsX itself). This usually means that you didn't install the placeholder package for the placeholder you're trying to use, or the plugin that you're using placeholders in doesn't support PlaceholderAPI plugin, or the plugin doesn't properly handle placeholders with advanced syntax.
 
 Other useful commands for debugging placeholders are:
