@@ -251,8 +251,9 @@ By default, you can't PvP with your own kingdom members and allies due to [relat
 What this command does is only allow you to PvP these players that you normally can't.\
 If you don't have a kingdom, it'll only have effect when a kingdom set their PvP relation attribute for Naturals to false.
 
-**Note:** Both players need to have this enabled for it work. That basically means you can PvP anyone that has this enabled.\
-**Note:** This does not allow PvP if another plugin prevents it. For example, it does not work if WorldGuard's PvP flag is denied.
+> [!NOTE]
+> Both players need to have this enabled for it work. That basically means you can PvP anyone that has this enabled.\
+> This does not allow PvP if another plugin prevents it. For example, it does not work if WorldGuard's PvP flag is denied.
 
 ___
 #### `/k top`
@@ -586,7 +587,8 @@ ___
 #### `/k admin hologram`
 **Syntax:** `/k admin hologram <radius>`
 
-**Note:** This command is useless as of `v1.15.3` since the holograms are "fake". Even if you get duplicated holograms, it can be fixed with a simple relog or in worst case it's a simple bug that needs to be fixed. This command will not work on fake holograms.
+> [!NOTE]  
+> This command is useless as of `v1.15.3` since the holograms are "fake". Even if you get duplicated holograms, it can be fixed with a simple relog or in worst case it's a simple bug that needs to be fixed. This command will not work on fake holograms.
 
 Remove bugged structure and turret holograms for any reason (such as force stops and server crashes) in a given radius.
 This won't affect normal [armor stands](https://minecraft.fandom.com/wiki/Armor_Stand) or holograms that are not **markers** (you don't really need to understand what a marker hologram is, but it might remove non-kingdoms related holograms by other plugins when used near them.)\
@@ -757,16 +759,17 @@ ___
 
 Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' [CHKDSK](https://en.wikipedia.org/wiki/CHKDSK) which stands for _check disk_. They are also magical commands that fix your hard drive issues. While it cannot fix all your issues, it certainly can fix a lot of them.
 
-Note that the argument can be mixed: `/k admin FSCK chunkOperations fix`
+> [!NOTE] 
+> Note that the argument can be mixed: `/k admin FSCK chunkOperations fix`
 
-> :warning: $\textcolor{orange}{\textbf{Important}}$\
+> [!WARNING]
 > You should definitely take a **backup** from kingdom data files, specially if you're using a world management plugin such as **Multiverse** as they don't load worlds properly sometimes and it can lead to the plugin deleting lands that are not corrupted. Although you're safe if you don't use the **fix** argument, once that argument is used, it'll change or remove things that were not reported before in very rare cases.
 
 This command first loads all your data. Including all nation, kingdom, land, player, mails, etc data and then performs checkup operations on them. For this reason, it's definitely recommended to restart the server after the operation is finished to prevent [memory hog](https://www.ldoceonline.com/dictionary/memory-hog). This is only an issue with huge servers, small servers won't be affected. However this also makes subsequent execution of the command perform faster.
 
 Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add their own checks to fix possible issues with their own data. If you're a developer and want to do this, check [Addons API](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers) page.
 
-> ℹ️ $\textcolor{SkyBlue}{\textbf{Note}}$\
+> [!NOTE]  
 > If the server got stuck performing certain operations (in which you'll receive a console warning) and there has been no update messages regarding any operations finishing, you should stop the server normally with **/stop** these are usually harmless issues. Also, in rare cases, it's recommended to do the command multiple times until all issues are fixed, since fixing some issues can cause other issues (which is normal), but can be fixed by repeating the command.
 
 Based on the situation, this command may take these actions if necessary:
