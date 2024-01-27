@@ -12,6 +12,9 @@ If we wanted a more technical definition of a placeholder, in its core placehold
   * Sometimes placeholder names are longer than just one word, like `%kingdoms_nation_name%` which are separated by underscores. Almost all plugins that you use separate names with an underscore too.
   * The only thing all placeholders have in common are these 3 things. Plugins can do whatever they want with the `name` part. For example, kingdoms has a lot of syntactic features such as placeholder formats, modifiers, functions, etc which I explained further into the wiki.
 
+> [!NOTE]
+> Certain placeholders don't have underscored separated namespacing, these placeholders are technically valid by **PlaceholderAPI** technical definitions but are pretty much discouraged. Kingdoms currently doesn't support these kinds of placeholders.
+
 **What do placeholders do?**\
 Almost 99% percent of the time placeholders only replace text with no side effects, but rarely they'll also have side effects.\
 Technically placeholders can do things ranging from replacing a simple text to crashing your system.
@@ -35,7 +38,8 @@ If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, t
 <br>
 
 > [!IMPORTANT] 
-> Always remember that if a placeholder is displayed correctly when used in [/papi parse me <placeholder>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parse) command (e.g. `/papi parse me My kingdom is %kingdoms_kingdom_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder (unless you're using it within KingdomsX itself). This usually means that you didn't install the placeholder package for the placeholder you're trying to use, or the plugin that you're using placeholders in doesn't support PlaceholderAPI plugin, or the plugin doesn't properly handle placeholders with advanced syntax.
+> Always remember that if a placeholder is displayed correctly when used in [/papi parse me <placeholder>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parse) command (e.g. `/papi parse me My kingdom is %kingdoms_kingdom_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder (unless you're using it within KingdomsX itself). This usually means that you didn't install the placeholder package for the placeholder you're trying to use, or the plugin that you're using placeholders in doesn't support PlaceholderAPI plugin, or the plugin doesn't properly handle placeholders with advanced syntax.\
+> The only exception is the badly formatted placeholders mentioned above.
 
 Other useful commands for debugging placeholders are:
 * [/papi parserel \<player1\> \<player2\> \<message\>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parserel)
