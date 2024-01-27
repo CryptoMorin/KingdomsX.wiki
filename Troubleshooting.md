@@ -106,7 +106,10 @@ Some of these issues include:
 * Data being changed manually in an attempt to fix an error to cause even more issues.
 * Deleting certain settings that the existing data relies on. For example deleting a [turret style config file](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/Turrets) while there are some turrets with that same style placed around the world.
 
-Some of these issues can be avoided in case of a system failure if you use a proper [database method](https://github.com/CryptoMorin/KingdomsX/blob/b7feed6dd539a58a2be515215d2011c85bf5b0a3/core/src/main/resources/config.yml#L162-L186) like `H2` (which is the default), but older versions of the plugin only had JSON, which couldn't properly deal with these issues.
+> [!TIP]
+> Some of these issues can be avoided in case of a system failure if you use a proper [database method](https://github.com/CryptoMorin/KingdomsX/blob/b7feed6dd539a58a2be515215d2011c85bf5b0a3/core/src/main/resources/config.yml#L162-L186) like `H2` (which is the default), but older versions of the plugin only had JSON, which couldn't properly deal with these issues.
 
-While the plugin attempts to fix _some_ of these issues automatically as it encounters them, it's better to fix them as soon as possible as they can cause other issues later on.\
+> [!IMPORTANT]
+> While the plugin attempts to fix _some_ of these issues automatically as it encounters them, it's better to fix them manually as soon as possible as they can cause other issues later on.
+
 In order to fix these issues, a magical command was added called [/k admin fsck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-fsck).
