@@ -795,5 +795,8 @@ ___
 * `condition`: Optional condition to check for each entry and execute the command only if the condition is met for each entry.
 
 Examples:
-* Give `kingdoms.permission` permission to all players in a kingdom: `"/k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command=\"CONSOLE:lp user %player% permission unset kingdoms.permission\""`
-* Give 10 resource points to all kingdoms in a nation if the kingdom has more than 10 members: `"/k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command=\"CONSOLE:k admin rp %kingdoms_kingdom_name% add 10\"" condition="kingdoms_members > 10"`
+* Give `kingdoms.permission` permission to all players in a kingdom: `"/k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command="CONSOLE:lp user %player% permission unset kingdoms.permission"`
+* Give 10 resource points to all kingdoms in a nation if the kingdom has more than 10 members: `"/k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command="CONSOLE:k admin rp %kingdoms_kingdom_name% add 10" condition="kingdoms_members > 10"`
+
+> [!NOTE]
+> In the examples above, the context used is a placeholder, which only works if a player executed the command, but wouldn't work if console did since the placeholder refers to the person who sent the command, you could just use a kingdom/nation name instead in console.
