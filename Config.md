@@ -1,8 +1,10 @@
 Plugin configuration files are split into separate files to organize options. All the config files are [automatically reloaded](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading).\
 Config files are not translatable but the language file and all the GUIs are.\
 Kingdoms configs aren't completely [YAML](https://yaml.org/) compliant, for more info, refer to [YAML](#yaml) section.\
-All the configs except GUIs (due to the reasons specified in the following link) support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater). When the auto updater is disabled, the plugin tries to use the default value.\
 For information specific to language files, refer to [Languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
+
+> [!TIP]
+> All the configs including language files except GUIs, support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater). However this feature is disabled by default. When the auto updater is disabled, the plugin tries to use the default value.
 
 Most of the config options are explained in their config, however here we'll take a look at some basic and advanced features that Kingdoms plugin allows you to use for the config options.
 * Most numeric options can be disabled by setting their value to 0 (or lower) unless specified otherwise. This disables any side effects that the option might have (such as sending messages)
@@ -299,6 +301,7 @@ Logical Operator Symbol | Description
 
 Condition options support placeholders of course, but just like math equations, you have to omit the `%`s when writing them.
 
+#### Permission Conditions
 All conditional options also support a special placeholder that checks whether the player has a permission. The format is `perm_<permission>` where `<permission>` is the same as the permission text that you use in permission plugins, but instead of being separated by dots, they're separated by underscores. E.g. `kingdoms.command.show` would be `perm_kingdoms_command_show` and just like all the other placeholders in condition options, this one doesn't need to be surrounded by `%`s either.
 
 ___
@@ -312,7 +315,8 @@ There are various formats to use hex colors. We'll go through them all. Note tha
 The format to do this is `&#<hex>` the `<hex>` is a hex 6-character code for RGB colors. You can pick one from [here](https://htmlcolorcodes.com/)\
 **Example:** `&2The &#6bffa5quick {#754646}&lbrown {#c82}&ofox {#255, 0, 0}&mjumped {#Navy}&nover &r&#531b52the &#62231alazy &#404040&kdog`
 
-This plugin also offers backwards compatible hex colors with pre-1.16 version. It has a simple built-in system which tries to find the closest color to the given hex color. The result is almost always accurate. This feature works everywhere in Kingdoms plugin that colors are supported.
+> [!TIP]
+> This plugin also offers backwards compatible hex colors with pre-1.16 version. It has a simple built-in system which tries to find the closest color to the given hex color. The result is almost always accurate. This feature works everywhere in Kingdoms plugin that colors are supported.
 
 ___
 ### Item Matchers
