@@ -9,7 +9,7 @@
 * [Regulator structures don't refill turret ammo automatically](#regulator-structures-dont-refill-turret-ammo-automatically)
 * [Extractors aren't producing any resource points](#extractors-arent-producing-any-resource-points)
 * [Ranged Global Channel](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#ranged-global-channel)
-* [Essentials/CMI Nickname in chat](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ/essentialscmi-nickname-in-chat)
+* [Essentials/CMI Nickname in chat](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#essentialscmi-nickname-in-chat)
 * [Duplicated Chat](#duplicated-chat)
 * [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
