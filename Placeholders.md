@@ -41,9 +41,11 @@ If you've seen placeholders like `%player%`, `%amount%` `%max_amount%` before, t
 > Always remember that if a placeholder is displayed correctly when used in [/papi parse me <placeholder>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parse) command (e.g. `/papi parse me My kingdom is %kingdoms_kingdom_name%`) then that means the plugin that you're trying to use the placeholder in has issues, not the plugin that owns the placeholder (unless you're using it within KingdomsX itself). This usually means that you didn't install the placeholder package for the placeholder you're trying to use, or the plugin that you're using placeholders in doesn't support PlaceholderAPI plugin, or the plugin doesn't properly handle placeholders with advanced syntax.\
 > The only exception is the badly formatted placeholders mentioned above.
 
-Other useful commands for debugging placeholders are:
-* [/papi parserel \<player1\> \<player2\> \<message\>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parserel)
-* [/k admin test \<message\>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-test)
+> [!TIP]
+> Useful commands for debugging placeholders:
+> * [/papi parse me \<message\>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parse)
+> * [/papi parserel \<player1\> \<player2\> \<message\>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parserel)
+> * [/k admin test \<message\>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-test)
 
 <br>
 
