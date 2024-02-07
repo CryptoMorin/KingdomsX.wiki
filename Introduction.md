@@ -17,7 +17,7 @@ Basically a [chunk](https://minecraft.fandom.com/wiki/Chunk) is a land. Lands ca
 There are other advanced claiming commands that make this process way easier. The easiest way is to claim chunks from the map [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map)
 
 > [!TIP] 
-> You might come across the term `claim` somewhere. This simply refers to a land that is claimed (i.e. It's owned by a kingdom). Not all lands are claimed. A land is technically any chunk that contains any sort of kingdom data.
+> You might come across the term `claim` somewhere. This simply refers to a land that is claimed (i.e. It's owned by a kingdom). Not all lands are claimed. A land is technically any chunk that contains any sort of KingdomsX plugin data (unclaimed lands can still contain things like turrets, sturcture, protected blocks, etc in some cases).
 
 Players may get more claims in different ways, these are controlled by some factors from a config option.
 * **5** claims for each **members**
