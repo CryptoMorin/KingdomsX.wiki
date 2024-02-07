@@ -19,7 +19,7 @@ There are other advanced claiming commands that make this process way easier. Th
 > [!TIP] 
 > You might come across the term `claim` somewhere. This simply refers to a land that is claimed (i.e. It's owned by a kingdom). Not all lands are claimed. A land is technically any chunk that contains any sort of KingdomsX plugin data (unclaimed lands can still contain things like turrets, sturctures, protected blocks, etc in some cases).
 
-Players may get more claims in different ways, these are controlled by some factors from a config option.
+Players may get more claims in different ways, these are controlled by [many different factors](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-can-i-change-max-claims-a-kingdom-can-have):
 * **5** claims for each **members**
 * If your kingdom is in a nation, **5** claims for each **kingdom** in the nation.
 * Max claims misc upgrade.
