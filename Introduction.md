@@ -12,12 +12,12 @@ Kingdom name and lore options can be modified in config.yml **kingdom-name** and
 # Land
 <img lazy align="right" alt="Chunk Whole View" src="https://github.com/CryptoMorin/KingdomsX/assets/25098093/f53a287a-9e18-454d-9bea-8e10f046a13e.jpg" width="120" height="600">
 
-Basically a [chunk](https://minecraft.fandom.com/wiki/Chunk) is a land. Lands can be claimed by kingdoms to protect their chests, place turrets and structures. You can claim a land using the [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) command.
+Basically a [chunk](https://minecraft.fandom.com/wiki/Chunk) is a land. Lands can be claimed by kingdoms to protect their chests, place [turrets](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Turrets) and [structures](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Structures). You can claim a land using the [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) command.
 
 There are other advanced claiming commands that make this process way easier. The easiest way is to claim chunks from the map [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map)
 
 > [!TIP] 
-> You might come across the term `claim` somewhere. This simply refers to a land that is claimed (i.e. It's owned by a kingdom). Not all lands are claimed. A land is technically any chunk that contains any sort of KingdomsX plugin data (unclaimed lands can still contain things like turrets, sturcture, protected blocks, etc in some cases).
+> You might come across the term `claim` somewhere. This simply refers to a land that is claimed (i.e. It's owned by a kingdom). Not all lands are claimed. A land is technically any chunk that contains any sort of KingdomsX plugin data (unclaimed lands can still contain things like turrets, sturctures, protected blocks, etc in some cases).
 
 Players may get more claims in different ways, these are controlled by some factors from a config option.
 * **5** claims for each **members**
