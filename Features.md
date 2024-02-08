@@ -159,10 +159,12 @@ Kingdoms suggestions are added to the plugin in a specific order. Most suggestio
 Once there are no bug reports (even minor bugs, unless they're extremely insignificant like a simple grammar issue) left for at least **a week**, the **feature update cycle** will be started. During this cycle, all suggestions will be implemented which usually takes up to _a month_.
 
 > [!CAUTION]
-> During feature cycles, <ins>no bugs will be fixed</ins> (**even major ones**) until the first alpha/beta version is out. This is why there is a long delay for bug reports before feature cycles start. All users are warned in the discord server about when feature cycles start.
+> During feature cycles, <ins>no bugs will be fixed</ins> (**even major ones**) until the first alpha/beta version is out. No bugs will be fixed at all for the latest stable version. This is why there is a long delay for bug reports before feature cycles start. All users are warned in the discord server about when feature cycles start.
 
 Bugs are mostly fixed weekly outside of feature cycles unless they're major bugs (in which case a hotfix is usually released).\
-For the general stability of the plugin versions refer to [stability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#Stability) section.
+
+> [!CAUTION]
+> For the stability of alpha/beta versions refer to [stability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#Stability) section.
 
 # Disadvantages
 
