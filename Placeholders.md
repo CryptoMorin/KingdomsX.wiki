@@ -1,8 +1,27 @@
+## Definition
+
 First let's answer what is a `placeholder` exactly since the official [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) plugin doesn't even have a technical definition for it. What does it mean?
 
 The word `placeholder` is a simple English word, however I'll try to explain it in Minecraft context specifically. A placeholder is simply a text that gets replaced by another text in a message.
 
 For example, in this message `My kingdom's name is %kingdoms_name%.` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. It's like variable `x` in math that gets replaced by a number. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to, and the message usually (**but not always**) _belongs to_ the person who receives that message.
+
+## Context
+
+Placeholders work based on the **context** that they're used in. This is what determines what the value of the placeholder should be. PlaceholderAPI plugin generally works on player-based context, that means it shows values of placeholders based on which player that placeholder should be evaluated from. In most cases, like mentioned above, the context of the placeholder is the player who views the message, but not always. It can be any player.
+
+For example a simple `%kingdoms_kingdom_name%` placeholder can be different if used for different players (if they're in different kingdoms). You can test this using the [/papi parse \<player\> \<message\>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parse) command.
+
+> [!TIP]
+> Used the special keyword `me` for `<player>` argument is an easy way to evaluate the placeholder as yourself when using the command. This of course means that this won't work in the console. `/papi parse me <message>`
+
+E.g.
+* `/papi parse me My kingdom's name is %kingdoms_kingdom_name%.` -> "My kingdom's name is Apothicas."
+* `/papi parse pog_fucker69 pog_fucker69 kingdom's name is %kingdoms_kingdom_name%.` -> "pog_fucker69 kingdom's name is Ballers."
+
+More advanced plugins such as Kingdoms offer different types of contexts within the plugin itself (not via PlaceholderAPI because it only supports player context) such as a kingdom or a nation as a context. Depending on the type of context used, it can give you information about more placeholders.
+
+## Technical Information
 
 If we wanted a more technical definition of a placeholder, in its core placeholders are made out of at least 3 main components.\
 **Format:** `%<identifier>_<name>%`
