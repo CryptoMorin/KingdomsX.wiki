@@ -60,6 +60,8 @@ During the time you wait for timings to gather information, the best thing you c
 Note that the only part of the plugin that is known to be laggy is turrets. The rest of the plugin is completely optimized using the latest techniques (unless it's a bug) If you increased your turret limit per land or changed their settings in Turrets folder unreasonably, I cannot help.\
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
 
+<img lazy align="right" alt="Chunk Whole View" src="https://github.com/CryptoMorin/KingdomsX/assets/25098093/19cf3bec-2466-4906-9d71-3421e3149845">
+
 > [!TIP]
 > **Lag Spikes:** This is a term that is used when your MSPT [95%ile](https://en.wikipedia.org/wiki/Percentile) is around an acceptable value (under **50ms**), but your **max MSTP** is significantly higher (e.g. 100+ even as high as 3000) these are lags that occur from time to time that last for a short amount of time; hence the word spike; which is still noticeable to players, but for a very short amount of time. To track these kinds of spikes, you only need to monitor tasks that take longer than average. You can configure spark to do this by using [/spark tickmonitor --threshold-tick \<milliseconds\>](https://spark.lucko.me/docs/Command-Usage#spark-tickmonitor) command where **<milliseconds>** should be set to a value higher than 100.
 
