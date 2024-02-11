@@ -61,6 +61,9 @@ Note that the only part of the plugin that is known to be laggy is turrets. The 
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
 
 > [!TIP]
+> **Lag Spikes:** This is a term that is used when your MSPT [95%ile](https://en.wikipedia.org/wiki/Percentile) is around an acceptable value (under **50ms**), but your **max MSTP** is significantly higher (e.g. 100+ even as high as 3000) these are lags that occur from time to time that last for a short amount of time; hence the word spike; which is still noticeable to players, but for a very short amount of time. To track these kinds of spikes, you only need to monitor tasks that take longer than average. You can configure spark to do this by using [/spark tickmonitor --threshold-tick <milliseconds>](https://spark.lucko.me/docs/Command-Usage#spark-tickmonitor) command where **<milliseconds>** should be set to a value higher than 100.
+
+> [!TIP]
 > [flags.sh](https://flags.sh/) website has nothing to do with all this, but it's a nice Aikar's flags generator.
 
 ### Reproduction Steps
