@@ -68,6 +68,73 @@ public final class OutpostAddon extends JavaPlugin implements Addon {
 You can register new configs like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/PeaceTreatyConfig.java) and optionally register them for file watchers like [this](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L82-L89).\
 If you want to complete your config suite, you can optionally add new config validators for config schemas if you have any new data like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/CustomConfigValidators.java).
 
+### Commands
+
+You can register `/k custom` with the following code:
+```java
+public class MyAddonCustomCommand extends KingdomsCommand {
+    public MyAddonCustomCommand() {
+        super("custom");
+    }
+
+    @Override
+    public CommandResult execute(CommandContext context) {
+        if (context.assertPlayer()) return; // The command must be executed by a player.
+        if (context.requireArgs(1)) return; // The command requires at least 1 argument.
+        // ...
+        return CommandResult.SUCCESS;
+    }
+
+    @Override
+    public @NonNull List<String> tabComplete(@NonNull CommandTabContext context) {
+        return context.tabCompete("oneOption", "anotherOption");
+    }
+}
+```
+
+> [!IMPORTANT]
+> Don't forget to register your custom command when both enabling your addon and reloading it. Just creating
+> an instance of the class is enough to register it.
+> ```java
+> @Override
+> public void onEnable() {
+>    new MyAddonCustomCommand();
+> }
+> 
+> @Override
+> public void onLoad() {
+>    new MyAddonCustomCommand();
+> }
+> ```
+
+
+#### Registering parent commands:
+
+Now let's see how we can register `/k custom create`
+
+> [!NOTE]
+> The execute and tab completion methods are hidden here to but they must be implemented.
+> However, for parent commands like `/k custom` you don't need to implement these methods
+> as the plugin will automatically generate help pages and tab completion for sub-commands automatically.
+> But you still need to provide implementation sub-commands that are not grouping commands such as `/k custom create`
+
+```java
+public class MyAddonCustomCommandCreate extends KingdomsCommand {
+    public MyAddonCustomCommandCreate(KingdomsParentCommand parent) {
+        super("create", parent);
+    }
+}
+public class MyAddonCustomParentCommand extends KingdomsParentCommand {
+    public MyAddonCustomParentCommand() {
+        super("custom");
+        if (isDisabled()) return; // Prevent registering sub-commands if the parent command is disabled in config.
+        new MyAddonCustomCommandCreate(this);
+    }
+}
+```
+
+Now all you need to do is to `new MyAddonCustomParentCommand()` and it'll automatically register sub-commands.
+
 ### Languages
 
 Do you want to use Kingdom's language parser model for parsing placeholders and other advanced coloring and formatting features? You can use `Messenger` classes. The most basic way to send a kingdom-parsed message would be the following:
@@ -82,8 +149,8 @@ This is cool and all, but if you would like to make these messages translatable 
 
 ```java
 public enum CustomAddonLang implements DefinedMessenger {
-    COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Shows the available outpost commands.", 1, 2, 3),
-    CUSTOMADDON_BLAH_BLAH("{$e}Could not find {$es}%outpost% {$e}outpost.", 1, 2)
+    COMMAND_CUSTOMADDON_CREATE_BLAH("{$sCreates blah.", 1, 2, 3),
+    CUSTOMADDON_BLAH_BLAH("{$e}Blah {$es}Blah?", 1, 2)
     ;
 
     private final LanguageEntry languageEntry;
@@ -119,7 +186,8 @@ Now you can use them like `CustomAddonLang.CUSTOMADDON_BLAH_BLAH.sendMessage(pla
 > ```
 
 
-One important feature here is the numbers after the enum values. These are grouping values for defining the path of these messages inside the language files (e.g. en.yml)\
+The first parameter represents the English default value which is used if a translation (even the en.yml English file) doesn't have a value for this language entry.\
+The numbers at the end are grouping values for defining the path of these messages inside the language files (e.g. en.yml)\
 The numbers are refer to the position of the **nth** underscore `_` in the enum's name. 
 
 * If the position of an underscore is specified at the end, the next word is considered as a nested YAML entry.
@@ -128,7 +196,7 @@ The numbers are refer to the position of the **nth** underscore `_` in the enum'
 Examples:
 
 ```java
-COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Shows the available outpost commands.", 1, 2, 3),
+COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Creates blah.", 1, 2, 3),
 //     ^ 1         ^ 2    ^ 3
 ```
 Corresponds to the following YAML path:
@@ -141,7 +209,7 @@ command:
 
 Another example:
 ```java
-COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Shows the available outpost commands.", 1, 3),
+COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Creates blah.", 1, 3),
 //     ^ 1         ^ -    ^ 3
 ```
 Corresponds to the following YAML path:
@@ -150,7 +218,6 @@ command:
   customaddon-create:
     blah: "..."
 ```
-
 
 ### Disabling
 
