@@ -11,10 +11,146 @@ First of all, you need to be registering all your Namespace'd values [onLoad](ht
 
 Another important thing is to look if the plugin was [correctly enabled](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L65-L69)
 
+Here's an overview of things and where they should go:
+```java
+public final class OutpostAddon extends JavaPlugin implements Addon {
+    @Override
+    public void onDisable() {
+        if (!loaded) return;
+        signalDisable(); // Save data if you registered custom data models.
+        disableAddon();
+    }
+
+    @Override
+    public void onLoad() {
+        if (!isKingdomsLoaded()) return; // If something wen't wrong with kingdoms, skip.
+
+        // All namespaced registries must be registered here in onLoad().
+        Kingdoms.get().getPermissionRegistery().register(new Namespace("CUSTOMADDON", "BLAH"));
+        Kingdoms.get().getAuditLogRegistry().register(LogCustomLog.PROVIDER);
+        LanguageManager.registerMessenger(CustomAddonLang.class); // More info below
+    }
+
+    @Override
+    public void onEnable() {
+        if (!isKingdomsEnabled()) {
+            // If something wen't wrong with kingdoms, don't start.
+            getLogger().severe("Kingdoms plugin didn't load correctly. Disabling...");
+            Bukkit.getPluginManager().disablePlugin(this);
+            return;
+        }
+
+        reloadAddon(); // we can reuse this method since we're just registering a command in it.
+        registerAddon();
+        loaded = true;
+    }
+
+    @Override
+    public void reloadAddon() { // on /k reload
+        // re-register commands.
+        new MyAddonCustomCommand();
+    }
+
+    @Override
+    public String getAddonName() {
+        return "custom addon";
+    }
+
+    @Override
+    public File getFile() {
+        return super.getFile();
+    }
+}
+```
+
 ### Configs
 
 You can register new configs like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/PeaceTreatyConfig.java) and optionally register them for file watchers like [this](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L82-L89).\
 If you want to complete your config suite, you can optionally add new config validators for config schemas if you have any new data like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/CustomConfigValidators.java).
+
+### Languages
+
+Do you want to use Kingdom's language parser model for parsing placeholders and other advanced coloring and formatting features? You can use `Messenger` classes. The most basic way to send a kingdom-parsed message would be the following:
+
+```java
+Player player = ...;
+Messenger msg = new StaticMessenger("&2Hello, my kingdom's name is &9%kingdoms_kingdom_name%");
+msg.sendMessage(player);
+```
+
+This is cool and all, but if you would like to make these messages translatable and configurable through standard language files, you'd have to use `DefinedMessenger` and an easy way to use this would be an enum just like the default `KingdomsLang`, specially if you have a lot of entries. You can find a full example for Outposts addon in [OutpostsLang.java](https://github.com/CryptoMorin/KingdomsX/blob/937728e7c35c84db81db3eb85835f691b97c249b/outposts/src/main/java/org/kingdoms/outposts/OutpostsLang.java).
+
+```java
+public enum CustomAddonLang implements DefinedMessenger {
+    COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Shows the available outpost commands.", 1, 2, 3),
+    CUSTOMADDON_BLAH_BLAH("{$e}Could not find {$es}%outpost% {$e}outpost.", 1, 2)
+    ;
+
+    private final LanguageEntry languageEntry;
+    private final String defaultValue;
+
+    OutpostsLang(String defaultValue, int... group) {
+        this.defaultValue = defaultValue;
+        this.languageEntry = DefinedMessenger.getEntry("custom-addon", this, group);
+    }
+
+    @NonNull
+    @Override
+    public LanguageEntry getLanguageEntry() {
+        return languageEntry;
+    }
+
+    @Override
+    public String getDefaultValue() {
+        return defaultValue;
+    }
+}
+```
+
+Now you can use them like `CustomAddonLang.CUSTOMADDON_BLAH_BLAH.sendMessage(player)`.
+
+> [!IMPORTANT]
+> Don't forget to register your custom messenger class:
+> ```java
+> @Override
+> public void onLoad() {
+>    LanguageManager.registerMessenger(CustomAddonLang.class);
+> }
+> ```
+
+
+One important feature here is the numbers after the enum values. These are grouping values for defining the path of these messages inside the language files (e.g. en.yml)\
+The numbers are refer to the position of the **nth** underscore `_` in the enum's name. 
+
+* If the position of an underscore is specified at the end, the next word is considered as a nested YAML entry.
+* If the position of an underscore is not specified at all, the next word is concatenated to the previous word separated by a hyphen `-`.
+
+Examples:
+
+```java
+COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Shows the available outpost commands.", 1, 2, 3),
+//     ^ 1         ^ 2    ^ 3
+```
+Corresponds to the following YAML path:
+```yml
+command:
+  customaddon:
+    create:
+      blah: "..."
+```
+
+Another example:
+```java
+COMMAND_CUSTOMADDON_CREATE_BLAH("{$s}Shows the available outpost commands.", 1, 3),
+//     ^ 1         ^ -    ^ 3
+```
+Corresponds to the following YAML path:
+```yml
+command:
+  customaddon-create:
+    blah: "..."
+```
+
 
 ### Disabling
 
