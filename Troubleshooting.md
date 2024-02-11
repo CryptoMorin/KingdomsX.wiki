@@ -44,17 +44,24 @@ Here are some examples regarding to kingdoms plugin specifically:
     * If the issue not solved, that means the problematic plugin is in the remaining 50% so repeat _step 2_ again.
 
 ### Timings
-If you're experiencing lag in your server, you need to get a timings report. I do not accept Spigot timings as it's not really helpful. Using [Paper](https://papermc.io/) timings is a better way.
 
-Now, to start timings, you have to turn it on by using `/timings on` command, then you'll have to wait **at least 10 minutes** for it to gather accurate information. Once the 10 minutes is done, get a report using `/timings paste` command. Now you'll get a link. Report that link to the developer.
+If you're experiencing lag in your server, you need to get a timings report using [spark](https://spark.lucko.me/) plugin which is available on all platforms.
+
+> [!IMPORTANT]
+> Spigot and Paper timings are no longer accepted. Please use [spark](https://spark.lucko.me/) instead.
+
+Now, to start timings, you have to turn it on by using [/spark profiler start --thread *](https://spark.lucko.me/docs/Command-Usage#spark-profiler) command, then you'll have to wait **at least 30 minutes** for it to gather accurate information. Once the 30 minutes is done, get a report using `/spark profiler open` command. Now you'll get a link. Report that link to the developer.
+
+> [!NOTE]
+> When getting timings report it's important to specify the `--thread *` option. This makes the profiler to monitor all of the server threads for potential issues in threads other than the main one, since KingdomsX takes advantage of [Multithreading](https://en.wikipedia.org/wiki/Multithreading_(computer_architecture)) to improve the server's performance. While this itself will take more resources and increase the file size, it will give more information that can be used.
 
 During the time you wait for timings to gather information, the best thing you can do and you should do is to continue doing what you might suspect to be the source of the lag. For example, if you're experiencing server lag when someone breaks a structure block, then keep placing and breaking structure blocks during that time.
 
 Note that the only part of the plugin that is known to be laggy is turrets. The rest of the plugin is completely optimized using the latest techniques (unless it's a bug) If you increased your turret limit per land or changed their settings in Turrets folder unreasonably, I cannot help.\
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
 
-You can also use [spark](https://www.spigotmc.org/resources/57242/) which is considered a much better alternative to the normal Paper timings.\
-Also, [flags.sh](https://flags.sh/) website has nothing to do with all this, but it's a nice Aikar's flags generator.
+> [!TIP]
+> [flags.sh](https://flags.sh/) website has nothing to do with all this, but it's a nice Aikar's flags generator.
 
 ### Reproduction Steps
 Most errors are straight-forward for many developers, but sometimes there might be no errors at all or you might be asked to provide **reproduction steps** in order for a developer to help you. No, this doesn't mean that they want you to show them a step by step guide on how to fuck them. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server installation with the latest version of the plugin and server software with no other plugin installed, unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
