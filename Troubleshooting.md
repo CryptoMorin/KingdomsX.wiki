@@ -48,7 +48,7 @@ Here are some examples regarding to kingdoms plugin specifically:
 If you're experiencing lag in your server, you need to get a timings report using [spark](https://spark.lucko.me/) plugin which is available on all platforms.
 
 > [!IMPORTANT]
-> Spigot and Paper timings are no longer accepted. Please use [spark](https://spark.lucko.me/) instead.
+> Spigot and Paper timings are no longer accepted. Please use **spark** instead.
 
 Now, to start timings, you have to turn it on by using [/spark profiler start --thread *](https://spark.lucko.me/docs/Command-Usage#spark-profiler) command, then you'll have to wait **at least 30 minutes** for it to gather accurate information. Once the 30 minutes is done, get a report using `/spark profiler open` command. Now you'll get a link. Report that link to the developer.
 
@@ -61,7 +61,7 @@ Note that the only part of the plugin that is known to be laggy is turrets. The 
 Also, FPS drops or high pings are not related to most plugins (at least not this one.)
 
 > [!TIP]
-> **Lag Spikes:** This is a term that is used when your MSPT [95%ile](https://en.wikipedia.org/wiki/Percentile) is around an acceptable value (under **50ms**), but your **max MSTP** is significantly higher (e.g. 100+ even as high as 3000) these are lags that occur from time to time that last for a short amount of time; hence the word spike; which is still noticeable to players, but for a very short amount of time. To track these kinds of spikes, you only need to monitor tasks that take longer than average. You can configure spark to do this by using [/spark tickmonitor --threshold-tick <milliseconds>](https://spark.lucko.me/docs/Command-Usage#spark-tickmonitor) command where **<milliseconds>** should be set to a value higher than 100.
+> **Lag Spikes:** This is a term that is used when your MSPT [95%ile](https://en.wikipedia.org/wiki/Percentile) is around an acceptable value (under **50ms**), but your **max MSTP** is significantly higher (e.g. 100+ even as high as 3000) these are lags that occur from time to time that last for a short amount of time; hence the word spike; which is still noticeable to players, but for a very short amount of time. To track these kinds of spikes, you only need to monitor tasks that take longer than average. You can configure spark to do this by using [/spark tickmonitor --threshold-tick \<milliseconds\>](https://spark.lucko.me/docs/Command-Usage#spark-tickmonitor) command where **<milliseconds>** should be set to a value higher than 100.
 
 > [!TIP]
 > [flags.sh](https://flags.sh/) website has nothing to do with all this, but it's a nice Aikar's flags generator.
