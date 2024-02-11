@@ -345,7 +345,7 @@ Automatic file reloads are generally unreliable on Linux machines due to how Jav
 The behavior is mainly affected by your text editor. It can range from double reloads, no reloads or even infinite reloads.\
 For example, Vim and Sublime are known to cause duplicate saves, but the plugin tries to ignore these duplicates.
 
-To disable automatic file reloads, open your `config.yml`, find the `automatic-config-reloads` option and set it to `false`.\
+To disable automatic file reloads, open your `config.yml`, find the `automatic-config-reloads` option and set it to `false`.
 
 > [!NOTE]
 > A server restart is required in order to make the option work.
