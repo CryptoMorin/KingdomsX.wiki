@@ -2,7 +2,7 @@
 
 This page only contains information about API that is mostly not found in a normal plugin, so a lot of other information is on the [main API page](https://github.com/CryptoMorin/KingdomsX/wiki/API) instead.
 
-### Basics
+# Basics
 
 First, you'd need to implement the `Addon` class from kingdoms. This is usually done in the same class that `JavaPlugin` is extended.\
 Before going deeper in the features, there are already many open source addons like [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java) and [Outposts](https://github.com/CryptoMorin/KingdomsX/blob/master/outposts/src/main/java/org/kingdoms/outposts/OutpostAddon.java) that you can take a look at.
@@ -63,12 +63,12 @@ public final class OutpostAddon extends JavaPlugin implements Addon {
 }
 ```
 
-### Configs
+# Configs
 
 You can register new configs like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/PeaceTreatyConfig.java) and optionally register them for file watchers like [this](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L82-L89).\
 If you want to complete your config suite, you can optionally add new config validators for config schemas if you have any new data like [this](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/config/CustomConfigValidators.java).
 
-### Commands
+# Commands
 
 You can register `/k custom` with the following code:
 ```java
@@ -219,15 +219,40 @@ command:
     blah: "..."
 ```
 
-### Disabling
+# Disabling
 
 A **very very important** thing to remember is that you need to call **signalDisable()** on your [onDisable()](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L95-L99) if you've registered namespace'd values in the plugin. If you don't do this the plugin can't correctly save data.
 
-### Placeholders
+# Placeholders
 
 If you want to register new placeholders to the plugin, you can do so like [this](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/data/PeaceTreaties.kt#L86-L105), enums are a pretty easy and common way to register placeholders, even tho they'll never be used within the code itself, if you don't like that approach, all you need to do is to register placeholders using **KingdomsPlaceholder.of(name, defaultValue, translator)** function which ultimately implements **KingdomsPlaceholder** class and registers it with `KingdomsPlaceholder.register(instance)`.
 
-### Addon Respository
+# Kingdom Entities
+
+A `KingdomEntity` is any entity that is spawned and managed by KingdomX plugin related mechanisms (KingdomsX plugin + addons + other plugins using Kingdoms API) which allows a set of predefined rules to be applied to a certain `Entity` that is forced by `KingdomEntityManager` class:
+
+- All kingdom entities have a certain target that will not change by the standard Minecraft behavior. It will only change when manually instructed to.
+- Keeps track of the amount of damage made by other entities.
+- Prevents slimes from splitting into smaller slimes. (`SlimeSplitEvent`)
+- Prevents them from using any portals. (`EntityPortalEvent`)
+- Prevents them from picking up items. (`EntityPickupItemEvent`)
+- Prevents them from dropping any EXP. (`EntityDeathEvent`)
+- Prevents them from burning. (`EntityCombustEvent`)
+- Prevents them from being tamed. (`EntityTameEvent`)
+- Adds nice particle effects on spawn/death (cloud particles)
+- Removes these entities when the server is shutdown/restarted.
+- Other plugins that support KingdomsX plugin will recognize these entities as custom kingdoms entities.
+
+In order to register your own basic kingdom entity you can use the following code:
+```java
+Entity entity = ...;
+KingdomEntity kEntity = new KingdomEntity(entity, owningKingdom, target);
+KingdomEntityRegistry.addMob(kEntity);
+```
+
+The `owningKingdom` argument is the kingdom that this entity belongs to. There are other types of specialized `KingdomEntity` such as `KingdomChampionEntity` and `KingdomLandEntity` that define additional behavior but these are mostly for internal purposes. If you still wish to use them, you can read their documentation for the classes.
+
+# Addon Respository
 
 Finally if you have a main plugin and you want to make an addon for kingdoms compatibility, you can register the addon as an available downloadable content using `new AddonRepository(pluginInstance, name, path, metaFileURL, description).register()` where `name` is any displayname and `path` is the data node (it's not a file or URL path) and `metaFileURL` points to a `URL` which must point to an accessible `.yml` file containing addon information like [this one](https://github.com/CryptoMorin/KingdomsX/blob/master/addons/addon-meta.yml). A direct URL to that file for example would be `new URL("https://raw.githubusercontent.com/CryptoMorin/KingdomsX/master/addons/addon-meta.yml")`\
 If you don't have a main plugin, you can simply ask me to add your addon information to the original addon-meta file, but that'd require me to update it every time a new version is out.
