@@ -243,6 +243,7 @@ A `KingdomEntity` is any entity that is spawned and managed by KingdomX plugin r
 - Removes these entities when the server is shutdown/restarted.
 - Other plugins that support KingdomsX plugin will recognize these entities as custom kingdoms entities.
 
+All champions, kingdom guards, kingdom soldiers (soldier turrets), etc are registered with this mechanism.\
 In order to register your own basic kingdom entity you can use the following code:
 ```java
 Entity entity = ...;
