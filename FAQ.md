@@ -462,6 +462,9 @@ First, we want to disable the GUI prompt asking the player whether they want to 
 
 Lastly, we want to prevent players from switching to pacifist mode in their Nexus Settings. To do so, we're simply going to **remove** the `pacifism` button from the Nexus Settings GUI located in `guis` -> `<lang>` -> `structures` -> `nexus` -> `settings` -> `settings.yml`, as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/guis/structures/nexus/settings/settings.yml#L81-L94).
 
+> [!NOTE]
+> If you'd like to only prevent normal players from changing the pacifism state, do not disable pacifism entirely, but disable the GUI options mentioned above. After that, admins can manually change the pacifism state of kingdoms using [/k admin pacifism](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-pacifism) command.
+
 # How to disable champions?
 
 There is no single option to disable ["champions"](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#champion), what you want to do is to disable [invasions](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#invasion) as a whole. There are many features linked to this process, and you need to disable them individually if you want the best free-invasion experience.\
