@@ -1079,3 +1079,8 @@ This is going to be like writing chemical equations, where we have a carbon elem
 - **Dimension:**
   - **3**: This location has xyz coordinates.
   - **2**: This location only has xz coordinates. (Not all location types support this)
+
+E.g.
+
+
+After finding your desired type, they all should support a static `of()` method that you can get an instance of these locations.
