@@ -1064,3 +1064,18 @@ public void onNexusOpen(KingdomGUIOpenEvent event) {
     }
 }
 ```
+
+# Reserved
+
+The location API in Kingdoms is a bit complicated. There are many classes to do the same thing with different mutability and datasets. So instead of listing them all here, there's a general formula that can be followed to get the desired class that you want, or just use `Location` class (not from Bukkit, but Kingdoms) that is accepted anywhere that other location types are accepted.
+
+This is going to be like writing chemical equations, where we have a carbon element that's usually in the middle and others as prefix and suffix. Our main element here is going to `Vector` or `Location`. You have to go thru this list in order:
+
+- **Immutable** (`prefix`): All location types that are not intended to be changed (`final` modifier for xyz) have this prefix.
+- **Block**: All locations that have an integer `int` xyz. If this is not specified, the xyz will be of type `double`
+- **Main Element:**
+  - **Vector**: This location will only contain xyz data without any world data.
+  - **Location**: This location will contain both xyz and world data.
+- **Dimension:**
+  - **3**: This location has xyz coordinates.
+  - **2**: This location only has xz coordinates. (Not all location types support this)
