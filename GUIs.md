@@ -97,5 +97,5 @@ If your GUI's image is a bit off (not centered on the screen), first try removin
 
 For chest-based GUIs, an offset of `-8` is sufficient. Just use `&f%img_offset_-8%` at the beginning of your `title` to apply it, then add a placeholder for your custom GUI image (`%img_<name>%`) afterwards.
 
-> **Note**
+> [!NOTE]
 > Make sure you're using the latest version of ItemsAdder. The weird characters are usually caused by versions older than v3.3.0
