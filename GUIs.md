@@ -95,7 +95,7 @@ You can change the overall layout of each GUI by using [ItemsAdder](https://www.
 
 If your GUI's image is a bit off (not centered on the screen), first try removing the offset completely. If it didn't work, try setting a high number to offset like `-10` so you can see the title underneath. If the title has weird characters like `□` or `�` that means you have to regenerate your pack. If that didn't work, try clearing your cache with [/iacleancache](https://itemsadder.devs.beer/plugin-usage/commands) command.
 
-For chest-based GUIs, an offset of `-8` is sufficient. Just use `&f%offset_-8%` at the beginning of your `title` to apply it, then add a placeholder for your custom GUI image (`%img_<name>%`) afterwards.
+For chest-based GUIs, an offset of `-8` is sufficient. Just use `&f%img_offset_-8%` at the beginning of your `title` to apply it, then add a placeholder for your custom GUI image (`%img_<name>%`) afterwards.
 
 > **Note**
 > Make sure you're using the latest version of ItemsAdder. The weird characters are usually caused by versions older than v3.3.0
