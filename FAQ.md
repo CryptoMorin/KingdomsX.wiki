@@ -460,7 +460,10 @@ There are two steps to do in order to disable the ability for kingdoms to become
 
 First, we want to disable the GUI prompt asking the player whether they want to be a pacifist or aggressor kingdom when creating a new kingdom. Go to [`config.yml` -> `creation` -> `kingdoms` -> `show-kingdom-type-gui`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L941-L942) and set it to `false`.
 
-Lastly, we want to prevent players from switching to pacifist mode in their Nexus Settings. To do so, we're simply going to **remove** the `pacifism` button from the Nexus Settings GUI located in `guis` -> `<lang>` -> `structures` -> `nexus` -> `settings` -> `settings.yml`, as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/guis/structures/nexus/settings/settings.yml#L81-L94).
+Secondly, we want to prevent players from switching to pacifist mode in their Nexus Settings. To do so, we're simply going to **remove** the `pacifism` button from the Nexus Settings GUI located in `guis` -> `<lang>` -> `structures` -> `nexus` -> `settings` -> `settings.yml`, as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/guis/structures/nexus/settings/settings.yml#L81-L94).
+
+> [!IMPORTANT]
+> Kingdoms that have already chosen to be pacifist will still keep their pacifism state even after you've done the things mentioned above. Only newly created kingdoms won't get the option to enable pacifism. To force disable pacifism for existing kingdoms, you can use the [/k admin pacifism](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-pacifism) command.
 
 > [!NOTE]
 > If you'd like to only prevent normal players from changing the pacifism state, do not disable pacifism entirely, but disable the GUI options mentioned above. After that, admins can manually change the pacifism state of kingdoms using [/k admin pacifism](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-pacifism) command.
