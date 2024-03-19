@@ -68,7 +68,7 @@ Kingdom kingdom = Kingdom.getKingdom(name/id);
 Nation nation = Nation.getNation(name/id);
 ```
 
-It's also useful to know that `Kingdom` and `Nation` objects both inherit from a class called `Group` which shares the most common methods for these two objects. These two objects also have some methods that are exactly the same as `Group`, but with a different name. E.g. `Nation#getCapitalId()` and `Kingdom#getKingId()` are equivelant to `Group#getOwner()`
+It's also useful to know that `Kingdom` and `Nation` objects both inherit from a class called `Group` which shares the most common methods for these two objects. These two objects also have some methods that are exactly the same as `Group`, but with a different name. E.g. `Nation#getCapitalId()` and `Kingdom#getKingId()` are equivalent to `Group#getOwner()`
 
 90% of the time you don't even need to get a kingdom this way, most of the kingdom objects have a way to get to the kingdom object. They're all named `getKingdom()`\
 Notice that some objects have `getKingdomId()` method, this method is highly recommended instead of `getKingdom()` for performance reasons.
@@ -495,7 +495,7 @@ To modify this map, use `getMetadata()` method. Some custom data objects might n
 
 So as a simple example, to save an int to a kingdom, you can use the following:
 ```java
-// You should preferrably only use a single namespace for all your data.
+// You should preferably only use a single namespace for all your data.
 private static final META_NS = new Namespace("MyPlugin", "LEVEL");
 
 Kingdom kingdom = ...;
@@ -589,7 +589,7 @@ Available Registries
 ### Namespace
 To register your own namespaced value, you have to register them in your plugin's `onLoad()` method. Doing so in `onEnable` will not work. You also cannot unregister them since it'll cause data inconsistencies due to performance reasons.
 
-In order to register your value, you have to make your own unqiue namespaced value to avoid conficts. A namespace can be created like:
+In order to register your value, you have to make your own unique namespaced value to avoid conflicts. A namespace can be created like:
 ```java
 Namespace ns = new Namespace("PluginName", "TEST");
 ```
@@ -720,7 +720,7 @@ public void onLandChange(LandChangeEvent event) {
 
 ### Configs
 
-Now there's a high chance server owners might want to use your registered values in their configs. The way these values are used in configs are a little different. They're used in `namespace:value` format where `namespace` is untouched however `value` is converted into an all lowercase word with underscores replaced with dashes. Also since colons have special meanings in yaml, they have to use one of the string literals.
+Now there's a high chance server owners might want to use your registered values in their configs. The way these values are used in configs are a little different. They're used in `namespace:value` format where `namespace` is untouched, however `value` is converted into an all lowercase word with underscores replaced with dashes. Also since colons have special meanings in yaml, they have to use one of the string literals.
 
 The config entry corresponds to the `Namespace#getConfigOptionName()` method.
 
@@ -996,7 +996,7 @@ Kingdom attacker = ...;
 boolean hasAttribute = defender.hasAttribute(attacker, ...);
 ```
 
-This code will check the relation attributes for `attacker`, so for example if `defender` disabled `CEASEFIRE` attribute for allies and `attacker` is allies with `defender`, `hasAttribute` will return false. Since the attributes are checked from `attacker` and only `defender` changed that attribute. Now it'll return true the other way around. If defender is the attacker, and the attacker is the defender. (it doesn't mean that defender and attacker instances switch, we just switch the order that we check their attribute):
+This code will check the relation attributes for `attacker`, so for example if `defender` disabled `CEASEFIRE` attribute for allies and `attacker` is allies with `defender`, `hasAttribute` will return false. Since the attributes are checked from `attacker` and only `defender` changed that attribute. Now it'll return true the other way around. If defender is the attacker, and the attacker is the defender (it doesn't mean that defender and attacker instances switch, we just switch the order that we check their attribute):
 ```java
 boolean hasAttribute = attacker.hasAttribute(defender, ...);
 ```
