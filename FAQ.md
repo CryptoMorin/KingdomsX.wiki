@@ -470,8 +470,10 @@ Secondly, we want to prevent players from switching to pacifist mode in their Ne
 
 # How to disable champions?
 
-There is no single option to disable ["champions"](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#champion), what you want to do is to disable [invasions](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#invasion) as a whole. There are many features linked to this process, and you need to disable them individually if you want the best free-invasion experience.\
-Before disabling invasions as a whole, take a look at the alternative invading method called [Plunders](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#plunders).
+There is no single option to disable ["champions"](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#champion), what you want to do is to disable [invasions](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#invasion) as a whole. There are many features linked to this process, and you need to disable them individually if you want the best free-invasion experience.
+
+> [!TIP]
+> Before disabling invasions as a whole, take a look at the alternative invading method called [Plunders](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#plunders).
 
 1. You need to [disable the following commands](#how-to-disable-a-command):
 * [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands)
