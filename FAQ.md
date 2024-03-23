@@ -454,6 +454,9 @@ By default, the plugin is international. What that means is that it automaticall
 
 Some people may want to change this behavior and automatically force the same language for all new players, despite their client language settings. To do so, go to `config.yml`, find the option [`force-lang`](https://github.com/CryptoMorin/KingdomsX/blob/af6dffda01951065cd085b07701594e690e3e95a/core/src/main/resources/config.yml#L126-L127) and set it to `true`. This way, all Kingdoms messages will be shown using the language file specified in the `lang` option for all players.
 
+> [!NOTE]
+> The forced language will only be applied to new players that first join the server after you've changed this option. Existing players will keep their previous language option and will have to manually change their language using `/k language`.
+
 # How do I disable pacifism?
 
 There are two steps to do in order to disable the ability for kingdoms to become pacifist.
