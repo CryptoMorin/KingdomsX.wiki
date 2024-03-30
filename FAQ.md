@@ -28,7 +28,7 @@
 * [How do I disable turrets?](#how-do-i-disable-turrets)
 * [How do I disable certain structures?](#how-do-i-disable-certain-structures)
 * [How to disable champions?](#how-to-disable-champions)
-* [Console is getting spammed with detected file changes messages without me doing anything?](#console-is-getting-spammed-with-detected-file-changes-messages-without-me-doing-anything)
+* [File contents are being reset when I save changes](#file-contents-are-being-reset-when-i-save-changes)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
 * [I removed some Turrets/Structures using WorldEdit but the hologram stayed?](#i-removed-some-turretsstructures-using-worldedit-but-the-hologram-stayed)
 * [What are these weird symbols?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#what-are-these-weird-symbols)
@@ -338,7 +338,7 @@ The easiest way to disable some structure is to simply remove the option from bu
 Let's say that you wanted to disable the Warp Pad structure. You'd simply go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `structures.yml` and remove the button which allows the purchase of this structure (as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/03cab101deaf94cbccfce49e2a385f1e13816174/core/src/main/resources/guis/structures/nexus/structures.yml#L47-L58) for example).\
 Keep in mind that by doing this, you're simply preventing players from buying this structure in the future - meaning that any already purchased or placed ones will still continue to function unless they're manually removed from the world.
 
-# Console is getting spammed with detected file changes messages without me doing anything?
+# File contents are being reset when I save changes
 
 This issue mostly affects only Linux environments and should work properly on Windows.\
 Automatic file reloads are generally unreliable on Linux machines due to how Java implemented it. While this can't be fixed, it can be disabled if you're experiencing abnormal behaviors.\
