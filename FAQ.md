@@ -551,7 +551,7 @@ strength-comparison: |
 ```
 
 > [!NOTE]
-> All of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong" or "too weak", depending on the context.\
+> All of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong" or "too weak", depending on the context. Refer to [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#placeholders) for a list of placeholders you can use here (you don't need to surround them in `%`).\
 > If you want to disable this mechanic, simply set `strength-comparison: false`.
 
 # Named entity died console spam
