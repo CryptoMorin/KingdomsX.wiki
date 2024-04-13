@@ -5,6 +5,8 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 * /kingdom
 * /k
 
+The main name and its aliases can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/config.yml#L397-L400).
+
 All the command names and aliases are customizable inside language files. With their entries being `commands.[groups].name` and `commands.[groups].description` and `commands.[groups].aliases` (Aliases are separated by space.) It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
 ```yml
 aliases:
