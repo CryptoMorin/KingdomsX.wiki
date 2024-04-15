@@ -13,7 +13,7 @@ Placeholders work based on the **context** that they're used in. This is what de
 For example a simple `%kingdoms_kingdom_name%` placeholder can be different if used for different players (if they're in different kingdoms). You can test this using the [/papi parse \<player\> \<message\>](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Commands#papi-parse) command.
 
 > [!TIP]
-> Used the special keyword `me` for `<player>` argument is an easy way to evaluate the placeholder as yourself when using the command. This of course means that this won't work in the console. `/papi parse me <message>`
+> Using the special keyword `me` for `<player>` argument is an easy way to evaluate the placeholder as yourself when using the command. This of course means that this won't work in the console. `/papi parse me <message>`
 
 E.g.
 * `/papi parse me My kingdom's name is %kingdoms_kingdom_name%.` -> "My kingdom's name is Apothicas."
