@@ -25,8 +25,7 @@
 * [How do I set SafeZone/WarZone?](#how-do-i-set-safezonewarzone)
 * [MythicMob Champions](#mythicmobs-champions)
 * [How do I disable Nations?](#how-do-i-disable-nations)
-* [How do I disable turrets?](#how-do-i-disable-turrets)
-* [How do I disable certain structures?](#how-do-i-disable-certain-structures)
+* [How do I disable turrets/structures?](#how-do-i-disable-turretsstructures)
 * [How to disable champions?](#how-to-disable-champions)
 * [File contents are being reset when I save changes](#file-contents-are-being-reset-when-i-save-changes)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
@@ -326,21 +325,15 @@ The general logic in those situations is that you want more smaller kingdoms, ra
 Find [this section](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L416-L417) in the config.yml and set `disabled` to `true`
 This FAQ is a specific version of [How to disable a command](#how-to-disable-a-command).
 
-# How do I disable turrets?
-On rare occasions, some people want to use Kingdoms for its mechanics without turrets.
+# How do I disable turrets/structures?
+On rare occasions, some people want to use Kingdoms for its mechanics without turrets or other structures.
 
 To disable them, go to `turrets.yml` and set `enabled: false`. Now that the turret functionalities are disabled, you still need to remove them from the Nexus GUI, so that people can't pointlessly buy them.\
-Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole `turrets` section (as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/nexus.yml#L46-L55)). By doing so, you are actually removing the button that opens the menu for buying turrets, so that there's no way for players to obtain them.
+Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole [turrets](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L57-L66) section or for structures, the [structures](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L67-L76) section. By doing so, you are actually removing the button that opens the menu for buying turrets, so that there's no way for players to obtain them.
 
 > [!NOTE]
 > Any already placed turrets will still remain placed and interactable even after disabling them. They just won't be able to shoot.
-
-
-# How do I disable certain structures?
-
-The easiest way to disable some structure is to simply remove the option from buying the structure from the Nexus GUI.\
-Let's say that you wanted to disable the Warp Pad structure. You'd simply go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `structures.yml` and remove the button which allows the purchase of this structure (as highlighted [here](https://github.com/CryptoMorin/KingdomsX/blob/03cab101deaf94cbccfce49e2a385f1e13816174/core/src/main/resources/guis/structures/nexus/structures.yml#L47-L58) for example).\
-Keep in mind that by doing this, you're simply preventing players from buying this structure in the future - meaning that any already purchased or placed ones will still continue to function unless they're manually removed from the world.
+> The **nexus** structure cannot be disabled as it's one of the main  parts of the game.
 
 # File contents are being reset when I save changes
 
