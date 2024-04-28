@@ -1,7 +1,7 @@
 These are the special Kingdom mechanics other than the simple claiming stuff.
 
 # Invasion
-Invading a kingdom is the only way to capture a land that belongs to another kingdom which can be initiated by executing [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) while standing on the [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that you like to invade.
+Invading a kingdom is the only way to capture a land that belongs to another kingdom which can be initiated by executing [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) while standing on the [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that you would like to invade.
 
 There are many many factors that can prevent you from invading a land. This includes:
 * [Newbie kingdom protection](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L946)
