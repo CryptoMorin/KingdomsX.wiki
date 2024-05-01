@@ -99,7 +99,7 @@ The plugin runs on democracy system by default, meaning that the king of the kin
 
 Elections last 24 hours. During this time no one can join or be kicked out of the kingdom. Once elections are over, a new king will be chosen only if more than **50%** of the kingdom members voted in total.
 
-All options related to elections can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/1c2f2b94d84d2d9a324ac44047582cacc4ad040f/core/src/main/resources/config.yml#L688).
+All options related to elections can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/config.yml#L966-L985).
 
 <br>
 
