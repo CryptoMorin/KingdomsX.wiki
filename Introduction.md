@@ -95,7 +95,7 @@ This name must be unique per kingdom, without spaces or special characters (even
 
 # Elections
 
-The plugin runs on democracy system by default. Meaning that the king of the kingdom is chosen via elections. Members of the kingdom choose the king of the kingdom. Every week, all members of the kingdom have permission to participate in the kingdom's election event using [/k elections statement](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-statement) command. Then all kingdom members will be able to vote for that person using [/k elections vote](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-vote) command.
+The plugin runs on democracy system by default, meaning that the king of the kingdom is chosen by the kingdom members via elections. Every week, all members of the kingdom have permission to participate in the kingdom's election event using [/k elections statement](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-statement) command. Then all kingdom members will be able to vote for that person using [/k elections vote](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-vote) command.
 
 Elections last 24 hours. During this time no one can join or be kicked out of the kingdom. Once elections are over, a new king will be chosen only if more than **50%** of the kingdom members voted in total.
 
