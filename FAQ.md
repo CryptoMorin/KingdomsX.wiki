@@ -133,8 +133,12 @@ Finally you should `/k reload` to apply the changes.
 # Essentials/CMI Nickname in chat
 
 In order to make Essentials or CMI custom nicknames work for kingdoms chat you'd have to:
+- Make sure you have [Vault](https://www.spigotmc.org/resources/vault.34315/) plugin installed.
 - In Essentials' config.yml make sure that both `change-displayname` and `add-prefix-suffix` options are enabled. Restart the server or do `/ess reload`
 - Replace all `%displayname%` with `%pure-displayname%` in Kingdoms' [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/chat.yml)
+
+> [!NOTE]
+> If for some reasons this doesn't work correctly, you can try to replace all `%displayname%` placeholders with `%vault_prefix%essentials_nickname%`
 
 # Duplicated Chat
 This either means that you have another chat plugin installed, you're getting an error in your console, or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
