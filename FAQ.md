@@ -138,7 +138,7 @@ In order to make Essentials or CMI custom nicknames work for kingdoms chat you'd
 - Replace all `%displayname%` with `%pure-displayname%` in Kingdoms' [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/chat.yml)
 
 > [!NOTE]
-> If for some reasons this doesn't work correctly, you can try to replace all `%displayname%` placeholders with `%vault_prefix%essentials_nickname%`
+> If for some reasons this doesn't work correctly, you can try to replace all `%displayname%` placeholders with `%vault_prefix%%essentials_nickname%`
 
 # Duplicated Chat
 This either means that you have another chat plugin installed, you're getting an error in your console, or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
