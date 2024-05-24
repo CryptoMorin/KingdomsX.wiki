@@ -23,7 +23,7 @@
 * [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
 * [How to disable a command?](#how-to-disable-a-command)
 * [How do I set SafeZone/WarZone?](#how-do-i-set-safezonewarzone)
-* [MythicMob Champions](#mythicmobs-champions)
+* [MythicMobs Integration](#mythicmobs-integration)
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [How do I disable turrets/structures?](#how-do-i-disable-turretsstructures)
 * [How to disable champions?](#how-to-disable-champions)
@@ -302,7 +302,7 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 Now using WorldEdit's [//wand](https://worldedit.enginehub.org/en/latest/commands/#command-//wand) command [select an area](https://worldedit.enginehub.org/en/latest/quickstart/#making-selections). Almost in all cases, you'd want to protect all blocks from underground up to sky when selecting WorldGuard regions. Instead of actually finding the corners of both ends manually which is almost impossible, you can use [//exapnd vert](https://worldedit.enginehub.org/en/latest/commands/#command-//expand) command to expand your current selection from the lowest y in the world to the highest y. After completing your selection, you can make a new region with [/rg create \<name>](https://worldguard.enginehub.org/en/latest/regions/commands/#define) and [/rg setparent \<name> warzone|safezone](https://worldguard.enginehub.org/en/latest/regions/commands/#parent) to make that region inherit flags from our defined region templates.\
 Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick-start/) for more information.
 
-# MythicMobs Champions
+# MythicMobs Integration
 To use [MythicMobs](https://www.spigotmc.org/resources/5702/) plugin as the champion, you can go to `champion-upgrades.yml` config. Under each champion there's an option called `base`, under that option, you can add an option named `mythicmob` with the MythicMob's name as the value (you can get a list of your MythicMob names with [/mm mobs list](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Commands%20and%20Permissions#mob-commands) command.)
 
 For example, it should look something like
@@ -321,6 +321,24 @@ champions:
 ```
 
 All other upgrades will work correctly as long as the MythicMob settings don't conflict with them. The usual `equipment` champion upgrade (that is used to upgrade the champion's armor and weapon) will be replaced with the MythicMob level. The level of equipment upgrade _is_ the MythicMob level. You can use different settings for different MythicMob levels to make the champion stronger.
+
+Similarly, you can do the same thing for your [guards](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/misc-upgrades.yml#L96-L100):
+```yml
+amount: 2
+mythicmob: SkeletonKing
+# type: ZOMBIE
+name: "&6%kingdoms_kingdom_name% &cNexus Guard"
+health: 50
+```
+
+Or the [soldier turret](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/Turrets/soldier.yml#L43-L46):
+```yml
+amount: 2
+mythicmob: SkeletonKing
+# type: ZOMBIE
+name: "&cSoldier"
+health: 50
+```
 
 # How do I disable Nations?
 Generally speaking, nations are the useful if your server has a lot of active players and/or kingdoms. Since they allow two or more kingdoms to be "grouped" into a nation, that can make the game boring on low player counts.\
