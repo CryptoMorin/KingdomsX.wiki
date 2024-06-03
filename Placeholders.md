@@ -179,10 +179,10 @@ Imagine you have a message like this
 &2Added %rank% &2to player &6%player%
 ```
 
-Possible values for **%rank%** are `[&6Admin] &c`, `[&eModerator] &e` and ...
+And let's assume that the possible values for **%rank%** are `[&6Admin] &c` and `[&eModerator] &e`.
 
 What if you wanted to change `%player%` color according to the __last__ color captured by `%rank%`?
-In this case, it'd be either `&c` or `&e`. You can't simply do `%rank%%player%` because `%rank%` would be replaced by the enter rank text, we only want the last color.
+In this case, it'd be either `&c` or `&e`. You can't simply do `%rank%%player%` because `%rank%` would be replaced by the entire rank text, however we only want the last color.
 
 That's where color backreferences will be useful.
 ```haskell
@@ -197,7 +197,8 @@ The syntax for a color backreference declaration is `{%placeholder% [& index]}`
   **-** Where `index` is an optional position that the color should be retrieved from. Omitting this option (e.g. `{%rank%}`) is the equivalent of `{%rank% & -1}` which gives you the last color.\
   The position can be either positive or negative. Positive positions means that the search should start from the beginning of the placeholder while negative positions mean that the color search should start from the end of the string.
 
-Note that a `color` in this case is considered a group of color codes that when used together can change how the message is displayed. `color` here also includes `formatting` codes (`&l`, `&n`, `&k` and etc)\
+> [!NOTE] 
+> `color` in this case is considered a group of color codes that when used together can change how the message is displayed. `color` here also includes `formatting` codes (`&l`, `&n`, `&k` and etc)\
 So for example in a message like if `%msg%` placeholder value is `&2&lHello &c&3world` doing `{%msg% & 1}` will give you `&2&l` not `&l`\
 This is because when `&2` is mixed with `&l` it preserves the previous code (`&2`) and make a new format out of it. In this case a **bold** green text, but doing `{%msg% & 2}` on the same message gives you `&c` and not `&c&3` this is because `&3` does not preserve `&c` and it completely changes the color of the text, thus making the previous code unnecessary, although it's questionable why someone would format their messages in this way...
 
