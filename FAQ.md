@@ -12,6 +12,7 @@
 * [Essentials/CMI Nickname in chat](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#essentialscmi-nickname-in-chat)
 * [Duplicated Chat](#duplicated-chat)
 * [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
+* [Disabling Kingdoms' global chat formatter](#disabling-kingdoms-global-chat-formatter)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
 * [Cannot translate placeholders for null player](#cannot-translate-placeholders-for-null-player)
 * [Players are getting kicked because of turrets](#players-are-getting-kicked-because-of-turrets)
@@ -171,6 +172,9 @@ Then restart the server.
 
 If you're not getting any errors at all or still not getting global messages after fixing the error, there are many ways to fix this, each have their own disadvantages.\
 The easiest is to [disable Kingdoms handling the global chat](https://github.com/CryptoMorin/KingdomsX/blob/877cdcc6b5bfc040025ee412936f85ae441d6332/src/main/resources/chat.yml#L95). You cannot use advanced chat features like hover messages if you disable this. Another way is to [make Kingdoms ignore DiscordSRV](https://github.com/CryptoMorin/KingdomsX/blob/877cdcc6b5bfc040025ee412936f85ae441d6332/src/main/resources/config.yml#L177) and set [cancel](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/chat.yml#L121) option to `false`, this will keep complex chat features but DiscordSRV will keep sending private kingdoms chat.
+
+# Disabling Kingdoms' global chat formatter
+Kingdoms has a built in global chat formatter, which supports complex (hover) messages, PlaceholderAPI placeholders and other advanced features. Should you, for whatever reason, want to disable it and use another plugin to format your global chat, in `chat.yml` find the `global-channel` section and set [`format: false`](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/chat.yml#L148-L150).
 
 # When breaking the block underneath turrets, they still work.
 This is not a bug. The block is not required for the turret to continue working. It's just a practice to encourage players to put their turrets on specific blocks. You cannot force the turrets to stop working after the block is broken, because it can lead to server lag when used excessively. This is a planned feature for future updates.
