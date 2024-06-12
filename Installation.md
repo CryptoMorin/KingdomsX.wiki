@@ -122,10 +122,15 @@ Only compatible with the <ins>latest version</ins> of the plugins mentioned belo
 * **[Dungeons](https://modrinth.com/plugin/dungeons):** Doesn't generate dungeons in kingdom claims.
 * **[NotBounties](https://www.spigotmc.org/resources/104484/):** Prevents claiming bounties placed on kingdom/nation members or allied kingdom/nation members. 
 
+#### Incompatibility
+
+I'm not responsible for any kind of bugs caused by incompatibility with other plugins. I might fix some of them.\
+Known incompatibilities:
+
+* **[ExploitFixer](https://builtbybit.com/resources/exploitfixer-anti-crash-dupe-plugin.26463/):** Some GUIs such as turrets or structure GUIs will only stay open for a second before being closed automatically by this plugin. If you enable the debug message for this plugin, you may receive a message such as "<player> tried to interact while inventory was open. (<inventory title>)"
+
 > [!IMPORTANT] 
 > Certain world management plugins load worlds in an inconsistent order. If the worlds are somehow loaded *after* the plugin loads, the plugin can't do anything about that and it'll start throwing errors. I cannot do anything about this, and you'd have to contact your world management plugin authors.
-
-I'm not responsible for any kind of bugs caused by incompatibility with other plugins. I might fix some of them.
 
 
 # Stability
