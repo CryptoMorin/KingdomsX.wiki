@@ -277,7 +277,7 @@ ___
 --- | ---
 `%kingdoms_kingdom_name%` | Your kingdom name.
 `%kingdoms_lore%` | Your kingdom lore that can be set and removed using [/k lore](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-lore)
-`%kingdoms_tag%` | Your kingdom tag that can be set and removed using [/k tag](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tag)
+`%kingdoms_kingdom_tag%` | Your kingdom tag that can be set and removed using [/k tag](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tag)
 `%kingdoms_top_position%` | Your kingdom's position in [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) leaderboard.
 `%kingdoms_members%` | Your kingdom members count.
 `%kingdoms_max_members%` | Your kingdom max members count.
@@ -300,11 +300,11 @@ ___
 `%kingdoms_shield_time_left%`| Kingdom shield time left.
 `%kingdoms_bank%` | Kingdom bank money.
 `%kingdoms_ranks%` | Kingdom rank count.
-`%kingdoms_is_pacifist%` | A boolean placeholder, `true` if [pacifism mode](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields) is enabled for this kingdom, otherwise `false`.
-`%kingdoms_is_permanent%` | A boolean placeholder if the kingdom is [permanent](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#terminology).
-`%kingdoms_is_hidden%` | A boolean placeholder if the kingdom is [hidden](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#terminology).
-`%kingdoms_home_is_public%` | A boolean placeholder if the kingdom's home is publicly available to everyone.
-`%kingdoms_requires_invite%` | A boolean placeholder if the kingdom requires an invitation from the players in order to join.
+`%kingdoms_kingdom_is_pacifist%` | A boolean placeholder, `true` if [pacifism mode](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields) is enabled for this kingdom, otherwise `false`.
+`%kingdoms_kingdom_is_permanent%` | A boolean placeholder if the kingdom is [permanent](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#terminology).
+`%kingdoms_kingdom_is_hidden%` | A boolean placeholder if the kingdom is [hidden](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#terminology).
+`%kingdoms_kingdom_home_is_public%` | A boolean placeholder if the kingdom's home is publicly available to everyone.
+`%kingdoms_kingdom_requires_invite%` | A boolean placeholder if the kingdom requires an invitation from the players in order to join.
 `%kingdoms_mails_total%` | The total number of [mails](https://github.com/CryptoMorin/KingdomsX/wiki/Mails) that your kingdom has received and sent.
 `%kingdoms_max_lands_modifier%` | Extra lands that are given to the kingdom by admins from the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier-kingdom-amount) command.
 `%kingdoms_server_kingdom_tax%` | The amount of money your kingdom has to pay to server for taxes.
