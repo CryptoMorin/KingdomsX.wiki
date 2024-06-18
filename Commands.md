@@ -772,7 +772,10 @@ This command first loads all your data. Including all nation, kingdom, land, pla
 Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add their own checks to fix possible issues with their own data. If you're a developer and want to do this, check [Addons API](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers) page.
 
 > [!NOTE]  
-> If the server got stuck performing certain operations (in which you'll receive a console warning) and there has been no update messages regarding any operations finishing, you should stop the server normally with **/stop** these are usually harmless issues. Also, in rare cases, it's recommended to do the command multiple times until all issues are fixed, since fixing some issues can cause other issues (which is normal), but can be fixed by repeating the command.
+> If the server got stuck performing certain operations (in which you'll receive a console warning) and there has been no update messages regarding any operations finishing, you should stop the server normally with **/stop** these are usually harmless issues.
+
+> [!NOTE]
+>  It's recommended to do the command multiple times until all issues are fixed, since fixing some issues can cause other issues in rare cases (which is normal), but can be fixed by repeating the command.
 
 Based on the situation, this command may take these actions if necessary:
 * Disband a kingdom or nation.
