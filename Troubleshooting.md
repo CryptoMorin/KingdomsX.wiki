@@ -105,7 +105,7 @@ This also includes situations when the developer asks you about a specific thing
 
 # Data Corruption
 
-It's a [common issue](https://en.wikipedia.org/wiki/Data_corruption) not just with Kingdoms or Minecraft, but with a lot of other software.\
+Data corruption is a [common issue](https://en.wikipedia.org/wiki/Data_corruption) not just with Kingdoms or Minecraft, but with a lot of other software.\
 Sometimes server owners don't properly shut down their servers by using the shut down button on their panel or using the standard `/stop` command. Or sometimes their server just crashes entirely due to some plugin, lack of resources, etc. Or sometimes they manually change data or important settings that can break things. This leads to a serious issue in which data isn't properly saved and synchronized. When someone **force stops** the server (by closing the terminal window or killing the process) or the server crashes, no plugin has any time to react to save itself. It's like shooting someone in the head and expecting them to do something about it. This isn't the matrix... Or is it?
 
 Some of these issues include:
@@ -119,7 +119,7 @@ Some of these issues include:
 * Deleting certain settings that the existing data relies on. For example deleting a [turret style config file](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/Turrets) while there are some turrets with that same style placed around the world.
 
 > [!TIP]
-> Some of these issues can be avoided in case of a system failure if you use a proper [database method](https://github.com/CryptoMorin/KingdomsX/blob/b7feed6dd539a58a2be515215d2011c85bf5b0a3/core/src/main/resources/config.yml#L162-L186) like `H2` (which is the default), but older versions of the plugin only had JSON, which couldn't properly deal with these issues.
+> Some of these issues can be avoided in case of a system failure if you use a proper [database method](https://github.com/CryptoMorin/KingdomsX/blob/b7feed6dd539a58a2be515215d2011c85bf5b0a3/core/src/main/resources/config.yml#L162-L186) like `H2` (which is the default), but older versions of the plugin only had `JSON`, which couldn't properly deal with these issues.
 
 > [!IMPORTANT]
 > While the plugin attempts to fix _some_ of these issues automatically as it encounters them, it's better to fix them manually as soon as possible as they can cause other issues later on.
