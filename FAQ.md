@@ -647,3 +647,6 @@ time: 2 hours
 ```
 
 Then restart the server.
+
+> [!NOTE]
+> It's currently not possible to only allow certain days of the week. For more control you could manually use [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) commands.
