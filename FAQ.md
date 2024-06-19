@@ -45,6 +45,7 @@
 * [External Databases](#external-databases)
 * [Top kingdoms placeholders](#top-kingdoms-placeholders)
 * [How to enable ender pearls?](#how-to-enable-ender-pearls)
+* [Allow invasions during specific times only](#allow-invasions-during-specific-times-only)
 ___
 
 # (Why) Can I get the plugin for free?
@@ -628,3 +629,21 @@ However, this doesn't affect kingdoms that already upgraded that
 If you want to disable the upgrade for existing kingdoms, you can disable the option in [misc-upgrades.yml](https://github.com/CryptoMorin/KingdomsX/blob/fd13d48b06bebeb96925272b0b98aa2392d17aae/core/src/main/resources/misc-upgrades.yml#L55-L56)
 
 In future updates misc-upgrades will be much more customizable.
+
+# Allow invasions during specific times only
+
+If you'd like players to be only able to invade kingdoms during specific times of the day, you could use [MassWars](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) feature.\
+You have to change some settings in `invasions.yml` config. First go to [masswar -> during-masswar-only](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/invasions.yml#L164-L165) and set it to `true` to only allow players to invade during masswar events.\
+Now by doing that, you only need to control when these events start and end with [these 3 options in invasions.yml](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/invasions.yml#L190-L200).
+
+Like all other time options, this depends on the server's default timezone (if you haven't changed it in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/config.yml#L987-L995)).\
+Let's say you want all players to be able to invade from 13:00 to 15:00
+
+```yml
+start: "13:00"
+interval: 1 day
+# Difference between 13:00 and 15:00 is two hours.
+time: 2 hours
+```
+
+Then restart the server.
