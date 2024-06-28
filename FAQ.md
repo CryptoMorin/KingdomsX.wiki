@@ -46,6 +46,7 @@
 * [Top kingdoms placeholders](#top-kingdoms-placeholders)
 * [How to enable ender pearls?](#how-to-enable-ender-pearls)
 * [Allow invasions during specific times only](#allow-invasions-during-specific-times-only)
+* [Defaulted Placeholders](#defaulted-placeholders)
 ___
 
 # (Why) Can I get the plugin for free?
@@ -650,3 +651,32 @@ Then restart the server.
 
 > [!NOTE]
 > It's currently not possible to only allow certain days of the week. For more control you could manually use [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) commands.
+
+# Defaulted Placeholders
+
+Sometimes you might want to use a [placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) like `%kingdoms_kingdom_name%` in your tab or scoreboard, but it will show an empty text if the player doesn't have a kingdom. If your target plugin supports conditions, you could use `%kingdoms_has_kingdom%` for a totally different format, however you could also configure conditional placeholders from kingdoms as well.
+
+Let's say you want to create a placeholder for your scoreboard that says "No Kingdom" when the player has no kingdom, but show the kingdom name if they have one.
+
+1. Go to [config.yml -> placeholders -> formats](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/config.yml#L570-L584)
+2. Add the following format:
+
+```yml
+  formats:
+    brackets:
+      normal: '[%]'
+      default: ''
+    parens:
+      normal: "(%)"
+      default: ''
+    # This means both normal and default options use the same format.
+    hex: '{#%}'
+    nokingdom:
+      normal: '%'
+      default: 'No Kingdom'
+```
+
+3. `/k reload`
+4. Now you can use `%kingdoms_kingdom_name@nokingdom%` in other plugins.
+
+There's already a `%kingdoms_kingdom_name@brackets%` predefined which is more suitable for tabs, but you can create your own format.
