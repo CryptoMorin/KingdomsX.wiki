@@ -683,4 +683,4 @@ There's already a `%kingdoms_kingdom_name@brackets%` predefined which is more su
 
 # Language packs not working
 Currently the language packs and addons only work for the latest version of the plugin (the v1.17 KingdomsX plugin version which is currently in alpha phase and not stable)\
-So in order to install language packs and addons for v1.16.20.5, you can follow [this manual guide](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ/_edit#addons) that was originally designed for people with connection issues, but it should do the job.
+So in order to install language packs and addons for v1.16.20.5, you can follow [this manual guide](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#addons) that was originally designed for people with connection issues, but it should do the job.
