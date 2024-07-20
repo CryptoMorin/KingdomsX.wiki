@@ -682,6 +682,9 @@ Let's say you want to create a placeholder for your scoreboard that says "No Kin
 There's already a `%kingdoms_kingdom_name@brackets%` predefined which is more suitable for tabs, but you can create your own format.
 
 # Language packs not working
+
+![image](https://github.com/user-attachments/assets/9bf5eec9-ff77-4a1e-b893-c4a3bf84d978)
+
 Currently the language packs and addons only work for the latest version of the plugin (the v1.17 KingdomsX plugin version which is currently in alpha phase and not stable)\
 So in order to install language packs and addons for v1.16.20.5, you can follow [this manual guide](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#addons) that was originally designed for people with connection issues, but it should do the job.
 
