@@ -11,7 +11,7 @@
 * [Ranged Global Channel](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#ranged-global-channel)
 * [Essentials/CMI Nickname in chat](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#essentialscmi-nickname-in-chat)
 * [Duplicated Chat](#duplicated-chat)
-* [Why is in-game chat not sent to Discord](#why-is-in-game-chat-not-sent-to-discord)
+* [DiscordSRV Issues](#discordsrv-issues)
 * [Disabling Kingdoms' global chat formatter](#disabling-kingdoms-global-chat-formatter)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
 * [Cannot translate placeholders for null player](#cannot-translate-placeholders-for-null-player)
@@ -156,14 +156,11 @@ Most people use another plugin because the support hovering on messages. Kingdom
 
 If you've decided to use another chat plugin, you might also want to play around with the [priority](https://github.com/CryptoMorin/KingdomsX/blob/837af86ee986e0a04a033b6aa6f20f16d754856a/core/src/main/resources/chat.yml#L48) option if your chat messages are still duplicated when using [private kingdom chats](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-chat). Usually setting this option to `LOW` helps.
 
-# Why is in-game chat not sent to Discord
+# DiscordSRV Issues
 
 Kingdoms will automatically send messages to DiscordSRV since the default chat handler cannot handle complex features such as hover messages and it hides private kingdom chats.
 
-
-> [!IMPORTANT]
-> For some unknown reasons, this feature doesn't work for some people. We still don't know why.\
-Before anything, please make sure you didn't change anything in `chat.yml` and you're not getting any errors in your console.
+If your private chat messages ([/k chat](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-chat) kingdoms, ally, or truce) are being sent to the global DiscordSRV channel, that means you don't have a console channel set-up, and by default Kingdoms will send those messages to that channel. If you want, you can manually configure a channel for these types of messages in [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/core/src/main/resources/chat.yml#L186). If that didn't fix your issue, continue reading.
 
 If you're getting the error `The channel ... cannot be used because it's not specified in DiscordSRV ...` that means the channel that you're using in one of [these config options](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/chat.yml#L165-L178) is not specified in [DiscordSRV's 'channels' option](https://github.com/DiscordSRV/DiscordSRV/blob/819b02508abe8879cfc2a513fc6cea383b70b5c5/src/main/resources/config/en.yml#L30). Most likely you already added the `$main` channel (which is the default chat channel used to send global messages), but not the `$console` channel which is the default console channel of course. This is needed, because in order to send [webhook-enabled messages](https://github.com/DiscordSRV/DiscordSRV/blob/819b02508abe8879cfc2a513fc6cea383b70b5c5/src/main/resources/config/en.yml#L80) (if that option is enabled) the channel needs to be specified there to work.\
 To add this you simply copy your console channel's ID and change the `Channels` option to below:
@@ -174,6 +171,11 @@ Then restart the server.
 
 If you're not getting any errors at all or still not getting global messages after fixing the error, there are many ways to fix this, each have their own disadvantages.\
 The easiest is to [disable Kingdoms handling the global chat](https://github.com/CryptoMorin/KingdomsX/blob/877cdcc6b5bfc040025ee412936f85ae441d6332/src/main/resources/chat.yml#L95). You cannot use advanced chat features like hover messages if you disable this. Another way is to [make Kingdoms ignore DiscordSRV](https://github.com/CryptoMorin/KingdomsX/blob/877cdcc6b5bfc040025ee412936f85ae441d6332/src/main/resources/config.yml#L177) and set [cancel](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/chat.yml#L121) option to `false`, this will keep complex chat features but DiscordSRV will keep sending private kingdoms chat.
+
+
+> [!IMPORTANT]
+> For some unknown reasons, this feature still doesn't work for some people after trying the steps above. We still don't know why.\
+Before anything, please make sure you didn't change anything in `chat.yml` and you're not getting any errors in your console.
 
 # Disabling Kingdoms' global chat formatter
 Kingdoms has a built in global chat formatter, which supports complex (hover) messages, PlaceholderAPI placeholders and other advanced features. Should you, for whatever reason, want to disable it and use another plugin to format your global chat, in `chat.yml` find the `global-channel` section and set [`format: false`](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/chat.yml#L148-L150).
