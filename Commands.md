@@ -7,7 +7,11 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 
 The main name and its aliases can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/config.yml#L397-L400).
 
-All the command names and aliases are customizable inside language files. With their entries being `commands.[groups].name` and `commands.[groups].description` and `commands.[groups].aliases` (Aliases are separated by space.) It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
+All the command names and aliases are customizable inside language files. With their entries being `commands.[groups].name` and `commands.[groups].description` and `commands.[groups].aliases` (Aliases are separated by space.) Difference between `name` and `aliases` is that the `name` is the primary command name that is shown in most places, (for example in `/k help`) but the aliases are only used when actually running the command or tab-completing. Make sure to restart the server after changing these options.
+
+For example, if you look at `/k create` in [en.yml here](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/resources/languages/en/en.yml#L1468-L1487) you see that there's a [aliases option](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/resources/languages/en/en.yml#L1487), but no `name` option. That's just because all translations use the internal name of the command (in this case "create") but default. If you want to use a different name, just add the `name` option yourself.
+
+It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folder is)
 ```yml
 aliases:
   icanhasbukkit:
