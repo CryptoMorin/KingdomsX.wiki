@@ -694,3 +694,6 @@ So in order to install language packs and addons for v1.16.20.5, you can follow 
 > You need to use the following links for following the FAQ steps:
 > * **Addons:** https://github.com/CryptoMorin/KingdomsX/tree/ba67389957e53635613cb8d0080f93390eacd99e/addons
 > * **Language Packs:** https://github.com/CryptoMorin/KingdomsX/tree/ba67389957e53635613cb8d0080f93390eacd99e/resources/languages
+
+> [!NOTE]
+> Make sure to delete your `guis` and `languages` folders so the new translations can be generated.
