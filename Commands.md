@@ -795,17 +795,29 @@ API wise, this command will not call any event for changing data.
 
 ___
 #### `/k admin forEach`
-**Syntax:** `/k admin forEach contextType=<"playersInKingdom" | "kingdomsInNation"> context=< kingdom name | nation name> command=<command> [condition=condition]`
+**Syntax:** `/k admin forEach contextType=<"playersInKingdom" | "kingdomsInNation" | "allKingdoms" | "allNations"> [context=< kingdom name | nation name>] command=<command> [condition=condition]`
 * `contextType`:
   * `playersInKingdom`: Executes the command against each player inside the given kingdom.
   * `kingdomsInNation`: Executes the command against each kingdom inside a nation.
-* `context`: If **contextType** is `playersInKingdom`, this must be the kingdom name or if it's `kingdomsInNation` it must be a nation name which both can be fetched using `%kingdoms_kingdom_name%` and `%kingdoms_nation_name%` placeholders.
+  * `allKingdoms`: Executes the command against all kingdoms.
+  * `allNations`: Executes the command against all nations.
+* `context`: If **contextType** is `playersInKingdom`, this must be the kingdom name or if it's `kingdomsInNation` it must be a nation name which both can be fetched using `%kingdoms_kingdom_name%` and `%kingdoms_nation_name%` placeholders. Otherwise it doesn't need to be specified.
 * `command`: The command to be executed. The command here must begin with "CONSOLE:" prefix.
 * `condition`: Optional condition to check for each entry and execute the command only if the condition is met for each entry.
 
 Examples:
-* Give `kingdoms.permission` permission to all players in a kingdom: `"/k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command="CONSOLE:lp user %player% permission unset kingdoms.permission"`
-* Give 10 resource points to all kingdoms in a nation if the kingdom has more than 10 members: `"/k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command="CONSOLE:k admin rp %kingdoms_kingdom_name% add 10" condition="kingdoms_members > 10"`
+* Give `kingdoms.permission` permission to all players in a kingdom:
+```css
+/k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command="CONSOLE:lp user %player% permission unset kingdoms.permission"
+```
+* Give 10 resource points to all kingdoms in a nation if the kingdom has more than 10 members:
+```css
+/k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command="CONSOLE:k admin rp %kingdoms_kingdom_name% add 10" condition="kingdoms_members > 10"
+```
+* Turn of pacifism for all kingdoms: 
+```css
+/k admin forEach contextType=allKingdoms command="CONSOLE:k admin pacifism %kingdoms_kingdom_name% false"
+```
 
 > [!NOTE]
 > In the examples above, the context used is a placeholder, which only works if a player executed the command, but wouldn't work if console did since the placeholder refers to the person who sent the command, you could just use a kingdom/nation name instead in console.
