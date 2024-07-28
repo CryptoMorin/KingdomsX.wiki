@@ -4,7 +4,7 @@ First let's answer what is a `placeholder` exactly since the official [Placehold
 
 The word `placeholder` is a simple English word, however I'll try to explain it in Minecraft context specifically. A placeholder is simply a text that gets replaced by another text in a message.
 
-For example, in this message `My kingdom's name is %kingdoms_name%.` the placeholder `%kingdoms_name%` gets replaced by the name of the player's kingdom. It's like variable `x` in math that gets replaced by a number. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to, and the message usually (**but not always**) _belongs to_ the person who receives that message.
+For example, in this message `My kingdom's name is %kingdoms_kingdom_name%.` the placeholder `%kingdoms_kingdom_name%` gets replaced by the name of the player's kingdom. It's like variable `x` in math that gets replaced by a number. Now you might ask whose kingdom exactly? Well, it really depends, but generally it'd be the kingdom of the person who the message belongs to, and the message usually (**but not always**) _belongs to_ the person who receives that message.
 
 ## Context
 
