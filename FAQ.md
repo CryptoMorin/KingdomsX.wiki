@@ -167,6 +167,8 @@ players with white chat color. You can remove this by simply going to [config.ym
       else: '&r'
 ```
 
+Then restart the server.
+
 # DiscordSRV Issues
 
 Kingdoms will automatically send messages to DiscordSRV since the default chat handler cannot handle complex features such as hover messages and it hides private kingdom chats.
