@@ -11,6 +11,7 @@
 * [Ranged Global Channel](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#ranged-global-channel)
 * [Essentials/CMI Nickname in chat](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#essentialscmi-nickname-in-chat)
 * [Duplicated Chat](#duplicated-chat)
+* [How to remove orange admin chat color](#how-to-remove-orange-admin-chat-color)
 * [DiscordSRV Issues](#discordsrv-issues)
 * [Disabling Kingdoms' global chat formatter](#disabling-kingdoms-global-chat-formatter)
 * [When breaking the block underneath turrets, they still work.](#when-breaking-the-block-underneath-turrets-they-still-work)
@@ -155,6 +156,16 @@ Another thing you can do is to parse kingdom chat formats as placeholders to use
 Most people use another plugin because the support hovering on messages. Kingdoms also support that too among [many other chat features](https://github.com/CryptoMorin/KingdomsX/wiki/Config#116-hex-colors) if you want to use it.
 
 If you've decided to use another chat plugin, you might also want to play around with the [priority](https://github.com/CryptoMorin/KingdomsX/blob/837af86ee986e0a04a033b6aa6f20f16d754856a/core/src/main/resources/chat.yml#L48) option if your chat messages are still duplicated when using [private kingdom chats](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-chat). Usually setting this option to `LOW` helps.
+
+# How to remove orange admin chat color
+
+By default, the plugin's chat system will mark people with `color.admin` permission chat messages with orange color as opposed to normal
+players with white chat color. You can remove this by simply going to [config.yml variables section](https://github.com/CryptoMorin/KingdomsX/blob/322205dcb1c73d52531785aa3bc538ebddfbec05/core/src/main/resources/config.yml#L655-L657) and replacing it with:
+
+```yml
+    groupColor:
+      else: '&r'
+```
 
 # DiscordSRV Issues
 
