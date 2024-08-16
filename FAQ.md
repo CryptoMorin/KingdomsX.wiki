@@ -159,7 +159,7 @@ If you've decided to use another chat plugin, you might also want to play around
 
 # How to remove orange admin chat color
 
-By default, the plugin's chat system will mark people with `color.admin` permission chat messages with orange color as opposed to normal
+By default, the plugin's chat system will mark people with `color.admin` permission chat messages with gold/orange color as opposed to normal
 players with white chat color. You can remove this by simply going to [config.yml variables section](https://github.com/CryptoMorin/KingdomsX/blob/322205dcb1c73d52531785aa3bc538ebddfbec05/core/src/main/resources/config.yml#L655-L657) and replacing it with:
 
 ```yml
