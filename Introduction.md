@@ -25,6 +25,8 @@ Players may get more claims in different ways, these are controlled by [many dif
 * Max claims misc upgrade.
 * Claims given to specific kingdoms with the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier)
 
+In order to capture another kingdom's lands, you have to [invade](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#invasion) them.
+
 ### Pacifism & Shields
 Pacifism is a kingdom state (nations can't be pacifists) which forces a friendly relation between all other kingdoms. Meaning it cannot invade other kingdoms, nor can it be invaded. They cannot PvP and [Siege Cannons](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#siege-cannon) will not damage their lands.
 
