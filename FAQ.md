@@ -423,7 +423,7 @@ Read the [relevant section](https://github.com/CryptoMorin/KingdomsX/wiki/Placeh
 
 If you get this error that means the JAR file you've downloaded is corrupted. You simply need to redownload the JAR file in order for it to work. If redownloading doesn't help, it's likely that your browser or another software is preventing the file from being downloaded correctly.
 
-This rarely happens when you download JAR file, specially when your download is interrupted (for example by losing connection temporarily) and it has a higher risk when the file size is bigger. This could also happen if you try to run or open the plugin's JAR file itself using a ZIP program.
+This rarely happens when you download JAR file, specially when your download is interrupted (for example by losing connection temporarily) and it has a higher risk when the file size is bigger. This could also happen if you try to run or open the plugin's JAR file itself using a ZIP program. Other causes can include using a VPN/Proxy to download the file and certain countries like China have a firewall which may prevent the file from being correctly downloaded.
 
 # How to disable resource points withdraw/deposit
 
