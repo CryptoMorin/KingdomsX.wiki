@@ -179,3 +179,19 @@ forms:
 * Inputs
 * Labels
 * Toggles
+
+## Form Component Types
+
+Writing...
+
+### Buttons
+
+### Sliders
+
+### Dropdowns
+
+### Inputs
+
+### Labels
+
+### Toggles
