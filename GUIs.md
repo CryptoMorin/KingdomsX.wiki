@@ -99,3 +99,83 @@ For chest-based GUIs, an offset of `-8` is sufficient. Just use `&f%img_offset_-
 
 > [!NOTE]
 > Make sure you're using the latest version of ItemsAdder. The weird characters are usually caused by versions older than v3.3.0
+
+# Bedrock Forms
+
+This section is dedicated to servers that use [Geyser server software](https://geysermc.org/) along with [Floodgate](https://geysermc.org/wiki/floodgate/). Minecraft's bedrock edition, allows additional GUI features that the Java edition doesn't have. The main GUI framework in Bedrock edition is called [forms](https://geysermc.org/wiki/geyser/forms/), while this type of GUI is more visually appealing, it does have some restrictions that the normal inventory GUI doesn't have.
+
+> [!IMPORTANT]
+> Note that **Geyser** server software is __not officially__ supported. So any issues that occurs while using this server software that doesn't occur when using other officially supported server software (e.g. Spigot, Paper, etc) will most likely not be fixed. The forms GUI support is just an exception.
+
+You can configure forms in the same GUI config file as previously explained. All form-related configurations are separate from the inventory options
+defined in the same file. All form options are configured below `forms` section of the config.
+
+## Form Types
+
+Before configuring your GUI, you need to pick a form type. Each form type unfortunately has some restrictions and features that other form types do not have. This is configured in `forms -> type` option.
+
+### Simple Forms
+
+```yml
+forms:
+  type: SIMPLE
+  title: "My Form"
+  body: "Click one of the buttons!"
+  options:
+    first-button:
+      text: "First Button"
+    second-button:
+      text: "Second Button"
+    third-button:
+      text: "Third Button"
+```
+
+**Supported Structures:**
+* Title
+* Body Text
+* Buttons
+
+### Modal Forms
+
+This button is the same as simple forms, but for some reasons it only works if it has exactly 2 buttons. And these buttons cannot have images.
+
+```yml
+forms:
+  type: MODAL
+  title: "My Form"
+  body: "Click one of the buttons!"
+  options:
+    first-button:
+      text: "First Button"
+    second-button:
+      text: "Second Button"
+```
+
+**Supported Structures:**
+* Title
+* Body Text
+* Buttons (Must be exactly 2 buttons, images not supported)
+
+### Custom Forms
+
+```yml
+forms:
+  type: CUSTOM
+  title: "My Form"
+  body: "Click one of the buttons!"
+  options:
+    first-button:
+      text: "First Button"
+    second-button:
+      text: "Second Button"
+```
+
+**Supported Structures:**
+* Title
+* Body Text
+* Sliders
+* Step Sliders
+* Dropdowns
+* Inputs
+* Labels
+* Toggles
