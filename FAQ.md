@@ -367,8 +367,10 @@ Generally speaking, nations are the useful if your server has a lot of active pl
 The general logic in those situations is that you want more smaller kingdoms, rather than a few big ones, as that would result in most action between players. There are also many [advantages](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations) to joining a nation.
 
 **The easiest way to disable nations** is to disable the main `/k nation` command. That way players won't be able to use any nation commands, and will never be able to create, join or use nations.\
-Find [this section](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L416-L417) in the config.yml and set `disabled` to `true`
-This FAQ is a specific version of [How to disable a command](#how-to-disable-a-command).
+Find [this section](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L416-L417) in the config.yml and set `disabled` to `true`.
+
+> [!NOTE]
+> This FAQ is a specific version of [How to disable a command](#how-to-disable-a-command).
 
 # How do I disable turrets/structures?
 On rare occasions, some people want to use Kingdoms for its mechanics without turrets or other structures.
