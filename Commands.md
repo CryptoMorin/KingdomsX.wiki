@@ -814,7 +814,7 @@ Examples:
 ```css
 /k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command="CONSOLE:k admin rp %kingdoms_kingdom_name% add 10" condition="kingdoms_members > 10"
 ```
-* Turn of pacifism for all kingdoms: 
+* Turn off pacifism for all kingdoms: 
 ```css
 /k admin forEach contextType=allKingdoms command="CONSOLE:k admin pacifism %kingdoms_kingdom_name% false"
 ```
