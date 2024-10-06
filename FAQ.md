@@ -386,13 +386,16 @@ On rare occasions, some people want to use Kingdoms for its mechanics without tu
 1. Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole [structures](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L67-L76) section. By doing so, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them.
 
 > [!NOTE]
-> By doing this, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them. Any already placed structures will still remain usable. There's no workaround for this unless you'd physically remove any placed structures on the world map.
+> By doing this, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them. Any already placed structures will still remain usable. There's no workaround for this unless you'd physically remove any placed structures on the world map.\
 > The **nexus** structure cannot be disabled as it's one of the main  parts of the game.
 
 ### Disabling specific turret or structure
 Let's say that you want to disable the Heatbeam turret and the Warp Pad structure.
 1. For Turret: Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml` and remove the whole [Heatbeam](https://github.com/CryptoMorin/KingdomsX/blob/16cb4ac4b94dab5cb4c25059bd12cd25057c7888/core/src/main/resources/guis/structures/nexus/turrets.yml#L75-L85) section. Same logic applies to any other turret you'd want to disable.
 2. For Structure: Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `structures.yml` and remove the whole [Warp Pad](https://github.com/CryptoMorin/KingdomsX/blob/16cb4ac4b94dab5cb4c25059bd12cd25057c7888/core/src/main/resources/guis/structures/nexus/structures.yml#L47-L58) section. Same logic applies to any other structure you'd want to disable.
+
+> [!NOTE]
+> By doing this, you are removing the button for purchasing the specific turret/structure. Any placed turrets/structures will still work after doing this. Players can also place them if they bought them after you disabled them.
 
 # File contents are being reset when I save changes
 
