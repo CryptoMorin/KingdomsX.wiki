@@ -379,17 +379,20 @@ On rare occasions, some people want to use Kingdoms for its mechanics without tu
 1. To disable all turrets, go to `turrets.yml` and set `enabled: false`.
 2. Now that the turret functionalities are disabled, you still need to remove them from the Nexus GUI, so that people can't pointlessly buy them. Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole [turrets](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L57-L66) section.
 
+> [!NOTE]
+> Any already placed turrets will still remain placed and interactable even after disabling them. They just won't be able to shoot.
+
 ### Disabling all structures
 1. Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole [structures](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L67-L76) section. By doing so, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them.
+
+> [!NOTE]
+> By doing this, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them. Any already placed structures will still remain usable. There's no workaround for this unless you'd physically remove any placed structures on the world map.
+> The **nexus** structure cannot be disabled as it's one of the main  parts of the game.
 
 ### Disabling specific turret or structure
 Let's say that you want to disable the Heatbeam turret and the Warp Pad structure.
 1. For Turret: Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml` and remove the whole [Heatbeam](https://github.com/CryptoMorin/KingdomsX/blob/16cb4ac4b94dab5cb4c25059bd12cd25057c7888/core/src/main/resources/guis/structures/nexus/turrets.yml#L75-L85) section. Same logic applies to any other turret you'd want to disable.
 2. For Structure: Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `structures.yml` and remove the whole [Warp Pad](https://github.com/CryptoMorin/KingdomsX/blob/16cb4ac4b94dab5cb4c25059bd12cd25057c7888/core/src/main/resources/guis/structures/nexus/structures.yml#L47-L58) section. Same logic applies to any other structure you'd want to disable.
-
-> [!NOTE]
-> Any already placed turrets will still remain placed and interactable even after disabling them. They just won't be able to shoot.
-> The **nexus** structure cannot be disabled as it's one of the main  parts of the game.
 
 # File contents are being reset when I save changes
 
