@@ -104,6 +104,7 @@ Make sure:
 * Some turrets such as healing, psionic and soldier only target players.
 * Turrets generally do not target animals, water mobs and NPCs.
 * Plugins that disable other plugins per world of world management plugins are known to cause issues for turrets. Multiverse should work fine, but if you're experiencing these issues, you should first remove these plugins and test turrets without them to confirm.
+* Since turrets use ray tracing (detecting if a player is behind a wall), it can cause issues in rare situations. The ray tracing system is not millimeter-accurate, and players that stand in certain positions (specially when they're very close to the turret), may not be shot by the turret at all.
 * If they all look fine, do `/k admin debug toggle` to enable debug mode. Then look at the turret that isn't working with your mouse and do `/k admin debug turret`. You'll now begin to see messages which you can send to the developers to diagnose the issue.
 
 # Regulator structures don't refill turret ammo automatically
