@@ -275,6 +275,20 @@ lt(x, \: y, \: z, \: u) =
   \end{cases}
 ```
 
+<br/><br/>
+And just like mentioned above, placeholders that return a `boolean` value (either `true` or `false`) will be automatically turned into numbers.
+```hs
+true = 1
+false = 0
+```
+
+So for example, if you wanted to use different values depending on whether masswar is running or not, you could use the `%kingdoms_masswar_is_running%` boolean placeholder and `eq()` function (which is like `lt()` but checks if values are equal or not)
+
+```hs
+eq(kingdoms_masswar_is_running, 1, 10, 20)
+```
+This gives `10` if MassWar is running, otherwise if its not running, it gives `20`. Notice that the `1` you could also revert this and use `0` (for false)
+
 These functions are conditional functions which you can read more about them above. There's nothing new about them except their functionality of course. In this example, the function just happen to take another function as its parameter. Because they still return a number as their output which can be used as an input for another function and that's all it matters. If you remember, this is an example of [function composition](https://en.wikipedia.org/wiki/Function_composition). (Holy shit, Math just got useful!)
 
 The plugin provides a lot more operators and functions that you can use, but most of the time you don't need to use them all.
