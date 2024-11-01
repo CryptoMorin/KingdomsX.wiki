@@ -171,18 +171,39 @@ Styles:\
 
 ___
 # Math
-  * Note that these rules apply to all the math equations in any configs.
-  * Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^`, etc...
+
+These rules apply to all the math equations in any configs.
+
+## Simple Operations
+Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^`, etc...
     * `/` You should know this one! It's the division operator. Fractional numbers!
     * `%` in computers, this is called `modulo` which is basically the `remainder` of a division. For example, `4 / 3` has a remainder of `1` so `4 % 3` is `1` and `4 / 2` has a remainder of `0` so `4 % 2` is `0`
     * `*` in computers means `multiply`
     * `^` in computers usually refers to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
-    * They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
-  * [Placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations. For more info, visit the linked wiki. The compiler also interprets boolean placeholders. Returning `1` for `true` and `0` for `false`. This can be used with conditional functions.
-  * You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate) command.
-  * They support integers, decimals and hexadecimals.
-  * They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
-  * Some options rarely support equations for time formats. In these equations you can represent the time by surrounding it with square brackets. E.g. `lvl * [1 day]`
+
+> [!NOTE]
+> Sometimes you might encounter an error regarding the symbols that you used in a math equation being unknown.
+> These issues mostly happen when you're editing the config on a phone (for some reasons...) which can sometimes make
+> you confuse symbols. For example, on iPhone, there is a symbol `−` technically named minus sign ([U+2212](https://www.compart.com/en/unicode/U+2212)), but on PC or android, the symbol is `-` named hyphen-minus ([U+002D](https://www.compart.com/en/unicode/U+002D)).
+> While both are correct, there may be other symbols that look similar and may cause math compiler issues.
+
+They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
+
+> [!TIP]
+> You can test your equations with the [/k admin evaluate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-evaluate) command.
+
+## Placeholders
+
+[Placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations. For more info, visit the linked wiki. The compiler also interprets boolean placeholders. Returning `1` for `true` and `0` for `false`. This can be used with conditional functions.
+
+They support integers, decimals and hexadecimals.
+
+## Functions
+
+They also support all the [Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) functions (other than the functions with `exact` in their name which are useless anyway). You're definitely familiar with functions `f(x)`, but here we will use meaningful names other than `f` to use functions. In order to understand this document, simply ignore the header description, just scroll down to read the method names. You'll see stuff like `int`, `long`, `float` and `double` next to the parameter names, they're all basically representing a number. `int` and `long` are numbers without decimals, and `float` and `double` are numbers with or without decimals. If a function requires an integer, it'll automatically convert into an integer if the passed parameter is a decimal by rounding it.
+
+Some options rarely support equations for time formats. In these equations you can represent the time by surrounding it with square brackets. E.g. `lvl * [1 day]`
+
   * **Special Functions:**
     * **time()** Gets the current time in milliseconds (since [unix epoch](https://en.wikipedia.org/wiki/Unix_time)).
     * **max(a, b, c, ...)** Returns the greatest number from all the given arguments.
@@ -203,6 +224,7 @@ ___
       * **lt(var1, var2, var3, var4)** Gives `var3` if `var1` is _less than_ `var2`, otherwise it'll give `var4`
       * **ge(var1, var2, var3, var4)** Gives `var3` if `var1` is _greater than or equal to_ `var2`, otherwise it'll give `var4`
       * **le(var1, var2, var3, var4)** Gives `var3` if `var1` is _less than or equal to_ `var2`, otherwise it'll give `var4`
+
   * They support [Bitwise Operations](https://en.wikipedia.org/wiki/Bitwise_operation) too. [This](https://www.tutorialspoint.com/Java-Bitwise-Operators) is a more simplified version specifically for Java. However, some of them use a different operator since the operator system in the math evaluator works per a character. They might conflict if used in conditional GUIs.
     * `&` Bitwise AND operator
     * `|` Bitwise OR operator
