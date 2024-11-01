@@ -32,7 +32,7 @@ Most of the config options are explained in their config, however here we'll tak
 
 # YAML
 
-Kingdoms configs aren't 100% YAML compliant. Features such as explicit tags, directives, explicit document start and ends, and a few others. 99% of the time, people don't even bother which these features when dealing with configuration files, so there's no issue.
+In this section we will take a look at the main configuration system used for KingdomsX plugin called YAML (
 
 ### Variables
 
@@ -146,6 +146,28 @@ list2:
  - 3
 ```
 
+### Extra Exclusive Features
+
+Kingdoms configs aren't 100% YAML compliant. Features such as explicit tags, directives, explicit document start and ends, and a few others. 99% of the time, people don't even bother which these features when dealing with configuration files, so there's no issue.
+
+Kingdoms adds support for **sequence merging**. We discussed **mapping merging** above, however the standard YAML doesn't allow you to do the following while Kingdoms does:
+```yml
+sequence: &seq [ how, are ]
+other-sequence:
+  - hello
+  - <<: *seq
+  - you
+```
+
+`other-sequence` gets converted into:
+```yml
+other-sequence:
+  - hello
+  - how
+  - are
+  - you
+```
+
 Kingdoms also adds a special syntax called alias functions. It's a more advanced form of aliases which allows you to build your own options.\
 A great practical example can be found in the default [misc-upgrades GUI](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/guis/en/structures/nexus/misc-upgrades.yml#L5-L39). Again to be clear the name `[fn-misc]` isn't important at all, but this format is chosen to avoid conflict. However the name `fn-misc` is important since all yaml functions should start with `fn-` prefix. This option takes 3 arguments of any type which can later be used inside the returned value. It's kinda similar to how [Haskell](https://www.haskell.org/) works. The only important note here is that list parameters can be used inside of lists here without needing to do the `- <: *argument` thing. They automatically expand the list (Note that this only works with list-like lores, not when using the `|` format lores).
 
@@ -172,14 +194,15 @@ Styles:\
 ___
 # Math
 
-These rules apply to all the math equations in any configs.
+These rules apply to all the math equations in any configs.\
+After reading the basics, you can head to the [practical section](https://github.com/CryptoMorin/KingdomsX/wiki/Config#practical-math) for a better understanding.
 
 ## Simple Operations
 Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `^`, etc...
-    * `/` You should know this one! It's the division operator. Fractional numbers!
-    * `%` in computers, this is called `modulo` which is basically the `remainder` of a division. For example, `4 / 3` has a remainder of `1` so `4 % 3` is `1` and `4 / 2` has a remainder of `0` so `4 % 2` is `0`
-    * `*` in computers means `multiply`
-    * `^` in computers usually refers to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
+* `/` You should know this one! It's the division operator. Fractional numbers!
+* `%` in computers, this is called `modulo` which is basically the `remainder` of a division. For example, `4 / 3` has a remainder of `1` so `4 % 3` is `1` and `4 / 2` has a remainder of `0` so `4 % 2` is `0`
+* `*` in computers means `multiply`
+* `^` in computers usually refers to bitwise operators, but it `exponentiates` here. E.g. `2^3` = `2³` = `2 * 2 * 2` = `8`
 
 > [!NOTE]
 > Sometimes you might encounter an error regarding the symbols that you used in a math equation being unknown.
@@ -194,9 +217,10 @@ They support [Order of operations (Operator Precedence)](https://en.wikipedia.or
 
 ## Placeholders
 
-[Placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations. For more info, visit the linked wiki. The compiler also interprets boolean placeholders. Returning `1` for `true` and `0` for `false`. This can be used with conditional functions.
+[Placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) support depending on the context. For example, in some cases only the kingdom is present with no player. That means you can use `%kingdoms_name%`, but not `%kingdoms_rank_name%` because there are no players present. Some equations provide custom placeholders that should be explained above the equation in configs. For example, `lvl` is a custom placeholder commonly used in equations. For more info, visit the linked wiki.
 
-They support integers, decimals and hexadecimals.
+* The compiler also interprets boolean placeholders. Returning `1` for `true` and `0` for `false`. This can be used with conditional functions.
+* They support integers, decimals and hexadecimals.
 
 ## Functions
 
@@ -233,6 +257,8 @@ Some options rarely support equations for time formats. In these equations you c
     * `>` Bitwise Binary Right Shift Operator `>>`
     * `<` Bitwise Binary Left Shift Operator `<<`
     * `$` Bitwise Shift Right Zero Fill Operator `>>>`
+
+## Practical Math
 
 When we say a [math equation](https://en.wikipedia.org/wiki/Equation) you'll normally expect to see something like the common [Quadratic equation](https://en.wikipedia.org/wiki/Quadratic_equation) or a simpler [Polynomial equation](https://en.wikipedia.org/wiki/Polynomial) such as `x + 3 = 10` (which would be `x = 10 - 3`), but in configs, the core concept is represented a little differently.
 
