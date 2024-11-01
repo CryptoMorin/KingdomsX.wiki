@@ -64,7 +64,7 @@ targets:
   2: *common-entites
   3: *common-entites
 ```
-Which is shorter, but the later is more concise in my opinion.\
+
 `*common-entities` is called an **alias**. You use this when you want to refer to a variable defined before, not when defining a new variable. Note that before accessing a variable it must be defined before using an alias, for example, this won't work:
 ```yml
 name: *zombie-name
