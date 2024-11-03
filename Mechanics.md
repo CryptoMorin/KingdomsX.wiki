@@ -493,6 +493,7 @@ If there are more attackers <ins>in the invaded land</ins> than defenders after 
   * They hold out against the attackers until the time limit is reached.
 
 **Configuration**\
+You can enable plunders in [invasions.yml here](https://github.com/CryptoMorin/KingdomsX/blob/e246428c4a9c1d8b90ad1376fc1c191c3c73f095/core/src/main/resources/invasions.yml#L723-L724).\
 Anything related to champions such as champion upgrades should be entirely removed from the GUIs when enabling plunder invasions as they're useless. Many options from `invasions.yml` are reused for plunder invasions. Note that you must set a player death limit to use plunders.
 
 ___
