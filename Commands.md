@@ -766,8 +766,8 @@ ___
 Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' [CHKDSK](https://en.wikipedia.org/wiki/CHKDSK) which stands for _check disk_. They are also magical commands that fix your hard drive issues. While it cannot fix all your issues, it certainly can fix a lot of them.
 
 > [!CAUTION]
-> In an idea situation, you should never have to run this command. This command is simply a temporary fix and if you see your server
-> is in a situation where you have to run this command every month, then it means you're doing something wrong in the first place.
+> In an ideal situation, you should never have to run this command. This command is simply a temporary fix and if you see your server
+> in a situation where you have to run this command every month, then it means you're doing something wrong in the first place.
 > Please read the [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) for more info
 > as to why this might be happening in the first place and how you can prevent it.
 
