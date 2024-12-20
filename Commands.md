@@ -765,6 +765,12 @@ ___
 
 Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' [CHKDSK](https://en.wikipedia.org/wiki/CHKDSK) which stands for _check disk_. They are also magical commands that fix your hard drive issues. While it cannot fix all your issues, it certainly can fix a lot of them.
 
+> [!CAUTION]
+> In an idea situation, you should never have to run this command. This command is simply a temporary fix and if you see your server
+> is in a situation where you have to run this command every month, then it means you're doing something wrong in the first place.
+> Please read the [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) for more info
+> as to why this might be happening in the first place and how you can prevent it.
+
 > [!NOTE] 
 > Note that the argument can be mixed: `/k admin FSCK chunkOperations fix`
 
@@ -776,10 +782,10 @@ This command first loads all your data. Including all nation, kingdom, land, pla
 Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add their own checks to fix possible issues with their own data. If you're a developer and want to do this, check [Addons API](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers) page.
 
 > [!NOTE]  
-> If the server got stuck performing certain operations (in which you'll receive a console warning) and there has been no update messages regarding any operations finishing, you should stop the server normally with **/stop** these are usually harmless issues.
+> If the server got stuck performing certain operations (in which you'll receive a console warning) and there has been no update messages regarding any operations finishing, you should stop the server normally with **/stop** these are usually harmless issues. If this ever happens, make sure to report it. You might have to upload your data as well.
 
 > [!NOTE]
->  It's recommended to do the command multiple times until all issues are fixed, since fixing some issues can cause other issues in rare cases (which is normal), but can be fixed by repeating the command.
+>  It's recommended to do the command multiple times until all issues are fixed, since fixing some issues can cause other issues in rare cases (which is normal), but can be fixed by repeating the command. Usually if you have a lot of errors, you'd have to do the commands 2 times, however there are times you'd have to do it 3 times. 4 times is not normal and you should report the situation (with the message of all the errors you previously received with the command) to get this checked.
 
 Based on the situation, this command may take these actions if necessary:
 * Disband a kingdom or nation.
