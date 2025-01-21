@@ -107,9 +107,34 @@ Allows certain players outside of your kingdom to manage things inside this land
 Allows certain players outside of your kingdom to interact with certain blocks in this land regardless of relationship attributes.
 
 ### Siege Cannon 
-Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting an iron block in the structure's GUI. Players must sit on the cannon thru the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
-You can also right-click anywhere while sitting on a cannon to open the structure's GUI for convenience.
-The cannon will tell you about the situation of the land that it hit. Hitting anywhere in a land that belongs to a kingdom will reduce that kingdom's shield by `10mins`. Cannons have a `10 second` shooting cooldown.\
+Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting a special item in the structure's GUI. Players must sit on the cannon from the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
+You can also right-click anywhere while sitting on a cannon to open the structure's GUI for convenience.\
+The cannon will tell you about the situation of the land that it hit. Hitting anywhere in a land that belongs to a kingdom will reduce that kingdom's shield. Cannons have a `20-10seconds` shooting cooldown depending on the cannon's level.\
+The shield damage, player damage and knockback depends on the type of ammo you used:
+* **Iron Block:**
+  * Shield Damage: 2mins
+  * Explosion Radius: 1
+  * Player Damage: 1
+  * Knockback: 1
+  * Building Impact:
+     * Durability Damage: 30
+* **Gold Block:**
+  * Shield Damage: 3min
+  * Explosion Radius: 1
+  * Player Damage: 2
+  * Knockback: 2
+  * Building Impact:
+    * Durability Damage: 50
+    * Paralyze: 5s
+* **Fireball:**
+  * Shield Damage: 5min
+  * Explosion Radius: 2
+  * Player Damage: 3
+  * Knockback: 3
+  * Building Impact:
+    * Durability Damage: 70
+    * Paralyze: 10s
+
 Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade. However, these cannons cannot break `powercells` and `nexus` structures, and are also intentionally effective for friendly lands — meaning that you could destroy your own land. 
 
 
