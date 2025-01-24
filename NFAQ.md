@@ -144,6 +144,19 @@ Caused by: org.kingdoms.libs.mysql.cj.exceptions.UnableToConnectException: SSL C
 
 You simply need to set [ssl](https://github.com/CryptoMorin/KingdomsX/blob/ea04792129a5165909bc5ea657eb447b63dda2f0/core/src/main/resources/config.yml#L307-L308) option to `false` and restart the server.
 
+### maxLifeTime vs wait_timeout
+
+```hs
+[org.kingdoms.libs.hikari.pool.PoolBase] kingdoms-hikari - Failed to validate connection org.kingdoms.libs.mysql.cj.jdbc.ConnectionImpl@... (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+```
+
+This can occur because of 2 reasons:
+* Your [`maximum-lifetime` option in config.yml](https://github.com/CryptoMorin/KingdomsX/blob/5d6af30cedfadac58c2246b9412438d1f7252d50/core/src/main/resources/config.yml#L309-L314) is higher than your [`wait_timout` option in MySQL/MariaDB](https://dev.mysql.com/doc/refman/8.4/en/server-system-variables.html#sysvar_wait_timeout). The solution would be to simply either decrease `maximum-lifetime` or increase `wait_timeout`.
+* There's a firewall between your Minecraft server and the MySQL server that terminates MySQL connections itself. Obviously the fix would be to check your firewall settings.
+* Can be caused by **SQL Proxies** or **HAProxy**.
+* There's a chance that this might happen because you're running your server in a VM.
+* This can also happen when a low `net.core.somaxconn` kernal parameter is set for your system.
+
 # Version History
 
 This is for archive purposes only.
