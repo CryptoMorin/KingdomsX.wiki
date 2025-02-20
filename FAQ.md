@@ -168,7 +168,8 @@ players with white chat color. You can remove this by simply going to [config.ym
       else: '&r'
 ```
 
-Then restart the server.
+Then restart the server.\
+Alternatively, you can replace all `{$groupColor}` with `&r` in `chat.yml` and achieve the same effect.
 
 # DiscordSRV Issues
 
