@@ -168,8 +168,10 @@ players with white chat color. You can remove this by simply going to [config.ym
       else: '&r'
 ```
 
-Then restart the server.\
-Alternatively, you can replace all `{$groupColor}` with `&r` in `chat.yml` and achieve the same effect.
+Then restart the server.
+
+> [!NOTE] 
+> Alternatively, you can replace all `{$groupColor}` with `&r` in `chat.yml` and achieve the same effect. This way you're only using plain Minecraft color/formatting codes instead of the `groupColor` [macro](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#macros).
 
 # DiscordSRV Issues
 
