@@ -20,7 +20,14 @@ aliases:
     - k claim
   ally:
     - k chat a
+  chat:
+    - k chat $1-
 ```
+
+> [!NOTE]
+> The `$1-` refers to the provided command parameters. You need to put that in order to be able to use things like `/chat kingdom`.
+> However, Bukkit aliases cannot properly handle tab-completion and writing `/chat ...` will not properly tab-complete the list of available channels.
+> You can find more information about `commands.yml` file [here](https://bukkit.fandom.com/wiki/Commands.yml).
 
 <br>
 
