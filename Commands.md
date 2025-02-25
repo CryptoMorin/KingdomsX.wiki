@@ -11,7 +11,7 @@ All the command names and aliases are customizable inside language files. With t
 
 For example, if you look at `/k create` in [en.yml here](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/resources/languages/en/en.yml#L1468-L1487) you see that there's an [aliases option](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/resources/languages/en/en.yml#L1487), but no `name` option. That's just because all translations use the internal name of the command (in this case "create") by default. If you want to use a different name, just add the `name` option yourself. (make sure to use the correct amount of spaces before the option)
 
-It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folders are.)
+It's also possible to create a main command such as `/claim` as an alias for `/k claim`, but you have to do this from `commands.yml` in your server's **root folder** (where your `spigot.yml` and `world` folders are.) **Make sure to restart the server after changing.**
 ```yml
 aliases:
   icanhasbukkit:
