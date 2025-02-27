@@ -442,10 +442,28 @@ cool-thing:
 Used for creating conditions based on a text pattern. If the text (string) matches the pattern, it'll be chosen.
 
 ```ruby
-case "..." -> Checks if the text exactly matches the given text. E.g. "Hello" only matches with "Hello" and not "hello"
-case "CI:..." -> Checks if the text exactly matches the given text, but in a case-insensitive way. So "Hello" matches "hello" as well.
-case "CONTAINS:..." -> Checks if the text contains the given text. E.g. "CONTAINS:cel" will be matched for "Eggcelent".
-case "STARTS:..." -> Checks if the text starts with the given text. E.g. "STARTS:Egg" will be matched for "Eggcelent"
-case "ENDS:..." -> Checks if the text ends with the given text. E.g. "ENDS:lent" will be matched for "Eggcelent"
-case "REGEX:..." -> You can learn more about RegEx patterns by Googling them.
-case "REGEX@CI:..." -> RegEx pattern with case-insensitive flag.
+"..."          -> Checks if the text exactly matches the given text. E.g. "Hello" only matches with "Hello" and not "hello"
+"CI:..."       -> Checks if the text exactly matches the given text, but in a case-insensitive way. So "Hello" matches "hello" as well
+"CONTAINS:..." -> Checks if the text contains the given text. E.g. "CONTAINS:cel" will be matched for "Eggcelent"
+"STARTS:..."   -> Checks if the text starts with the given text. E.g. "STARTS:Egg" will be matched for "Eggcelent"
+"ENDS:..."     -> Checks if the text ends with the given text. E.g. "ENDS:lent" will be matched for "Eggcelent"
+"REGEX:..."    -> You can learn more about RegEx patterns by Googling them.
+"REGEX@CI:..." -> RegEx pattern with case-insensitive flag.
+```
+
+Technically RegEx can do anything the other options can do, however they're provided for easier configuration and also performance improvements. You should use the others unless your pattern is complex.
+
+### Number Matchers
+
+Used for creating conditions based on a number range. If the number matches the range, it'll be chosen.
+(Here `?` represents any number)
+
+```ruby
+?         -> Matches a number exactly. So 1 would only match 1.0 and not 1.1
+?, ?, ... -> Matches any of the numbers in this list exactly.
+<?        -> Matches any number that is less than the given number. "<3" matches -5, -1, 0, 2, but not 3 or 4
+=<?       -> Matches any number that is less than or equal to the given number. "<3" matches -5, -1, 0, 2, 3
+>?        -> Matches any number that is greater than the given number. ">3" matches 4, 5, 6, but not 3
+>=?       -> Matches any number that is greater than the given number. ">=3" matches 3, 4, 5, 6
+? < x < ? -> Matches any number thats between the given range. You could use any symbol instead. "x" here is just a literal text. It will be replaced with the number that the pattern will match later. "5 < x < 10" means any number that's between 5 (exclusive) and 10 (exclusive)
+```
