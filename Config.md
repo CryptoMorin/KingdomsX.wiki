@@ -395,9 +395,9 @@ Once an option is defined for an item matcher, the item must have that property,
 **[How to read this documentation?](https://github.com/CryptoMorin/XSeries/wiki/YA-WORD)**
 
 ```rb
-name: StringCheckerOptions # The name of the item.
-lore: StringCheckerOptions # The lore of the item.
-material: StringCheckerOptions # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+name: StringMatcher # The name of the item.
+lore: StringMatcher # The lore of the item.
+material: StringMatcher # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 custom-model-data: Number # The 1.14 custom data models feature.
 
 enchants: [Enchant]
@@ -408,9 +408,9 @@ end
 # NBTName is a dot separated name of the path to the NBT value. The names are something that most plugins will not document
 # since they're not used by server admins most of the time. Although you shouldn't be using them either when other options
 # are available, they're the most reliable options as it relies on hidden internal data.
-nbt: NBTName -> StringCheckerOptions
+nbt: NBTName -> StringMatchers
 
-alias StringCheckerOptions: for Text
+alias StringMatchers: for Text
   "CONTAINS:..." # Any lore line must contain the given text (case-insensitive)
   or "REGEX:..." # Any lore line must match with the given RegEx.
   or Text        # Any lore line must match exactly with this text
@@ -436,3 +436,16 @@ cool-thing:
     "Kingdoms.Structure": 'siege-cannon'
     "Kingdoms.Mail.Subject": 'CONTAINS:war'
 ```
+
+
+### String Matchers
+Used for creating conditions based on a text pattern. If the text (string) matches the pattern, it'll be chosen.
+
+```ruby
+case "..." -> Checks if the text exactly matches the given text. E.g. "Hello" only matches with "Hello" and not "hello"
+case "CI:..." -> Checks if the text exactly matches the given text, but in a case-insensitive way. So "Hello" matches "hello" as well.
+case "CONTAINS:..." -> Checks if the text contains the given text. E.g. "CONTAINS:cel" will be matched for "Eggcelent".
+case "STARTS:..." -> Checks if the text starts with the given text. E.g. "STARTS:Egg" will be matched for "Eggcelent"
+case "ENDS:..." -> Checks if the text ends with the given text. E.g. "ENDS:lent" will be matched for "Eggcelent"
+case "REGEX:..." -> You can learn more about RegEx patterns by Googling them.
+case "REGEX@CI:..." -> RegEx pattern with case-insensitive flag.
