@@ -8,7 +8,7 @@ Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`
 The version specified in this page is considered to be the most up to date version with the latest API version that's guaranteed to be on Maven. Other newer versions are 90% not going to be available.
 
 ```yml
-version: 1.17.9-BETA
+version: 1.17.10-BETA
 ```
 
 **Maven**
