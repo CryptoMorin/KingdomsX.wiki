@@ -99,6 +99,7 @@ People would rather have a AI translated plugin than no translation at all
 
 Here, we will review some rules that can help assist the AI in understanding how to translate the plugin properly. Depending on the AI you're going to use,
 you might just be able to copy paste the list below and it'll process the rules correctly:
+* This is a language message file for a Minecraft plugin.
 * This is a YAML file, and mapping node keys should not be translated, only scalar text values.
 * The format of the YAML nodes should not be changed and the translated values must retain their node flow style if possible.
 * The following words have special meanings: `chunk`, `land`, `kingdom`, `nation`, `turret`, `structure` and `resource points` (you'll have to tell the AI explicitly on what word to use for the translation based on your language.)
@@ -113,3 +114,8 @@ you might just be able to copy paste the list below and it'll process the rules 
   * `/k x` where **x** is one or more word should not be translated. (The AI might not be able to handle commands properly, so double check. Commands will not be automatically translated since the default generated language file doesn't have an entry for command names, you'd have to add them manually or tell the AI to do that.)
   * `{? condition ? "text1" : "text2"}` where **condition** should not be translated but **text1** and **text2** should be translated according to the same rules.
   * Make sure to not translate URLs/links.
+
+> [!NOTE]
+> For GUIs, extra rules are needed:
+> * Don't translate `material`, `sound`, `condition`, `type`, `enchants`, `effects` or `flags` keys.
+> * Don't translate any keys that their value exactly matches `true` or `false` (For example `glow` or `unbreakable`)
