@@ -99,7 +99,7 @@ People would rather have a AI translated plugin than no translation at all
 
 Here, we will review some rules that can help assist the AI in understanding how to translate the plugin properly. Depending on the AI you're going to use,
 you might just be able to copy paste the list below and it'll process the rules correctly:
-* This is a language message file for a Minecraft plugin.
+* This is an English language message file for a Minecraft plugin, it should be translated into **???**.
 * This is a YAML file, and mapping node keys should not be translated, only scalar text values.
 * The format of the YAML nodes should not be changed and the translated values must retain their node flow style if possible.
 * The following words have special meanings: `chunk`, `land`, `kingdom`, `nation`, `turret`, `structure` and `resource points` (you'll have to tell the AI explicitly on what word to use for the translation based on your language.)
