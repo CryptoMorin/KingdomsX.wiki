@@ -91,3 +91,25 @@ Standard way of naming this is to follow IETF language tags from [IETF](https://
 If you translated the plugin, you can contact me and I'll add it to the plugin.
 
 _**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Outdated translations might even cause errors during validation. Developers and translators are not responsible to update the language files.**_
+
+### AI-Assisted Translations
+
+It's perfectly fine if you use ChatGPT or any other AI to help you translate the plugin, but you have to configure some rules for it and give it some context on what this plugin is about. All bad AI translations in games is because the AI is not properly made aware of the context around what it's translating. For example, in English the word "chunk" has a pretty generic meaning, but it has a more strict meaning when it comes to Minecraft. It will give you relatively good translations if you configure the rules properly. You'd just have to check the translation to see if it makes sense, minor issues can be fixed later.\
+People would rather have a AI translated plugin than no translation at all
+
+Here, we will review some rules that can help assist the AI in understanding how to translate the plugin properly. Depending on the AI you're going to use,
+you might just be able to copy paste the list below and it'll process the rules correctly:
+* This is a YAML file, and mapping node keys should not be translated, only scalar text values.
+* The format of the YAML nodes should not be changed and the translated values must retain their node flow style if possible.
+* The following words have special meanings: `chunk`, `land`, `kingdom`, `nation`, `turret`, `structure` and `resource points` (you'll have to tell the AI explicitly on what word to use for the translation based on your language.)
+* YAML comments should be translated.
+* The following formats inside texts should not be translated and used as is:
+  * `&x` where **x** can be an alphabet or a number.
+  * `{$x}` where **x** can be any word and should not be translated.
+  * `{$$x}` where **x** can be any word/sentence and should not be translated.
+  * `%x%` where **x** can be any word and should not be translated.
+  * `NOPREFIX|` at the beginning of messages.
+  * `hover:{x}` where **x** can be a text and should be translated according to the same rules (and will contain semicolons which must be retained), but not the word **hover**.
+  * `/k x` where **x** is one or more word should not be translated. (The AI might not be able to handle commands properly, so double check. Commands will not be automatically translated since the default generated language file doesn't have an entry for command names, you'd have to add them manually or tell the AI to do that.)
+  * `{? condition ? "text1" : "text2"}` where **condition** should not be translated but **text1** and **text2** should be translated according to the same rules.
+  * Make sure to not translate URLs/links.
