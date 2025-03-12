@@ -105,17 +105,23 @@ you might just be able to copy paste the list below and it'll process the rules 
 * The following words have special meanings: `chunk`, `land`, `kingdom`, `nation`, `turret`, `structure` and `resource points` (you'll have to tell the AI explicitly on what word to use for the translation based on your language.)
 * YAML comments should be translated.
 * The following formats inside texts should not be translated and used as is:
-  * `&x` where **x** can be an alphabet or a number.
-  * `{$x}` where **x** can be any word and should not be translated.
-  * `{$$x}` where **x** can be any word/sentence and should not be translated.
-  * `%x%` where **x** can be any word and should not be translated.
-  * `NOPREFIX|` at the beginning of messages.
+  * `"&x"` where "**x**" can be an alphabet or a number.
+  * `"{$x}"` where "**x**" can be any word and should not be translated.
+  * `"{$$x}"` where "**x**" can be any word/sentence and should not be translated.
+  * `"%x%"` where "**x**" can be any word and should not be translated.
+  * `"NOPREFIX|"` at the beginning of messages.
   * `hover:{x}` where **x** can be a text and should be translated according to the same rules (and will contain semicolons which must be retained), but not the word **hover**.
   * `/k x` where **x** is one or more word should not be translated. (The AI might not be able to handle commands properly, so double check. Commands will not be automatically translated since the default generated language file doesn't have an entry for command names, you'd have to add them manually or tell the AI to do that.)
-  * `{? condition ? "text1" : "text2"}` where **condition** should not be translated but **text1** and **text2** should be translated according to the same rules.
+  * `"{? condition ? "text1" : "text2"}"` where "**condition**" should not be translated but "**text1**" and "**text2**" should be translated according to the same rules.
   * Make sure to not translate URLs/links.
 
 > [!NOTE]
 > For GUIs, extra rules are needed:
-> * Don't translate `material`, `sound`, `condition`, `type`, `enchants`, `effects` or `flags` keys.
-> * Don't translate any keys that their value exactly matches `true` or `false` (For example `glow` or `unbreakable`)
+> * Don't translate `"material"`, `"sound"`, `"condition"`, `"type"`, `"enchants"`, `"effects"` or `"flags"` keys.
+> * Don't translate any keys that their value exactly matches `"true"` or `"false"` (For example `"glow"` or `"unbreakable"`)
+
+> [!TIP]
+> Some AIs will _forget_ certain rules and you should tell the AI to just translate 100 lines for you to check before it
+> translates the full file, because it can take even an hour for the main language file. (Most AIs will already do this for you
+> and pause translation after a few lines and wait for you confirmation.)
+> You should remind the AI of the rules they forgot and emphasize them.
