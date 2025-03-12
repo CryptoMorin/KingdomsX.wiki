@@ -115,6 +115,7 @@ you might just be able to copy paste the list below and it'll process the rules 
   * `"{? condition ? "text1" : "text2"}"` where "**condition**" should not be translated but "**text1**" and "**text2**" should be translated according to the same rules. The context of the sentence where this format is placed in, can be either "**text1**" or "**text2**" so consider both possibilities when translating the sentence.
   * Make sure to not translate URLs/links.
 * Do not translate the following YAML entries separated by dot: `"prefix"`
+* Exceptionally, translate YAML `"true"` and `"false"` YAML entries which their value is "true" and "false", but these are intended to be text, not boolean. Do not translate other values if their value is unquoted true/false.
 
 > [!NOTE]
 > For GUIs, extra rules are needed:
