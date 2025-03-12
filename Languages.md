@@ -95,7 +95,13 @@ _**All the language files are translated by the community. They're not guarantee
 ### AI-Assisted Translations
 
 It's perfectly fine if you use ChatGPT or any other AI to help you translate the plugin, but you have to configure some rules for it and give it some context on what this plugin is about. All bad AI translations in games is because the AI is not properly made aware of the context around what it's translating. For example, in English the word "chunk" has a pretty generic meaning, but it has a more strict meaning when it comes to Minecraft. It will give you relatively good translations if you configure the rules properly. You'd just have to check the translation to see if it makes sense, minor issues can be fixed later.\
-People would rather have a AI translated plugin than no translation at all
+People would rather have a AI translated plugin than no translation at all.
+
+> [!NOTE]
+> **Grok 3** seems to be more efficient than **ChatGPT** in this specific field. ChatGPT has issues with keeping all YAML comments and needs
+> to have some rules repeated in order for it to understand. It doesn't really understand the concept of file lines correctly
+> and will stall randomly.
+> AIs in general seem to struggle with the concept of file line numbers, but it's less severe for Grok 3.
 
 Here, we will review some rules that can help assist the AI in understanding how to translate the plugin properly. Depending on the AI you're going to use,
 you might just be able to copy paste the list below and it'll process the rules correctly:
@@ -113,8 +119,8 @@ you might just be able to copy paste the list below and it'll process the rules 
   * `hover:{x;y;z}` where "**x**" and "**y**" can be a text and should be translated according to the same rules, but not the word "**hover**" or the "**z**" portion. The context of the sentence where this format is placed in, should consider the text in the "**x**" portion.
   * `/k x` where **x** is one or more word should not be translated. (The AI might not be able to handle commands properly, so double check. Commands will not be automatically translated since the default generated language file doesn't have an entry for command names, you'd have to add them manually or tell the AI to do that.)
   * `"{? condition ? "text1" : "text2"}"` where "**condition**" should not be translated but "**text1**" and "**text2**" should be translated according to the same rules. The context of the sentence where this format is placed in, can be either "**text1**" or "**text2**" so consider both possibilities when translating the sentence.
-  * Make sure to not translate URLs/links.
-* Do not translate the following YAML entries separated by dot: `"prefix"`
+  * Make sure to not translate URLs/links or file names with "`.yml`" extension.
+  * Do not translate the following YAML entries separated by dot (but translate their comment if any): `"prefix"`
 * Exceptionally, translate YAML `"true"` and `"false"` YAML entries which their value is "true" and "false", but these are intended to be text, not boolean. Do not translate other values if their value is unquoted true/false.
 
 > [!NOTE]
