@@ -133,3 +133,5 @@ you might just be able to copy paste the list below and it'll process the rules 
 > translates the full file, because it can take even an hour for the main language file. (Most AIs will already do this for you
 > and pause translation after a few lines and wait for you confirmation.)
 > You should remind the AI of the rules they forgot and emphasize them.
+>
+> If your AI is struggling to understand certain rules, make sure to start it again with the **Think** option if the AI you use has such feature.
