@@ -76,35 +76,46 @@ Before you get started, as a reminder, you can test all the chat features using 
 
 ## Placeholder Modifiers
 Kingdoms has a very unique feature for showing numeric placeholders. These features can also be used via PlaceholderAPI.\
-Placeholder modifiers are a single word used after the placeholder id and before the placeholder name.\
-**Format:** `%kingdoms_<modifier>_<placeholder>%`
+Placeholder modifiers are a single word used before the placeholder id.\
+**Format:** `%<modifier1>@<modifier2>@...kingdoms_<placeholder>%`
+Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdoms_kingdom_resource_points%`
 
-#### Short Placeholders
+> [!NOTE]
+> Older kingdom versions used `%kingdoms_<modifier>_<placeholder>%` format which is no longer supported
+> but you might see it in some outdated language packs.
+
+> [!NOTE]
+> Due to how **PlaceholderAPI** works, you need to use a different format when working with
+> placeholder modifiers in other plugins. `%kingdoms_<modifier>@<placeholder>%`
+> E.g. `%kingdoms_fancy@kingdom_resource_points%`
+
+#### Short Modifier
 `short` A placeholder that is shortened with number suffixes for big numbers to fit in small messages.
 
-#### Fancy Placeholders
+#### Fancy Modifier
 `fancy` A placeholder that is formatted with the currency format `###.00`.
 
-#### Roman Placeholders
+#### Roman Modifier
 `roman` A placeholder that is formatted as [roman numerals](https://en.wikipedia.org/wiki/Roman_numerals).
 These are only useful for very small numbers (1 to 4000) if they're used for lower or higher numbers the plugin will error.
 
-#### Boolean Placeholders
-
+#### Boolean Modifier
 `bool` Works on placeholders that return either `true` or `false` such as `%kingdoms_pacifist%`. While seeing those words are sufficient to convey the
 meaning, it's still a little too format, and it's not international. One special language entry is `enabled` and `disabled` which is used instead of these values. When the value is `true`, it uses the `enabled` language entry and when `false`, it uses the `disabled` language entry. By default, `enabled` is a green ✔ and `disabled` is a red ❌
 
-#### Time Placeholders
-
+#### Time Modifier
 `time` Can be used on any number placeholder to turn it into the time formatter as specified inside each language file's `time-formatter` entry.
 
-#### Date Placeholders
-
+#### Date Modifier
 `date` Can be used on any number placeholder to turn it into the date formatter as specified inside each language file's `date-formatter` entry.
+
+#### Custom Modifiers
+Also custom modifiers can be defined which works by determining what text to use depending on if the placeholder
+cannot be evaluated in the given context or can be evaluated. These are defined in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/668795b8bb785cf938413b103a4b421a683f0fef/core/src/main/resources/config.yml#L627-L653)
 
 #### Examples:
 
-`%kingdoms_short_members%` - `%kingdoms_fancy_bank%` - `%kingdoms_roman_rank_priority%`
+`%short@kingdoms_members%` - `%fancy@kingdoms_bank%` - `%roman@kingdoms_rank_priority%`
 
 Value | Short | Fancy | Roman
 --- | --- | --- | ---
@@ -316,7 +327,8 @@ ___
 `%kingdoms_turrets:count style=<name>%` | Total number of of a specific structure in the kingdom. **E.g.** `%kingdoms_turrets arrow%`
 `%kingdoms_total_war_points%` | [**Peace Treaties Addon**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) The sum of all the war points a kingdom has for other kingdoms.
 `%kingdoms_kingdom_upgrade:level type=name, of=name%` | Gets the upgrade level of one of the kingdom's upgrade. The **type** parameter can be `misc`, `powerup` or `champion` and the **of** parameter is the name of the upgrade such as `DAMAGE_BOOST` or `ANTI_EXPLOSION`. A general rule of thumb is that whatever name you see in the config, uppercase all the characters and use `_` instead of `-`.
-
+`%kingdoms_kingdom_bankruptcy%` | A number that shows the kingdom bankruptcy factor according to [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/668795b8bb785cf938413b103a4b421a683f0fef/core/src/main/resources/config.yml#L1220-L1234) rules.
+`%kingdoms_kingdom_stat:of name=<statpath>, default=<value>%` | Kingdom stats.
 ___
 ### Nations
                                Placeholder                               | Description
@@ -357,4 +369,89 @@ These placeholders can be used with no context. They don't require a player, kin
 |------|---|
 | `%kingdoms_masswar_is_running%` | This is a boolean placeholder
 | `%kingdoms_masswar_time%` | If [Mass War](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars) is running, this gives the time left until the event ends and if it's not running, it gives the time before the event begins.
-| `%kingdoms_top:at pos=<position>, of=<placeholder>%`                            | The placeholder used to retrieve one of the kingdoms that corresponds to what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) returns. `<position>` starts from 1 and `<placeholder>` is simply the placeholder's name as you'd normally use excluding percents and `kingdoms` prefix. For example, `%kingdoms_top:at pos=5, of=name%` (or `%kingdoms_top 5 name%`) would show `%kingdoms_name%` as if it was used for the 5th kingdom. Use this placeholder sparingly as it can impact performance when used a lot. |
+
+
+### Top Placeholders
+
+You can have multiple types of leaderboards `/k top` and `/k nation top`.
+There are also placeholders to use in other places.
+
+All top placeholders are within `%kingdoms_kingdom_top%` and `%kingdoms_nation_top%` placeholders that allow multiple functional placeholders. I will list the following for kingdom top leaderboards, but it works for the nation placeholder too.
+
+All placeholders have a `type` parameter that determines the leaderboard type to search in. Currently there are [4 predefined types](https://github.com/CryptoMorin/KingdomsX/blob/668795b8bb785cf938413b103a4b421a683f0fef/core/src/main/resources/config.yml#L755-L778):
+* **default** The legacy "might"
+* **resource-points**
+* **lands**
+* **members**
+
+> [!NOTE] 
+> The legacy placeholders, `%kingdoms_might%` and `%kingdoms_nation_might%` are kept for backwards compatibility.
+> They're equivalent to `%kingdoms_kingdom_top:value type=default%`
+
+<table>
+  <tr>
+    <td> Placeholder </td> <td> Description </td>
+  </tr>
+  <tr>
+  <td>
+
+  ```ruby
+  %kingdoms_kingdom_top:value [pos=<position>] type=topName%
+  ```
+
+  </td>
+  <td>
+
+  Gets the orange text you see in the gif below which shows the evaluated equation used for this leaderboard type and determines the position of the kingdom in the leaderboard. (`pos` is optional)
+
+  </td>
+  </tr>
+  <tr>
+  <td>
+
+  ```ruby
+  %kingdoms_kingdom_top:position type=topName%
+  ```
+
+  </td>
+  <td>
+
+Gets the gray number shown in the gif below. This number starts from 1 which points to the kingdom with the highest "top value" (read the above placeholder) and increases as the top value decreases.
+
+  </td>
+  </tr>
+  <tr>
+  <td>
+
+  ```ruby
+  %kingdoms_kingdom_top:isIncluded type=topName%
+  ```
+
+  </td>
+  <td>
+
+Simply returns `true` or `false` whether this kingdom is qualified to be included in the leaderboard or not. For example, the default (legacy might) leaderboard doesn't include pacifist kingdoms.
+
+  </td>
+  </tr>
+  <tr>
+  <td>
+
+  ```ruby
+  %kingdoms_kingdom_top:at pos=targetPosition, type=topName, of=placeholder%
+  ```
+
+  </td>
+  <td>
+
+Gets a placeholder value of the kingdom positioned at a specific position in the leaderboard of a given type.
+
+  </td>
+  </tr>
+</table>
+
+
+**Examples**
+```ruby
+%kingdoms_kingdom_top:at pos=1, type=members, of=kingdom_name% -> Gives The Kingdom Name That Has The Most Members
+```
