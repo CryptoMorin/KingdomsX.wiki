@@ -1,4 +1,4 @@
-* [中文百科 (Chinese) ~Deleted~](https://kingdomsx.fandom.com/zh/wiki/KingdomsX_Wiki)
+* [中文百科 (Chinese) _Deleted_](https://kingdomsx.fandom.com/zh/wiki/KingdomsX_Wiki)
 
 Welcome to the KingdomsX wiki! All the [features](https://github.com/CryptoMorin/KingdomsX/wiki/Features) and explanation here only apply to the latest version of the plugin on [SpigotMC](https://www.spigotmc.org/resources/77670/). Some of the explanations here are not meant to be understood
 by the players, you might want to change them a little if you're making a server tutorial.\
