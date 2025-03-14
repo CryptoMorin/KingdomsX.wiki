@@ -20,9 +20,6 @@ Adds many custom WorldGuard flags.
   * `kingdoms-friendly-fire` Whether PvP is enabled between everyone, despite their relationship (defaults to `deny`).
   * `kingdoms-damage-champion` Whether players can damage the champion in a region (defaults to `allow`).
 
-# WorldEdit Schematic Building Support
-You can use WorldEdit schematics for turrets and structures.
-
 # WorldEdit Editing Session Protection
 Prevents players from using WorldEdit operations in lands that they cannot build in.
 
@@ -30,3 +27,8 @@ Prevents players from using WorldEdit operations in lands that they cannot build
 > Due to how the building configs work, you need to run `/k admin schematic setup` for the first time after installing this addon
 > and restarting the server to get it working. This will not be required anymore unless you reset your configs.
 > This command mainly changes `declartions/building.yml` config's functional points.
+
+# WorldEdit Schematic Building Support
+You can use WorldEdit schematics for turrets and structures.
+
+[![WorldEdit Schematic Building Demonstration Video](https://img.youtube.com/vi/n-eQPUGyEuQ/0.jpg)](https://www.youtube.com/watch?v=n-eQPUGyEuQ)
