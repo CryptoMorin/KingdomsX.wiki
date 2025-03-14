@@ -1,4 +1,5 @@
-This addon adds several features for both **WorldEdit** and **WorldGuard** plugins. Also the **Outposts** addon requires this addon to work.
+This addon adds several features for both [**WorldEdit**](https://dev.bukkit.org/projects/worldedit) and **WorldGuard** plugins. Also the **Outposts** addon requires this addon to work.\
+Supports both WorldGuard v6 and v7.
 
 > [!NOTE]
 > This page is still under review and information is missing.
@@ -7,8 +8,17 @@ This addon adds several features for both **WorldEdit** and **WorldGuard** plugi
 Prevents players from claiming (`/k claim`) in WorldGuard regions. Even if a single block overlaps.
 Also you can define a radius to prevent players from claiming near WorldGuard regions in [claims.yml](https://github.com/CryptoMorin/KingdomsX/blob/668795b8bb785cf938413b103a4b421a683f0fef/core/src/main/resources/claims.yml#L148-L152).
 
+Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed.
+
+It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions.\
+Doesn't disable `/k fly` if the player enters a region that allows flight using [WorldGuard Extra Flags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/).
+
 # WorldGuard Custom Flags
 Adds many custom WorldGuard flags.
+
+  * `kingdoms-claimable` Whether anyone can claim in a region (defaults to `deny`).
+  * `kingdoms-friendly-fire` Whether PvP is enabled between everyone, despite their relationship (defaults to `deny`).
+  * `kingdoms-damage-champion` Whether players can damage the champion in a region (defaults to `allow`).
 
 # WorldEdit Schematic Building Support
 You can use WorldEdit schematics for turrets and structures.
