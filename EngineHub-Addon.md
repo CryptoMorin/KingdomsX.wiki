@@ -1,7 +1,7 @@
 > [!NOTE]
 > This page is still under review and information is missing.
 
-This addon adds several features for both [**WorldEdit**](https://dev.bukkit.org/projects/worldedit) and **WorldGuard** plugins. Also the **Outposts** addon requires this addon to work.\
+This addon adds several features for both [**WorldEdit**](https://dev.bukkit.org/projects/worldedit) and **WorldGuard** plugins. Also the **Outposts** addon requires this addon to work.
 
 * Supports both WorldGuard v6 and v7.
 * The source code can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/enginehub).
