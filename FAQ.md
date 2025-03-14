@@ -734,9 +734,9 @@ Let's say you want to create a placeholder for your scoreboard that says "No Kin
 ```
 
 3. `/k reload`
-4. Now you can use `%kingdoms_kingdom_name@nokingdom%` in other plugins.
+4. Now you can use `%nokingdom@kingdoms_kingdom_name%` in other plugins.
 
-There's already a `%kingdoms_kingdom_name@brackets%` predefined which is more suitable for tabs, but you can create your own format.
+There's already a `%brackets@kingdoms_kingdom_name%` predefined which is more suitable for tabs, but you can create your own format.
 
 # Language packs not working
 
