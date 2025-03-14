@@ -21,10 +21,11 @@ E.g.
 
 More advanced plugins such as Kingdoms offer different types of contexts within the plugin itself (not via PlaceholderAPI because it only supports player context) such as a kingdom or a nation as a context. Depending on the type of context used, it can give you information about more placeholders.
 
-In Kingdoms plugin specifically, the context of the placeholder can be changed by what's called a **pointer**. The format of the placeholder would be `%pointer*placeholder%`. The most common pointer/context is the `other` pointer which works when a certain event depends on the relationship between two things. Not all events/messages have two contexts, and messages almost never have more than 2 context. For example, lets say you want to configure a message that announces the death of a player by another player, you can write:
-```ruby
-%player_name% from kingdom %kingdoms_kingdom_name% has killed %other*player_name% from kingdom %other*kingdoms_kingdom_name%.
-```
+In Kingdoms plugin specifically, the context of the placeholder can be changed by what's called a **pointer**. The format of the placeholder would be `%pointer*placeholder%`. The most common pointer/context is the `other` pointer which works when a certain event depends on the relationship between two things. Not all events/messages have two contexts, and messages almost never have more than 2 context. For example, lets say you want to configure a message that announces the death of a player by another player, you can write (using the player PAPI package):
+
+> ```math
+> {\color{OrangeRed}\text{\%player\_name\%}} \text{ from kingdom } {\color{OrangeRed}\text{\%kingdoms\_kingdom\_name\%}} \text{ has killed } {\color{ForestGreen}\text{\%other*player\_name\%}} \text{ from kingdom } {\color{ForestGreen}\text{\%other*kingdoms\_kingdom\_name\%}}\text{.}
+> ```
 
 > [!NOTE]
 > In older versions of KingdomsX (pre-1.17) this format was `%pointer_placeholder%`, and you'll be seeing
@@ -91,7 +92,7 @@ Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdo
 
 > [!NOTE]
 > Older kingdom versions used `%kingdoms_<modifier>_<placeholder>%` format which is no longer supported
-> but you might see it in some outdated language packs.
+> but you might see it in some outdated language packs (pre-1.17 Kingdoms).
 
 > [!NOTE]
 > Due to how **PlaceholderAPI** works, you need to use a different format when working with
