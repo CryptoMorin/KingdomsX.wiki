@@ -127,7 +127,7 @@ formats:
     default: ''
 ```
 
-In order to use these you write `%kingdoms_kingdom_name@brackets%` (with the format `%placeholder@formatname%`)
+In order to use these you write `%brackets@kingdoms_kingdom_name%`, the same format used for any other modifier.
 In above `%` is a shorthand for the current placeholder.
 
 #### Examples:
