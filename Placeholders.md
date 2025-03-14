@@ -21,6 +21,15 @@ E.g.
 
 More advanced plugins such as Kingdoms offer different types of contexts within the plugin itself (not via PlaceholderAPI because it only supports player context) such as a kingdom or a nation as a context. Depending on the type of context used, it can give you information about more placeholders.
 
+In Kingdoms plugin specifically, the context of the placeholder can be changed by what's called a **pointer**. The format of the placeholder would be `%pointer*placeholder%`. The most common pointer/context is the `other` pointer which works when a certain event depends on the relationship between two things. Not all events/messages have two contexts, and messages almost never have more than 2 context. For example, lets say you want to configure a message that announces the death of a player by another player, you can write:
+```ruby
+%player_name% from kingdom %kingdoms_kingdom_name% has killed %other*player_name% from kingdom %other*kingdoms_kingdom_name%.
+```
+
+> [!NOTE]
+> In older versions of KingdomsX (pre-1.17) this format was `%pointer_placeholder%`, and you'll be seeing
+> a lot of `%other_placeholder%` in outdated language packs.
+
 ## Technical Information
 
 If we wanted a more technical definition of a placeholder, in its core placeholders are made out of at least 3 main components.\
