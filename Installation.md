@@ -84,10 +84,7 @@ So if you're planning to remove Kingdoms, be prepared to reset your world and pl
 
 Only compatible with the <ins>latest version</ins> of the plugins mentioned below (except WorldGuard that supports v6 and v7+):
 
-* **[WorldGuard](https://dev.bukkit.org/projects/worldguard):** Disallows claiming in regions by default. Supports 16\*255*16 chunk cuboid check, meaning that even if the region overlaps with just a single block in a chunk, that chunk cannot be claimed. It's also used for other minor stuff such as land indicators in a WorldGuard region and used for Outpost regions. Doesn't disable `/k fly` if the player enters a region that allows flight using [WorldGuard Extra Flags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/). Supports both WorldGuard v6 and v7.
-  * `kingdoms-claimable` Whether anyone can claim in a region (defaults to `deny`).
-  * `kingdoms-friendly-fire` Whether PvP is enabled between everyone, despite their relationship (defaults to `deny`).
-  * `kingdoms-damage-champion` Whether players can damage the champion in a region (defaults to `allow`).
+* **[WorldGuard](https://dev.bukkit.org/projects/worldguard) / [WorldEdit](https://dev.bukkit.org/projects/worldedit):** [EngineHub Addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)
 * **[DiscordSRV](https://www.spigotmc.org/resources/18494/):** Sends private chat channels messages (such as kingdoms and allies chat) to a specific channel and sends global chat to another channel. Also used for announcements such as invasions.
 * **[Citizens](https://www.spigotmc.org/resources/13811/):** Stops turrets from shooting NPCs. No manual setup is necessary.
 * **[MyPet](https://www.spigotmc.org/resources/12725/):** Stops turrets from shooting friendly pets (ones who their owner's kingdom has `turret ceasefire` relationship attribute with the kingdom that the turret belongs to.)
@@ -98,7 +95,7 @@ Only compatible with the <ins>latest version</ins> of the plugins mentioned belo
   * `territory`: Permissions only apply when players are in a certain territory. It can either be `wilderness` or one of the relationship names (`ally`, `enemy`, `truce`, `neutral` and `self`)
   * `hasKingdom`: Permissions only apply if the player has a kingdom.
   * **Note:** Most people don't know this, but if you want to use Kingdoms placeholders or any placeholders, you could use the official [ExtraContexts](https://github.com/LuckPerms/ExtraContexts) LuckPerms addon. A comprehensive example of how it can be used in advanced situations is found [here for custom misc upgrades](https://github.com/CryptoMorin/KingdomsX/wiki/NFAQ#making-custom-misc-upgrades).
-* **[BlueMap](https://www.spigotmc.org/resources/83557/)** - **[Dynmap](https://www.spigotmc.org/resources/274/) - [squaremap](https://github.com/jpenilla/squaremap) - [Pl3xMap](https://github.com/NeumimTo/Pl3xMap):** Map markers and icons. Every kingdom can set their own flag and marker color from nexus settings. This exists as a separate [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) which you can download.
+* **[BlueMap](https://www.spigotmc.org/resources/83557/)** - **[Dynmap](https://www.spigotmc.org/resources/274/) - [squaremap](https://github.com/jpenilla/squaremap) - [Pl3xMap](https://github.com/NeumimTo/Pl3xMap):** [Map Viewers Addon](https://github.com/CryptoMorin/KingdomsX/wiki/Map-Viewers-Addon)
 * **[MythicMobs v4 & v5](https://www.spigotmc.org/resources/5702/):** Used for kingdom champions, guards, and soldiers. Here's a [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#mythicmobs-champions) how to do it.
 * **[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) & [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/):** For plugin placeholders, they also support **short**, **fancy** and relational placeholders.
 * **[Slimefun](https://github.com/Slimefun/Slimefun4):** Prevents the plugin items such as _Explosive Pickaxes_ from breaking turret and structure items. Due to how their system is designed, not all kingdoms options are compatible with them.
