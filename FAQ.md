@@ -330,6 +330,8 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 Now using WorldEdit's [//wand](https://worldedit.enginehub.org/en/latest/commands/#command-//wand) command [select an area](https://worldedit.enginehub.org/en/latest/quickstart/#making-selections). Almost in all cases, you'd want to protect all blocks from underground up to sky when selecting WorldGuard regions. Instead of actually finding the corners of both ends manually which is almost impossible, you can use [//exapnd vert](https://worldedit.enginehub.org/en/latest/commands/#command-//expand) command to expand your current selection from the lowest y in the world to the highest y. After completing your selection, you can make a new region with [/rg create \<name>](https://worldguard.enginehub.org/en/latest/regions/commands/#define) and [/rg setparent \<name> warzone|safezone](https://worldguard.enginehub.org/en/latest/regions/commands/#parent) to make that region inherit flags from our defined region templates.\
 Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick-start/) for more information.
 
+**Also see:** [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)
+
 # MythicMobs Integration
 To use [MythicMobs](https://www.spigotmc.org/resources/5702/) plugin as the champion, you can go to `champion-upgrades.yml` config. Under each champion there's an option called `base`, under that option, you can add an option named `mythicmob` with the MythicMob's name as the value (you can get a list of your MythicMob names with [/mm mobs list](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Commands%20and%20Permissions#mob-commands) command.)
 
@@ -599,6 +601,10 @@ playerHealth: # name of the variable
 To use these conditional variables in messages, simply use `{$<name>}`, where `<name>` is the actual name of the variable you defined (eg. `{$playerHealth}`). However they cannot be used through PlaceholderAPI for other plugins. This feature is for Kingdoms only.
 
 # Managing the custom WorldGuard flags added by Kingdoms
+
+> [!NOTE]
+> WorldGuard support requires [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon) to be installed.
+
 ### Allowing claims in WorldGuard protected regions
 By default, Kingdoms doesn't allow players to claim areas protected by WorldGuard. Some people, due to various reasons, want to override this behavior. Kingdoms registers the `kingdoms-claimable` flag to WorldGuard which can be used to allow claiming. Simply use `/rg flag <region name> kingdoms-claimable allow` and players will be able to use `/k claim` in the specified protected region. You have to set this flag to `allow` for every protected region in which you wish to have claiming enabled.
 
@@ -622,6 +628,7 @@ strength-comparison: |
   (kingdoms_turrets_total - kingdoms_other_turrets_total > 100) ||
   (kingdoms_claims - kingdoms_other_claims > 50)
 ```
+However this is disabled by default due to many people not wanting this feature. You'd have to put this value manually.
 
 > [!NOTE]
 > All of the conditions are separated with a logical `OR` (`||`) operator, meaning that any of them can be met for a kingdom to be considered "too strong" or "too weak", depending on the context. Refer to [Placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#placeholders) for a list of placeholders you can use here (you don't need to surround them in `%`).\
@@ -655,7 +662,7 @@ If you're having issues connecting to your SQL database (MySQL, MariaDB or Postr
 
 # Top kingdoms placeholders
 
-If you're looking for a way to show what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) command is showing but in other places (most commonly holograms), then you can use the [%kingdoms_top%](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#server-wide-placeholders) functional placeholder.
+If you're looking for a way to show what [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) command is showing but in other places (most commonly holograms), then you can use the [%kingdoms_kingdom_top%](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#top-placeholders) functional placeholder.
 
 This placeholder is one of the most complicated and advanced placeholders in the plugin and has a unique syntax. Before anything, where you want to use these placeholders, must support PlaceholderAPI and secondly it must support refreshing and re-reading the placeholders at intervals to show updated values (whether it's a hologram or a scoreboard, which most modern plugins support.)
 
@@ -663,14 +670,14 @@ The general syntax for this placeholder is `%kingdoms_top:at pos=<position>, of=
 All we have to change is the `<position>` and the `<placeholder>` parts. Everything else stays the same.\
 The `<position>` is an integer and refers to the kingdom in that position. The number starts from 1, that kingdom has the highest [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#might). The `<placeholder>` can be any kingdom placeholder, for example `kingdom_name`
 
-For example, `%kingdoms_top:at pos=5, of=kingdom_name%` gives you the name of the 5th kingdom in `/k top`. You might notice that we didn't use the `kingdoms_` prefix or percent signs for the `%kingdoms_kingdom_name%` inside our placeholder, that's how you're supposed to use them.
+For example, `%kingdoms_kingdom_top:at pos=5, type=default, of=kingdom_name%` gives you the name of the 5th kingdom in `/k top` based on the [default top algorithm](https://github.com/CryptoMorin/KingdomsX/blob/668795b8bb785cf938413b103a4b421a683f0fef/core/src/main/resources/config.yml#L762-L766). You might notice that we didn't use the `kingdoms_` prefix or percent signs for the `%kingdoms_kingdom_name%` inside our placeholder, that's how you're supposed to use them.
 
 So if we wanted to recreate `/k top` for the top 5 kingdoms, we would use:
-* `&81. &2%kingdoms_top:at pos=1, of=kingdom_name% &8- &6%kingdoms_top:at pos=1, of=might%`
-* `&82. &2%kingdoms_top:at pos=2, of=kingdom_name% &8- &6%kingdoms_top:at pos=2, of=might%`
-* `&83. &2%kingdoms_top:at pos=3, of=kingdom_name% &8- &6%kingdoms_top:at pos=3, of=might%`
-* `&84. &2%kingdoms_top:at pos=4, of=kingdom_name% &8- &6%kingdoms_top:at pos=4, of=might%`
-* `&85. &2%kingdoms_top:at pos=5, of=kingdom_name% &8- &6%kingdoms_top:at pos=5, of=might%`
+* `&81. &2%kingdoms_kingdom_top:at pos=1, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=1, type=default%`
+* `&82. &2%kingdoms_kingdom_top:at pos=2, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=2, type=default%`
+* `&83. &2%kingdoms_kingdom_top:at pos=3, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=3, type=default%`
+* `&84. &2%kingdoms_kingdom_top:at pos=4, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=4, type=default%`
+* `&85. &2%kingdoms_kingdom_top:at pos=5, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=5, type=default%`
 
 # How to enable ender pearls
 
