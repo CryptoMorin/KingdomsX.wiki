@@ -29,6 +29,9 @@ Prevents players from using WorldEdit operations in lands that they cannot build
 > Due to how the building configs work, you need to run `/k admin schematic setup` for the first time after installing this addon
 > and restarting the server to get it working. This will not be required anymore unless you reset your configs.
 > This command mainly changes `declartions/building.yml` config's functional points.
+> This command is already automatically applied when you install the addon for the first time,
+> but if you see issues with misplaced holograms or if right-clicking your turret/nexus doesn't open a GUI,
+> you can run the command manually to fix these issues.
 
 # WorldEdit Schematic Building Support
 You can use WorldEdit schematics for turrets and structures.
