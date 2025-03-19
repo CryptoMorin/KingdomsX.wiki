@@ -6,6 +6,11 @@ This addon adds several features for both [**WorldEdit**](https://dev.bukkit.org
 * Supports both WorldGuard v6 and v7.
 * The source code can be found [here](https://github.com/CryptoMorin/KingdomsX/tree/master/enginehub).
 
+Most of this add-on's settings are located in `enginehub.yml`
+
+> [!WARNING]
+> While this add-on should work just fine with [AsyncWorldEdit](https://www.spigotmc.org/resources/asyncworldedit.327/) and [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/), there are sometimes small implementation details that can break things. For example, FAWE doesn't properly handle schematic loading the same way normal WorldEdit does which leads to incorrect schematic format false-negatives. This issue has been fixed by the add-on, using a forced schematic file extension renaming feature in `enginehub.yml` but future unexpected bugs may appear that works fine with WorldEdit. In any case, report these issues if you encounter them and I'll see what I can do.
+
 # WorldGuard Region Protection
 Prevents players from claiming (`/k claim`) in WorldGuard regions. Even if a single block overlaps.
 Also you can define a radius to prevent players from claiming near WorldGuard regions in [claims.yml](https://github.com/CryptoMorin/KingdomsX/blob/668795b8bb785cf938413b103a4b421a683f0fef/core/src/main/resources/claims.yml#L148-L152).
