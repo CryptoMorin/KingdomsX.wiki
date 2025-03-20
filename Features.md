@@ -2,7 +2,8 @@ Kingdoms aims to provide a lot of more core features than other plugins such as 
 
 Below is a brief list of the plugin's main features. This is just an overview of the main features, for specific details please refer to the main section for that specific topic in the wiki.
 
-**Note that not all features are available for older server versions.** Kingdoms is developed to make the most use of latest Minecraft features. If technically possible and convenient, such features are added for outdated server versions as well.
+> [!NOTE] 
+> **Not all features are available for older server versions.** Kingdoms is developed to make the most use of the latest Minecraft features. If technically possible and convenient, such features are added for outdated server versions as well, but these features may be less polished and may get removed in future releases.
 
 # Multiple database support
 
@@ -20,7 +21,8 @@ Turrets are stationary blocks that protect your kingdom against invaders. These 
 They have levels and ammos, their behavior can be changed via kingdoms relation settings and Regulator structures.
 You can even add your own turrets with different settings and GUIs.
 
-Structures are stationary blocks that can do different functions from protecting your lands to producing resource points and shops.
+Structures are stationary blocks that can do different functions from protecting your lands to producing resource points and shops.\
+Also, you can use the **[EngineHub Add-on](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)** to use schematics for these buildings.
 
 # [Interactive Help Pages & Map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands)
 This is one of the best core features of Kingdoms. The help pages for the `/k help` command is interactive in chat.
@@ -174,4 +176,8 @@ Kingdoms is by no means a "simple" plugin if you decide to change things. You mi
 
 Since there are many many features in the plugin, and the plugin's internals are being improved constantly, things that were working before might begin to break and they have to be fixed again. Kingdoms will never be a 100% stable software, because I always intend to keep improving it, and these changes will cause other issues at some point. These changes can cause some config options to be moved, deleted or changed.
 
-While you might encounter these issues when using Kingdoms, there are many command utilities to help you with that. Also, Kingdoms has the most comprehensive and complete wiki you'll ever find.
+Another disadvantage of Kingdoms is that it currently only has one single developer. While almost all response times are under 24hrs, updates and bug fixes may be delayed, and feature update cycles may take too long or the plugin may stay in alpha/beta phase for a long time.
+
+The plugin is also currently not open-sourced. This is planned for the future (No ETA)
+
+While you might encounter these issues when using Kingdoms, there are many command utilities to help you with that. Also, Kingdoms has the most comprehensive and complete wiki you'll ever find for a Minecraft plugin.
