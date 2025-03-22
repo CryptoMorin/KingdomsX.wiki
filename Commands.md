@@ -217,7 +217,13 @@ Transfers resource points from your kingdom/nation to your kingdom/nation. This 
 
 ___
 #### `/k sell`
-Sell a kingdom item with the price specified in the config for resource points.
+Sell a kingdom item (turret & structure) with the price specified in the config for resource points. For example, the price of selling an arrow turret is defined in [Turrets/arrow.yml](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/Turrets/arrow.yml#L18).
+
+___
+#### `/k tradable`
+Shows a list of special items that can give you a specific amount of resource points for each item.\
+Note that this command uses special Minecraft translatable components if your server version supports it. Meaning that
+the material names shown in the command are translated based on the client settings not based on their [/k lang](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) settings.
 
 ___
 #### `/k promote`
@@ -404,10 +410,6 @@ Shows detail about a kingdom. These details can be different whether you're an a
 ___
 #### `/k surrender`
 Surrender during an invasion. If you're invading a kingdom and you surrender, the champion will despawn and the land owner will not change. If you're under attack and surrender, the champion will despawn and the attackers will get the land. You need to have `SURRENDER` kingdom permission for this to work.
-
-___
-#### `/k tradable`
-Shows a list of special items that can give you a specific amount of resource points for each item.
 
 ___
 ### `/k elections`
