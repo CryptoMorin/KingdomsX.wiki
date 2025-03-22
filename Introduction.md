@@ -33,7 +33,7 @@ Pacifism is a kingdom state (nations can't be pacifists) which forces a friendly
 Kingdoms can choose to be **pacifist** or an **aggressor** (non-pacifist) when they create a kingdom. They can change this later from their nexus settings menu.\
 Kingdoms cannot go in pacifist mode after a certain amount of time after their last invasion.\
 Whether you're pacifist or not, you can also purchase shields from the nexus settings to stop kingdoms from invading you. New purchased shields will add to your kingdom time shield if any is active. Shields can also be destroyed by [Siege Cannons](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#siege-cannon)\
-Shields costs and duration can be modified from [`guis -> structures -> nexus -> settings -> shields`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/guis/en/structures/nexus/settings/shields.yml#L9-L10)\
+Shields costs and duration can be modified from [`guis -> structures -> nexus -> resettings -> shields`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/guis/en/structures/nexus/settings/shields.yml#L9-L10)\
 It's preferred to remove the pacifism (by removing the option for the GUI) and use shields only. This will encourage and motivate player to earn more resource points to keep their kingdom safe. New kingdoms will get a free shield for few days to prepare.
 
 * [Pacifism options](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/invasions.yml#L93-L109)
@@ -46,6 +46,18 @@ They can be produced from the **Resource Points Converter** in the kingdom's [Ne
 Some items are blacklisted from converting to avoid mistakes and cheating. They're returned to the player's inventory.
 
 You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, irons and etc ([/k tradable](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tradable) for a list) give a specific amount of resource points **per item**.
+
+Other ways of getting resource points:
+* [/k sell](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-sell): To sell your turret/structures for resource points.
+* [/k rp deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints)
+* [/k donate](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-donate) from another kingdom.
+* [/k top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) rewards (defined in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/config.yml#L786-L791))
+* [/k admin rp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-resourcepoints-kingdom-addsetremove-amount) for admins.
+* [Outpost structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Structures): Similar to the resource points converter, but acts as a global stock market where sell/buy amount is affected by the entire server.
+* Mining another kingdom's nexus structure.
+* Taking resource points by invading kingdoms. (Configured in [invasions.yml](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/invasions.yml#L64-L69)
+* If you're in a nation, the nation itself might take kingdom resource points as taxes if the [option is set](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/config.yml#L1269).
+* [Peace Treaties addon](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) allows you to claim resource points and war reparation.
 
 All of these behaviors can be changed in `resource-points.yml` config. You can also make additional items with certain properties (name, lore and etc) to have more worth. You can also give players certain predefined items using [/k give]().
 
