@@ -55,7 +55,7 @@ Other ways of getting resource points:
 * [/k admin rp](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-resourcepoints-kingdom-addsetremove-amount) for admins.
 * [Outpost structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Structures): Similar to the resource points converter, but acts as a global stock market where sell/buy amount is affected by the entire server.
 * Mining another kingdom's nexus structure.
-* Taking resource points by invading kingdoms. (Configured in [invasions.yml](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/invasions.yml#L64-L69)
+* Taking resource points by invading kingdoms. (Configured in [invasions.yml](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/invasions.yml#L64-L69))
 * If you're in a nation, the nation itself might take kingdom resource points as taxes if the [option is set](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/config.yml#L1269).
 * [Peace Treaties addon](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) allows you to claim resource points and war reparation.
 
