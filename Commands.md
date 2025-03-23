@@ -822,21 +822,21 @@ ___
 
 Examples:
 * Give `kingdoms.permission` permission to all players in a kingdom:
-```css
+```haskell
 /k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command="CONSOLE:lp user %player% permission unset kingdoms.permission"
 ```
 * Teleport all players in a kingdom to a specific location:
-```css
-/k admin forEach contextType=playersInKingdom context=toast command="/minecraft:execute in minecraft:overworld run minecraft:teleport %player% 200 200 200"
+```haskell
+/k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command="/minecraft:execute in minecraft:overworld run minecraft:teleport %player% 200 200 200"
 ```
 > [!NOTE]
-> This command is a little more complicated. Because the vanilla `/teleport` command is used and that command for some reasons only supports the current world. So in order to teleport the player to a specific world, `/execute` command is used. Note that the `/minecraft:teleport` is prefixed with **minecraft:** namespace, this is just a simple way to make sure that this is the Vanilla Minecraft command being used not another possible command from another plugin that could possibly register a custom `/teleport` command (which is quite common in plugins like similar to EssentialsX.)
+> This command is a little more complicated. Because the vanilla `/teleport` command is used and that command for some reasons only supports the current world. So in order to teleport the player to a specific world, `/execute` command is used. Note that the `/minecraft:execute` and `minecraft:teleport` are prefixed with **minecraft:** namespace, this is just a simple way to make sure that this is the Vanilla Minecraft command being used not another possible command from another plugin that could possibly register a custom `/teleport` command (which is quite common in plugins like similar to EssentialsX.)
 * Give 10 resource points to all kingdoms in a nation if the kingdom has more than 10 members:
-```css
+```haskell
 /k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command="CONSOLE:k admin rp %kingdoms_kingdom_name% add 10" condition="kingdoms_members > 10"
 ```
 * Turn off pacifism for all kingdoms: 
-```css
+```haskell
 /k admin forEach contextType=allKingdoms command="CONSOLE:k admin pacifism %kingdoms_kingdom_name% false"
 ```
 
