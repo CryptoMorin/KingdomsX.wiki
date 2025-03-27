@@ -26,7 +26,7 @@ In Kingdoms plugin specifically, the context of the placeholder can be changed b
 > ```math
 > {\color{OrangeRed}\text{\%player\_name\%}} \text{ from kingdom } {\color{OrangeRed}\text{\%kingdoms\_kingdom\_name\%}} \text{ has killed } {\color{ForestGreen}\text{\%other*player\_name\%}} \text{ from kingdom } {\color{ForestGreen}\text{\%other*kingdoms\_kingdom\_name\%}}\text{.}
 > ```
-
+m
 > [!NOTE]
 > In older versions of KingdomsX (pre-1.17) this format was `%pointer_placeholder%`, and you'll be seeing
 > a lot of `%other_placeholder%` in outdated language packs.
@@ -188,7 +188,33 @@ variables:
   disabled_lang: 'Disabled'
 ```
 
-Note that you should give macros defined in config.yml and language files different names as they will override each other.
+> [!NOTE]
+> You should give macros defined in config.yml and language files different names as they will override each other.
+> You could define a language-level macro in `config.yml` as a default value and replace it in just a few languages
+> if you want, but if it's something that must be defined as a language-level macro, it means it's translatable and
+> should be replaced in all languages.
+
+### Language Entry Macros
+
+There is another syntax for language-level macros, instead of just accessing the values under the `variables` section, you can access any value
+within the language file. This allows for better organizing of your language file instead of listing them all under `variables`.
+
+The syntax for these types of macros are: $${\color{Gray}\text{\\{}}{\color{Red}\text{\\$\\$}}{\color{Orange}\text{language entry name}}{\color{Gray}\text{\\}}}$$ where the language entry sections are separated by dots.
+
+You can see these by default in [buildings.yml declaration file](https://github.com/CryptoMorin/KingdomsX/blob/8271a7a26788ee9a2a5607b9500d8c75d558a263/core/src/main/resources/declarations/building.yml#L116-L118). So for example, here, `{$$building.holograms.main}` refers to [this message in en.yml](buildings -> holograms -> main):
+```yml
+buildings:
+  ...
+  holograms:
+    ...
+    main: "...
+```
+
+> [!TIP]
+> In this example in particular, you see there are other weird symbols used around that line such as `&progress1` those are called [YAML anchors](https://support.atlassian.com/bitbucket-cloud/docs/yaml-anchors/)
+> which are another useful tool similar to macros, but they work in all .yml config files. 
+
+Why do we define these variables as macros if we could simply just copy paste the text right there to be accessible? Because by using language-level macros, you're allowing the hologram text to be translatable. Since kingdoms spawns individual holograms for each player separately, it allows them to see translated holograms different from other players.
 
 ___
 ## Color Back Reference
