@@ -201,13 +201,13 @@ within the language file. This allows for better organizing of your language fil
 
 The syntax for these types of macros are: $${\color{Gray}\text{\\{}}{\color{Red}\text{\\$\\$}}{\color{Orange}\text{language entry name}}{\color{Gray}\text{\\}}}$$ where the language entry sections are separated by dots.
 
-You can see these by default in [buildings.yml declaration file](https://github.com/CryptoMorin/KingdomsX/blob/8271a7a26788ee9a2a5607b9500d8c75d558a263/core/src/main/resources/declarations/building.yml#L116-L118). So for example, here, `{$$building.holograms.main}` refers to [this message in en.yml](buildings -> holograms -> main):
+You can see these by default in [buildings.yml declaration file](https://github.com/CryptoMorin/KingdomsX/blob/8271a7a26788ee9a2a5607b9500d8c75d558a263/core/src/main/resources/declarations/building.yml#L116-L118). So for example, here, `{$$building.holograms.main}` refers to [this message in en.yml]():
 ```yml
 buildings:
-  ...
+  # ...
   holograms:
-    ...
-    main: "...
+    # ...
+    main: "..."
 ```
 
 > [!TIP]
