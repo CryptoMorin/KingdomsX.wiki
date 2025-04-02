@@ -109,11 +109,11 @@ This name must be unique per kingdom, without spaces or special characters (even
 
 # Elections
 
-The plugin runs on democracy system by default, meaning that the king of the kingdom is chosen by the kingdom members via elections. Every week, all members of the kingdom have permission to participate in the kingdom's election event using [/k elections statement](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-statement) command. Then all kingdom members will be able to vote for that person using [/k elections vote](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-vote) command.
+The plugin includes an optional democracy system, allowing kingdom members to choose their king through elections. If enabled, elections occur every week, giving all kingdom members the opportunity to nominate a candidate using the [/k elections statement](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-statement) command. Other members can then cast their votes for a new king nominee using the [/k elections vote](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-vote) command.
 
-Elections last 24 hours. During this time no one can join or be kicked out of the kingdom. Once elections are over, a new king will be chosen only if more than **50%** of the kingdom members voted in total.
+Elections run for a duration of 24 hours. To prevent abuse during this period, kingdom members are locked, meaning that no one can join or be kicked out of the kingdom. Once the elections are over, a new king will be chosen only if more than **50%** of the kingdom's members have voted in total.
 
-All options related to elections can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/config.yml#L966-L985).
+All options related to elections can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/91e5a04972a4696a4c13e388a0c158d884c326a1/core/src/main/resources/config.yml#L1148-L1209).
 
 <br>
 
