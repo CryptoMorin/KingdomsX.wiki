@@ -10,6 +10,8 @@ Most of this add-on's settings are located in `enginehub.yml`
 
 > [!WARNING]
 > While this add-on should work just fine with [AsyncWorldEdit](https://www.spigotmc.org/resources/asyncworldedit.327/) and [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/), there are sometimes small implementation details that can break things. For example, FAWE doesn't properly handle schematic loading the same way normal WorldEdit does which leads to incorrect schematic format false-negatives. This issue has been fixed by the add-on, using a forced schematic file extension renaming feature in `enginehub.yml` but future unexpected bugs may appear that works fine with WorldEdit. In any case, report these issues if you encounter them and I'll see what I can do.
+>
+> For technical people, this is a bug caused inside [FAWE's ExtentBlockCopy](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/ac88d9576d62daf5ad009e1bb50c4d466952e883/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) vs [WorldEdit's ExtentBlockCopy](https://github.com/EngineHub/WorldEdit/blob/3b407aa7aca4d366ded5e887c2363e84fc25bf0d/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) where `rotTag` null check is removed.
 
 # WorldGuard Region Protection
 Prevents players from claiming (`/k claim`) in WorldGuard regions. Even if a single block overlaps.
