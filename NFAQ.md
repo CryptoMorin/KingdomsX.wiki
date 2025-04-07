@@ -157,6 +157,14 @@ This can occur because of several reasons:
 * There's a chance that this might happen because you're running your server in a VM.
 * This can also happen when a low `net.core.somaxconn` kernal parameter is set for your system.
 
+# EntityRemoveEvent Warning
+
+```hs
+[Server thread/WARN]: [KingdomsX] "Kingdoms v..." has registered a listener for org.bukkit.event.entity.EntityRemoveEvent on method "private static void org.kingdoms.utils.hash.EntityHashHandler$a.a(org.bukkit.event.entity.EntityRemoveEvent)", but the event is Deprecated. "Server performance will be affected"; please notify the authors [Crypto Morin].
+```
+
+This is a misleading message added by Paper in one of their recent v1.21 updates. This error claims that this affects server performance which is wrong and it's simply a generic message for server owners to bother developers for no reason. [This however was fixed in newer Paper versions.](https://github.com/PaperMC/Paper/pull/11961) So you simply have to update your Paper to the latest **v1.21.4** build in order to fix this issue or you could simply ignore it as it doesn't really affect anything.
+
 # Version History
 
 This is for archive purposes only.
