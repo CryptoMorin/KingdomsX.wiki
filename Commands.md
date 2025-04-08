@@ -491,7 +491,7 @@ Check for available updates on the Spigot page.
 ___
 #### `/k admin create`
 
-##### `/k admin create simple 
+##### `/k admin create simple`
 **Syntax:** /k admin create simple <name> <player>
 
 Creates a kingdom for another player with the given name.
@@ -501,7 +501,7 @@ Creates a kingdom for another player with the given name.
 
 Searches for players that don't have a kingdom and creates a kingdom for them. This is mostly only useful for testing purposes.
 
-##### `/k admin create super
+##### `/k admin create super`
 **Syntax:** /k admin create super
 
 Creates a super kingdom for the player who used the command. A super kingdom will gain random resources and upgrades which can be useful for testing:
@@ -510,7 +510,7 @@ Creates a super kingdom for the player who used the command. A super kingdom wil
 * 5x5 claim in your current position.
 
 
-##### `/k admin create kingless
+##### `/k admin create kingless`
 **Syntax:** /k admin create kingless <name>
 
 Create a server-managed kingdom. A kingdom with no specific player as king. This can be useful when you want players to only join specific kingdoms or nations without creating one themselves. Daily checks such as inactivity checks and taxes do not apply to these types of kingdoms, even after setting a king.
