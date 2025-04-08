@@ -490,13 +490,30 @@ Check for available updates on the Spigot page.
 
 ___
 #### `/k admin create`
-**Syntax:** /k admin create <'^' | '*' | name> [player]
 
-**Options:**
-* `^`: A super kingdom is a kingdom that when created, claims a square around the player if possible, gives a sum of resource points and bank money, adds all possible turrets and structures to the player's inventory if possible and sets home regardless of whether the land could be claimed or not, but only sets the nexus if the land was claimed. This is only used for testing purposes since it gives you most of the tools you need to test most features.
-* `*`: Finds the first player (including every player that has ever joined the server until now) that doesn't have a kingdom. This is mostly useful for testing purposes.
-* `<name>`: Creates a kingdom with the given name.
-* `[player]` If no player name is given, this creates a kingdom for the admin who executed the command (sets the king of the kingdom).
+##### `/k admin create simple 
+**Syntax:** /k admin create simple <name> <player>
+
+Creates a kingdom for another player with the given name.
+
+##### `/k admin create any`
+**Syntax:** /k admin create any <name>
+
+Searches for players that don't have a kingdom and creates a kingdom for them. This is mostly only useful for testing purposes.
+
+##### `/k admin create super
+**Syntax:** /k admin create super
+
+Creates a super kingdom for the player who used the command. A super kingdom will gain random resources and upgrades which can be useful for testing:
+* 50k+ money & resource points
+* You're given all the turret and structure types in your inventory.
+* 5x5 claim in your current position.
+
+
+##### `/k admin create kingless
+**Syntax:** /k admin create kingless <name>
+
+Create a server-managed kingdom. A kingdom with no specific player as king. This can be useful when you want players to only join specific kingdoms or nations without creating one themselves. Daily checks such as inactivity checks and taxes do not apply to these types of kingdoms, even after setting a king.
 
 ___
 #### `/k admin claim <kingdom>`
