@@ -165,12 +165,62 @@ This can occur because of several reasons:
 
 This is a misleading message added by Paper in one of their recent v1.21 updates. This error claims that this affects server performance which is wrong and it's simply a generic message for server owners to bother developers for no reason. [This however was fixed in newer Paper versions.](https://github.com/PaperMC/Paper/pull/11961) So you simply have to update your Paper to the latest **v1.21.4** build in order to fix this issue or you could simply ignore it as it doesn't really affect anything.
 
-# Version History
+# Possible Malware Detections
 
-This is for archive purposes only.
+In this section I'll answer some questions about the plugin being detected as possible malware due to the heavy "hacky" code it uses to bypass some limitations. Keep in mind that Minecraft developers were forced to resort to hacky solutions from the start due to how Minecraft's code works.
 
-**Minecraft Version** | **Latest Plugin Version**
-:---: | :---:
-**1.20.1** | 1.16.14.1.1
-**1.20.2** | 1.16.18
-**1.20.4** | 1.16.18
+> [!NOTE]
+> The plugin is obfuscated merely because of Spigot's file size limit. The standard file size limit for direct uploads to Spigot is 4MB and we had to have several discussions with Spigot's team to increase this file size limit now that our plugin is around 6MB. However, this obfuscation is designed to minimize the size as much as possible, not to make the code harder to read, so most of the plugins code is still readable after being deobfuscated, except some Kotlin classes that use advanced syntax and are pretty unreadable even without obfuscation.
+
+**Last Update Info:**
+* 04/09/2025
+* [KingdomsX v1.17.12.1-BETA](https://discord.com/channels/429132410748141579/430983456932102154/1357030242602057748)
+* [LuckPerms (Bukkit) v5.4.131](https://www.spigotmc.org/resources/luckperms.28140/download?version=544174)
+* [PluginScan v1.0.3](https://scan.rikonardo.com/)
+
+### VirusTotal
+If you run the plugin through [VirusTotal](https://www.virustotal.com/gui/file/9830aacfd74f140419fe9eaf9738d32c753a063e39582c476f7044cac2551213/), you'll see that the plugin comes back with zero threats.
+
+![Image showing VirusTotal's report summary of Kingdoms](https://github.com/user-attachments/assets/d215b039-e0a9-409b-b12d-64d33f11b791)
+
+### PluginScan & ByteScan
+If you use services that are designed with Minecraft plugins in mind, such as [PluginScan](https://scan.rikonardo.com/) and [ByteScan Discord](https://discord.gg/vMAvuA6k) you'll see several threats which are reasonable. The threats shown here are only from PluginScan, however ByteScan will basically show the same threats.
+
+![Image showing PluginScan's report of Kingdoms](https://github.com/user-attachments/assets/e772611e-c9c4-4c7d-9819-d01229549339)
+
+#### org.kingdoms.utils.internal.ProxyBytecodeManipulator
+
+A class that contains experimental code, some code in that class are never used, but they're all quite "dangerous" in the fact that it may simply break things or its functionality might break in future spigot updates. Right now the only thing it does is injecting custom kingdoms command and loading/unloading addons.
+
+#### org.kingdoms.asm.SafeClassDefiner
+
+This is entirely an experimental class as well, it's not used anywhere in the plugin. It's basically kept for future updates when Forge and Fabric support is added. It basically makes it possible to register custom events to all platforms other than Bukkit.
+
+#### Class Loaders
+```hs
+in org.kingdoms.dependencies.classpath.IsolatedClassLoader
+in org.kingdoms.dependencies.classpath.JarInJarClassLoader
+in org.kingdoms.dependencies.classpath.JarInJarClassPathAppender
+in org.kingdoms.dependencies.classpath.ReflectionClassPathAppender
+
+in org.kingdoms.libs.asm.ClassReader
+in org.kingdoms.libs.asm.Constants
+```
+
+These all do one thing. They basically download and load external libraries. This is marked as dangerous because it really is as it basically fiddles with low-level Java mechanics (basically similar to machine code for computers) due to how Minecraft plugins work in general. The library marked here is [ASM](<https://asm.ow2.io/>) it's pretty much industry-standard.
+
+If you run the same scan using PluginScan but for **LuckPerms**, you'll receive a similar detection. Kingdoms pretty much uses the same thing for loading libraries as LuckPerms. The reason why it isn't being fully detected is because LuckPerms jar itself is nested. It's basically a .jar in another .jar file and anti-viruses cant property detect these:
+
+![Image showing PluginScan's report of LuckPerms with 2 threats](https://github.com/user-attachments/assets/7af10b83-fe60-4f67-9f2b-61d77d2c57c6) ![Image showing LuckPerms JAR archive content](https://github.com/user-attachments/assets/2906cc22-0735-4eee-ac09-cd2a58c3d2da)
+
+
+#### Others
+
+![Image showing ByteScan's report](https://github.com/user-attachments/assets/e8f51e50-376d-4e49-a819-a3d0911fda7e)
+
+* **[MODERATE] Possible binary embedded in class file**: This is simply because the class is too complex and its size is unusually big.
+* **[MODERATE] Plugin can load new plugins in runtime (CommandUpdates)**: Yes, it can! That's how Kingdoms handles addons with `/k admin addons`
+* **[MODERATE] Plugin can set player's op status (ConfigCommand)**: Yes, it can! That's used when you define a `OP:command...` option inside a config and it runs the command as the player as if they were OP and had all permissions.
+* **[LOW] Plugin can hide malicious references by using reflection**: This simply goes back to Minecraft limitations. A lot of developers use reflection to bypass limitations and shortcomings of Spigot's API to access great features.
+* **[LOW] Multiple listeners found**: I'm not sure how this is even a threat, most plugins have listeners, it's a pretty documented Bukkit API.
+* **[LOW] Possible class injection (or just a library)**: They're just utility classes for the plugin.
