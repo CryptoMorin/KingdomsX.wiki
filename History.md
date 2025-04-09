@@ -5,9 +5,19 @@
 
 This page contains informative timeline about major events relating to KingdomsX plugin.
 
+***
+# Version History
+
+This is for archive purposes only.
+
+**Minecraft Version** | **Latest Plugin Version**
+:---: | :---:
+**1.20.1** | 1.16.14.1.1
+**1.20.2** | 1.16.18
+**1.20.4** | 1.16.18
 
 ***
-
+# General History
 ![5dfdbf89fee1b6f74acf6d3d8f5984e3701f974c](https://github.com/user-attachments/assets/95364940-1d24-4f2e-8247-5ce41f9659ee)
 
 
