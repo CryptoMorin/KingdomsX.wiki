@@ -6,7 +6,8 @@ But we're here to answer them anyways.
 * [Creating custom turrets](#creating-custom-turrets)
 * [Making custom misc upgrades](#making-custom-misc-upgrades)
 * [Database Issues](#database-issues)
-* [Version History](#version-history)
+* [EntityRemoveEvent Warning](#entityremoveevent-warning)
+* [Possible Malware Detections](##possible-malware-detections)
 
 ___
 
@@ -177,6 +178,7 @@ In this section I'll answer some questions about the plugin being detected as po
 * [KingdomsX v1.17.12.1-BETA](https://discord.com/channels/429132410748141579/430983456932102154/1357030242602057748)
 * [LuckPerms (Bukkit) v5.4.131](https://www.spigotmc.org/resources/luckperms.28140/download?version=544174)
 * [PluginScan v1.0.3](https://scan.rikonardo.com/)
+* [ByteScan Discord v1.1.4](https://discord.gg/vMAvuA6k)
 
 ### VirusTotal
 If you run the plugin through [VirusTotal](https://www.virustotal.com/gui/file/9830aacfd74f140419fe9eaf9738d32c753a063e39582c476f7044cac2551213/), you'll see that the plugin comes back with zero threats.
