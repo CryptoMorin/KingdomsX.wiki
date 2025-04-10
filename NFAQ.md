@@ -186,6 +186,9 @@ If you run the plugin through [VirusTotal](https://www.virustotal.com/gui/file/9
 ### PluginScan & ByteScan
 If you use services that are designed with Minecraft plugins in mind, such as [PluginScan](https://scan.rikonardo.com/) and [ByteScan Discord](https://discord.gg/vMAvuA6k) you'll see several threats which are reasonable. The threats shown here are only from PluginScan, however ByteScan will basically show the same threats.
 
+> [!NOTE]
+> This section requires you to have advanced knowledge of Minecraft plugins and Java in general. If you don't, you will not understand any of the things mentioned here and you'll need to discuss this with your server developers. If you have any questions, I'll try to answer them.
+
 ![Image showing PluginScan's report of Kingdoms](https://github.com/user-attachments/assets/e772611e-c9c4-4c7d-9819-d01229549339)
 
 #### org.kingdoms.utils.internal.ProxyBytecodeManipulator
@@ -208,6 +211,10 @@ in org.kingdoms.libs.asm.Constants
 ```
 
 These all do one thing. They basically download and load external libraries. This is marked as dangerous because it really is as it basically fiddles with low-level Java mechanics (basically similar to machine code for computers) due to how Minecraft plugins work in general. The library marked here is [ASM](<https://asm.ow2.io/>) it's pretty much industry-standard.
+
+* Why does the plugin download libraries in the first place? Because if the mentioned file size limit libraries cannot be shaded and the fact that the plugin shouldn't be shipped with unnecessary libraries if your server doesn't even use them. For example, if you use H2 database, there is no reason to load MySQL drivers as well.
+* What libraries does the plugin download? Mostly utility classes which most of them are open sourced. Such as XSeries, database drivers and Java utilities that help with performance.
+* Where are the libraries downloaded from? [Maven](https://central.sonatype.com/). While any malware can easily be uploaded to Maven, the plugin only uses the known libraries which are mostly open source. You can check these downloaded libraries in the `Kingdoms/libs` folder.
 
 If you run the same scan using PluginScan but for **LuckPerms**, you'll receive a similar detection. Kingdoms pretty much uses the same thing for loading libraries as LuckPerms. The reason why it isn't being fully detected is because LuckPerms jar itself is nested. It's basically a .jar in another .jar file and anti-viruses cant property detect these:
 
