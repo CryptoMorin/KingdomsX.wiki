@@ -714,8 +714,8 @@ Then restart the server.
 
 Kingdoms v1.17 added a kingdom/nation leveling system that "locks" certain upgrades, turrets and structures from being purchased until the kingdom is upgraded to a certain level. Upgrading the kingdom also progressively changes the look of the Nexus if you're using [schematic buildings](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon#worldedit-schematic-building-support) in the [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon).
 
-To disable the leveling system, go to [`config.yml` -> `group-levels`](https://github.com/CryptoMorin/KingdomsX/blob/6233c255858c4d834e697fb9267ea2155ac71605/core/src/main/resources/config.yml#L131-L146) and set `kingdoms` -> `force: 5` and/or `nations` -> `force: 5`. Doing this forces all kingdoms/nations to have the max level.
-
+To disable the leveling system, go to [`config.yml` -> `group-levels`](https://github.com/CryptoMorin/KingdomsX/blob/6233c255858c4d834e697fb9267ea2155ac71605/core/src/main/resources/config.yml#L131-L146) and set `kingdoms` -> `force: 5` and/or `nations` -> `force: 5`. Doing this forces all kingdoms/nations to have the max level.\
+You might also consider removing the Upgrade button from the Nexus settings, as it no longer serves a purpose. Go to [`guis` -> `<lang>` -> `structures` -> `nexus` -> `settings` -> `settings.yml`](https://github.com/CryptoMorin/KingdomsX/blob/6233c255858c4d834e697fb9267ea2155ac71605/core/src/main/resources/guis/structures/nexus/settings/settings.yml#L17-L122) and remove or comment out the highlighted section.
 # Defaulted Placeholders
 
 Sometimes you might want to use a [placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) like `%kingdoms_kingdom_name%` in your tab or scoreboard, but it will show an empty text if the player doesn't have a kingdom. If your target plugin supports conditions, you could use `%kingdoms_has_kingdom%` for a totally different format, however you could also configure conditional placeholders from kingdoms as well.
