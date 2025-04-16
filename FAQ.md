@@ -47,6 +47,7 @@
 * [Top kingdoms placeholders](#top-kingdoms-placeholders)
 * [How to enable ender pearls?](#how-to-enable-ender-pearls)
 * [Allow invasions during specific times only](#allow-invasions-during-specific-times-only)
+* [Disabling the kingdom/nation leveling system](#disabling-the-kingdomnation-leveling-system)
 * [Defaulted Placeholders](#defaulted-placeholders)
 ___
 
@@ -708,6 +709,12 @@ Then restart the server.
 
 > [!NOTE]
 > It's currently not possible to only allow certain days of the week. For more control you could manually use [/k admin masswar](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-masswar-startend) commands.
+
+# Disabling the kingdom/nation leveling system
+
+Kingdoms v1.17 added a kingdom/nation leveling system that "locks" certain upgrades, turrets and structures from being purchased until the kingdom is upgraded to a certain level. Upgrading the kingdom also progressively changes the look of the Nexus if you're using [schematic buildings](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon#worldedit-schematic-building-support) in the [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon).
+
+To disable the leveling system, go to [`config.yml` -> `group-levels`](https://github.com/CryptoMorin/KingdomsX/blob/6233c255858c4d834e697fb9267ea2155ac71605/core/src/main/resources/config.yml#L131-L146) and set `kingdoms` -> `force: 5` and/or `nations` -> `force: 5`. Doing this forces all kingdoms/nations to have the max level.
 
 # Defaulted Placeholders
 
