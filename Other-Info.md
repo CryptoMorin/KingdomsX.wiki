@@ -2,7 +2,7 @@ This page lists other random information that might not be useful to most people
 
 * Unofficial 中文百科 (Chinese) deleted [fandom wiki](https://kingdomsx.fandom.com/zh/wiki/KingdomsX_Wiki).
 * Unofficial **Tencent QQ** channel for KingdomsX: `230574591`.
-* List of websites that leak the plugin when it's free, for some reason. Most of these websites require you to sign up anyway, so the argument that "but I have to join the Discord server to download the plugin" is invalid. You're basically risking a virus.
+* List of websites that leak the plugin when it's free, for some reason. Most of these websites require you to sign up anyway, so the argument that "but I have to join the Discord server to download the plugin" is invalid. You're basically risking a virus and giving your information to sign up to these websites.
   * [mineleak.pro](https://mineleak.pro/threads/kingdomsx.98/)
   * [mcleak.ru](https://mcleak.ru/resources/kingdomsx-bitvy-za-mosch-zemlju-i-slavu.382/history)
   * [nulledbb.com](https://nulledbb.com/thread-Leak-KingdomsX-1-11-9?pid=1633841#pid1633841)
