@@ -7,7 +7,7 @@ But we're here to answer them anyways.
 * [Making custom misc upgrades](#making-custom-misc-upgrades)
 * [Database Issues](#database-issues)
 * [EntityRemoveEvent Warning](#entityremoveevent-warning)
-* [Possible Malware Detections](##possible-malware-detections)
+* [Possible Malware Detections](#possible-malware-detections)
 
 ___
 
