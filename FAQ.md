@@ -31,6 +31,7 @@
 * [How to disable champions?](#how-to-disable-champions)
 * [File contents are being reset when I save changes](#file-contents-are-being-reset-when-i-save-changes)
 * [I disabled mob spawning in the Regulator but mobs still spawn?](#i-disabled-mob-spawning-in-the-regulator-but-mobs-still-spawn)
+* [How to change holograms](#how-to-change-holograms)
 * [I removed some Turrets/Structures using WorldEdit but the hologram stayed?](#i-removed-some-turretsstructures-using-worldedit-but-the-hologram-stayed)
 * [What are these weird symbols?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#what-are-these-weird-symbols)
 * [IllegalStateException: zip file closed](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#illegalstateexception-zip-file-closed)
@@ -425,6 +426,14 @@ This is a common misunderstanding and is related to the way how Regulators work.
 Regulators do not give a kingdom-wide effect and instead they **only affect the current land they're placed in**. What this basically means is that if you disable mob spawning in a Regulator, it's only disabled for that claim (chunk) where the Regulator is located. Mobs can still spawn in surrounding lands and come to the Regulator land. Disabling mob spawning in multiple lands is only possible if you place a Regulator in every of those lands and disable it for each.
 
 Regulators that provide a bigger area of effect (affect multiple lands) is a planned feature for some future update.
+
+# How to change holograms?
+
+The holograms for turrets and structures use a shared config by default in [declarations/building.yml](https://github.com/CryptoMorin/KingdomsX/blob/6233c255858c4d834e697fb9267ea2155ac71605/core/src/main/resources/declarations/building.yml#L94-L142).
+
+You can read more about how this works in [language entry macros](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#language-entry-macros) section.
+
+If you wish to use a different format for different turrets/structures, you simply have to copy paste all the hologram settings from **building.yml** into the specific building config file (`plugins/Kingdoms/Structures` or `plugins/Kingdoms/Turrets` folders.) Then you can either use language entry macros and define another macro for them, or just directly write your hologram message in the file if your server is not multi-lingual.
 
 # I removed some Turrets/Structures using WorldEdit but the hologram stayed?
 
