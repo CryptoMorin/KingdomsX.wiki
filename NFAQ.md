@@ -145,6 +145,15 @@ Caused by: org.kingdoms.libs.mysql.cj.exceptions.UnableToConnectException: SSL C
 
 You simply need to set [ssl](https://github.com/CryptoMorin/KingdomsX/blob/ea04792129a5165909bc5ea657eb447b63dda2f0/core/src/main/resources/config.yml#L307-L308) option to `false` and restart the server.
 
+### Public Key Retrieval is not allowed
+
+```hs
+Caused by: java.sql.SQLNonTransientConnectionException: Public Key Retrieval is not allowed
+Caused by: org.kingdoms.libs.mysql.cj.exceptions.UnableToConnectException: Public Key Retrieval is not allowed
+```
+
+You simply need to stop your server first, then set [`config.yml` -> `allow-public-key-retrieval`](https://github.com/CryptoMorin/KingdomsX/blob/6233c255858c4d834e697fb9267ea2155ac71605/core/src/main/resources/config.yml#L335-L337) to **true** and restart.
+
 ### maxLifeTime vs wait_timeout
 
 ```hs
@@ -157,6 +166,27 @@ This can occur because of several reasons:
 * Can be caused by **SQL Proxies** or **HAProxy**. You should check their timeouts and max connection settings as well.
 * There's a chance that this might happen because you're running your server in a VM.
 * This can also happen when a low `net.core.somaxconn` kernal parameter is set for your system.
+
+### Host is blocked because of many connection errors
+
+```hs
+Caused by: java.sql.SQLException: CLI-specific condition,  message from server: "Host '...' is blocked because of many connection errors; unblock with 'mysqladmin flush-hosts'"
+```
+
+This means that you had an error in your previous restarts that you didn't pay attention to, now your database has locked down any connection until you fix the issue. What you need to do is to go back in your logs and see when this error started happening. You'll likely find another error message that is slightly different than this message. If you couldn't find the solution to the first error in this FAQ, you can report the logs to the developers.
+
+> [!NOTE]
+> After you fixed the error, you need to run `mysqladmin flush-hosts` like the error says.
+> Otherwise this error will continue to happen. If you don't have direct SSH access to the
+> database server, you can manually run the `FLUSH HOSTS` SQL statement instead.
+> Make sure all of this is done when your server is not running.
+
+> [!TIP]
+> If you're unable to find the first error, you can also flush hosts which lets you see the actual error
+> the next time you restart. However, in rare cases the error might be hidden and require you to directly check
+> your database logs for more information (for example, using the `SET GLOBAL log_warnings = 2` SQL statement.)
+
+Number of interrupted connect requests allowed is determined by the value of the `max_connect_errors` system variable. After `max_connect_errors` number of  failed requests, mysqld assumes that something is wrong (for example, that someone is trying to break in), and blocks the host from further connections.
 
 # EntityRemoveEvent Warning
 
