@@ -44,7 +44,18 @@ Prevents players from using WorldEdit operations in lands that they cannot build
 
 # WorldEdit Schematic Building Support
 You can use WorldEdit schematics for turrets and structures. This also means that you can use custom models from [ItemsAdder](https://www.spigotmc.org/resources/73355/) or [Oraxen](https://www.spigotmc.org/resources/72448/) as long as the model you want to use depends on the block state and not on entity data. The plugin cannot recognize entities (like item frames, mobs and armorstands) as parts of the building and will not properly protect them.\
-You can see how different block models for [ItemsAdder](https://itemsadder.devs.beer/plugin-usage/adding-content/block) and [Oraxen](https://docs.oraxen.com/mechanics/noteblock-mechanic) work.
+You can see how different block models for [ItemsAdder](https://itemsadder.devs.beer/plugin-usage/adding-content/block) and [Oraxen](https://docs.oraxen.com/mechanics/noteblock-mechanic) work. Normally you shouldn't do anything for these custom block models to work as WorldEdit will properly preserve all block data.
+
+**How to create a schematic for a building?**
+
+* Build it somewhere in your world. Make sure the building isn't wider than one chunk since buildings cannot be placed in more than one chunk.
+* Select the building using [WorldEdit selection tools](https://worldedit.enginehub.org/en/latest/quickstart/#getting-around).
+* Copy your selection using [//copy](https://worldedit.enginehub.org/en/latest/commands/#command-//copy)
+* Save the schematic for the building you want using `/k admin schematic save <file name>` the file name depends on what turret/structure you want to define this schematic for. Usually, the standard way to organize this is to define a folder for a building and name the files after the turret/structure's level. Like `turrets/arrow/1.schematic` if you use anything else, you'd have to change where these schematics are defined inside building.yml declaration file.
+
+> [!TIP]
+> Sometimes if you place the building after following these steps, you'll notice that the position of the building isn't exactly
+> how you'd imagine it to be. You can fix the origin of a schematic using the a finer command called `/k admin schematic origin`
 
 (The image below is actually a video, please click it so you can see the video.)
 
