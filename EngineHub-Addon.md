@@ -1,6 +1,8 @@
 > [!NOTE]
 > This page is still under review and information is missing.
 
+This is an addon. Read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) for more information about addons in general.
+
 This addon adds several features for both [**WorldEdit**](https://dev.bukkit.org/projects/worldedit) and **WorldGuard** plugins. Also the **Outposts** addon requires this addon to work.
 
 * Supports both WorldGuard v6 and v7.
@@ -41,6 +43,9 @@ Prevents players from using WorldEdit operations in lands that they cannot build
 > you can run the command manually to fix these issues.
 
 # WorldEdit Schematic Building Support
-You can use WorldEdit schematics for turrets and structures.
+You can use WorldEdit schematics for turrets and structures. This also means that you can use custom models from [ItemsAdder](https://www.spigotmc.org/resources/73355/) or [Oraxen](https://www.spigotmc.org/resources/72448/) as long as the model you want to use depends on the block state and not on entity data. The plugin cannot recognize entities (like item frames, mobs and armorstands) as parts of the building and will not properly protect them.\
+You can see how different block models for [ItemsAdder](https://itemsadder.devs.beer/plugin-usage/adding-content/block) and [Oraxen](https://docs.oraxen.com/mechanics/noteblock-mechanic) work.
+
+(The image below is actually a video, please click it so you can see the video.)
 
 [![WorldEdit Schematic Building Demonstration Video](https://img.youtube.com/vi/n-eQPUGyEuQ/0.jpg)](https://www.youtube.com/watch?v=n-eQPUGyEuQ)
