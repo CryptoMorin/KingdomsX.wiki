@@ -107,6 +107,10 @@ This name must be unique per kingdom, without spaces or special characters (even
 * **Priority:** The highest rank (called `king` by default) has a priority of **0** and the lowest rank (called `member` by default) has a priority the same as the size of the ranks minus one. Although it's possible to do this from the API, rank priorities cannot be less than 0 or higher than the member rank priority.
 * **Material:** This is only used to show the rank in the GUI.
 
+### Private Kingdoms
+
+Private kingdoms (camps) are a way for players to quickly create a kingdom in form of "camping". In reality, camps and normal kingdoms are the same, however camps try to optimize the kingdom settings for personal uses and doesn't expect to create relations or gain members. The name of the kingdom is automatically chosen to be `PR-<playername>` and is shown in the chat. This feature is still experimental and needs work to act as true camps.
+
 # Elections
 
 The plugin includes an optional democracy system, allowing kingdom members to choose their king through elections. If enabled, elections occur every week, giving all kingdom members the opportunity to nominate a candidate using the [/k elections statement](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-statement) command. Other members can then cast their votes for a new king nominee using the [/k elections vote](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-elections-vote) command.
