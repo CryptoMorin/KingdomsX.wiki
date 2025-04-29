@@ -109,7 +109,12 @@ This name must be unique per kingdom, without spaces or special characters (even
 
 ### Private Kingdoms
 
+> [!NOTE]
+> This feature is disabled by default as its still experimental.
+
 Private kingdoms (camps) are a way for players to quickly create a kingdom in form of "camping". In reality, camps and normal kingdoms are the same, however camps try to optimize the kingdom settings for personal uses and doesn't expect to create relations or gain members. The name of the kingdom is automatically chosen to be `PR-<playername>` and is shown in the chat. This feature is still experimental and needs work to act as true camps.
+
+Any player can start a camp by placing down a campfire in an unclaimed land, after that the player will be asked if they want to set up a camp.
 
 # Elections
 
