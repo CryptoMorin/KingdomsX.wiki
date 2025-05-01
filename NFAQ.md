@@ -201,7 +201,7 @@ This is a misleading message added by Paper in one of their recent v1.21 updates
 In this section I'll answer some questions about the plugin being detected as possible malware due to the heavy "hacky" code it uses to bypass some limitations. Keep in mind that Minecraft developers were forced to resort to hacky solutions from the start due to how Minecraft's code works.
 
 > [!NOTE]
-> As for Kingdoms **v1.17.13-BETA**, the plugin will automatically verify itself using an internal hash without requiring an internet connection.
+> As of Kingdoms **v1.17.13-BETA**, the plugin will automatically verify itself using an internal hash without requiring an internet connection.
 > This is only useful when a virus is designed to inject files/code into other plugins. However, it's obviously not useful against MITM attacks.
 
 > [!NOTE]
