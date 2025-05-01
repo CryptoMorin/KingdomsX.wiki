@@ -201,7 +201,11 @@ This is a misleading message added by Paper in one of their recent v1.21 updates
 In this section I'll answer some questions about the plugin being detected as possible malware due to the heavy "hacky" code it uses to bypass some limitations. Keep in mind that Minecraft developers were forced to resort to hacky solutions from the start due to how Minecraft's code works.
 
 > [!NOTE]
-> The plugin is obfuscated merely because of Spigot's file size limit. The standard file size limit for direct uploads to Spigot is 4MB and we had to have several discussions with Spigot's team to increase this file size limit now that our plugin is around 6MB. However, this obfuscation is designed to minimize the size as much as possible, not to make the code harder to read, so most of the plugins code is still readable after being deobfuscated, except some Kotlin classes that use advanced syntax and are pretty unreadable even without obfuscation.
+> As for Kingdoms **v1.17.13-BETA**, the plugin will automatically verify itself using an internal hash without requiring an internet connection.
+> This is only useful when a virus is designed to inject files/code into other plugins. However, it's obviously not useful against MITM attacks.
+
+> [!NOTE]
+> The plugin is obfuscated merely because of Spigot's file size limit. The standard file size limit for direct uploads to Spigot is 4MB and we had to have several discussions with Spigot's team to increase this file size limit now that our plugin is around 6MB. However, this obfuscation is designed to minimize the size as much as possible, not to make the code harder to read, so most of the plugins code is still readable after being de-obfuscated, except some Kotlin classes that use advanced syntax and are pretty unreadable even without obfuscation.
 
 **Last Update Info:**
 * 04/09/2025
