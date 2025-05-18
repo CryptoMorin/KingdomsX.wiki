@@ -366,6 +366,9 @@ Logical Operator Symbol | Description
 
 Condition options support placeholders of course, but just like math equations, you have to omit the `%`s when writing them.
 
+> [!NOTE]
+> Usually the keyword `else` corresponds to the value `true` in config files.
+
 #### Permission Conditions
 All conditional options also support a special placeholder that checks whether the player has a permission. The format is `perm_<permission>` where `<permission>` is the same as the permission text that you use in permission plugins, but instead of being separated by dots, they're separated by underscores. E.g. `kingdoms.command.show` would be `perm_kingdoms_command_show` and just like all the other placeholders in condition options, this one doesn't need to be surrounded by `%`s either.
 
