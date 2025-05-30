@@ -354,17 +354,21 @@ Conditions use placeholders and special operators called **logical operators** (
 
 Logical Operator Symbol | Description
 --- | ---
-`!` | Negation. E.g. `!test` will be `false` if `test` is `true` and vice versa.
-`==` | Checks if two numbers are equal.
-`!=` | Checks if two numbers are _not_ equal.
-`>` | Checks if a number is greater than a number.
-`<` | Checks if a number is less than a number.
-`>=` | Checks if a number is greater than or equals to a number.
-`<=` | Checks if a number is less than or equal to a number.
-`&&` | Checks if both conditions are true.
-`\|\|` | Checks if either conditions are true.
+`!a` | Negation, meaning **!a** will be `false` if **a** itself is `true` and vice versa.
+`a == b` | Checks if two numbers are equal.
+`a != b` | Checks if two numbers are _not_ equal.
+`a > b` | Checks if number **a** is greater than number **b**.
+`a < b` | Checks if number **a** is less than number **b**.
+`a >= b` | Checks if number **a** is greater than or equals to number **b**.
+`a <= b` | Checks if number **a** is less than or equal to number **b**.
+`a && b` | Checks if both conditions are true.
+`a \|\| b` | Checks if either conditions are true.
 
-Condition options support placeholders of course, but just like math equations, you have to omit the `%`s when writing them.
+Condition options support placeholders of course, but just like math equations, you have to omit the `%`s when writing them.\
+And just like math, you can group conditions together inside parenthesis. `(a && b) || c` Means that this entire condition will be
+`true` only if **a** and **b** are true or if **c** is true.
+
+For example, if you want to check if number **x** is between 50 and 100, you can write: `x >= 50 && x <= 100`
 
 > [!NOTE]
 > Usually the keyword `else` corresponds to the value `true` in config files. Meaning that if this condition is ever reached, it will always evaluate to their given value, so this condition should be always added as the last branch. You can usually find this in GUI files where an option's appearance changes based on several conditions.
