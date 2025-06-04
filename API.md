@@ -138,7 +138,7 @@ Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().getLoad
 > Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().peekAllData();
 > ```
 
-# Getting Top Data
+### Getting Top Data
 
 In this example we get the top 10 kingdoms/nations.
 There are multiple ways to calculate the top kingdoms and nations based on their different factors which can be combined as well.
