@@ -9,7 +9,7 @@ The version specified in this page is considered to be the most up to date versi
 
 ```yml
 version: 1.17.10-BETA
-```d
+```
 
 **Maven**
 ```xml
@@ -111,8 +111,19 @@ if (land.isClaimed()) {
 }
 ```
 
-### Getting All/Top Kingdoms & Nations
+### Getting All Data
 Make sure to use these methods properly and use them asynchronous when possible.
+
+```java
+// Kingdoms
+Collection<Kingdom> kingdoms = Kingdoms.get().getDataCenter().getKingdomManager().getKingdoms();
+
+// Nations
+Collection<Nation> nations = Kingdoms.get().getDataCenter().getNationManager().getNations();
+
+// Lands
+Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().getLoadedData();
+```
 
 > [!NOTE]
 > The returned data by these methods should return all kingdoms and nations (with the exception of lands)
@@ -127,16 +138,7 @@ Make sure to use these methods properly and use them asynchronous when possible.
 > Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().peekAllData();
 > ```
 
-```java
-// Kingdoms
-Collection<Kingdom> kingdoms = Kingdoms.get().getDataCenter().getKingdomManager().getKingdoms();
-
-// Nations
-Collection<Nation> nations = Kingdoms.get().getDataCenter().getNationManager().getNations();
-
-// Lands
-Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().getLoadedData();
-```
+# Getting Top Data
 
 In this example we get the top 10 kingdoms/nations.
 There are multiple ways to calculate the top kingdoms and nations based on their different factors which can be combined as well.
