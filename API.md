@@ -9,7 +9,7 @@ The version specified in this page is considered to be the most up to date versi
 
 ```yml
 version: 1.17.10-BETA
-```
+```d
 
 **Maven**
 ```xml
@@ -112,28 +112,47 @@ if (land.isClaimed()) {
 ```
 
 ### Getting All/Top Kingdoms & Nations
-Top kingdoms and nations depend on their [might](https://github.com/CryptoMorin/KingdomsX/wiki/Introductions#might).\
 Make sure to use these methods properly and use them asynchronous when possible.
+
+> [!NOTE]
+> The returned data by these methods should return all kingdoms and nations (with the exception of lands)
+> by default whether they're cached or not. Some server owners might've changed their [config.yml -> `database` -> `load-all-data-on-startup`](https://github.com/CryptoMorin/KingdomsX/blob/179283d33a4d346f234db417500dcdb73879cf63/core/src/main/resources/config.yml#L228-L232) which will still return
+> all the kingdoms and nations, but the uncached data are only "peeked" (loaded only for the purpose of this API call and discarded) so
+> your calls to this API method would be slower.
+>
+> However, lands will never return all possible kingdom lands because that will take a long time and is unnecessary in most cases,
+> so the `getLoadedData()` here only returns the cached lands that are currently in use just like mentioned.\
+> If for some reason you still want all the lands, you can get it by using:
+> ```java
+> Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().peekAllData();
+> ```
 
 ```java
 // Kingdoms
-Collection<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getKingdoms();
+Collection<Kingdom> kingdoms = Kingdoms.get().getDataCenter().getKingdomManager().getKingdoms();
 
 // Nations
-Collection<Nation> nations = DataHandler.get().getNationManager().getNations();
+Collection<Nation> nations = Kingdoms.get().getDataCenter().getNationManager().getNations();
 
 // Lands
-Collection<Land> lands = DataHandler.get().getLandManager().getLands();
+Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().getLoadedData();
 ```
 
 In this example we get the top 10 kingdoms/nations.
+There are multiple ways to calculate the top kingdoms and nations based on their different factors which can be combined as well.
+These factors are calculated by the server owners using the [config.yml -> `top-kingdoms`/`top-nations`](https://github.com/CryptoMorin/KingdomsX/blob/179283d33a4d346f234db417500dcdb73879cf63/core/src/main/resources/config.yml#L774-L812) option.
+
+The top data handler class `ExpressionBasedTopData` has many useful API methods that you can choose from.
 
 ```java
 // Kingdoms
-List<Kingdom> kingdoms = DataHandler.get().getKingdomManager().getTopKingdoms(0, 10);
+KingdomTopData topData = Kingdoms.get().getDataCenter().getKingdomManager().getTopData("name based on the YAML key entries of the option mentioned above");
+List<Kingdom> kingdoms = topData.getTop(); // Ordered list of kingdoms (descending)
+List<Kingdom> kingdoms = topData.getTop(skip, limit, kingdom -> !kingdom.isPacifist()); // Optimized way of paginating the top kingdoms (what /k top uses)
 
 // Nations
-List<Nation> kingdoms = DataHandler.get().getNationManager().getTopNations(0, 10);
+NationTopData topData = Kingdoms.get().getDataCenter().getNationManager().getTopData("...");
+// Same concepts as kingdoms apply for nations.
 ```
 
 ### Accessing Protection Signs
