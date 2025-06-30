@@ -75,7 +75,7 @@ The latest **BETA** Kingdoms version (v1.17.11+) supports all of the above and M
 
 # Source Code
 
-The plugin is partly open sourced already. No, I will not give you the source code even if you offer me a million dollars, the answer is going to be no. For literally any other reasons, or offers the answer will be [**no**](https://www.fluentu.com/blog/no-in-different-languages/). If you have any suggestions or would like to report a bug, you can do what everyone else does and report it.
+The plugin is partly open sourced already. No, I will not give you the source code even if you offer me a million dollars, the answer is going to be no. For literally any other reasons, or offers the answer will be [**no**](https://dictionary.cambridge.org/us/dictionary/english/no). If you have any suggestions or would like to report a bug, you can do what everyone else does and report it.
 
 Now that's out of the way, I'm planning to make the plugin open source, but there is no ETA. For more information, you can also check [this post in the Discord](https://discord.com/channels/429132410748141579/706756061264085033/1092904296422588496). I cannot disclose any information about why I don't want to publish the full source code right now. It's no big deal secret, but I just don't want to argue with people about my reasoning on this specific subject that I've argued a lot about before.
 
