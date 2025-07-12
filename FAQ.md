@@ -180,6 +180,25 @@ Then restart the server.
 # DiscordSRV Issues
 
 Kingdoms will automatically send messages to DiscordSRV since the default chat handler cannot handle complex features such as hover messages and it hides private kingdom chats.
+</br>
+
+#### DiscordSRV Duplicated Username
+If you see your DiscordSRV's `Minecraft -> Discord` messages being shown like the following format:
+```hs
+PLAYER-NAME » [KINGDOM-NAME] PLAYER-NAME >> MESSAGE
+```
+
+That means you need to disable DiscordSRV's formatting itself inside [messages/en.yml](https://github.com/DiscordSRV/DiscordSRV/blob/9d4734818ab27069d76f264a4cda74a699806770/src/main/resources/messages/en.yml#L85-L86):
+
+```yml
+MinecraftChatToDiscordMessageFormat: "%message%"
+MinecraftChatToDiscordMessageFormatNoPrimaryGroup: "%message%"
+```
+
+This is because the only way Kingdoms can modify the chat format without redoing all the work and config options that handle the `Minecraft -> Discord` system is to modify the message itself. Unfortunately DiscordSRV's API doesn't have a way to override the message format entirely.
+</br>
+
+### DiscordSRV Messages being sent to the wrong channel
 
 If your private chat messages ([/k chat](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-chat) kingdoms, ally, or truce) are being sent to the global DiscordSRV channel, that means you don't have a console channel set-up, and by default Kingdoms will send those messages to that channel. If you want, you can manually configure a channel for these types of messages in [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/core/src/main/resources/chat.yml#L186). If that didn't fix your issue, continue reading.
 
