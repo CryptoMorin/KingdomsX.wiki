@@ -7,7 +7,29 @@ If you want to force a specific language for all players, check [this FAQ](https
 
 Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead. Language entries don't have any explanation, they're mostly easy to understand. If you couldn't find the usage for an entry, you can always ask or use the [/k admin track](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-track) command.
 
-The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The grouping names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section in more detail.
+## Translating Commands
+
+If you're looking to change the main kingdom's command from `/k` to for example `/t` or from `/kingdoms` to `/factions` for example, you'd have to look in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/core/src/main/resources/config.yml#L418-L424) unfortunately it's not possible to make these commands multi-lingual for players. Only one set of aliases can be present.
+
+The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The grouping names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section in more detail. There will be two main translatable options under each command, `name` and `aliases`. Most commands do not have either of these options because they have no aliases and their name will be the same as the predefined name for the command in English. Usually the `name` option is shown as the main command name in places where commands must be shown.
+
+For example, let's say you want to translate `/k create` to `/k erstellen`. You have to find the config entry for the command first in your language file. [languages/en.yml](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/resources/languages/en/en.yml#L1804) (You should find the correct file instead of `en.yml` for your language)
+
+> [!NOTE]
+> Be careful when searching for the command's config path, because you might accidentally mistake `/k create` for [`/k nation create`]() path instead,
+> so always look at the surrounding messages to make sure that it's the right one.
+
+If you look at the default language file, you can see that it already has both [`aliases` and `name`](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/resources/languages/en/en.yml#L1876-L1877) options. Now what do you do if you can't find these under a command
+you want to edit? You simply add them yourself.
+
+> [!NOTE]
+> Command aliases are separated by names, so setting it like this for example:
+> ```yml
+> aliases: one two three
+> ```
+> Will make it so that you can use `/k one`, `/k two` and `/k three` for the same command.
+
+Commands with multiple parents (e.g `/k nation create`) also follow the same rules.
 
 ___
 ## Messages
