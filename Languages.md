@@ -7,6 +7,10 @@ If you want to force a specific language for all players, check [this FAQ](https
 
 Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead. Language entries don't have any explanation, they're mostly easy to understand. If you couldn't find the usage for an entry, you can always ask or use the [/k admin track](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-track) command.
 
+> [!TIP]
+> If none of the messages you change is showing up for you, that means you're probably using the wrong language pack.
+> Make sure the language you're editing matches your personal `/k language` preference.
+
 ## Translating Commands
 
 If you're looking to change the main kingdom's command from `/k` to for example `/t` or from `/kingdoms` to `/factions` for example, you'd have to look in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/core/src/main/resources/config.yml#L418-L424) unfortunately it's not possible to make these commands multi-lingual for players. Only one set of aliases can be present.
