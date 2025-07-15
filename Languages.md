@@ -26,6 +26,9 @@ For example, let's say you want to translate `/k create` to `/k erstellen`. You 
 If you look at the default language file, you can see that it already has both [`aliases` and `name`](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/resources/languages/en/en.yml#L1876-L1877) options. Now what do you do if you can't find these under a command
 you want to edit? You simply add them yourself.
 
+> [!IMPORTANT]
+> You need to run [`/k reload`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-reload) in order for these changes to apply. Restarting works as well.
+
 > [!NOTE]
 > Command aliases are separated by names, so setting it like this for example:
 > ```yml
