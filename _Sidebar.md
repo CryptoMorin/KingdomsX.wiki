@@ -10,6 +10,7 @@
   * [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties)
   * [Map Viewers](https://github.com/CryptoMorin/KingdomsX/wiki/Map-Viewers-Addon)
   * [EngineHub](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)
+  * [Admin Tools](https://github.com/CryptoMorin/KingdomsX/wiki/Admin-Tools)
 
 # Basics
 * [Introduction](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction)
