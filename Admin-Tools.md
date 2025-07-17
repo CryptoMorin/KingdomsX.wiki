@@ -1,0 +1,3 @@
+Admin tools is an upcoming addon for kingdoms that allows debugging errors, tracking config issues and editing the plugin and its data much easier.\
+Currently this addon is experimental and only accessible by manually downloading it from [here](https://github.com/CryptoMorin/KingdomsX/tree/master/addons). Most people currently do not practically need this
+addon but more important admin commands and utilities will be transferred to this addon from the main plugin.
