@@ -7,7 +7,7 @@ Kingdoms configs aren't completely compliant with YAML standard specifications.
 * A single file can only have one YAML document attached to it. Multiple documents `---` aren't allowed in a single file.
 
 
-## What is a config entry?
+## What is a config entry and section?
 
 Sometimes you'll see a text mentioning config entries in the wiki or the developers in general. This is the address that helps you find
 an option in a YAML file. Sometimes it's written like `one.two.three` and other times `one -> two -> three`
