@@ -45,9 +45,9 @@ hello-world:
 > ␣␣where-is-zero: idk
 >  
 > ␣␣two:
-> ␣␣␣␣three:
+> ␣␣␣␣three: 'IM HERE!'
 > ```
-> Each `␣` here represents a space.
+> Each `␣` here represents a space. So for each two spaces (`␣␣`) that option has 1 parent section. i.e. the option `three` here has 2 parent sections.
 
 Now let's see a real practical example that's complicated. Usually the language file is the most crowded config file to find an option's address.
 So if you're told that the message for changing `/k help` header is `commands -> help -> header`, first look for [`commands`](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L929) then [`help`](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L1039) then [`header` (the entire section is marked because there are two options for it)](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L1046-L1048)
