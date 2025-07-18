@@ -201,7 +201,27 @@ other-sequence:
 
 As for practical use cases, this would be useful for adding multiple lines to lore of items inside GUIs that share the same description, but are different in some parts. (Example in [nexus.yml](https://github.com/CryptoMorin/KingdomsX/blob/e246428c4a9c1d8b90ad1376fc1c191c3c73f095/core/src/main/resources/guis/structures/nexus/nexus.yml#L116-L120))
 
+# YAML Functions
+
 Kingdoms also adds a special syntax called **alias functions**. It's a more advanced form of aliases which allows you to build your own options.\
 A great practical example can be found in the default [misc-upgrades GUI](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/guis/en/structures/nexus/misc-upgrades.yml#L5-L39). Again to be clear the name `[fn-misc]` isn't important at all, but this format is chosen to avoid conflict. However the name `fn-misc` is important since all yaml functions should start with `fn-` prefix. This option takes 3 arguments of any type which can later be used inside the returned value. It's kinda similar to how [Haskell](https://www.haskell.org/) works. The only important note here is that list parameters can be used inside of lists here without needing to do the `- <: *argument` thing. They automatically expand the list (Note that this only works with list-like lores, not when using the `|` format lores).
 
 You can see how the function is [called](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/guis/en/structures/nexus/misc-upgrades.yml#L44-L47) here. Just like section merging but with a normal yaml list after it.
+
+Another way of calling functions which is compliant with YAML spec, is writing them this way:
+
+```yml
+'[style]': &fn-style
+  args: [ "{content}" ]
+  return: ...
+
+option:
+  '[fn]': *fn-style
+  '{content}': |
+    Hello how are you doing?
+    Is everything alright?
+```
+
+As you can see, this style of calling functions is cleaner when there are two many arguments as it supports named parameters and lets you use all YAML
+features for each parameter in a compliant way such as using string literals.\
+The plugin is mostly distancing itself from the first format and starting to use the second format more often, because the most important thing about them is being YAML compliant which helps with external services like [Crowdin](https://crowdin.com/project/kingdomsx).
