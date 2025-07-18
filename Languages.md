@@ -110,6 +110,9 @@ ___
 ## Translations
 
 All community translations are welcomed. You can also improve existing translations. You can translate the language file and all the GUIs located in the `guis` folder, but plugin configs are not translatable.\
+The plugin also has a [Crowdin](https://crowdin.com/project/kingdomsx) page if you prefer to translate the plugin from there, however currently Crowdin
+lacks some features that makes translating a little hard.
+
 Here are some rules when translating the plugin. These rules apply to GUI translations as well.
 * Obviously don't just drop them in Google Translate and paste them back to the file. Translate them manually.
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
