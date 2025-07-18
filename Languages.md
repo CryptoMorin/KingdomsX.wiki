@@ -62,12 +62,13 @@ All the language entries support:
   
 The tilde character `~` was originally written over an omitted letter in medieval scribes. That's why it was chosen to be an alternative for `null` in [YAML](http://yaml.org/spec/1.2-old/spec.html#id2805071).
 
-Note that in YAML, in general, quoted "\~", '\~', 'null', "null" are interpreted as literal text, not null values. So be careful not to use quotes.
+> [!NOTE]
+> In YAML in general, quoted "\~", '\~', 'null', "null" are interpreted as literal text, not null values. So be careful not to use quotes.
   
 </details>
 
 Plugin supports Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
-This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.\
+This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.
 
 You can now use `hover:{}` anywhere in the message.
 The default format for hover is `hover:{Chat Message;Hover Message (Lore);Action}` they all support color codes and placeholders inside them. Note that every space (or any other character) before and after the separators `;` are also displayed in the message (except for the Action, read below for more details)!
