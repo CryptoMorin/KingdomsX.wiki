@@ -43,7 +43,7 @@ you want to edit? You simply add them yourself.
 > ```
 > Will make it so that you can use `/k one`, `/k two` and `/k three` for the same command.
 
-Commands with multiple parents (e.g `/k rp withdraw`) also follow the same rules. Let's say you want to translate `/k rp withdraw`
+Commands with multiple parents (e.g. `/k rp withdraw`) also follow the same rules. Let's say you want to translate `/k rp withdraw`
 First you have to find the correct section using the previously explained rules, which is [here](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L2314-L2321)
 
 > [!TIP]
@@ -53,7 +53,7 @@ First you have to find the correct section using the previously explained rules,
 > Let's say you want to find `/k rp withdraw`, simply run `/k admin command /k rp withdraw` this will give you the description text
 > depending on your selected language (`/k lang`) now all you have to do is to search the description text in the language file!
 
-As you can see this section has no `name` or `alias` option, so have to add it ourselves. Now to change it to `/k rp withdraw` to `/k rp retirer` you change it to:
+As you can see this section has no `name` or `alias` option, so have to add it ourselves. To change it from `/k rp withdraw` to `/k rp retirer`:
 ```yml
     withdraw:
       name: retirer
