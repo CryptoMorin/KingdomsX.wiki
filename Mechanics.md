@@ -150,9 +150,14 @@ This section of the wiki focuses on creating a custom structure specifically, ho
 
 You can make custom buildings by going to your [Structures](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/Structures) or [Turrets](https://github.com/CryptoMorin/KingdomsX/tree/beea0efd3c97f78fb0d16de4249c96438d02179c/core/src/main/resources/Turrets) folder and copying one of the buildings files to the same folder. Let's say we wanted to make an extractor that produces more resource points than the normal one.
 
-> [!IMPORTANT]
+> [!CRITICAL]
 > The file name is important. This is your building's ID. It's how the plugin stores data and GUIs find the correct building.
 > In this example, we copied `extractor.yml` and named the file `super-extractor.yml`.
+> 
+> This means that you cannot change this name once it's placed down, or at least all buildings with this style are removed from
+> all worlds, otherwise it will lead to **data corruption**.
+> If you ever encountered a situation where you want to rename the style, keep the ID itself but change the displaynames.\
+> Do not use any characters other than basic alphanumericals (ABC, 123, -, _) in your file name or it might cause issues.
 
 Here is our new file:
 > [!NOTE]
