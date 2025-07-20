@@ -138,40 +138,53 @@ The shield damage, player damage and knockback depends on the type of ammo you u
 Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade. However, these cannons cannot break `powercells` and `nexus` structures, and are also intentionally effective for friendly lands — meaning that you could destroy your own land. 
 
 
-### Making custom structures
+### Making custom turrets and structures
 
-You can make custom structures by going to your [structures.yml](https://github.com/CryptoMorin/KingdomsX/blob/527d99466be3eea23d8ae588c5fc243eb8d387bb/core/src/main/resources/structures.yml#L117-L193) file and copying one of the sections to the same file to begin. Let's say we wanted to make an extractor that produces more resource points than the normal one.
+> [!NOTE]
+> Before proceeding. This section of the wiki assumes that you want to make a new structure/turret
+> using an already existing built-in system. For example, an extractor but with different generation times.
+> If you want to really create a new structure/turret system, you can't just pull it out of thin air, you must
+> create it yourself using the [API](https://github.com/CryptoMorin/KingdomsX/wiki/API#turrets--structures).
 
-(Most of the config options are not shown here, you can change them yourself but they're all required.)
+This section of the wiki focuses on creating a custom structure specifically, however the process of creating a custom turret is the same.
+
+You can make custom buildings by going to your [Structures](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/Structures) or [Turrets](https://github.com/CryptoMorin/KingdomsX/tree/beea0efd3c97f78fb0d16de4249c96438d02179c/core/src/main/resources/Turrets) folder and copying one of the buildings files to the same folder. Let's say we wanted to make an extractor that produces more resource points than the normal one.
+
+> [!NOTE]
+> The file name is important. This is your building's ID. It's how the plugin stores data and GUIs find the correct building.
+> In this example, we copied `extractor.yml` and named the file `super-extractor.yml`.
+
+Here is our new file:
+> [!NOTE]
+> Most of the config options are not shown here, you can change them yourself but they're all required.
+> Only the relevant options are shown.
+
 ```yml
-super-extractor:
-  name: "&bSuper Extractor"
-  type: extractor
-  # This is used for other things like warp pads.
-  default-name: 'Extractor'
-  max-level: 3
-  upgrade-cost: lvl * 1500
-  cost: 5000
-  sell: 3000
-  capacity: 1000
-  generator:
-    1:
-      amount: 2
-      fuel: 0.5
-      every: 25sec
-    2:
-      amount: 2
-      fuel: 0.5
-      every: 20sec
-    3:
-      amount: 2
-      fuel: 0.5
-      every: 10sec
+name: "{$p}Super Extractor"
+type: extractor
+default-name: 'Super Extractor'
+
+generator:
+  1: # Lvl 1
+    amount: 1
+    fuel: 0.5
+    every: 25sec
+  2: # Lvl 2
+    amount: 1
+    fuel: 0.5
+    every: 20sec
+  3: # Lvl 3
+    amount: 1
+    fuel: 0.5
+    every: 10sec
 ```
 
-Most of the options are obvious, but the [type](https://github.com/CryptoMorin/KingdomsX/blob/527d99466be3eea23d8ae588c5fc243eb8d387bb/core/src/main/resources/structures.yml#L119) is important. This is the type of your structure which determines the primary function of your structure and what set of config options it's going to use (for technical purposes, each structure section in the config is known as a `turret style` so you can make many styles out of different structure types. You can't make custom structure types yourself without using the API.)
+Most of the options are obvious, but the [type](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/core/src/main/resources/Structures/extractor.yml#L15) is important. This is the type of your structure which determines the primary function of your structure and what set of config options it's going to use.
 
-Once you're done configuring your new file, you should make it accessible through nexus structures GUI. To do that we need to add a new option to the GUI. This is where the file name is important. We need to add an option to the [options](https://github.com/CryptoMorin/KingdomsX/blob/527d99466be3eea23d8ae588c5fc243eb8d387bb/core/src/main/resources/guis/en/structures/nexus/structures.yml#L22-L34) section with the same name as the file name (excluding the file extension .yml), so for example:
+> [!TIP] 
+> For technical purposes, each buliding file represents a `style` so you can make many styles out of different `types`. You can't make custom structure types yourself without using the API.
+
+Once you're done configuring your new file, you should make it accessible through nexus structures/turrets GUI. To do that we need to add a new option to the GUI. This is where the file name is important. We need to add an option to the [options](https://github.com/CryptoMorin/KingdomsX/blob/527d99466be3eea23d8ae588c5fc243eb8d387bb/core/src/main/resources/guis/en/structures/nexus/structures.yml#L22-L34) section with the same name as the file name (excluding the file's `.yml` extension), so for example:
 
 ```yml
 super-extractor:
@@ -181,10 +194,12 @@ super-extractor:
     - "&6A custom structure!"
     - ""
     - "&2Cost&8: &6%cost%"
-posx: 4
-posy: 2
+  posx: 4
+  posy: 2
 ```
-But note that the slot positions are important. You need to look at the turret GUI layout to see which slots are empty to put your turret.
+
+> [!NOTE]
+> The slot positions are important. You need to look at the turret GUI layout to see which slots are empty to put your turret.
 
 ___
 <br>
