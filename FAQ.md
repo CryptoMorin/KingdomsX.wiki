@@ -25,7 +25,7 @@
 * [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
 * [How to disable a command?](#how-to-disable-a-command)
 * [How do I set SafeZone/WarZone?](#how-do-i-set-safezonewarzone)
-* [How to disable claiming in WorldGuard regions?](how-to-disable-claiming-in-worldguard-regions)
+* [How to disable claiming in WorldGuard regions?](#how-to-disable-claiming-in-worldguard-regions)
 * [MythicMobs Integration](#mythicmobs-integration)
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [How do I disable turrets/structures?](#how-do-i-disable-turretsstructures)
