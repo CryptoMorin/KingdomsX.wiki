@@ -25,6 +25,7 @@
 * [Where can I change the items and prices in the Outpost structure?](#where-can-i-change-the-items-and-prices-in-the-outpost-structure)
 * [How to disable a command?](#how-to-disable-a-command)
 * [How do I set SafeZone/WarZone?](#how-do-i-set-safezonewarzone)
+* [How to disable claiming in WorldGuard regions?](how-to-disable-claiming-in-worldguard-regions)
 * [MythicMobs Integration](#mythicmobs-integration)
 * [How do I disable Nations?](#how-do-i-disable-nations)
 * [How do I disable turrets/structures?](#how-do-i-disable-turretsstructures)
@@ -357,7 +358,35 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 Now using WorldEdit's [//wand](https://worldedit.enginehub.org/en/latest/commands/#command-//wand) command [select an area](https://worldedit.enginehub.org/en/latest/quickstart/#making-selections). Almost in all cases, you'd want to protect all blocks from underground up to sky when selecting WorldGuard regions. Instead of actually finding the corners of both ends manually which is almost impossible, you can use [//exapnd vert](https://worldedit.enginehub.org/en/latest/commands/#command-//expand) command to expand your current selection from the lowest y in the world to the highest y. After completing your selection, you can make a new region with [/rg create \<name>](https://worldguard.enginehub.org/en/latest/regions/commands/#define) and [/rg setparent \<name> warzone|safezone](https://worldguard.enginehub.org/en/latest/regions/commands/#parent) to make that region inherit flags from our defined region templates.\
 Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick-start/) for more information.
 
-**Also see:** [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)
+> [!TIP]
+> **Also see:** [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)
+
+# How to disable claiming in WorldGuard regions?
+
+If you use WorldGuard for protecting your spawn and want to prevent players from claiming in WorldGuard regions,
+you simply need to install [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon) from `/k admin addons`.
+
+The plugin doesn't support any other protection plugins currently.
+
+> [!NOTE]
+> `/k create` will continue to work while standing on WorldGuard regions, however no lands will be claimed.
+
+> [!TIP]
+> You can use `kingdoms-claimable` WorldGuard flag to allow claiming in certain regions.
+
+> [!CAUTION]
+> EngineHub addon will also add [WorldEdit schematics support](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon#worldedit-schematic-building-support) automatically once it's installed.
+> This will make your buildings prettier, however if you do not wish to have this feature enabled,
+> you must make sure to disable it before the plugin is downloaded since the setup is run automatically,
+> otherwise removing the addon or disabling this feature later after a building is placed will cause data corruptions.\
+> To prevent this, make sure to set this option in your `plugins/Kingdoms/globals.yml`:
+>
+> ```yml
+> enginehub:
+>   skip-setups: true
+> ```
+>
+> Additionally, after the addon is loaded, go to [`enginehub.yml` and set `schematics: false`](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/enginehub/src/main/resources/enginehub.yml#L3-L7) and restart.
 
 # MythicMobs Integration
 To use [MythicMobs](https://www.spigotmc.org/resources/5702/) plugin as the champion, you can go to `champion-upgrades.yml` config. Under each champion there's an option called `base`, under that option, you can add an option named `mythicmob` with the MythicMob's name as the value (you can get a list of your MythicMob names with [/mm mobs list](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Commands%20and%20Permissions#mob-commands) command.)
