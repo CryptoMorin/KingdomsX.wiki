@@ -365,11 +365,14 @@ Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick
 
 If you use WorldGuard for protecting your spawn and want to prevent players from claiming in WorldGuard regions,
 you simply need to install [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon) from `/k admin addons`.
+After that the plugin will automatically setup the WorldGuard support for you.
 
 The plugin doesn't support any other protection plugins currently.
 
 > [!NOTE]
-> `/k create` will continue to work while standing on WorldGuard regions, however no lands will be claimed.
+> * `/k create` will continue to work while standing on WorldGuard regions, however no lands will be claimed.
+> * Opped players (permission `kingdoms.worldguard.bypass.claim-protection`) or players in [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) will bypass this restriction.
+> * This protection applies to any chunk if any part of it (from the lowest y to the max world height) has a region in it. So even a 1x1x1 region can prevent claiming.
 
 > [!TIP]
 > You can use `kingdoms-claimable` WorldGuard flag to allow claiming in certain regions.
