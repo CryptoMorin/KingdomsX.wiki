@@ -167,6 +167,11 @@ building:
     # For single-blocked buildings without EngineHub addon.
     block:
       material: LAPIS_BLOCK
+       
+      # You need this if your "material" is set to PLAYER_HEAD
+      # Usually used for turrets.
+      # https://github.com/CryptoMorin/KingdomsX/wiki/Config#skin-textures
+      # skull: ...
 
     functional-points: *fnPoints
     holograms: *holograms
