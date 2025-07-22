@@ -348,10 +348,13 @@ There are several methods that you can choose for acquiring the same skin textur
 >
 > <img width="805" height="238" alt="An image showing custom-heads.com page for one of the heads called 'missing texture'" src="https://github.com/user-attachments/assets/05e4126a-b93a-432c-b332-343748d6535f" />
 
+> [!TIP]
+> You can use [`/k admin skull`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-skull) command to create items and blocks with various values
+> and also get the texture data of specific heads placed in your world.
+
 > [!WARNING]
 > **Reasons that can cause textures to not work:**
-> * Some clients or mods cause the plugin to not display the textures correctly. You should try running a Vanilla client as the first troubleshooting step.
-> * Sometimes restarting your client or simply relogging can fix the textures.
+> * Some clients or mods cause the plugin to not display the textures correctly. You should try running a Vanilla client.
 > * When using texture URL/hash or base64 values, there are times when these values expire due to various reasons, and you'd have to update their values manually or find a new texture that's similar.
-> * Your server might be getting rate-limited by Mojang API (only happens for usernames/uuid values). This usually happens in shared hosting and also specifically when your server is cracked (as more data needs to be requested). Kingdoms takes advantage of Mojang's bulk API and the internal server cache and if you reach this limit, there's nothing really you can do about this.
+> * Your server might be getting rate-limited by Mojang API (only happens for usernames/uuid values). This usually happens in shared hosting and also specifically when your server is cracked (as more data needs to be requested). Kingdoms already takes advantage of Mojang's bulk API and the internal server cache and if you reach this limit, there's nothing really you can do about this.
 > * You or the server is running without internet connection. This is obviously required to fetch the texture data.
