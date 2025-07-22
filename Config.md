@@ -345,4 +345,5 @@ There are several methods that you can choose for acquiring the same skin textur
 > You can find them from online websites such as [minecraft-heads.com](minecraft-heads.com/custom-heads).
 >
 > E.g. [here's a texture](https://minecraft-heads.com/custom-heads/head/119661-missing-texture) I found.
+>
 > <img width="805" height="238" alt="An image showing custom-heads.com page for one of the heads called 'missing texture'" src="https://github.com/user-attachments/assets/05e4126a-b93a-432c-b332-343748d6535f" />
