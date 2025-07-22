@@ -180,7 +180,7 @@ building:
 ```
 
 > [!NOTE]
-> After changing any of the options for a building, you need to break and place the building again after the changes to apply.
+> After changing any of the options for a building, you need to break and place the building again for the changes to apply.
 
 **Why doesn't right-clicking work?**\
 This means that you're using [EngineHub add-on](github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon) and your `functional-points` isn't setup correctly.\
