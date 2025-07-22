@@ -303,22 +303,22 @@ that also has a parent module, the chain of copying will start from the very fir
 doesn't have any parents. The values then are copied one by one until it reaches the child module.
 
 ```hs
-    [Root Parent]         <---- Copying starts here and goes down.
-          |
-          |
-          v
+    [Root Parent]         ← Copying starts here and goes down.
+          │
+          │
+          ↓
  [Intermediate Parent]
-          |
-          |
-          v
+          │
+          │
+          ↓
  [Intermediate Parent]
-          |
-          |
-          v
+          │
+          │
+          ↓
          ...
-          |
-          |
-          v
+          │
+          │
+          ↓
    [Terminal Child]
 ```
 
@@ -401,10 +401,10 @@ another-cool-anchor: &other-cool-anchor [ hi, how, are, you ]
   parent:
     extend: false # Don't copy any values from parent.yml
     anchors: [ &cool cool-anchor, &other-cool-anchor other-cool-anchor ]
-    #          ^^^^^ ^^^^^^^^^^^
-    #            |       |
-    #            |       |- Name of the anchor in parent.yml to import
-    #            |- New name of the anchor in the current file (you could use the same name too)
+    #          └─┬─┘ └────┬────┘
+    #            │        │
+    #            │        └─ Name of the anchor in parent.yml to import
+    #            └─ New name of the anchor in the current file (you could use the same name too)
 ```
 
 ### YAML Modules in Kingdoms
