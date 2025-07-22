@@ -137,6 +137,70 @@ The shield damage, player damage and knockback depends on the type of ammo you u
 
 Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade. However, these cannons cannot break `powercells` and `nexus` structures, and are also intentionally effective for friendly lands — meaning that you could destroy your own land. 
 
+### Adding new levels to turrets and structures
+
+Some structures and turrets may have their own set of rules for each individual level of the building which must be configured as well. (E.g. [Extractor's generation options](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Structures/extractor.yml#L56-L68)).\
+But all buildings require these set of options mentioned below to be present so they can function properly.\
+Some of the options here might not be present in the turret/structure config file that you're editing. You can manually add it yourself.
+
+```yml
+# Make sure that this option is increased. All buildings except the nexus only have 3 levels by default.
+max-level: 4
+```
+
+```yml
+# This option is already present in the config, just make sure to not completely replace it.
+# You need to add the new "building" section.
+(import):
+  building:
+    anchors: [ &fnPoints fnPoints, &holograms holograms ]
+    extend: false
+
+building:
+  4:
+    # Set this only if you use EngineHub addon.
+    # This should refer to the schematic name in `plugins/Kingdoms/schematics` folder without the extension.
+    # For example, let's say you made a level 4 for extractors, it'd be "structures/extractor/4"
+    # https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon#how-to-create-a-schematic-for-a-building
+    schematic: ~
+
+    # For single-blocked buildings without EngineHub addon.
+    block:
+      material: LAPIS_BLOCK
+
+    functional-points: *fnPoints
+    holograms: *holograms
+```
+
+> [!NOTE]
+> After changing any of the options for a building, you need to break and place the building again after the changes to apply.
+
+**Why doesn't right-clicking work?**\
+This means that you're using [EngineHub add-on](github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon) and your `functional-points` isn't setup correctly.\
+You need to find the center of your building and configure it manually instead of using `*fnPoints`. Usually only changing the y component 1 or 2 blocks high will fix the issue.
+
+> [!IMPORTANT]
+> Make sure the `# [Final]` comment below (a [yaml annotation](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#yaml-annotations)) is kept as well.
+
+```yml
+building:
+  4:
+    # [Final]
+    functional-points: &fnPoints
+      '0, 0, 0': # <--- Change these coordinates
+        - { type: activation, name: main }
+        - { type: interaction, name: main }
+        - { type: manual, name: main }
+```
+
+**Why are my holograms too low/high?**\
+Same reason as before, except you'd need to manually copy [the entire holograms section](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/declarations/building.yml#L96-L144) and change the height from
+the `&height` anchor option.
+
+> [!TIP]
+> If you want to add more levels to all your turrets or structures, doing it this way is not feasible.
+> You should learn the more advanced [YAML Modules](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#yaml-modules) system to automatic this process, otherwise
+> you'd have to repeat this process in every file.
 
 ### Making custom turrets and structures
 
