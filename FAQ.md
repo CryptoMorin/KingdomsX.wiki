@@ -390,6 +390,10 @@ The plugin doesn't support any other protection plugins currently.
 > ```
 >
 > Additionally, after the addon is loaded, go to [`enginehub.yml` and set `schematics: false`](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/enginehub/src/main/resources/enginehub.yml#L3-L7) and restart.
+>
+> **Other reasons to do this:**
+>   * FAWE is not supported.
+>   * WorldEdit v6 is supported but you'd have to manually convert the schematics to an older format manually yourself.
 
 # MythicMobs Integration
 To use [MythicMobs](https://www.spigotmc.org/resources/5702/) plugin as the champion, you can go to `champion-upgrades.yml` config. Under each champion there's an option called `base`, under that option, you can add an option named `mythicmob` with the MythicMob's name as the value (you can get a list of your MythicMob names with [/mm mobs list](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Commands%20and%20Permissions#mob-commands) command.)
