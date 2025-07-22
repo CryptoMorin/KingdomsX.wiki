@@ -225,3 +225,204 @@ option:
 As you can see, this style of calling functions is cleaner when there are two many arguments as it supports named parameters and lets you use all YAML
 features for each parameter in a compliant way such as using string literals.\
 The plugin is mostly distancing itself from the first format and starting to use the second format more often, because the most important thing about them is being YAML compliant which helps with external services like [Crowdin](https://crowdin.com/project/kingdomsx).
+
+# YAML Modules
+
+Kingdoms adds a new system to config files called modules. This basically allows you to link two `.yml` files together
+which in turn allows you to use [YAML anchors and aliases] from different config files. It also allows you to "extend"
+other .yml files by copying all or some of their options.
+
+Here's a basic relationship between a parent that child module:
+```yml
+# parent.yml
+(module): # <-- Special option
+  description: 'Just a description describing what this module does.'
+
+  # A list of parameters with their values set to the type that you expect.
+  # This is an advanced topic by itself, if you don't know, just use "any" instead.
+  parameters:
+    <material>: Material
+    <amount>: int
+
+item1: 
+  name: "First item"
+  material: `<material>'
+  amount: '<amount>'
+
+item2: 
+  name: "Second item"
+  material: `<material>'
+  amount: '<amount>'
+```
+
+```yml
+# child.yml
+(import):
+  parent:
+    parameters:
+      <material>: RED_WOOL
+      <amount> 10
+
+some-random-option: hi
+item2: # Override and add some settings
+  material: GREEN_WOOL
+  flags: [ ALL ]
+  lore: |
+    Recommended item.
+    Get it now!
+```
+
+child.yml final results:
+```yml
+item1: 
+  name: "First item"
+  material: RED_WOOL
+  amount: 10
+
+item2: 
+  name: "Second item"
+  material: GREEN_WOOL
+  amount: 10
+  flags: [ ALL ]
+  lore: |
+    Recommended item.
+    Get it now!
+```
+
+The `(parameters)` is a list of values that the parent module accepts from child modules.
+The parameter name can be literally anything and it will get replaced in all of the options in the child module.
+
+> [!NOTE]
+> It's recommended to surround your parameter names with special characters like `<parameter>` or `@parameter@`
+> because if you simply use the word itself (e.g. `material` and `amount`) then even the English words that are
+> not meant to be replaced as arguments will also get replaced.
+
+When is this useful? When you have many configs that you want to share the same settings. Such as turrets and structures!
+Of course you can also make a module a parent and a child at the same time. If a child module inherits from a parent module
+that also has a parent module, the chain of copying will start from the very first parent module on the top that itself
+doesn't have any parents. The values then are copied one by one until it reaches the child module.
+
+```hs
+    [Root Parent]         <---- Copying starts here and goes down.
+          |
+          |
+          v
+ [Intermediate Parent]
+          |
+          |
+          v
+ [Intermediate Parent]
+          |
+          |
+          v
+         ...
+          |
+          |
+          v
+   [Terminal Child]
+```
+
+### Final Nodes
+
+As you can see in the previous examples, a [config section](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#what-is-a-config-entry-and-section) 
+in the parent module will still copy any missing options for the same
+config section in the child module. Even if the child module has defined and overriden some options.
+
+```yml
+# parent.yml
+item2: 
+  name: "Second item"
+  material: RED_WOOL
+  amount: 10
+  flags: [ ALL ]
+```
+
+```yml
+# child.yml
+item2: 
+  name: "Second item"
+  material: GREEN_WOOL
+  lore: |
+    Recommended item.
+    Get it now!
+```
+
+Result:
+```yml
+item2: 
+  name: "Second item"
+  material: GREEN_WOOL
+  amount: 10
+  flags: [ ALL ]
+  lore: |
+    Recommended item.
+    Get it now!
+```
+What if you don't want the `flags` option to be copied? One way would be to manually set `flags: []` in the child module, but what if there
+are many more options and you just don't want to worry about what gets copied or not? What if you just want your parents to leave your `item2` section
+completely alone without touching it?
+
+You use the `[Final]` [YAML annotations](#YAML-Annotations).
+```yml
+# child.yml
+
+# [Final]
+item2: 
+  name: "Second item"
+  material: GREEN_WOOL
+  lore: |
+    Recommended item.
+    Get it now!
+```
+
+Result:
+```yml
+item2: 
+  name: "Second item"
+  material: GREEN_WOOL
+  lore: |
+    Recommended item.
+    Get it now!
+```
+
+As you can see, the result exactly matches what was defined in the original child.yml, nothing more and nothing less.
+
+### YAML Modules in Kingdoms
+
+Parent modules specifically, are located in `declarations` folder. You can only define parent modules here, but all configs
+will be able to import these modules, including normal configs, language files and GUI files.
+For GUIs however, it's recommended to use the `guis/<language>/templates` folder instead. Which is yaml modules dedicated to
+that specific language which can be used for all the GUIs. So `declarations` is for all configs, but `templates` is only for
+GUIs of that specific language only (however you should define the same templates for all languages obviously.)
+
+In kingdoms by default, all buildings (turrets and structures) share certain values. The default hierarchy for their configs is as follows:
+```hs
+                 [building.yml]
+                ⟋              ⟍
+              ⟋                  ⟍
+            ⟋                      ⟍
+          ⟋                          ⟍
+    [turret.yml]               [structure.yml]
+         |                             |
+        ...                           ...
+```
+
+As you can see, for example, `Turrets/arrow.yml` [imports `declarations/turret.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Turrets/arrow.yml#L1-L9) (which in turn [imports `declarations/building.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/declarations/turret.yml#L1-L20))
+and `Structures/extractor.yml` [imports `declarations/structure.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Structures/extractor.yml#L1-L12) (which in turn [imports `declarations/building.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/declarations/structure.yml#L1-L11)).
+
+# YAML Annotations
+
+These are values inside a config option's comments themselves. They're like metadata that determine extra information about an option.
+Different annotations can have different effects. All annotations are a single text surrounded by square brackets.
+
+```yml
+# Just some random comment here!
+# [Annotation]
+# [SecondAnnotation]
+option: Hello
+```
+
+Current standard annotations:
+  * **[Final]** Used in [YAML modules](#YAML-Modules) to prevent the parent from modifying a config section.
+  * **[IgnoreIfSet]** Basically the same as `[Final]` annotation but inside the parent modules. It can be used in parent modules to say that "if the child config has this section, use that option instead without copying."
+  * **[NoSync]** Used for [GUI synchronization](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/config.yml#L99-L109) to prevent guis from touching an option (similar to `[Final]` annotation.)
