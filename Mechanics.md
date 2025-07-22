@@ -139,6 +139,8 @@ Once a kingdom's shield has been destroyed, shooting the land of that kingdom ca
 
 ### Adding new levels to turrets and structures
 
+First you have to find the config file for the building you want to change. Turrets in [`plugins/Kingdoms/Turrets`](https://github.com/CryptoMorin/KingdomsX/tree/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Turrets) folder and for structures it's in [`plugins/Kingdoms/Structures`](https://github.com/CryptoMorin/KingdomsX/tree/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Structures) folder.
+
 Some structures and turrets may have their own set of rules for each individual level of the building which must be configured as well. (E.g. [Extractor's generation options](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Structures/extractor.yml#L56-L68)).\
 But all buildings require these set of options mentioned below to be present so they can function properly.\
 Some of the options here might not be present in the turret/structure config file that you're editing. You can manually add it yourself.
