@@ -859,3 +859,9 @@ Examples:
 
 > [!NOTE]
 > In the examples above, the context used is a placeholder, which only works if a player executed the command, but wouldn't work if console did since the placeholder refers to the person who sent the command, you could just use a kingdom/nation name instead in console.
+
+___
+#### `/k admin skull`
+**Syntax:** `/k admin skull [ "{BLOCK}" ] <value>`
+  * `{BLOCK}` used to get the value of the skull that the player is looking at if no `<value>` is provided, or change the skull texture if a `<value>` is provided.
+  * `<value>` Any value including usernames, UUIDs, texture URL, texture hash, base64. For more information read [Skin Textures](https://github.com/CryptoMorin/KingdomsX/wiki/Config#skin-textures). Another special supported value is `GameProfile(username, UUID)` that's only used for debugging purposes. If you don't know how gameprofiles work, you should stay away from them as well.
