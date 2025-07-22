@@ -63,7 +63,7 @@ You can see how different block models for [ItemsAdder](https://itemsadder.devs.
 > target the lowest y of your schematic or 1 or 2 blocks above it. After that you can trial and error. 
 >
 > The rotation of your schematic is important too. Sometimes in order to make your schematic face you after placing it, you want to use
-> [`//rotate 180`]() command as well.
+> [`//rotate 180`](https://worldedit.enginehub.org/en/latest/commands/#command-//rotate) command as well.
 >
 > After doing any of the above, you'd have to save your schematic again with `/k admin schematic save` to apply changes.
 
