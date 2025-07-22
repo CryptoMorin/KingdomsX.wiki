@@ -48,7 +48,7 @@ You can see how different block models for [ItemsAdder](https://itemsadder.devs.
 >
 > For technical people, this is a bug caused inside [FAWE's ExtentBlockCopy](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/ac88d9576d62daf5ad009e1bb50c4d466952e883/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) vs [WorldEdit's ExtentBlockCopy](https://github.com/EngineHub/WorldEdit/blob/3b407aa7aca4d366ded5e887c2363e84fc25bf0d/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) where `rotTag` null check is removed.
 
-**How to create a schematic for a building?**
+### How to create a schematic for a building?
 
 * Build it somewhere in your world. Make sure the building isn't wider than one chunk since buildings cannot be placed in more than one chunk.
 * Select the building using [WorldEdit selection tools](https://worldedit.enginehub.org/en/latest/quickstart/#getting-around).
@@ -58,7 +58,22 @@ You can see how different block models for [ItemsAdder](https://itemsadder.devs.
 > [!TIP]
 > Sometimes if you place the building after following these steps, you'll notice that the position of the building isn't exactly
 > how you'd imagine it to be. You can fix the origin of a schematic using the a finer command called `/k admin schematic origin`
+> 
+> Usually a good rule of thumb for determining the origin is first finding the xz center of your schematic, but for the y, you want to
+> target the lowest y of your schematic or 1 or 2 blocks above it. After that you can trial and error. 
+>
+> The rotation of your schematic is important too. Sometimes in order to make your schematic face you after placing it, you want to use
+> [`//rotate 180`]() command as well.
+>
+> After doing any of the above, you'd have to save your schematic again with `/k admin schematic save` to apply changes.
 
 (The image below is actually a video, please click it so you can see the video.)
 
 [![WorldEdit Schematic Building Demonstration Video](https://img.youtube.com/vi/n-eQPUGyEuQ/0.jpg)](https://www.youtube.com/watch?v=n-eQPUGyEuQ)
+
+> [!CAUTION]
+> Since this add-on completely replaces the standard building process for turrets and structures, removing it will cause the plugin to panic,
+> not knowing how to handle currently placed turrets and structures if they're linked to a schematic. So removing this add-on is almost not possible
+> later on.
+> If for some reasons you had to remove this add-on, the plugin will try to keep the plugin functioning, however your buildings will turn into
+> normal blocks and only the center block will be interactable.
