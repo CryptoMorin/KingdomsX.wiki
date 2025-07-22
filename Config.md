@@ -338,7 +338,7 @@ There are several methods that you can choose for acquiring the same skin textur
 * **UUID:** Either the online UUID of the player or offline UUID (if your server is cracked) E.g. `069a79f4-44e9-4726-a5be-fca90e38aaf5`
 * **Textures URL:** E.g. `http://textures.minecraft.net/texture/e5461a215b325fbdf892db67b7bfb60ad2bf1580dc968a15dfb304ccd5e74db`
 * **Textures Hash:** Same as textures URL without the URL prefix. E.g. `e5461a215b325fbdf892db67b7bfb60ad2bf1580dc968a15dfb304ccd5e74db`
-* **Base64:** 
+* **Base64:** E.g. `eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRkY2E5MTE5NjE5ZjEzY2MyZmM3YjZjNjI2Yjk4YWE4Nzk0ODMwN2I1ZDY3MzA1ZWNlNWY5MTA3ODljNTAyIn19fQ==`
 
 > [!TIP]
 > Use textures URL, textures hash or base64 values when possible as they will improve performance a lot.\
