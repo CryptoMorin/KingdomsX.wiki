@@ -327,3 +327,22 @@ Used for creating conditions based on a number range. If the number matches the 
 >=?       -> Matches any number that is greater than the given number. ">=3" matches 3, 4, 5, 6
 ? < x < ? -> Matches any number thats between the given range. You could use any symbol instead. "x" here is just a literal text. It will be replaced with the number that the pattern will match later. "5 < x < 10" means any number that's between 5 (exclusive) and 10 (exclusive)
 ```
+
+### Skin Textures
+Some config options expect a player skin texture. For example turret skulls or GUI options that use a head.
+Most of these options are recognizable because they're simply named `skull`.
+Kingdoms uses a highly advanced system to fetch skulls and you can take advantage of it.
+
+There are several methods that you can choose for acquiring the same skin texture:
+* **Username:** Simply write the username of the player down. E.g. `Notch`
+* **UUID:** Either the online UUID of the player or offline UUID (if your server is cracked) E.g. `069a79f4-44e9-4726-a5be-fca90e38aaf5`
+* **Textures URL:** E.g. `http://textures.minecraft.net/texture/e5461a215b325fbdf892db67b7bfb60ad2bf1580dc968a15dfb304ccd5e74db`
+* **Textures Hash:** Same as textures URL without the URL prefix. E.g. `e5461a215b325fbdf892db67b7bfb60ad2bf1580dc968a15dfb304ccd5e74db`
+* **Base64:** 
+
+> [!TIP]
+> Use textures URL, textures hash or base64 values when possible as they will improve performance a lot.\
+> You can find them from online websites such as [minecraft-heads.com](minecraft-heads.com/custom-heads).
+>
+> E.g. [here's a texture](https://minecraft-heads.com/custom-heads/head/119661-missing-texture) I found.
+> <img width="805" height="238" alt="An image showing custom-heads.com page for one of the heads called 'missing texture'" src="https://github.com/user-attachments/assets/05e4126a-b93a-432c-b332-343748d6535f" />
