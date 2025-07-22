@@ -329,7 +329,7 @@ Used for creating conditions based on a number range. If the number matches the 
 ```
 
 ### Skin Textures
-Some config options expect a player skin texture. For example turret skulls or GUI options that use a head.
+Some config options expect a player skin texture. For example, [turret skulls](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Turrets/arrow.yml#L7-L9) or [GUI options that use a head](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/guis/structures/nexus/nexus.yml#L222-L223).
 Most of these options are recognizable because they're simply named `skull`.
 Kingdoms uses a highly advanced system to fetch skulls and you can take advantage of it.
 
@@ -344,6 +344,14 @@ There are several methods that you can choose for acquiring the same skin textur
 > Use textures URL, textures hash or base64 values when possible as they will improve performance a lot.\
 > You can find them from online websites such as [minecraft-heads.com](minecraft-heads.com/custom-heads).
 >
-> E.g. [here's a texture](https://minecraft-heads.com/custom-heads/head/119661-missing-texture) I found.
+> E.g. [here's a texture](https://minecraft-heads.com/custom-heads/head/119661-missing-texture) that I found on the website:
 >
 > <img width="805" height="238" alt="An image showing custom-heads.com page for one of the heads called 'missing texture'" src="https://github.com/user-attachments/assets/05e4126a-b93a-432c-b332-343748d6535f" />
+
+> [!WARNING]
+> **Reasons that can cause textures to not work:**
+> * Some clients or mods cause the plugin to not display the textures correctly. You should try running a Vanilla client as the first troubleshooting step.
+> * Sometimes restarting your client or simply relogging can fix the textures.
+> * When using texture URL/hash or base64 values, there are times when these values expire due to various reasons, and you'd have to update their values manually or find a new texture that's similar.
+> * Your server might be getting rate-limited by Mojang API (only happens for usernames/uuid values). This usually happens in shared hosting and also specifically when your server is cracked (as more data needs to be requested). Kingdoms takes advantage of Mojang's bulk API and the internal server cache and if you reach this limit, there's nothing really you can do about this.
+> * You or the server is running without internet connection. This is obviously required to fetch the texture data.
