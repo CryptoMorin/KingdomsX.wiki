@@ -387,6 +387,26 @@ item2:
 
 As you can see, the result exactly matches what was defined in the original child.yml, nothing more and nothing less.
 
+### Importing anchors
+To prevent nothing from being copied, you can use the `extend` option. This is usually used when you want to import YAML anchors only.
+```yml
+# parent.yml
+
+my-anchor: &cool-anchor "IM COOL!!!"
+another-cool-anchor: &other-cool-anchor [ hi, how, are, you ]
+```
+```yml
+# child.yml
+(import):
+  parent:
+    extend: false # Don't copy any values from parent.yml
+    anchors: [ &cool cool-anchor, &other-cool-anchor other-cool-anchor ]
+    #          ^^^^^ ^^^^^^^^^^^
+    #            |       |
+    #            |       |- Name of the anchor in parent.yml to import
+    #            |- New name of the anchor in the current file (you could use the same name too)
+```
+
 ### YAML Modules in Kingdoms
 
 Parent modules specifically, are located in `declarations` folder. You can only define parent modules here, but all configs
