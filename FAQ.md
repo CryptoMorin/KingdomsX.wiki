@@ -369,14 +369,6 @@ After that the plugin will automatically setup the WorldGuard support for you.
 
 The plugin doesn't support any other protection plugins currently.
 
-> [!NOTE]
-> * `/k create` will continue to work while standing on WorldGuard regions, however no lands will be claimed.
-> * Opped players (permission `kingdoms.worldguard.bypass.claim-protection`) or players in [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) will bypass this restriction.
-> * This protection applies to any chunk if any part of it (from the lowest y to the max world height) has a region in it. So even a 1x1x1 region can prevent claiming.
-
-> [!TIP]
-> You can use `kingdoms-claimable` WorldGuard flag to allow claiming in certain regions.
-
 > [!CAUTION]
 > EngineHub addon will also add [WorldEdit schematics support](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon#worldedit-schematic-building-support) automatically once it's installed.
 > This will make your buildings prettier, however if you do not wish to have this feature enabled,
@@ -394,6 +386,15 @@ The plugin doesn't support any other protection plugins currently.
 > **Other reasons to do this:**
 >   * FAWE is not supported.
 >   * WorldEdit v6 is supported but you'd have to manually convert the schematics to an older format manually yourself.
+
+
+> [!NOTE]
+> * `/k create` will continue to work while standing on WorldGuard regions, however no lands will be claimed.
+> * Opped players (permission `kingdoms.worldguard.bypass.claim-protection`) or players in [admin mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) will bypass this restriction.
+> * This protection applies to any chunk if any part of it (from the lowest y to the max world height) has a region in it. So even a 1x1x1 region can prevent claiming.
+
+> [!TIP]
+> You can use `kingdoms-claimable` WorldGuard flag to allow claiming in certain regions.
 
 # MythicMobs Integration
 To use [MythicMobs](https://www.spigotmc.org/resources/5702/) plugin as the champion, you can go to `champion-upgrades.yml` config. Under each champion there's an option called `base`, under that option, you can add an option named `mythicmob` with the MythicMob's name as the value (you can get a list of your MythicMob names with [/mm mobs list](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Commands%20and%20Permissions#mob-commands) command.)
