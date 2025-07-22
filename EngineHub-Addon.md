@@ -12,11 +12,6 @@ Most of this add-on's settings are located in `enginehub.yml`
 > You might want to disable schematic building support <ins>**before installing**</ins> this addon.
 > For more information, read [this FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-claiming-in-worldguard-regions).
 
-> [!WARNING]
-> This add-on will not work properly with [AsyncWorldEdit](https://www.spigotmc.org/resources/asyncworldedit.327/) and [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/), there are sometimes small implementation details that can break things. For example, FAWE doesn't properly handle schematic loading the same way normal WorldEdit does which leads to incorrect schematic format false-negatives. This issue was attempted to be fixed by the add-on, using a forced schematic file extension renaming feature in `enginehub.yml`, but it was futile and other future unexpected bugs may appear that works fine with WorldEdit. In any case, report these issues if you encounter them and I'll see what I can do.
->
-> For technical people, this is a bug caused inside [FAWE's ExtentBlockCopy](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/ac88d9576d62daf5ad009e1bb50c4d466952e883/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) vs [WorldEdit's ExtentBlockCopy](https://github.com/EngineHub/WorldEdit/blob/3b407aa7aca4d366ded5e887c2363e84fc25bf0d/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) where `rotTag` null check is removed.
-
 # WorldGuard Region Protection
 Prevents players from claiming (`/k claim`) in WorldGuard regions. Even if a single block overlaps.
 Also you can define a radius to prevent players from claiming near WorldGuard regions in [claims.yml](https://github.com/CryptoMorin/KingdomsX/blob/668795b8bb785cf938413b103a4b421a683f0fef/core/src/main/resources/claims.yml#L148-L152).
@@ -47,6 +42,11 @@ Prevents players from using WorldEdit operations in lands that they cannot build
 # WorldEdit Schematic Building Support
 You can use WorldEdit schematics for turrets and structures. This also means that you can use custom models from [ItemsAdder](https://www.spigotmc.org/resources/73355/) or [Oraxen](https://www.spigotmc.org/resources/72448/) as long as the model you want to use depends on the block state and not on entity data. The plugin cannot recognize entities (like item frames, mobs and armorstands) as parts of the building and will not properly protect them.\
 You can see how different block models for [ItemsAdder](https://itemsadder.devs.beer/plugin-usage/adding-content/block) and [Oraxen](https://docs.oraxen.com/mechanics/noteblock-mechanic) work. Normally you shouldn't do anything for these custom block models to work as WorldEdit will properly preserve all block data.
+
+> [!WARNING]
+> This feature of add-on will not work properly with [AsyncWorldEdit](https://www.spigotmc.org/resources/asyncworldedit.327/) and [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/), there are sometimes small implementation details that can break things. For example, FAWE doesn't properly handle schematic loading the same way normal WorldEdit does which leads to incorrect schematic format false-negatives. This issue was attempted to be fixed by the add-on, using a forced schematic file extension renaming feature in `enginehub.yml`, but it was futile and other future unexpected bugs may appear that works fine with WorldEdit. In any case, report these issues if you encounter them and I'll see what I can do.
+>
+> For technical people, this is a bug caused inside [FAWE's ExtentBlockCopy](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/ac88d9576d62daf5ad009e1bb50c4d466952e883/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) vs [WorldEdit's ExtentBlockCopy](https://github.com/EngineHub/WorldEdit/blob/3b407aa7aca4d366ded5e887c2363e84fc25bf0d/worldedit-core/src/main/java/com/sk89q/worldedit/function/block/ExtentBlockCopy.java#L94-L96) where `rotTag` null check is removed.
 
 **How to create a schematic for a building?**
 
