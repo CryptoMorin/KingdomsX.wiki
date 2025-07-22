@@ -410,7 +410,7 @@ In kingdoms by default, all buildings (turrets and structures) share certain val
 As you can see, for example, `Turrets/arrow.yml` [imports `declarations/turret.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Turrets/arrow.yml#L1-L9) (which in turn [imports `declarations/building.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/declarations/turret.yml#L1-L20))
 and `Structures/extractor.yml` [imports `declarations/structure.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Structures/extractor.yml#L1-L12) (which in turn [imports `declarations/building.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/declarations/structure.yml#L1-L11)).
 
-# YAML Annotations
+## YAML Annotations
 
 These are values inside a config option's comments themselves. They're like metadata that determine extra information about an option.
 Different annotations can have different effects. All annotations are a single text surrounded by square brackets.
