@@ -40,10 +40,10 @@
 
 # Others
 * [🧰 Troubleshooting](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting)
-* [💻 API](https://github.com/CryptoMorin/KingdomsX/wiki/API)
-  * [Basics](https://github.com/CryptoMorin/KingdomsX/wiki/API#basics)
-  * [Turrets & Structures](https://github.com/CryptoMorin/KingdomsX/wiki/API#turrets--structures)
-  * [Metadata](https://github.com/CryptoMorin/KingdomsX/wiki/API#metadata)
-  * [Events](https://github.com/CryptoMorin/KingdomsX/wiki/API#events)
-  * [Examples](https://github.com/CryptoMorin/KingdomsX/wiki/API#examples)
-  * [Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API)
+* [💻 API](https://github.com/CryptoMorin/KingdomsX/wiki/API)\
+  [🔹 Basics](https://github.com/CryptoMorin/KingdomsX/wiki/API#basics)\
+  [🔹 Turrets & Structures](https://github.com/CryptoMorin/KingdomsX/wiki/API#turrets--structures)\
+  [🔹 Metadata](https://github.com/CryptoMorin/KingdomsX/wiki/API#metadata)\
+  [🔹 Events](https://github.com/CryptoMorin/KingdomsX/wiki/API#events)\
+  [🔹 Examples](https://github.com/CryptoMorin/KingdomsX/wiki/API#examples)\
+  [🔹 Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API)
