@@ -118,7 +118,8 @@ Only compatible with the <ins>latest version</ins> of the plugins mentioned belo
 * **[SlimeGlue](https://github.com/Xzavier0722/SlimeGlue):** SlimeGlue is a [Slimefun](https://github.com/Slimefun/Slimefun4) addon which target to improve the compatibility with other plugins. This was the old compatibility addon, newer versions of Kingdoms already have built-in Slimefun support.
 * **[BossShopPro](https://www.spigotmc.org/resources/104824/):** Adds support for purchasing items with resource points.
 * **[Dungeons](https://modrinth.com/plugin/dungeons):** Doesn't generate dungeons in kingdom claims.
-* **[NotBounties](https://www.spigotmc.org/resources/104484/):** Prevents claiming bounties placed on kingdom/nation members or allied kingdom/nation members. 
+* **[NotBounties](https://www.spigotmc.org/resources/104484/):** Prevents claiming bounties placed on kingdom/nation members or allied kingdom/nation members.
+* **[GroupTopper](https://www.spigotmc.org/resources/124971/):** A [Topper](https://www.spigotmc.org/resources/101325/) addon for creating kingdom/nation leaderboards.
 
 #### Incompatibility
 
