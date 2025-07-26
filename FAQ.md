@@ -386,6 +386,8 @@ The plugin doesn't support any other protection plugins currently.
 > **Other reasons to do this:**
 >   * FAWE is not supported.
 >   * WorldEdit v6 is supported but you'd have to manually convert the schematics to an older format manually yourself.
+>
+> If you already did not do this, that means your configs were changed. You need to stop the server and delete your `declarations`, `Structures` and `Turrets` folders to reset the configuration.
 
 
 > [!NOTE]
