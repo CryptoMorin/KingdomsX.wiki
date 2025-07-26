@@ -83,7 +83,7 @@ Now that's out of the way, I'm planning to make the plugin open source, but ther
 And lastly I'm sorry that this specific section of the FAQ sounds harsh. I just wanted to make it clear and concise. If you were linked to this FAQ entry, please don't take it personally. A lot of people asked for the source code before, and that's totally fine, my answer was no, but if you want to argue with me about it, that's what makes me mad >:c
 
 > [!IMPORTANT]
-> If you're someone who really wants to help with the project or by any means get this project open sourced faster,
+> If you're a developer who really wants to help with the project or by any means get this project open sourced faster,
 > you first have to help me with several subprojects related to kingdoms first. The ultimate plan for Kingdoms is to
 > make it compatible with all Minecraft platforms. Including Spigot, Paper, Purpur, Folia, Forge, Neoforge and fabric.
 > So if you're someone who is knowledgeable in multiplatform projects, first you need to help me with the main library
