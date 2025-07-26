@@ -61,7 +61,7 @@ Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated
 Almost 40% of the plugin features will stop working on this version and it's incredibly hard to maintain.\
 The only reason 1.9 and versions above are supported is because they're just easier to maintain. I always recommend using the latest Spigot version. The plugin doesn't guarantee that the old versions will always be supported.
 
-If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\
+If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\op
 Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses a little more resource is because of the newly added features which is completely normal. This little increase in resource usage is extremely insignificant compared to versions above 1.12
 
 # Supported server versions by the plugin
@@ -81,6 +81,19 @@ The plugin is partly open sourced already. No, I will not give you the source co
 Now that's out of the way, I'm planning to make the plugin open source, but there is no ETA. For more information, you can also check [this post in the Discord](https://discord.com/channels/429132410748141579/706756061264085033/1092904296422588496). I cannot disclose any information about why I don't want to publish the full source code right now. It's no big deal secret, but I just don't want to argue with people about my reasoning on this specific subject that I've argued a lot about before.
 
 And lastly I'm sorry that this specific section of the FAQ sounds harsh. I just wanted to make it clear and concise. If you were linked to this FAQ entry, please don't take it personally. A lot of people asked for the source code before, and that's totally fine, my answer was no, but if you want to argue with me about it, that's what makes me mad >:c
+
+> [!IMPORTANT]
+> If you're someone who really wants to help with the project or by any means get this project open sourced faster,
+> you first have to help me with several subprojects related to kingdoms first. The ultimate plan for Kingdoms is to
+> make it compatible with all Minecraft platforms. Including Spigot, Paper, Purpur, Folia, Forge, Neoforge and fabric.
+> So if you're someone who is knowledgeable in multiplatform projects, first you need to help me with the main library
+> this project depends on, being [XSeries](https://github.com/CryptoMorin/XSeries/) which is fully open source.
+> Once you can actually prove that you're able to make XSeries (only the XModule classes) compatible with all these
+> platforms, I'll start working with you and give you a few more other projects related to Forge, neoforge and fabric
+> support which is directly for Kingdoms. Once you managed to complete those as well, I'll eventually make the code
+> fully open source.
+>
+> This is obviously a very big request, but it's a fair request with logical results.
 
 # How do I change the language?
 
