@@ -445,10 +445,10 @@ name: "&6%kingdoms_kingdom_name% &cNexus Guard"
 health: 50
 ```
 
-Or the [soldier turret](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/Turrets/soldier.yml#L43-L46):
+Or the [soldier turret](https://github.com/CryptoMorin/KingdomsX/blob/f6c24e44f5a6c38e9d165325f454dcda18a69aac/core/src/main/resources/Turrets/soldier.yml#L54-L57):
 ```yml
 amount: 2
-mythicmob: SkeletonKing
+mythicmob: SkeletonKing # <--- add this line and remove the line with "type" option
 # type: ZOMBIE
 name: "&cSoldier"
 health: 50
