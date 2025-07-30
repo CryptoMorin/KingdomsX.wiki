@@ -344,6 +344,11 @@ In the following example, we're going to be disabling the `/k rp deposit` comman
 You can see this example in the [default config](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L419-L424).
 
 # How do I set SafeZone/WarZone?
+
+> [!TIP]
+> If you're already using WorldGuard and you just want to know how to disallow claiming in regions,
+> refer to [How to disable claiming in WorldGuard regions?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-claiming-in-worldguard-regions) FAQ section instead.
+
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
 
 * **SafeZone:** Players cannot PvP or build in these regions. Usually the spawn it self.
