@@ -439,7 +439,7 @@ All other upgrades will work correctly as long as the MythicMob settings don't c
 Similarly, you can do the same thing for your [guards](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/misc-upgrades.yml#L96-L100):
 ```yml
 amount: 2
-mythicmob: SkeletonKing
+mythicmob: SkeletonKing # <--- add this line and remove the line with "type" option
 # type: ZOMBIE
 name: "&6%kingdoms_kingdom_name% &cNexus Guard"
 health: 50
