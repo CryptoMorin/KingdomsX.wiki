@@ -592,6 +592,11 @@ ___
 <br>
 
 # Plunders
+
+> [!TIP]
+> If this game style doesn't match your specific requirements,
+> you can check the [Outposts add-on](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts) as well which is similar to plunders.
+
 An alternative to the champion invasion system. This method of invading doesn't involve champions <ins>at all</ins>.\
 Just like before, to invade a kingdom, a player has to do [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) to begin the invasion.\
 In plunder invasions, both the attacker and the defender kingdoms will have to kill each other until one side loses all its lives and lose. If attackers fail to kill enough defenders after a certain amount of time, defenders will win.\
