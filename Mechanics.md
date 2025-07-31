@@ -617,6 +617,9 @@ If there are more attackers <ins>in the invaded land</ins> than defenders after 
 You can enable plunders in [invasions.yml here](https://github.com/CryptoMorin/KingdomsX/blob/e246428c4a9c1d8b90ad1376fc1c191c3c73f095/core/src/main/resources/invasions.yml#L723-L724).\
 Anything related to champions such as champion upgrades should be entirely removed from the GUIs when enabling plunder invasions as they're useless. Many options from `invasions.yml` are reused for plunder invasions. Note that you must set a player death limit to use plunders.
 
+> [!NOTE]
+> If you still want to keep the champion as one of the factors for the invasions, you can do that as well in [invasions.yml](https://github.com/CryptoMorin/KingdomsX/blob/f6c24e44f5a6c38e9d165325f454dcda18a69aac/core/src/main/resources/invasions.yml#L747-L755).
+
 ___
 <br>
 
