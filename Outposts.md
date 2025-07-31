@@ -4,7 +4,7 @@ This [addon](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) adds a game m
 > This outpost does not refer to the Outpost structure. It's for `/k outpost`.
 > For more information about outpost structures, see [here](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structures).
 
-> [!NOTE]
+> [!TIP]
 > Another mechanic similar to Outposts is called [plunders](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#plunders) which is an alternative to the default
 > champion style invasions. If this addon doesn't quite match your requirements, check that out as well.
 
