@@ -258,7 +258,7 @@ Once an option is defined for an item matcher, the item must have that property,
 name: StringMatcher # The name of the item.
 lore: StringMatcher # The lore of the item.
 material: StringMatcher # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
-custom-model-data: Number # The 1.14 custom data models feature.
+custom-model-data: Number or Text or Color # The 1.14 custom data models feature.
 
 enchants: [Enchant]
 class Enchant
@@ -271,9 +271,7 @@ end
 nbt: NBTName -> StringMatchers
 
 alias StringMatchers: for Text
-  "CONTAINS:..." # Any lore line must contain the given text (case-insensitive)
-  or "REGEX:..." # Any lore line must match with the given RegEx.
-  or Text        # Any lore line must match exactly with this text
+  "https://github.com/CryptoMorin/KingdomsX/wiki/Config/#string-matchers"
 
 alias EnchantmentLevelCondition: for Text 
   Condition # With the placeholder "lvl" -> https://github.com/CryptoMorin/KingdomsX/wiki/GUIs#conditional
