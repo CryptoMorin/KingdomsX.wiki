@@ -8,6 +8,7 @@ But we're here to answer them anyways.
 * [Database Issues](#database-issues)
 * [EntityRemoveEvent Warning](#entityremoveevent-warning)
 * [Possible Malware Detections](#possible-malware-detections)
+* [How to disable the nexus?](#how-to-disable-the-nexus)
 
 ___
 
@@ -268,3 +269,20 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 * **[LOW] Plugin can hide malicious references by using reflection**: This simply goes back to Minecraft limitations. A lot of developers use reflection to bypass limitations and shortcomings of Spigot's API to access great features.
 * **[LOW] Multiple listeners found**: I'm not sure how this is even a threat, most plugins have listeners, it's a pretty documented Bukkit API.
 * **[LOW] Possible class injection (or just a library)**: They're just utility classes for the plugin.
+
+# How to disable the nexus?
+
+> [!WARNING]
+> Disabling the nexus will prevent you from doing the following:
+>   * Upgrading misc, champion and powerup upgrades.
+>   * Managing your relationship attribute settings.
+>   * Changing your ranks and permissions.
+>   * Changing other settings like public homes, being pacifist, buying shields, etc.
+
+* You need to disable the [/k nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus) command. See [this FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) for disabling commands. 
+* You should disable placing the nexus on `/k create` in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/c4b0475b0dc10c573690d230ab9899691d02062b/core/src/main/resources/config.yml#L1446-L1447)
+
+> [!TIP]
+> If you simply do not like the building itself, you can still
+> leave [/k nexus open](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus) and give players permission to use that command (they can't use it by default) however this won't
+> let them upgrade the kingdom itself as it requires a nexus to be placed.
