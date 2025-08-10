@@ -771,6 +771,12 @@ So if we wanted to recreate `/k top` for the top 5 kingdoms, we would use:
 * `&84. &2%kingdoms_kingdom_top:at pos=4, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=4, type=default%`
 * `&85. &2%kingdoms_kingdom_top:at pos=5, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=5, type=default%`
 
+> [!TIP]
+> You might see weird numbers for resource points top placeholder like `4325.450241236` you might want to eliminate the
+> long decimal part (`450241236`) or shorten it and just keep the number. You can use [the `fancy@` placeholder modifier](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#placeholder-modifiers) which is tricky for
+> these long functional placeholders. For example, to get the top resource point value of the first kingdom, you can use
+> `%kingdoms_fancy@kingdom_top:value pos=1, type=resource-points%`
+
 # How to enable ender pearls
 
 The only way to disable "Your ender pearl landed in an enemy kingdom!" restriction is to just completely remove the anti-trample misc-upgrade which you can do by removing this text from the [GUI file](https://github.com/CryptoMorin/KingdomsX/blob/49e606d578bbbfa86826f71979b871c6843ac607/core/src/main/resources/guis/structures/nexus/misc-upgrades.yml#L69-L87).
