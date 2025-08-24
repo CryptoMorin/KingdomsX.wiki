@@ -629,7 +629,7 @@ This won't affect normal [armor stands](https://minecraft.fandom.com/wiki/Armor_
 
 ___
 #### `/k admin unclaim`
-Forcefully unclaim a land.
+Forcefully unclaim the land that you're currently standing on.
 
 ___
 #### `/k admin toggle`
