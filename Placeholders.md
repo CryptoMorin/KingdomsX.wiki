@@ -88,7 +88,7 @@ Before you get started, as a reminder, you can test all the chat features using 
 Kingdoms has a very unique feature for showing numeric placeholders. These features can also be used via PlaceholderAPI.\
 Placeholder modifiers are a single word used before the placeholder id.\
 **Format:** `%<modifier1>@<modifier2>@...kingdoms_<placeholder>%`
-Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdoms_kingdom_resource_points%`
+Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdoms_resource_points%`
 
 > [!NOTE]
 > Older kingdom versions used `%kingdoms_<modifier>_<placeholder>%` format which is no longer supported
@@ -97,7 +97,7 @@ Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdo
 > [!NOTE]
 > Due to how **PlaceholderAPI** works, you need to use a different format when working with
 > placeholder modifiers in other plugins. `%kingdoms_<modifier>@<placeholder>%`
-> E.g. `%kingdoms_fancy@kingdom_resource_points%`
+> E.g. `%kingdoms_fancy@resource_points%`
 
 #### Short Modifier
 `short` A placeholder that is shortened with number suffixes for big numbers to fit in small messages.
