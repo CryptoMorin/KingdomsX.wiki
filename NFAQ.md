@@ -292,6 +292,10 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 Currently the plugin offers a wide range of [predefined PvP modes](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/relations.yml#L26-L40) that you can select which controls who can hit who.\
 If none of these settings match your requirements, you'd have to get a little more creative by using [placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) and [conditions](https://github.com/CryptoMorin/KingdomsX/wiki/Config#conditions) on the [`pvp-advanced` option in `relations.yml`](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/relations.yml#L42-L54).
 
+> [!NOTE]
+> In the two examples below, we'll focus on applying special rules to [pacifist kingdoms](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields). Make sure that [PvP is disabled for pacifists (should be: `disable-pvp: true`)](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/invasions.yml#L255-L256) because otherwise the examples below won't work properly.\
+Also make sure MassWar is not running, as you might've configured [special PvP settings for MassWar](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/invasions.yml#L352-L360).
+
 ### Applying territory pvp rules for pacifists only
 
 Let's say you want pacifist kingdoms to be able to PvP as long as they're both in unclaimed lands (wilderness), but everyone else who aren't part of a pacifist kingdom should have normal PvP rules based on their relationship everywhere.
