@@ -290,16 +290,19 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 # Advanced PvP Settings
 
 Currently the plugin offers a wide range of [predefined PvP modes](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/relations.yml#L26-L40) that you can select which controls who can hit who.\
-If none of these settings match your requirements, you'd have to get a little more creative by using [placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) and [conditions](https://github.com/CryptoMorin/KingdomsX/wiki/Config#conditions).
+If none of these settings match your requirements, you'd have to get a little more creative by using [placeholders](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) and [conditions](https://github.com/CryptoMorin/KingdomsX/wiki/Config#conditions) on the [`pvp-advanced` option in `relations.yml`](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/relations.yml#L42-L54).
 
 ### Applying territory pvp rules for pacifists only
 
 Let's say you want pacifist kingdoms to be able to PvP as long as they're both in unclaimed lands (wilderness), but everyone else who aren't part of a pacifist kingdom should have normal PvP rules based on their relationship everywhere.
 
-To make that work, first you have to set [relations.yml -> `pvp: territory`](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/relations.yml#L26-L40) then for the [`pvp-advanced`](https://github.com/CryptoMorin/KingdomsX/blob/c8f86497aceb250fdf5b23feff07c088aa3561fc/core/src/main/resources/relations.yml#L42-L54) option below it, use:
-```yml
-pvp-advanced: '!(!can_fight && (kingdoms_kingdom_is_pacifist || {other*kingdoms_kingdom_is_pacifist})) || !ceasefire'
-```
+To make that work, we can use:
+* ```yml
+  pvp: territory
+  ```
+* ```yml
+  pvp-advanced: '!(!can_fight && (kingdoms_kingdom_is_pacifist || {other*kingdoms_kingdom_is_pacifist})) || !ceasefire'
+  ```
 
 This will prevent players from attacking each other if either of them is in their own land and is a pacifist. Other players that are not pacifists will have PvP enabled everywhere unless they're allied/members
 
