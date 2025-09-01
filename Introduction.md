@@ -157,7 +157,9 @@ In order to access these lands, you have the invade all the claimed nation lands
 Taxes are collected every 24hrs (real life time) by default from kingdom/nation bank. This can be changed in `config.yml` -> `daily-checks-interval` You can [use resource points as kingdoms/nation tax](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/config.yml#L806), but not for player taxes since players can't own resource points.
 New kingdoms, members and nations and also the kingdom and nation leaders and those who have the `TAX_EXCEMPT` permission for their rank are excluded from paying taxes for the first few days by default. This can be changed in `config.yml` -> `tax` -> `kingdom/nation` -> `age`
 Kingdoms and nations can also set their own tax equation from their nexus settings.\
-You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.\
+You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.
+
+Tax collection order is as follows: `Players` -> `Kingdoms` -> `Nations` -> `Server`. Each component pays taxes to its "higher ups" until the money is paid to the server (the money paid to the server essentially vanishes.)
 This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree.
 
 [//]: # "Crypto Morin: Old, unused chart: https://imgur.com/3KsxBRx.png"
