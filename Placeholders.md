@@ -26,7 +26,7 @@ In Kingdoms plugin specifically, the context of the placeholder can be changed b
 > ```math
 > {\color{OrangeRed}\text{\%player\_name\%}} \text{ from kingdom } {\color{OrangeRed}\text{\%kingdoms\_kingdom\_name\%}} \text{ has killed } {\color{ForestGreen}\text{\%other*player\_name\%}} \text{ from kingdom } {\color{ForestGreen}\text{\%other*kingdoms\_kingdom\_name\%}}\text{.}
 > ```
-m
+
 > [!NOTE]
 > In older versions of KingdomsX (pre-1.17) this format was `%pointer_placeholder%`, and you'll be seeing
 > a lot of `%other_placeholder%` in outdated language packs.
