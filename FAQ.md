@@ -469,13 +469,23 @@ On rare occasions, some people want to use Kingdoms for its mechanics without tu
 
 ### Disabling all turrets
 1. To disable all turrets, go to `turrets.yml` and set `enabled: false`.
-2. Now that the turret functionalities are disabled, you still need to remove them from the Nexus GUI, so that people can't pointlessly buy them. Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole [turrets](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L57-L66) section.
+2. Now that the turret functionalities are disabled, you still need to remove them from the Nexus GUI, so that people can't pointlessly buy them. Go to `guis/<lang>/structures/nexus/nexus.yml` and remove the whole [turrets](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L57-L66) section.
+3. Lastly, we want to prevent the Turrets GUI from being accessed through the `/k gui turrets` command. Go to `guis/<lang>/structures/nexus/turrets.yml` and add the following option somewhere at the top of the file:
+```yaml
+open-conditions:
+  else: 'Turrets are disabled.'
+```
 
 > [!NOTE]
 > Any already placed turrets will still remain placed and interactable even after disabling them. They just won't be able to shoot.
 
 ### Disabling all structures
-1. Go to `guis` -> `<lang>` -> `structures` -> `nexus` -> `nexus.yml` and remove the whole [structures](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L67-L76) section. By doing so, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them.
+1. Go to `guis/<lang>/structures/nexus/nexus.yml` and remove the whole [structures](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/guis/structures/nexus/nexus.yml#L67-L76) section. By doing so, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them.
+2. Go to `guis/<lang>/structures/nexus/structures.yml` and add the following option somewhere at the top of the file:
+```yaml
+open-conditions:
+  else: 'Structures are disabled.'
+```
 
 > [!NOTE]
 > By doing this, you are actually removing the button that opens the menu for buying structures, so that there's no way for players to obtain them. Any already placed structures will still remain usable. There's no workaround for this unless you'd physically remove any placed structures on the world map.\
