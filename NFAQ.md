@@ -10,6 +10,7 @@ But we're here to answer them anyways.
 * [Possible Malware Detections](#possible-malware-detections)
 * [How to disable the nexus?](#how-to-disable-the-nexus)
 * [Advanced PvP Settings](#advanced-pvp-settings)
+* [How to change build duration for turrets and structures?](#how-to-change-build-duration-for-turrets-and-structures)
 ___
 
 # Creating custom turrets
@@ -330,3 +331,36 @@ In our previous example, pacifists were protected when they're inside their own 
 
 > [!IMPORTANT]
 > Make sure to restart to apply the changes.
+
+# How to change build duration for turrets and structures?
+
+Turrets and structures use a shared set of settings in [declarations/building.yml](https://github.com/CryptoMorin/KingdomsX/blob/7b69207d4622e1981565d13b9430889b96603cf8/core/src/main/resources/declarations/building.yml#L17-L23) for the build duration.\
+As you can see, each type of building has its own duration, and these duration use [math equations](https://github.com/CryptoMorin/KingdomsX/wiki/Config#math).
+
+* **Opening:** When the building is placed for the first time. This is also used when you remove a certain building and place it again.
+* **Upgrading:** Obviously when the building is upgraded.
+* **Repairing:** When the building has hit 0 durability and needs a full repair.
+* **Demolishing:** Used for breaking the building. Usually a low build duration is preferred for this.
+
+As you can see the default options use complicated math equations. Specially the `<build-duration-factor>` variable which is from [YAML modules](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#yaml-modules).\
+This variable is used as a factor to avoid repeating the same settings in each structure and turret. You can see examples in [Turrets/arrow.yml](https://github.com/CryptoMorin/KingdomsX/blob/7b69207d4622e1981565d13b9430889b96603cf8/core/src/main/resources/Turrets/arrow.yml#L5) and [Structures/nexus.yml](https://github.com/CryptoMorin/KingdomsX/blob/7b69207d4622e1981565d13b9430889b96603cf8/core/src/main/resources/Structures/nexus.yml#L8).
+
+If you can get what you want by modifying the `<build-duration-factor>` variable, that'd make things a lot faster, otherwise if you need specific math equations or values for a specific turret/structure, then you need to take advantage of [YAML module override feature](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#yaml-modules).
+
+Let's say you want to make it so that placing a nexus at any level takes no time at all. You can't just set `<build-duration-factor>` to a really negative duration since the `upgrading` build duration also depends on that variable. Instead, you have to copy the build duration settings from `declarations/building.yml` to `Structures/nexus.yml`:
+
+```yml
+build-duration:
+  opening: 0
+```
+
+Let's say you wanted to make it so that upgrading the arrow turret needs 24hrs for every level. You have to put this in `Turrets/arrow.yml`:
+
+```yml
+build-duration:
+  upgrading: 'level * [24hrs]'
+```
+
+> [!NOTE]
+> Obviously these settings do not apply to buildings that are already in the process of being changed.
+> You'd have to either restart the server or cancel the building construction to update the duration.
