@@ -312,7 +312,7 @@ The parameter name can be literally anything and it will get replaced in all of 
 >       default: "Default value used when this parameter isn't specified"
 > ```
 
-When is this useful? When you have many configs that you want to share the same settings. Such as ]turrets and structures](#yaml-modules-in-kingdoms)!
+When is this useful? When you have many configs that you want to share the same settings. Such as [turrets and structures](#yaml-modules-in-kingdoms)!
 Of course you can also make a module a parent and a child at the same time. If a child module inherits from a parent module
 that also has a parent module, the chain of copying will start from the very first parent module on the top that itself
 doesn't have any parents. The options are copied one by one until it reaches the last child module.
