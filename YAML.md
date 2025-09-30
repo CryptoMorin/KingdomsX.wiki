@@ -312,10 +312,10 @@ The parameter name can be literally anything and it will get replaced in all of 
 >       default: "Default value used when this parameter isn't specified"
 > ```
 
-When is this useful? When you have many configs that you want to share the same settings. Such as turrets and structures!
+When is this useful? When you have many configs that you want to share the same settings. Such as ]turrets and structures](#yaml-modules-in-kingdoms)!
 Of course you can also make a module a parent and a child at the same time. If a child module inherits from a parent module
 that also has a parent module, the chain of copying will start from the very first parent module on the top that itself
-doesn't have any parents. The values then are copied one by one until it reaches the child module.
+doesn't have any parents. The options are copied one by one until it reaches the last child module.
 
 ```hs
     [Root Parent]         ← Copying starts here and goes down.
@@ -377,7 +377,7 @@ What if you don't want the `flags` option to be copied? One way would be to manu
 are many more options and you just don't want to worry about what gets copied or not? What if you just want your parents to leave your `item2` section
 completely alone without touching it?
 
-You use the `[Final]` [YAML annotations](#YAML-Annotations).
+You use the `[Final]` [YAML annotation](#YAML-Annotations).
 ```yml
 # child.yml
 
@@ -403,7 +403,7 @@ item2:
 As you can see, the result exactly matches what was defined in the original child.yml, nothing more and nothing less.
 
 ### Importing anchors
-To prevent nothing from being copied, you can use the `extend` option. This is usually used when you want to import YAML anchors only.
+To prevent options from being copied entirely, you can use the `extend` option. This is usually used when you want to import [YAML anchors](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#variables) only.
 ```yml
 # parent.yml
 
