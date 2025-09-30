@@ -229,8 +229,8 @@ The plugin is mostly distancing itself from the first format and starting to use
 # YAML Modules
 
 Kingdoms adds a new system to config files called modules. This basically allows you to link two `.yml` files together
-which in turn allows you to use [YAML anchors and aliases] from different config files. It also allows you to "extend"
-other .yml files by copying all or some of their options.
+which in turn allows you to use [YAML anchors and aliases](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#variables) from different config files. It also allows you to "extend"
+other `.yml` files by copying all or some of their options.
 
 Here's a basic relationship between a parent that child module:
 ```yml
