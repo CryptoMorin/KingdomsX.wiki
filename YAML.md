@@ -21,7 +21,7 @@ one:
     three: 'im the option!'
 ```
 
-However, in most cases, it's not that easy as the option is surrounded by multiple other options, so in a more complicated examples,
+However, in most cases, it's not that easy as the option is surrounded by multiple other options, so in a more complicated example,
 we can find our path in the following YAML file like this:
 ```yml
 some-option: 3
