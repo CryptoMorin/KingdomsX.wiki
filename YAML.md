@@ -241,15 +241,10 @@ Here's a basic relationship between a parent that child module:
   # A list of parameters with their values set to the type that you expect.
   # This is an advanced topic by itself, if you don't know, just use "any" instead.
   # The name doesn't necessarily need to be surrounded by "<>" you could use any
-  # text you want for the parameter name, even something like `"{F<@!SF$}%{#%{}"`
+  # text you want for the parameter name.
   parameters:
     <material>: Material
     <amount>: int
-
-    # Ignore this, for demonstration purposes only.
-    "{F<@!SF$}%{#%{}":
-      type: any
-      default: "Default value used when this parameter isn't specified"
 
 # From this point below, we will define some normal options
 # that use the parameters that we expect to be given to this .yml file.
@@ -272,7 +267,7 @@ item2:
     parameters:
       # Same parameter names, but with actual values.
       <material>: RED_WOOL
-      <amount> 10
+      <amount>: 10
 
 some-random-option: hi
 item2: # Override and add some settings
@@ -306,7 +301,16 @@ The parameter name can be literally anything and it will get replaced in all of 
 > [!NOTE]
 > It's recommended to surround your parameter names with special characters like `<parameter>` or `@parameter@`
 > because if you simply use the word itself (e.g. `material` and `amount`) then even the English words that are
-> not meant to be replaced as arguments will also get replaced.
+> not meant to be replaced as arguments will also get replaced, however you can use any text you want for the
+> parameter name.
+>
+> ```yml
+> (module):
+>   parameters:
+>     "{F<@!SF$}%{#%{}":
+>       type: any
+>       default: "Default value used when this parameter isn't specified"
+> ```
 
 When is this useful? When you have many configs that you want to share the same settings. Such as turrets and structures!
 Of course you can also make a module a parent and a child at the same time. If a child module inherits from a parent module
