@@ -240,11 +240,16 @@ Here's a basic relationship between a parent that child module:
 
   # A list of parameters with their values set to the type that you expect.
   # This is an advanced topic by itself, if you don't know, just use "any" instead.
-  # The name doesn't necessary need to be surrounded by "<>" you could literally use any
-  # text you want for the parameter name, even something like "{F<@!SF$}%{#%{}"
+  # The name doesn't necessarily need to be surrounded by "<>" you could use any
+  # text you want for the parameter name, even something like `"{F<@!SF$}%{#%{}"`
   parameters:
     <material>: Material
     <amount>: int
+
+    # Ignore this, for demonstration purposes only.
+    "{F<@!SF$}%{#%{}":
+      type: any
+      default: "Default value used when this parameter isn't specified"
 
 # From this point below, we will define some normal options
 # that use the parameters that we expect to be given to this .yml file.
