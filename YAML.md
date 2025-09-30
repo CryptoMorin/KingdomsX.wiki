@@ -10,10 +10,10 @@ Kingdoms configs aren't completely compliant with YAML standard specifications.
 ## What is a config entry and section?
 
 Sometimes you'll see a text mentioning config entries in the wiki or the developers in general. This is the address that helps you find
-an option in a YAML file. Sometimes it's written like `one.two.three` and other times `one -> two -> three`
+an option in a YAML file. Sometimes it's written like `one.two.three` and other times `one -> two -> three`.
 
-In both cases, the words being separated are the option names. So for example, if an option is said to be at `one -> two three` it means
-you have to look for something like this:
+In both cases, the words being separated are the option names. So for example, if an option is said to be at `one -> two -> three` it means
+you have to look for something similar to this:
 
 ```yml
 one:
@@ -21,7 +21,7 @@ one:
     three: 'im the option!'
 ```
 
-However in most cases, it's not that easy as the option is surrounded by multiple other options, so in a more complicated examples,
+However, in most cases, it's not that easy as the option is surrounded by multiple other options, so in a more complicated examples,
 we can find our path in the following YAML file like this:
 ```yml
 some-option: 3
