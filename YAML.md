@@ -240,9 +240,14 @@ Here's a basic relationship between a parent that child module:
 
   # A list of parameters with their values set to the type that you expect.
   # This is an advanced topic by itself, if you don't know, just use "any" instead.
+  # The name doesn't necessary need to be surrounded by "<>" you could literally use any
+  # text you want for the parameter name, even something like "{F<@!SF$}%{#%{}"
   parameters:
     <material>: Material
     <amount>: int
+
+# From this point below, we will define some normal options
+# that use the parameters that we expect to be given to this .yml file.
 
 item1: 
   name: "First item"
@@ -257,9 +262,10 @@ item2:
 
 ```yml
 # child.yml
-(import):
-  parent:
+(import): # <-- Special option
+  parent: # <-- Name of the file without ".yml" extension.
     parameters:
+      # Same parameter names, but with actual values.
       <material>: RED_WOOL
       <amount> 10
 
