@@ -246,12 +246,12 @@ Here's a basic relationship between a parent that child module:
 
 item1: 
   name: "First item"
-  material: `<material>'
+  material: '<material>'
   amount: '<amount>'
 
 item2: 
   name: "Second item"
-  material: `<material>'
+  material: '<material>'
   amount: '<amount>'
 ```
 
@@ -272,16 +272,16 @@ item2: # Override and add some settings
     Get it now!
 ```
 
-child.yml final results:
+child.yml final results after being automatically processed by the plugin (These results are not written to any file, it's kept temporarily inside the memory):
 ```yml
 item1: 
   name: "First item"
-  material: RED_WOOL
+  material: 'RED_WOOL'
   amount: 10
 
 item2: 
   name: "Second item"
-  material: GREEN_WOOL
+  material: 'GREEN_WOOL'
   amount: 10
   flags: [ ALL ]
   lore: |
