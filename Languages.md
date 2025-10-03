@@ -13,6 +13,8 @@ Language files automatically add new entries to their list, however they don't r
 
 ## Translating Commands
 
+### Changing the main command
+
 If you're looking to change the main kingdom's command from `/k` to for example `/t` or from `/kingdoms` to `/factions` for example, you'd have to look in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/core/src/main/resources/config.yml#L418-L424) unfortunately it's not possible to make these commands multi-lingual for players. Only one set of aliases can be present.
 
 > [!NOTE]
@@ -20,6 +22,8 @@ If you're looking to change the main kingdom's command from `/k` to for example 
 > For example, messages in `/k help` will continue to show `/k`, that's because these messages are hardcoded to use that command
 > and you'd need to change them in the [language file](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L1049-L1052) manually yourself.
 > There's currently [an experimental macro](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/core/src/main/resources/config.yml#L427-L431) beginning to emerge that can make this much easier, however it's not fully functional right now.
+
+### Changing sub-command names and aliases
 
 All kingdoms commands are translatable from the [language file](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml).\
 The [language entry](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#what-is-a-config-entry-and-section) format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The grouping names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section in more detail. There will be two main translatable options under each command, `name` and `aliases`. Most commands do not have either of these options because they have no aliases and their name will be the same as the predefined name for the command in English. Usually the `name` option is shown as the main command name in places where commands must be shown.
