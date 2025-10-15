@@ -206,6 +206,9 @@ In this section I'll answer some questions about the plugin being detected as po
 > As of Kingdoms **v1.17.13-BETA**, the plugin will automatically verify itself using an internal hash without requiring an internet connection.
 > This is only useful when a virus is designed to inject files/code into other plugins. However, it's obviously not useful against MITM attacks.
 > However this verification currently doesn't work on JARs downloaded from Spigot as Spigot itself injects some code after the JAR is downloaded.
+>
+> This system has had more than 10 true-positives as of 10/15/2025 with zero false-positives.
+> You can read [here](#plugin-integrity-check-failed) to see an example of how it works.
 
 > [!NOTE]
 > The plugin is obfuscated merely because of Spigot's file size limit. The standard file size limit for direct uploads to Spigot is 4MB and we had to have several discussions with Spigot's team to increase this file size limit now that our plugin is around 6MB. However, this obfuscation is designed to minimize the size as much as possible, not to make the code harder to read, so most of the plugins code is still readable after being de-obfuscated, except some Kotlin classes that use advanced syntax and are pretty unreadable even without obfuscation.
@@ -259,6 +262,17 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 
 ![Image showing PluginScan's report of LuckPerms with 2 threats](https://github.com/user-attachments/assets/7af10b83-fe60-4f67-9f2b-61d77d2c57c6) ![Image showing LuckPerms JAR archive content](https://github.com/user-attachments/assets/2906cc22-0735-4eee-ac09-cd2a58c3d2da)
 
+#### Others
+
+![Image showing ByteScan's report](https://github.com/user-attachments/assets/e8f51e50-376d-4e49-a819-a3d0911fda7e)
+
+* **[MODERATE] Possible binary embedded in class file**: This is simply because the class is too complex and its size is unusually big.
+* **[MODERATE] Plugin can load new plugins in runtime (CommandUpdates)**: Yes, it can! That's how Kingdoms handles addons with `/k admin addons`
+* **[MODERATE] Plugin can set player's op status (ConfigCommand)**: Yes, it can! That's used when you define a `OP:command...` option inside a config and it runs the command as the player as if they were OP and had all permissions.
+* **[LOW] Plugin can hide malicious references by using reflection**: This simply goes back to Minecraft limitations. A lot of developers use reflection to bypass limitations and shortcomings of Spigot's API to access great features.
+* **[LOW] Multiple listeners found**: I'm not sure how this is even a threat, most plugins have listeners, it's a pretty documented Bukkit API.
+* **[LOW] Possible class injection (or just a library)**: They're just utility classes for the plugin.
+
 ## Plugin integrity check failed
 
 If you get a message in your console that the plugin failed to load because of `Plugin integrity check failed` that most likely means you have a virus that injected malicious things into Kingdoms JAR!
@@ -277,16 +291,6 @@ If your server started successfully, that means the virus has only spread to plu
 
 If the issue persists, contact the KingdomsX developers and they will help you further.
 
-#### Others
-
-![Image showing ByteScan's report](https://github.com/user-attachments/assets/e8f51e50-376d-4e49-a819-a3d0911fda7e)
-
-* **[MODERATE] Possible binary embedded in class file**: This is simply because the class is too complex and its size is unusually big.
-* **[MODERATE] Plugin can load new plugins in runtime (CommandUpdates)**: Yes, it can! That's how Kingdoms handles addons with `/k admin addons`
-* **[MODERATE] Plugin can set player's op status (ConfigCommand)**: Yes, it can! That's used when you define a `OP:command...` option inside a config and it runs the command as the player as if they were OP and had all permissions.
-* **[LOW] Plugin can hide malicious references by using reflection**: This simply goes back to Minecraft limitations. A lot of developers use reflection to bypass limitations and shortcomings of Spigot's API to access great features.
-* **[LOW] Multiple listeners found**: I'm not sure how this is even a threat, most plugins have listeners, it's a pretty documented Bukkit API.
-* **[LOW] Possible class injection (or just a library)**: They're just utility classes for the plugin.
 
 # How to disable the nexus?
 
