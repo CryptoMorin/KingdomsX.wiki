@@ -363,21 +363,28 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 /rg define -g safezone
 /rg define -g warzone
 
-# we don't want to redefine common flags.
-/rg setparent warzone safezone
+# OPTIONAL:
+# If you have a lot of flags, we don't want to redefine common flags.
+#  /rg define -g commonzone
+#  /rg setparent safezone commonzone
+#  /rg setparent warzone commonzone
 
 /rg flag safezone pvp deny
 /rg flag safezone build deny
-/rg flag safezone kingdoms-claimable deny # Don't allow claiming in these zones.
-/rg flag warzone pvp allow   # override flag
-# You may want to add more flags, but add it to the safezone.
+/rg flag safezone kingdoms-claimable deny # Don't allow claiming in these zones. (REQUIRES: EngineHub Addon)
+
+/rg flag warzone pvp allow
+/rg flag warzone build allow
+/rg flag warzone kingdoms-claimable allow
+
+# Add other flags as you see fit.
 ```
 
 Now using WorldEdit's [//wand](https://worldedit.enginehub.org/en/latest/commands/#command-//wand) command [select an area](https://worldedit.enginehub.org/en/latest/quickstart/#making-selections). Almost in all cases, you'd want to protect all blocks from underground up to sky when selecting WorldGuard regions. Instead of actually finding the corners of both ends manually which is almost impossible, you can use [//exapnd vert](https://worldedit.enginehub.org/en/latest/commands/#command-//expand) command to expand your current selection from the lowest y in the world to the highest y. After completing your selection, you can make a new region with [/rg create \<name>](https://worldguard.enginehub.org/en/latest/regions/commands/#define) and [/rg setparent \<name> warzone|safezone](https://worldguard.enginehub.org/en/latest/regions/commands/#parent) to make that region inherit flags from our defined region templates.\
 Check the [quick start](https://worldguard.enginehub.org/en/latest/regions/quick-start/) for more information.
 
 > [!TIP]
-> **Also see:** [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)
+> **Also see:** [EngineHub addon](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon), which is required for `kingdoms-claimable` WorldGuard flag.
 
 # How to disable claiming in WorldGuard regions?
 
