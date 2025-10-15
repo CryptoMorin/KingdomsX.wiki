@@ -275,7 +275,7 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 
 ## Plugin integrity check failed
 
-If you get a message in your console that the plugin failed to load because of `Plugin integrity check failed` that most likely means you have a virus that injected malicious things into Kingdoms JAR!
+If you get any messages in your console saying that the plugin failed to load because of `Plugin integrity check failed` that most likely means you have a virus that injected malicious things into Kingdoms JAR! If a developer gave you a link to this location, it means you 100% have a virus.
 
 This usually happens because you downloaded a plugin from an untrusted source (such as cracking websites like BlackSpigot.com, Spigotunlocked.com, etc.)\
 When this happens, it means that all your plugins are infected as well, so you can't just find the source and delete it, you have to take care of everything.
@@ -284,11 +284,14 @@ But do not worry. These viruses are usually easy to fix. You have to follow thes
 
 * Stop the server
 * Delete **all** the plugins inside the plugins folder.
-* Delete the entire `plugins/.paper-remapped` folder.
+* Delete the entire `plugins/.paper-remapped` folder (if you have one).
 * Re-download kingdoms plugin again and put it inside the plugins folder. (Do not put any other plugins in the server)
 * Start the server.
 
-If your server started successfully, that means the virus has only spread to plugin JAR files and you can now download all your plugins again (do not re-use the old JARs you had, delete all of them)
+If your server started successfully, that means the virus has only spread to plugin JAR files and you can now re-download all your plugins again and start the server. After starting the server, make sure Kingdoms doesn't fail to start with the same error message.
+
+> [!CAUTION]
+> Do not re-use the old plugin JAR files you had, delete all of them. They're all infected.
 
 If the issue persists, contact the KingdomsX developers and they will help you further.
 
