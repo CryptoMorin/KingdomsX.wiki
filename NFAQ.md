@@ -263,7 +263,7 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 
 If you get a message in your console that the plugin failed to load because of `Plugin integrity check failed` that most likely means you have a virus that injected malicious things into Kingdoms JAR!
 
-This usually happens because you downloaded a plugin from an untrusted source (such as cracking websites like BlackSpigot, etc.)
+This usually happens because you downloaded a plugin from an untrusted source (such as cracking websites like BlackSpigot.com, Spigotunlocked.com, etc.)
 
 But do not worry. These viruses are usually easy to fix. You have to follow these steps:
 
