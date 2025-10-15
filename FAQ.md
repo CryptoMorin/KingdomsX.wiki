@@ -351,7 +351,7 @@ You can see this example in the [default config](https://github.com/CryptoMorin/
 
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
 
-* **SafeZone:** Players cannot PvP or build in these regions. Usually the spawn it self.
+* **SafeZone:** Players cannot PvP or build in these regions. This is usually the spawn itself.
 * **WarZone:** Players can PvP, but can't build in these regions. Usually set _around_ the spawn. (Some plugins also had the option to enable PvP even between friendly players in these zones, but it was rarely used)
 
 Nowadays these features are replaced by a much more advanced and specialized plugin called [WorldGuard](https://dev.bukkit.org/projects/worldguard)  (which also requires [WorldEdit](https://dev.bukkit.org/projects/worldedit)) and therefore there is no reason for Kingdoms to support such features. However kingdoms does support this plugin. It prevents players from claiming in WorldGuard regions entirely.
@@ -365,17 +365,14 @@ If you want the basic SafeZone/WarZone system you can do that with a feature cal
 
 # OPTIONAL:
 # If you have a lot of flags, we don't want to redefine common flags.
-#  /rg define -g commonzone
-#  /rg setparent safezone commonzone
-#  /rg setparent warzone commonzone
+# Since WarZone is basically SafeZone but with only PvP allowed, we will inherit all other flags from SafeZone.
+/rg setparent warzone safezone 
 
 /rg flag safezone pvp deny
 /rg flag safezone build deny
 /rg flag safezone kingdoms-claimable deny # Don't allow claiming in these zones. (REQUIRES: EngineHub Addon)
 
-/rg flag warzone pvp allow
-/rg flag warzone build allow
-/rg flag warzone kingdoms-claimable allow
+/rg flag warzone pvp allow # Override PvP flag only
 
 # Add other flags as you see fit.
 ```
