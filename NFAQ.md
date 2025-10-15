@@ -259,6 +259,23 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 
 ![Image showing PluginScan's report of LuckPerms with 2 threats](https://github.com/user-attachments/assets/7af10b83-fe60-4f67-9f2b-61d77d2c57c6) ![Image showing LuckPerms JAR archive content](https://github.com/user-attachments/assets/2906cc22-0735-4eee-ac09-cd2a58c3d2da)
 
+## Plugin integrity check failed
+
+If you get a message in your console that the plugin failed to load because of `Plugin integrity check failed` that most likely means you have a virus that injected malicious things into Kingdoms JAR!
+
+This usually happens because you downloaded a plugin from an untrusted source (such as cracking websites like BlackSpigot, etc.)
+
+But do not worry. These viruses are usually easy to fix. You have to follow these steps:
+
+* Stop the server
+* Delete **all** the plugins inside the plugins folder.
+* Delete the entire `plugins/.paper-remapped` folder.
+* Re-download kingdoms plugin again and put it inside the plugins folder. (Do not put any other plugins in the server)
+* Start the server.
+
+If your server started successfully, that means the virus has only spread to plugin JAR files and you can now download all your plugins again (do not re-use the old JARs you had, delete all of them)
+
+If the issue persists, contact the KingdomsX developers and they will help you further.
 
 #### Others
 
