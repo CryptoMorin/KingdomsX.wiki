@@ -7,6 +7,8 @@ The main point of invading a kingdom is to loot chests and occupy their building
 
 Alternatively you can use **/k ransack** to invade a land to steal a certain amount of their resource points and money without occupying the land which works on all lands other than the nexus.
 
+The attacker/invader (player who used `/k invade`) is the main opposing foe of the champion. If this person dies, the attackers will lose. There are [many other ways invasions can end](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#ways-to-end-invasion) as well.
+
 > [!TIP]
 > If you felt overwhelmed during an invasion you can **/k surrender** to stop fighting with a penalty.
 
