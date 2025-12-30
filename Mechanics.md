@@ -3,6 +3,16 @@ These are the special Kingdom mechanics other than the simple claiming stuff.
 # Invasion
 Invading a kingdom is the only way to capture a land that belongs to another kingdom which can be initiated by executing [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) while standing on the [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that you would like to invade.
 
+The main point of invading a kingdom is to loot chests and occupy their buildings. The main component of invasions is your [champion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#champion) which is the main defender of your kingdom. Defeat this champion to occupy the land. There are also extra bonuses for invading the nexus chunk, such as extra **resource points** and **money** rewards that are stolen from the kingdom.
+
+Alternatively you can use **/k ransack** to invade a land to steal a certain amount of their resource points and money without occupying the land which works on all lands other than the nexus.
+
+> [!TIP]
+> If you felt overwhelmed during an invasion you can **/k surrender** to stop fighting with a penalty.
+
+> [!TIP]
+> All defenders of the kingdom can use **/k teleport** to teleport to the invader in order to fight back and help the champion prevail.
+
 There are many many factors that can prevent you from invading a land. This includes:
 * [Newbie kingdom protection](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L946)
 * [Shields & Pacifism](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields)
@@ -17,8 +27,12 @@ There are many many factors that can prevent you from invading a land. This incl
 * Invasion cooldowns
 * Insufficient resource points or money
 
-The main point of invading a kingdom is to loot their stuff. If you use a plugin like [Minepacks](https://www.spigotmc.org/resources/19286/) with unlimited storage, it'll destroy the whole purpose of the invasion mechanics. So make sure to limit these functionalities.
-You need to be in a kingdom and have enough resource points to invade a kingdom. There are also many other conditions that you'll occasionally have to deal with.
+
+> [!TIP]
+> If you use a plugin like [Minepacks](https://www.spigotmc.org/resources/19286/) with unlimited storage,
+> it'll destroy the whole purpose of the invasion mechanics. So make sure to limit these functionalities.
+
+There are various settings that controls different aspects of invasions in `invasions.yml` config.
 
 ## Preparing
 
