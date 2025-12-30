@@ -295,6 +295,7 @@ If your server started successfully, that means the virus has only spread to plu
 > [!CAUTION]
 > Do not re-use the old plugin JAR files you had, delete all of them. They're all infected.
 
+If your server was hosted by another provider (you didn't self-host it on your computer) you and your server are most likely going to be fine, but if you executed one of the infected JARs on your own computer (by double-clicking it like an `.exe` file) or used it to run a server locally, that could have hidden effects of the virus that can linger in your computer in the background and it's recommended to run an anti-virus to be sure.\
 If the issue persists, contact the KingdomsX developers and they will help you further.
 
 
