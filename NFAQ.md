@@ -275,7 +275,7 @@ If you run the same scan using PluginScan but for **LuckPerms**, you'll receive 
 
 ## Plugin integrity check failed
 
-<img align="right" width="360" height="240" alt="image" src="https://github.com/user-attachments/assets/70109bf8-4652-4274-b980-df1997c0e9a8" />
+<img align="right" width="360" height="240" alt="image of hazard sign" src="https://github.com/user-attachments/assets/70109bf8-4652-4274-b980-df1997c0e9a8" />
 
 If you get any messages in your console saying that the plugin failed to load because of `Plugin integrity check failed` that most likely means you have a virus that injected malicious things into Kingdoms JAR! If a developer gave you a link to this location, it means you 100% have a virus.
 
@@ -297,6 +297,13 @@ If your server started successfully, that means the virus has only spread to plu
 
 If your server was hosted by another provider (you didn't self-host it on your computer) you and your server are most likely going to be fine, but if you executed one of the infected JARs on your own computer (by double-clicking it like an `.exe` file) or used it to run a server locally, that could have hidden effects of the virus that can linger in your computer in the background and it's recommended to run an anti-virus to be sure.\
 If the issue persists, contact the KingdomsX developers and they will help you further.
+
+> [!WARNING]
+> There have been reported cases in which the server JAR itself was infected. This is highly unlikely because usually you're not able to change
+> a JAR that's already in use by Java class loaders, unless you were tricked to use custom JVM flags to use Java Agents or Java Instruments.
+>
+> If you deleted all your plugins and kingdoms still fails to load for the same reason, try deleting your server JAR and
+> download it from [trusted sources](https://papermc.io/downloads/paper) or choose it again from your hosting provider's panel.
 
 
 # How to disable the nexus?
