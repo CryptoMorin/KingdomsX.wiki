@@ -179,7 +179,8 @@ Term | Description
 --- | ---
 **Group** | A `Kingdom` or a `Nation`
 **Civilization** | Rarely used to refer to [nations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations)
-**Kingdom Item** | A `Turret` or a `Structure`
+**Kingdom Item** | A `Turret` or a `Structure` item that can be placed.
+**Kingdom Building** | A `Turret` or a `Structure` that's placed in the world.
 **Protected Block** | Any block that is protected using [protection signs](https://github.com/CryptoMorin/KingdomsX/wiki/Protection-Signs). This is usually a chest, but technically, it can be any block if the server allows it.
 **Chunk** | A 16x16 portion of the world that consists of all y values. Not all chunks are **lands**.
 **Land** | Any chunk that contains kingdom data. Not all lands are **claims**
