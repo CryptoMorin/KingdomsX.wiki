@@ -459,8 +459,7 @@ health: 50
 ```
 
 # How do I disable Nations?
-Generally speaking, nations are the useful if your server has a lot of active players and/or kingdoms. Since they allow two or more kingdoms to be "grouped" into a nation, that can make the game boring on low player counts.\
-The general logic in those situations is that you want more smaller kingdoms, rather than a few big ones, as that would result in most action between players. There are also many [advantages](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations) to joining a nation.
+Generally speaking, nations are the useful if your server has a lot of active players and/or kingdoms due to all the [advantages](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations) that nations provide. But, since they allow two or more kingdoms to be "grouped" into a nation, that can make the game boring on low player counts. The general logic in those situations is that you want more smaller kingdoms, rather than a few big ones, as that would result in most action between players.
 
 **The easiest way to disable nations** is to disable the main `/k nation` command. That way players won't be able to use any nation commands, and will never be able to create, join or use nations.\
 Find [this section](https://github.com/CryptoMorin/KingdomsX/blob/b6e12218e2f60c6c5ef424d59fa96caed02083da/core/src/main/resources/config.yml#L416-L417) in the config.yml and set `disabled` to `true`.
