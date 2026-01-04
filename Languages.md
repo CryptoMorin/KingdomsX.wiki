@@ -128,12 +128,15 @@ message-entry:
 ___
 ## Translations
 
-All community translations are welcomed. You can also improve existing translations. You can translate the language file and all the GUIs located in the `guis` folder, but plugin configs are not translatable.\
-The plugin also has a [Crowdin](https://crowdin.com/project/kingdomsx) page if you prefer to translate the plugin from there, however currently Crowdin
-lacks some features that makes translating a little hard.
+All community translations are welcomed. You can also improve existing translations.\
+
+**What can I translate?**
+  * The language file located in `plugins/Kingdoms/languages/en.yml`
+  * All GUI config files located in `plugins/Kingdoms/guis/en/`
+  * Other normal configs such as `config.yml` and `invasions.yml` or the ones in `Structures` and `Turrets` folders are not translatable.
 
 Here are some rules when translating the plugin. These rules apply to GUI translations as well.
-* Obviously don't just drop them in Google Translate and paste them back to the file. Translate them manually.
+* You can use online translation software at your own convenience.
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
 * You can change the colors, but do not use 1.16 hex color codes.
 * You shouldn't change the plugin prefix. Anywhere that the name `Kingdoms` is used that is referring to the plugin and not the name itself, shouldn't be translated.
@@ -147,6 +150,11 @@ The file's name should be the same as the option below without the .yml file ext
 Some of these language files are outdated.
 Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.\
 If you translated the plugin, you can contact me and I'll add it to the plugin.
+
+> [!TIP]
+> The plugin also has a [Crowdin](https://crowdin.com/project/kingdomsx) page if you prefer to translate the plugin from there, however currently Crowdin
+lacks some features that makes translating a little hard.
+> It's also rarely used so it's recommended to just edit the files locally.
 
 _**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Outdated translations might even cause errors during validation. Developers and translators are not responsible to update the language files.**_
 
