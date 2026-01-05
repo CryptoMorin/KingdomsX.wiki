@@ -136,8 +136,8 @@ All community translations are welcomed. You can also improve existing translati
   * Other normal configs such as `config.yml` and `invasions.yml` or the ones in `Structures` and `Turrets` folders are not translatable.
 
 > [!NOTE]
-> **Before Translating**
-> Make sure you're using the latest version of the plugin.
+> **Before Translating**\
+> Make sure you're using the latest version of the plugin.\
 > It's recommended to stop the server, delete all your language files and then restart so that the latest language features and changes are applied.
 
 Here are some rules when translating the plugin. These rules apply to GUI translations as well.
