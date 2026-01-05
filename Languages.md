@@ -135,6 +135,11 @@ All community translations are welcomed. You can also improve existing translati
   * All GUI config files located in `plugins/Kingdoms/guis/en/`
   * Other normal configs such as `config.yml` and `invasions.yml` or the ones in `Structures` and `Turrets` folders are not translatable.
 
+> [!NOTE]
+> **Before Translating**
+> Make sure you're using the latest version of the plugin.
+> It's recommended to stop the server, delete all your language files and then restart so that the latest language features and changes are applied.
+
 Here are some rules when translating the plugin. These rules apply to GUI translations as well.
 * You can use online translation software at your own convenience.
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
