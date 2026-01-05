@@ -128,7 +128,7 @@ message-entry:
 ___
 ## Translations
 
-All community translations are welcomed. You can also improve existing translations.\
+All community translations are welcomed. You can also improve existing translations.
 
 **What can I translate?**
   * The language file located in `plugins/Kingdoms/languages/en.yml`
@@ -140,6 +140,7 @@ All community translations are welcomed. You can also improve existing translati
 > Make sure you're using the latest version of the plugin.\
 > It's recommended to stop the server, delete all your language files and then restart so that the latest language features and changes are applied.
 
+**Translation Rules**\
 Here are some rules when translating the plugin. These rules apply to GUI translations as well.
 * You can use online translation software at your own convenience.
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
