@@ -131,17 +131,19 @@ ___
 All community translations are welcomed. You can also improve existing translations.
 
 **What can I translate?**
-  * The language file located in `plugins/Kingdoms/languages/en.yml`
-  * All GUI config files located in `plugins/Kingdoms/guis/en/`
-  * Other normal configs such as `config.yml` and `invasions.yml` or the ones in `Structures` and `Turrets` folders are not translatable.
+  * ✅ The language file located in `plugins/Kingdoms/languages/en.yml`.
+  * ✅ All GUI config files located in `plugins/Kingdoms/guis/en/` folder.
+  * ❌ Other normal configs such as `config.yml` and `invasions.yml` or the ones in `Structures` and `Turrets` folders are **not translatable**.
 
 > [!NOTE]
 > **Before Translating**\
 > Make sure you're using the latest version of the plugin.\
 > It's recommended to stop the server, delete all your language files and then restart so that the latest language features and changes are applied.
 
-**Translation Rules**\
-Here are some rules when translating the plugin. These rules apply to GUI translations as well.
+### Translation Rules
+These rules are only for community translations if you want to have them published for everyone else to also use.\
+These rules apply to GUI translations as well.
+* **[Optional]** The comments can be and should be translated.
 * You can use online translation software at your own convenience.
 * You shouldn't change how the sentences are phrased and add or remove a part of the description unless it makes it easier to understand in that particular language.
 * You can change the colors, but do not use 1.16 hex color codes.
@@ -151,9 +153,34 @@ Here are some rules when translating the plugin. These rules apply to GUI transl
 * You can give credits, but only at the beginning of the file. No IPs are allowed unless you have a domain that redirects to an appropriate website with SSL certificate (HTTPS).
 * You can add explanations anywhere in the file if you want.
 
-After translating your language file, place your translated file in the plugin's folder.
-The file's name should be the same as the option below without the .yml file extension.
-Some of these language files are outdated.
+> [!TIP]
+> All config files are automatically reloaded without the need to restart or even **/k reload** so you can
+> see all your translation updates live.
+
+### After Translating
+
+Since you directly edited the English language files, everything should work without further changes.
+
+**Optional Step - Packaging into a separate language pack**
+
+This section is for translators who want to have their language pack published for everyone else to also use, you can contact `cryptomorin` on Discord. But before that make sure to do the following:
+
+Make sure to include this header in the main language file (i.e. `en.yml`) on the first lines:
+```yml
+# Optional: Your social media links
+#  - Your Name - Social media link 1
+#  - Your Name - Social media link 2
+# Optional: Any other message you might want to add.
+metadata:
+  language-name: 'What do you call your language name in your native language (not in English)'
+  contributors:
+    - 'Discord/Spigot username'
+    - '...'
+  create-date: 'Gregorian Calendar'
+  used-software: [ Gemini Pro, Google Translate, ChatGPT, ... ]
+```
+
+There's a specific format used for language file name (i.e. `en.yml`) and the GUI folder (i.e. `en`).\
 Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.\
 If you translated the plugin, you can contact me and I'll add it to the plugin.
 
@@ -181,7 +208,7 @@ you might just be able to copy paste the list below and it'll process the rules 
 * This is a YAML file, and mapping node keys should not be translated, only scalar text values.
 * The format of the YAML nodes should not be changed and the translated values must retain their node flow style if possible.
 * The following words have special meanings: `chunk`, `land`, `kingdom`, `nation`, `turret`, `structure` and `resource points` (you'll have to tell the AI explicitly on what word to use for the translation based on your language.)
-* YAML comments should be translated.
+* YAML comments can be and should be translated.
 * The following formats inside texts should not be translated and used as is, the rest of the text should be translated as if these formats didn't exist:
   * `"&x"` where "**x**" can be an alphabet or a number.
   * `"{$x}"` where "**x**" can be any word and should not be translated.
