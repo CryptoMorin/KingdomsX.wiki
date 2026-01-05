@@ -171,7 +171,7 @@ Make sure to include this header in the main language file (i.e. `en.yml`) on th
 #  - Your Name - Social media link 1
 #  - Your Name - Social media link 2
 # Optional: Any other message you might want to add.
-metadata:
+'[metadata]':
   language-name: 'What do you call your language name in your native language (not in English)'
   contributors:
     - 'Discord/Spigot username'
