@@ -11,6 +11,7 @@ But we're here to answer them anyways.
 * [How to disable the nexus?](#how-to-disable-the-nexus)
 * [Advanced PvP Settings](#advanced-pvp-settings)
 * [How to change build duration for turrets and structures?](#how-to-change-build-duration-for-turrets-and-structures)
+* [Private Support & Conversations](#private-support--conversations)
 ___
 
 # Creating custom turrets
@@ -399,3 +400,15 @@ build-duration:
 > [!NOTE]
 > Obviously these settings do not apply to buildings that are already in the process of being changed.
 > You'd have to either restart the server or cancel the building construction to update the duration.
+
+# Private Support & Conversations
+
+You can't have private conversations with any of the moderation team on the Discord server. Here is a list of common things people would like to have private conversations about and what they should do instead:
+
+* **I want the source code** -> [About the source code on FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#source-code).
+* **Do you accept commissions?** -> No all new features must go through the process of [feature cycles](https://github.com/CryptoMorin/KingdomsX/wiki/Features#feature-cycles) and must be suggested in the Discord's [#suggestions](https://discord.com/channels/429132410748141579/996396983633858560) channel or [GitHub Issues](https://github.com/CryptoMorin/KingdomsX/issues) (Discord is preferred as GitHub is rarely used for these things.)
+* **Will you accept any of the above for a certain amount of money?** -> No.
+* **I want to report an exploit/security issue.** -> Ask in the general chat for the moderation team to open a ticket for you (mention that it's for an exploit)
+* **I just want to ask questions related to the plugin privately!** -> Sure, you can have private support for normal questions that are related to the plugin. Ask for a ticket to be opened (mention that it's just related to simple questions about the plugin.)
+
+If what you want isn't listed here that probably means you need to ask it in the general support chat.
