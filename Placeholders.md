@@ -88,7 +88,7 @@ Before you get started, as a reminder, you can test all the chat features using 
 Kingdoms has a very unique feature for showing numeric placeholders. These features can also be used via PlaceholderAPI.\
 Placeholder modifiers are a single word used before the placeholder id.\
 **Format:** `%<modifier1>@<modifier2>@...kingdoms_<placeholder>%`
-Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdoms_resource_points%`
+Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdoms_kingdom_resource_points%`
 
 > [!NOTE]
 > Older kingdom versions used `%kingdoms_<modifier>_<placeholder>%` format which is no longer supported
@@ -97,7 +97,7 @@ Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdo
 > [!NOTE]
 > Due to how **PlaceholderAPI** works, you need to use a different format when working with
 > placeholder modifiers in other plugins. `%kingdoms_<modifier>@<placeholder>%`
-> E.g. `%kingdoms_fancy@resource_points%`
+> E.g. `%kingdoms_fancy@kingdom_resource_points%`
 
 #### Short Modifier
 `short` A placeholder that is shortened with number suffixes for big numbers to fit in small messages.
@@ -352,7 +352,7 @@ ___
 `%kingdoms_shield_since%` | Time that you activated your kingdom shield.
 `%kingdoms_shield_time%` | Your kingdom shield duration.
 `%kingdoms_shield_time_left%`| Kingdom shield time left.
-`%kingdoms_resource_points%` | Your kingdom's resource points.
+`%kingdoms_kingdom_resource_points%` | Your kingdom's resource points.
 `%kingdoms_bank%` | Kingdom bank money.
 `%kingdoms_ranks%` | Kingdom rank count.
 `%kingdoms_kingdom_is_pacifist%` | A boolean placeholder, `true` if [pacifism mode](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields) is enabled for this kingdom, otherwise `false`.
@@ -394,7 +394,7 @@ ___
 `%kingdoms_nation_shield_since%` | Time that you activated your nation shield.
 `%kingdoms_nation_shield_time%` | Your nation shield duration.
 `%kingdoms_nation_shield_time_left%`| Nation shield time left.
-`%kingdoms_nation:sum of=<placeholder>%` | Used to sum any number property of the nation's kingdom members. For example to sum all the resource points that are in this nation, (not including the resource points of the nation itself) `%kingdoms_nation:sum of=resource_points%`
+`%kingdoms_nation:sum of=<placeholder>%` | Used to sum any number property of the nation's kingdom members. For example to sum all the resource points that are in this nation, (not including the resource points of the nation itself) `%kingdoms_nation:sum of=kingdom_resource_points%`
 `%kingdoms_nation_zone:info name=ph%` | Gets information about the nation zone that the player is standing on. E.g. `%kingdoms_nation_zone:info name=kingdom_name%` This information is sometimes ambiguous, because multiple nation zones can overlap.
 
 ___
