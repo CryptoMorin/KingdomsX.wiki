@@ -154,6 +154,14 @@ Value | Short | Fancy | Roman
 
 Using these numbers on a time, date or a boolean modifier will give you back nonsensical results because those numbers weren't designed for these modifiers.
 
+> [!NOTE]
+> You might as, why aren't dates, times or numbers automatically formatted with their appropriate placeholder modifiers by default?
+> This is because this way, they can be used in mathematical and conditional equations inside kingdoms or potentially other plugins.
+> * Numbers are kept to the last digit for precision. E.g. `3246.344352984623864`
+> * Times/duration are in milliseconds. E.g. `5000` (means 5 seconds)
+> * Dates give you the [Unix time](https://en.wikipedia.org/wiki/Unix_time). E.g. `1770394348`
+> * Booleans are `true` or `false` literal words.
+
 ___
 ## Default Placeholders
 Most placeholders will depend on a certain context to get their information from. For example `%kingdoms_kingdom_name%` or `%kingdoms_lore%` will need you to be in a kingdom to get its name and lore, otherwise there is no kingdom to get its name or lore. For this reason, instead of having the plugin yell at you with a big error, the concept of default placeholders come into play.
