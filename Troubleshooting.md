@@ -126,6 +126,7 @@ Some of these issues include:
   * A structure/turret is placed, but the block was broken and Kingdoms data wasn't saved, but the World data was. It leads to invisible structures.
 * The data file itself was corrupted due to not having enough space, not completing the file write operation, other IO failures, etc.
 * Data being changed manually in an attempt to fix an error to cause even more issues.
+* A kingdoms/server error occurring which can potentially save your data in a bad format and you ignoring.
 * Deleting certain settings that the existing data relies on. For example deleting a [turret style config file](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/Turrets) while there are some turrets with that same style placed around the world.
 
 > [!TIP]
