@@ -65,6 +65,11 @@ Other than resource points, kingdoms uses the money economy system (if available
 
 However you can exchange between the main currency and resource points using [/k rp withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands.
 
+> [!TIP]
+> There's a misconception for some new server owners that "resource points" is owned by players.
+> This is false, "resource points" are owned by a kingdom, a player cannot be the owner of resource points.
+> So you cannot give a specific player resource points unless they're in a kingdom, which the resource points would go to that kingdom.
+
 ### Powerups
 Powerups are common boosters (such as damage boost, damage reduction, arrow damage boost and regeneration boost) that only work when you're standing in your land. It doesn't matter where your target is standing or where your arrow landed.\
 Regeneration boost only works for eating regeneration, not any other regeneration such as the natural regeneration.
