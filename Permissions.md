@@ -88,6 +88,7 @@ Permission | Description
 `kingdoms.markers.blocks` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to block visualizers.
 `kingdoms.markers.<particle>` | Allow players to use [/k visualize markers](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-visualize-markers-type) to set their markers type to one of the particle types (by default `horizontal` and `vertical`) Note if you added or removed a particle marker type, these permission names may be outdated when auto-completing them in a permission plugin. You need to restart the server to fix this.
 `kingdoms.command.vault.others` | Permission for [/k vault <kingdom>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-vault)
+`kingdoms.command.nexus.open.others` | Permission for [/k nexus open <kingdom>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus)
 `kingdoms.command.pvp.others` | Permission for [/k pvp <player>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-pvp)
 `kingdoms.command.sneak.others` | Permission for [/k sneak <player>](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-sneak)
 `kingdoms.see.others.holograms` | When holograms are enabled to be seen only by friendly players, this feature allows admins to bypass this.
