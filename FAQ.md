@@ -67,11 +67,28 @@ Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 
 # Supported server versions by the plugin
 The plugin is compatible with Minecraft 1.9+ versions, up to the latest version that is mentioned on the Spigot page, but only for the latest server version of that minor update.
 
-The latest stable Kingdoms version (v1.16.20.5) supports the following Minecraft versions: 1.20.4, 1.20.2, 1.20.1, 1.19.4, 1.18.2, 1.17.1, 1.16.5, 1.14.4, 1.13.2, 1.12.2, 1.11.2, 1.10.2 and 1.9.4. Support is only provided for the latest plugin version, we can't continue to provide support for outdated versions.
+The latest Kingdoms version (v1.17.26+) supports the following Minecraft versions:
+| Minecraft Release | Supported Server Version(s) |
+|:-----------------:|:---------------------------:|
+|        1.21       |            1.21.x           |
+|        1.20       |            1.20.x           |
+|        1.19       |            1.19.4           |
+|        1.18       |            1.18.2           |
+|        1.17       |            1.17.1           |
+|        1.16       |            1.16.5           |
+|        1.15       |            1.15.2           |
+|        1.14       |            1.14.4           |
+|        1.13       |            1.13.2           |
+|        1.12       |            1.12.2           |
+|        1.11       |            1.11.2           |
+|        1.10       |            1.10.2           |
+|        1.9        |            1.9.4            |
+|        1.8        |       ❌ Not supported       |
 
-The latest **BETA** Kingdoms version (v1.17.20+) supports all of the above and additionally Minecraft versions 1.20.6 and 1.21.x.
+> [!NOTE]
+> Support is only provided for the latest plugin version, as we can't continue to provide support for outdated versions. Please update your Kingdoms plugin on a regular basis.
 
-> [!NOTE] 
+> [!WARNING] 
 > Some plugin features might only work on the latest released Minecraft version. Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#system-requirements) section for more plugin installation information.
 
 # Source Code
