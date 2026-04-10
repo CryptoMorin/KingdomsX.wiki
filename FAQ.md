@@ -69,21 +69,22 @@ The plugin is compatible with Minecraft 1.9+ versions, up to the latest version 
 
 The latest Kingdoms version (v1.17.26+) supports the following Minecraft versions:
 | Minecraft Release | Supported Server Version(s) |
-|:-----------------:|:---------------------------:|
-|        1.21       |            1.21.x           |
-|        1.20       |            1.20.x           |
-|        1.19       |            1.19.4           |
-|        1.18       |            1.18.2           |
-|        1.17       |            1.17.1           |
-|        1.16       |            1.16.5           |
-|        1.15       |            1.15.2           |
-|        1.14       |            1.14.4           |
-|        1.13       |            1.13.2           |
-|        1.12       |            1.12.2           |
-|        1.11       |            1.11.2           |
-|        1.10       |            1.10.2           |
-|        1.9        |            1.9.4            |
-|        1.8        |       ❌ Not supported       |
+|:---:|:---:|
+| 26.1 | / |
+| 1.21 | 1.21.x |
+| 1.20 | 1.20.x |
+| 1.19 | 1.19.4 |
+| 1.18 | 1.18.2 |
+| 1.17 | 1.17.1 |
+| 1.16 | 1.16.5 |
+| 1.15 | 1.15.2 |
+| 1.14 | 1.14.4 |
+| 1.13 | 1.13.2 |
+| 1.12 | 1.12.2 |
+| 1.11 | 1.11.2 |
+| 1.10 | 1.10.2 |
+| 1.9 | 1.9.4 |
+| 1.8 | ❌ Not supported |
 
 > [!NOTE]
 > Support is only provided for the latest plugin version, as we can't continue to provide support for outdated versions. Please update your Kingdoms plugin on a regular basis.
