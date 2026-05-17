@@ -70,7 +70,7 @@ The plugin is compatible with Minecraft 1.9+ versions, up to the latest version 
 The latest Kingdoms version (v1.17.26+) supports the following Minecraft versions:
 | Minecraft Release | Supported Server Version(s) |
 |:---:|:---:|
-| 26.1 | / |
+| 26.1 | 26.1.x |
 | 1.21 | 1.21.x |
 | 1.20 | 1.20.x |
 | 1.19 | 1.19.4 |
