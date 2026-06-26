@@ -10,14 +10,21 @@ While the plugin doesn't have any dependencies that you need to download manuall
 - **Minecraft Edition:** This plugin is only compatible with [Minecraft Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition) the plugin will/can't make no attempt to support other editions that are linked by other softwares.
 - **Server Version** - The plugin is compatible with 1.9+ up to the latest version that is supported is on the Spigot page, but only for the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` or `1.14.3`. It only supports `1.14.4`, which is the latest (patch) version of **1.14** minor version. You'll get **all** the plugin features only on the **latest Minecraft version** that the plugin supports.
 - **Software** - Your server must be a **Spigot or Paper** server. The plugin will not work on Bukkit, however it *should* work on [Paper](https://papermc.io/) or any other Spigot forks. If it doesn't, it's a bug with that fork, not the plugin. Note that it might not function properly (or most likely not function at all) on **Forge+Bukkit**, **Java+Bedrock** server softwares or any other kind of software that adds cross-platform support like these (specially [Magma](https://github.com/magmafoundation/Magma), [Mohist](https://mohistmc.com/) and [GeyserMC](https://geysermc.org/) which are extremely incompatible.)
-- **Hardware:** Kingdoms tend to sacrifice memory for performance, so you need at least 1GB for a medium-sized server (around ~100 players).\
-The only resource-intense system that kingdoms has is turrets. The plugin tries its best to make turrets as fast as possible, however due to the single-threaded nature of Minecraft Java edition, it has its own limitations for old/low-budget CPUs.\
-**Note:** These numbers are just estimates and they're given regardless of your server version and other plugins.
+- **Hardware:**
+  - **Memory:** Kingdoms tend to sacrifice memory for performance, in a modern practical small-sized server, you need at least __3GB__ to have a smooth experience.
+  - **CPU:** The only resource-intense system that kingdoms has is turrets. The plugin tries its best to make turrets as fast as possible, however due to the single-threaded nature of Minecraft Java edition, it has its own limitations for old/low-budget CPUs. In a modern small-sized server, you should be fine with AMD Ryzen 5 or Intel 5.
+  - **Network:** The plugin requires internet to download external libraries. This only happens once when you start the server with kingdoms for the first time. However, if you delete kingdoms folders or enable features that require additional libraries, the plugin will require internet connection again. Other than that, the plugin rarely uses the network. It might use it for update checks and for external content such as `/k admin addons` and `/k admin languagepacks` However, unlike other plugins, Kingdoms establishes direct communication with Mojang servers to properly fetch skin textures that can make this work both on offline and online mode servers. You don't need a particularly high speed internet for this, but latency matters for the best UX. So kingdoms will also use internet whenever a skull in a GUI is required to have external data fetched.
+    * [**Libraries**](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#libraries)
+    * [**Language Packs**](https://github.com/CryptoMorin/KingdomsX/wiki/Languages)
+    * [**Addons**](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
+    * [**bStats Metrics**](https://bstats.org/plugin/bukkit/KingdomsX/7903)
+    * [**Skull Textures**](https://github.com/CryptoMorin/KingdomsX/wiki/Config#skin-textures)
 - **Clients:** The plugin is supposed to work with all modded clients, but if for some reason, somehow, the plugin didn't work on modded clients, but it did work on the official non-modded client, you'll have to report this issue to the client devs.
-- **Internet Connection:**
-  * [**Libraries**](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#libraries)
-  * [**Language Packs**](https://github.com/CryptoMorin/KingdomsX/wiki/Languages)
-  * [**Addons**](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
+
+> [!NOTE]
+> The hardware requirements are estimates of a raw modern Paper server with only kingdoms installed. Your needs might vary heavily based on the specific plugins and Minecraft versions you use. And obviously the biggest factor, your player count.
+
+___
 
 ### Setup
 Kingdoms default settings are designed in a way that most owners would prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) as well.\
