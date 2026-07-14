@@ -431,7 +431,7 @@ that specific language which can be used for all the GUIs. So `declarations` is 
 GUIs of that specific language only (however you should define the same templates for all languages obviously.)
 
 In kingdoms by default, all buildings (turrets and structures) share certain values. The default hierarchy for their configs is as follows:
-```hs
+<!--```hs
                  [building.yml]
                 ⟋              ⟍
               ⟋                  ⟍
@@ -440,6 +440,19 @@ In kingdoms by default, all buildings (turrets and structures) share certain val
     [turret.yml]               [structure.yml]
          |                             |
         ...                           ...
+```-->
+```mermaid
+flowchart TD
+    B["building.yml"]
+
+    T["turret.yml"]
+    S["structure.yml"]
+
+    B --> T
+    B --> S
+
+    T --> TMore["..."]
+    S --> SMore["..."]
 ```
 
 As you can see, for example, `Turrets/arrow.yml` [imports `declarations/turret.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/Turrets/arrow.yml#L1-L9) (which in turn [imports `declarations/building.yml`](https://github.com/CryptoMorin/KingdomsX/blob/72d8aa1c2af9344d7284cce77d8de990cb94188e/core/src/main/resources/declarations/turret.yml#L1-L20))
