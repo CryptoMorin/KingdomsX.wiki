@@ -10,7 +10,7 @@ You can rename your kingdom and set a lore for it using [/k rename](https://gith
 Kingdom name and lore options can be modified in config.yml **kingdom-name** and **kingdom-lore** sections.
 
 # Land
-<img lazy align="right" alt="Chunk Whole View" src="https://github.com/CryptoMorin/KingdomsX/assets/25098093/f53a287a-9e18-454d-9bea-8e10f046a13e.jpg" width="120" height="600">
+<img lazy align="right" alt="Chunk Whole View" src="https://github.com/CryptoMorin/KingdomsX/assets/25098093/f53a287a-9e18-454d-9bea-8e10f046a13e" width="120" height="600">
 
 Basically a [chunk](https://minecraft.fandom.com/wiki/Chunk) is a land. Lands can be claimed by kingdoms to protect their chests, place [turrets](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Turrets) and [structures](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#Structures). You can claim a land using the [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) command.
 
