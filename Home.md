@@ -8,7 +8,7 @@ The wiki is simplified with common English words when possible to make it easier
 
 You can report bugs both here and on the discord server. It's the same for feature requests.
 
-If you're completely new to the plugin, you can start with [introductions](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction) section.
+If you're completely new to the plugin, you can start with the [Introduction](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction) section.
 
 ___
 ### Premium
