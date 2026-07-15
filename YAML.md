@@ -317,7 +317,7 @@ Of course you can also make a module a parent and a child at the same time. If a
 that also has a parent module, the chain of copying will start from the very first parent module on the top that itself
 doesn't have any parents. The options are copied one by one until it reaches the last child module.
 
-```hs
+<!--```hs
     [Root Parent]         ← Copying starts here and goes down.
           │
           │
@@ -335,6 +335,22 @@ doesn't have any parents. The options are copied one by one until it reaches the
           │
           ↓
    [Terminal Child]
+```-->
+
+```mermaid
+flowchart TD
+    A["Root Parent"]
+    B["Intermediate Parent"]
+    C["Intermediate Parent"]
+    X["..."]
+    D["Terminal Child"]
+    E["Final Resolved Configuration"]
+
+    A -->|"Copy settings"| B
+    B -->|"Copy settings"| C
+    C -->|"Copy settings"| X
+    X -->|"Copy settings"| D
+    D -->|"Resolved"| E
 ```
 
 ### Final Nodes
