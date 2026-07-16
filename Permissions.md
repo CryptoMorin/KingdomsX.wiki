@@ -1,6 +1,5 @@
-Plugin basic permissions needed for players are all given by default.\
-All the command permissions use the following format: **kingdoms.command.[groups...].\<name>**\
-Where **\<name>** is the main command name (not their aliases) and **[groups...]** are the group's main command names.
+Basic plugin permissions needed for players are all given by default.\
+All command permissions use the format: **`kingdoms.command.[groups...].<name>`**, where **\<name>** is the main command name (not its aliases) and **[groups...]** are the main command names of the command groups.
 
 ### Examples
 Command | Permission
@@ -13,35 +12,35 @@ Command | Permission
 **/k admin unclaim** | kingdoms.command.admin.unclaim
 **/k admin nation disband** | kingdoms.command.admin.nation.disband
 
-Notice how the permission for `/k info` and `/k show` are the same, since the former is an alias of the latter command. It wouldn't accept `kingdoms.command.info` even if you changed its name in `commands.yml`
+Notice how the permission for `/k info` and `/k show` in the table above is the same. This is because `/k info` is just an *alias* for the command `/k show`. Even if you renamed it in `config.yml`, it still wouldn't accept `kingdoms.command.info` as a valid permission.
 
-Note that some names are not command groups, they're command arguments.
-For example in **/k invade ransack** command, the `ransack` is an optional command argument, however you can still use a permission for it, which is **kingdoms.command.invade.ransack**, but that is not the same for all the other arguments of other commands.
+Keep in mind that some of the words in a command are not "command groups", but rather arguments.
+For example in **/k invade ransack** command, the word `ransack` is an optional command argument. It still has its own permission, which is **kingdoms.command.invade.ransack**, but this is not always the case for all other arguments of other commands. It depends on the command.
 
-To make this easier, the plugin has an admin command named [/k admin command](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-command) that lets you get and copy permission of a specific command using its main name or alias.
+To make things easier, the plugin has an admin command called [/k admin command](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-command) that quickly lets you get and copy the permission of a specific command, just by specifying its main name or alias.
 
-If your permission plugin supports wildcards `*` you can use that as well. For example **kingdoms.command.admin.***\
+If your permission plugin supports wildcards `*`, you can use that as well. For example `kingdoms.command.admin.*`\.
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
 
 
 ### Removing Default Permissions
-To take away the default permissions given to players, you have to give them a negative permission. Different permission plugins have different ways of doing this. It's always recommended to use the plugin's commands to do these.\
-For example, to take **kingdoms.command.home** permission using [LuckPerms](https://github.com/lucko/LuckPerms/wiki/Command-Usage:-Permission#lp-usergroup-usergroup-permission-set-node-truefalse-context), you need to do **/lp group \<group> permission set kingdoms.command.home false** (which in LuckPerms context, the group is **default** in most cases).
-Please only use this if you want to disable the command for a certain group. If you want to completely remove a command go to `config.yml` -> `commands` section. See this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) for a more in-depth guide.
+To take away the default permissions given to players, you have to give them a negative permission. This is also called **negating a permission**. Different permission plugins have different ways of doing this. It's always recommended to use the plugin's commands to do these.\
+For example, to negate the **kingdoms.command.home** permission using [LuckPerms](https://github.com/lucko/LuckPerms/wiki/Command-Usage:-Permission#lp-usergroup-usergroup-permission-set-node-truefalse-context), you need to do **/lp group \<group> permission set kingdoms.command.home false** (which in LuckPerms context, the group is **default** in most cases).
+Please only use this if you want to disable the command for a certain group. If you want to completely remove a command from the plugin, go to the `config.yml` -> `commands` section. See this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) for a more in-depth tutorial.
 
-If you don't have permissions by default, it's possible that:
+If you don't have permissions to use basic Kingdoms commands by default, it's possible that:
 * You negated `*` or `kingdoms.*` permission from the default group.
 * You turned off [Bukkit default permissions](https://luckperms.net/wiki/Configuration#apply-bukkit-default-permissions) for LuckPerms.
 * Your permission plugin doesn't support default groups.
 
 ### Admin Mode
-The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements such as the resource points or money needed for something, or the blacklisted/whitelisted names. This mode will even bypass some limitations that **even opped players can't**.\
-[/k admin toggle](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-toggle) will toggle admin mode and you'll be able to access all the kingdom permissions.\
-This mode will not stay after logins. You can change this in `config.yml` -> `keep-admin-mode`\
-**Note:** Remember to always make sure that your admin mode is turned off before reporting bugs as it removes almost 99% of the restrictions which some are extremely game breaking.
+The plugin has an easy way to access everything in the plugin with just a single command. You'll be able to bypass all the limitations and requirements, such as the resource points or money needed for something, or the blacklisted/whitelisted names. This mode will even bypass some limitations that **even opped players can't**.\
+[/k admin toggle](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-toggle) will toggle admin mode and you'll be able to access all KingdomsX's permissions.\
+As a security measure, this mode will automatically get disabled when you disconnect from the server. You can change this behavior in `config.yml` -> `keep-admin-mode`\.
+> [!NOTE]
+> Remember to always make sure that your admin mode is turned off before reporting bugs as it removes nearly 99% of the restriction. Some of these restrictions are extremely game breaking and can cause unexpected behavior.
 
 ___
-<br>
 
 # Other Permissions
 Permission | Description
