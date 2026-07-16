@@ -67,7 +67,9 @@ You can see how different block models for [ItemsAdder](https://itemsadder.devs.
 >
 > After doing any of the above, you'd have to save your schematic again with `/k admin schematic save` to apply changes.
 
+<!-- github-only:start -->
 (The image below is actually a video, please click it so you can see the video.)
+<!-- github-only:end -->
 
 [![WorldEdit Schematic Building Demonstration Video](https://img.youtube.com/vi/n-eQPUGyEuQ/0.jpg)](https://www.youtube.com/watch?v=n-eQPUGyEuQ)
 
