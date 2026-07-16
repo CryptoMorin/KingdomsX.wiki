@@ -2,7 +2,7 @@ Plugin basic permissions needed for players are all given by default.\
 All the command permissions use the following format: **kingdoms.command.[groups...].\<name>**\
 Where **\<name>** is the main command name (not their aliases) and **[groups...]** are the group's main command names.
 
-### Examples:
+### Examples
 Command | Permission
 --- | ---
 **/k fly** | kingdoms.command.fly
