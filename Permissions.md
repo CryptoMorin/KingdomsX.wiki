@@ -57,7 +57,7 @@ The plugin has an easy way to access everything in the plugin with just a single
 [/k admin toggle](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-toggle) will toggle admin mode and you'll be able to access all KingdomsX's permissions.\
 As a security measure, this mode will automatically get disabled when you disconnect from the server. You can change this behavior in `config.yml` -> `keep-admin-mode`\.
 > [!NOTE]
-> Remember to always make sure that your admin mode is turned off before reporting bugs as it removes nearly 99% of the restriction. Some of these restrictions are extremely game breaking and can cause unexpected behavior.
+> Remember to always make sure that your admin mode is turned off before reporting bugs as it removes nearly 99% of the restriction. Some of these restrictions are extremely game breaking and can cause unexpected behavior, which may seem as a "bug".
 
 ___
 
