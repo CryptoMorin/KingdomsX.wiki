@@ -26,10 +26,10 @@ Format: kingdoms.command.[groups...].<name>
             └────────(command name)─────────┘
 
 /k admin nation disband = kingdoms.command.admin.nation.disband
-   └─┬─┘ └─┬──┘ └──┬──┘                    └─┬─┘ └─┬──┘ └──┬──┘
-     │     │       │                         │     │       │
-     └─────│───────│─────(command group)─────┘     │       │
-           └───────│────────(command group)────────┘       │
+   └─┬─┘ └─┬──┘ └──┬──┘                    └─┬─┘ └──┬─┘ └──┬──┘
+     │     │       │                         │      │      │
+     └─────│───────│─────(command group)─────┘      │      │
+           └───────│────────(command group)─────────┘      │
                    └────────────(command name)─────────────┘
 ```
 
