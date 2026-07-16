@@ -21,13 +21,11 @@ Format: kingdoms.command.[groups...].<name>
 
 /k nation spawn = kingdoms.command.nation.spawn
    └─┬──┘ └─┬─┘                    └──┬─┘ └─┬─┘
-     │      │                         │     │
      └──────│─────(command group)─────┘     │
             └────────(command name)─────────┘
 
 /k admin nation disband = kingdoms.command.admin.nation.disband
    └─┬─┘ └─┬──┘ └──┬──┘                    └─┬─┘ └──┬─┘ └──┬──┘
-     │     │       │                         │      │      │
      └─────│───────│─────(command group)─────┘      │      │
            └───────│────────(command group)─────────┘      │
                    └────────────(command name)─────────────┘
