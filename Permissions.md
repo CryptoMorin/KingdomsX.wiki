@@ -22,8 +22,15 @@ Format: kingdoms.command.[groups...].<name>
 /k nation spawn = kingdoms.command.nation.spawn
    └─┬──┘ └─┬─┘                    └──┬─┘ └─┬─┘
      │      │                         │     │
-     └─────────(command group)────────┘     │
+     └──────│─────(command group)─────┘     │
             └──────── (command name)────────┘
+
+/k admin nation disband = kingdoms.command.admin.nation.disband
+   └─┬─┘ └─┬──┘ └──┬──┘                    └─┬─┘ └─┬──┘ └──┬──┘
+     │     │       │                         │     │       │
+     └─────│───────│─────(command group)─────┘     │       │
+           └───────│────────(command group)────────┘       │
+                   └────────────(command name)─────────────┘
 ```
 
 Notice how the permission for `/k info` and `/k show` in the table above is the same. This is because `/k info` is just an *alias* for the command `/k show`. Even if you renamed it in `config.yml`, it still wouldn't accept `kingdoms.command.info` as a valid permission.
