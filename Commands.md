@@ -193,7 +193,7 @@ You need to have `WITHDRAW` permission to take money from your kingdom's bank.\
 * `<amount>` The amount of money to take from or put to your account.
 
 ___
-### `/k resourcepoints`
+#### `/k resourcepoints`
 
 1. `/k resourcepoints converter`\
 Opens the resource point converter GUI from the nexus remotely.
@@ -380,8 +380,7 @@ ___
 Invade another kingdom's land. You need to have `INVADE` kingdom permission to use this.
 
 ___
-### `/k ransack`
-
+#### `/k ransack`
 Same as **/k invade** with the difference that after a successful invasion, the lands are not transferred to the winner, however extra bonuses are gained from invading the kingdom. These include more money and resource points.
 
 ___
@@ -412,7 +411,7 @@ ___
 Surrender during an invasion. If you're invading a kingdom and you surrender, the champion will despawn and the land owner will not change. If you're under attack and surrender, the champion will despawn and the attackers will get the land. You need to have `SURRENDER` kingdom permission for this to work.
 
 ___
-### `/k elections`
+#### `/k elections`
 For more information on what elections are, refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#elections) section.\
 Commands below only work when elections are in progress.
 
