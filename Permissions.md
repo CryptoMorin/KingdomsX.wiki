@@ -26,8 +26,8 @@ An ideal permission plugin suitable for any server is [LuckPerms](https://www.sp
 
 ### Removing Default Permissions
 To take away the default permissions given to players, you have to give them a negative permission. Different permission plugins have different ways of doing this. It's always recommended to use the plugin's commands to do these.\
-For example, to take **kingdoms.command.home** permission using [LuckPerms](https://github.com/lucko/LuckPerms/wiki/Command-Usage:-Permission#lp-usergroup-usergroup-permission-set-node-truefalse-context), you need to do **/lp group \<group> permission set kingdoms.command.home false** (which in LuckPerms context, the group is **default** in most cases)
-Please only use this if you want to disable the command for a certain group. If you want to completely remove a command go to `commands.yml`config.
+For example, to take **kingdoms.command.home** permission using [LuckPerms](https://github.com/lucko/LuckPerms/wiki/Command-Usage:-Permission#lp-usergroup-usergroup-permission-set-node-truefalse-context), you need to do **/lp group \<group> permission set kingdoms.command.home false** (which in LuckPerms context, the group is **default** in most cases).
+Please only use this if you want to disable the command for a certain group. If you want to completely remove a command go to `config.yml` -> `commands` section. See this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-a-command) for a more in-depth guide.
 
 If you don't have permissions by default, it's possible that:
 * You negated `*` or `kingdoms.*` permission from the default group.
