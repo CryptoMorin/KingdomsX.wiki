@@ -12,6 +12,20 @@ Command | Permission
 **/k admin unclaim** | kingdoms.command.admin.unclaim
 **/k admin nation disband** | kingdoms.command.admin.nation.disband
 
+```hs
+Format: kingdoms.command.[groups...].<name>
+
+/k fly = kingdoms.command.fly
+   └┬┘                    └┬┘
+    └────(command name)────┘
+
+/k nation spawn = kingdoms.command.nation.spawn
+   └─┬──┘ └─┬─┘                    └──┬─┘ └─┬─┘
+     │      │                         │     │
+     └─────────(command group)────────┘     │
+            └──────── (command name)────────┘
+```
+
 Notice how the permission for `/k info` and `/k show` in the table above is the same. This is because `/k info` is just an *alias* for the command `/k show`. Even if you renamed it in `config.yml`, it still wouldn't accept `kingdoms.command.info` as a valid permission.
 
 Keep in mind that some of the words in a command are not "command groups", but rather arguments.
