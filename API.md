@@ -116,7 +116,7 @@ if (land.isClaimed()) {
 ```
 
 ### Getting All Data
-Make sure to use these methods properly and use them asynchronous when possible.
+Make sure to use these methods correctly and asynchronously when possible.
 
 ```java
 // Kingdoms
@@ -130,13 +130,9 @@ Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().getLoad
 ```
 
 > [!NOTE]
-> The returned data by these methods should return all kingdoms and nations (with the exception of lands)
-> by default whether they're cached or not. Some server owners might've changed their [config.yml -> `database` -> `load-all-data-on-startup`](https://github.com/CryptoMorin/KingdomsX/blob/179283d33a4d346f234db417500dcdb73879cf63/core/src/main/resources/config.yml#L228-L232) which will still return
-> all the kingdoms and nations, but the uncached data are only "peeked" (loaded only for the purpose of this API call and discarded) so
-> your calls to this API method would be slower.
+> The returned data by these methods should return all kingdoms and nations (with the exception of lands) by default whether they're cached or not. Some server owners might've changed their [config.yml -> `database` -> `load-all-data-on-startup`](https://github.com/CryptoMorin/KingdomsX/blob/179283d33a4d346f234db417500dcdb73879cf63/core/src/main/resources/config.yml#L228-L232) which will still return all the kingdoms and nations, but the uncached data are only "peeked" (loaded only for the purpose of this API call and discarded) so your calls to this API method would be slower.
 >
-> However, lands will never return all possible kingdom lands because that will take a long time and is unnecessary in most cases,
-> so the `getLoadedData()` here only returns the cached lands that are currently in use just like mentioned.\
+> However, lands will never return all possible kingdom lands because that will take a long time and is unnecessary in most cases, so the `getLoadedData()` here only returns the cached lands that are currently in use just like mentioned.\
 > If for some reason you still want all the lands, you can get it by using:
 > ```java
 > Collection<Land> lands = Kingdoms.get().getDataCenter().getLandManager().peekAllData();
@@ -228,7 +224,7 @@ ___
 # Optimization
 Here I'll give you some examples for when and which methods to use for your specific case.
 
-This first example applies to getLand(), getKingdom(), getNation() and etc...
+This first example applies to getLand(), getKingdom(), getNation(), and similar methods.
 ```java
 KingdomPlayer kp = ...;
 
@@ -316,7 +312,7 @@ Making custom turrets and structures are more complicated because of the abstrac
 Turrets and Structures have 2 different main objects, 3 for turrets.\
 When it's mentioned that a class `is a another x class` it means that class extends `x class`.
 
-* **KingdomItem:** Unlike the name, each turret and structure that's *placed* is called a kingdom item. They handle data for each turret and structure such as their location, ammo, holograms and etc...
+* **KingdomItem:** Despite the name, each *placed* turret and structure is called a kingdom item. It handles data for the turret or structure, such as its location, ammunition, and holograms.
 * **KingdomItemType:** The main mechanics for the turrets and structures that are the same type. They handle turrets and structures GUIs, how their data is saved and how turrets activate.
 * **KingdomItemStyle:** The modified version of (extends) **KingdomItemType** for *turrets*. They modify how turrets GUI works and how they activate.
 
@@ -330,7 +326,7 @@ Structures cannot have a **KingdomItemStyle** because their mechanics are so uni
 Let's understand **KingdomItemStyle** and **KingdomItemType** a little more.\
 Go to `Plugins/Kingdoms/Turrets` folder in your server. You'll see all the turret files. Each of these files are a **KingdomItemStyle** and their **KingdomItemType** that they're modifying is the `type` property inside the file.\
 Now this means that servers can make their own **KingdomItemStyle** without needing to code anything.
-That makes it more easier to understand.
+That makes it easier to understand.
 
 For example, by default there is a turret style named `arrow`.yml that uses the type `arrow` in the Turrets folder.\
 In this case, our **KingdomItem** is a **RangedTurret** which is a **Turret**.\
@@ -560,7 +556,7 @@ Event | Description
 `KingdomJoinEvent` | Called when someone join a kingdom. This is also called right before `KingdomCreateEvent` when someone creates a kingdom.
 `KingdomLeaveEvent` | Called when someone leaves a kingdom.
 `GroupResourcePointConvertEvent` | Called when a player donates resource points to a nation or a kingdom. Specifically called when `KingdomPlayer#donate` is used.
-`LandChangeEvent` | Called when someone goes from a land to another land. This is basically a chunk change event but with kingdoms data. (for performance reason.
+`LandChangeEvent` | Called when someone moves from one land to another. This is basically a chunk change event, but with Kingdoms data (for performance reasons).
 `LandLoadEvent` | When a kingdom land data loads. (When chunks load) Note that this will not do anything if the land is null (with no data attached to it)
 `LandUnloadEvent` | When a kingdom land data unloads. (When chunks unload) Note that this will not do anything if the land is null (with no data attached 
 `ClaimLandEvent` | When someone claims one or more lands for a kingdom in one or different worlds.
@@ -601,7 +597,7 @@ ___
 
 # Registry
 
-Kingdoms allows you to define your own kingdom permissions, relationship attributes and audit logs. All these are done through registries which work with `Namespace` class.
+Kingdoms allows you to define your own kingdom permissions, relationship attributes, and audit logs. These are managed through registries that work with the `Namespace` class.
 
 Available Registries
 | Registry | Object | Description |
@@ -671,7 +667,7 @@ public void onPlayerShoot(ProjectileLaunchEvent event) {
 
 ### AuditLog
 
-The following example show very simple cases on how to use these logs, however in some cases where it's possible to gather bulk information, it's recommended to make your own delayed log system to gather information for a certain type of action that a player does. For example in below, you could make a log collector class and wait for 10 seconds every time the player enters a new chunk that belongs to its kingdom and if there were no new logs for 10 seconds, add all the chunks that the player has visited in a single list (or set if you want to remove duplicates) this way you're improving the user experience, performance, storage and RAM.
+The following examples show simple ways to use these logs. However, when information can be collected in bulk, it is better to create a delayed logging system for a specific type of player action. In the example below, you could create a log collector that waits for 10 seconds whenever a player enters a new chunk belonging to their kingdom. If no new logs appear for 10 seconds, it could add all chunks the player visited to a single list, or to a set if you want to remove duplicates. This improves the user experience, performance, storage use, and RAM use.
 
 ```java
 public final class LogLandChange extends AuditLog {
@@ -744,7 +740,7 @@ public void onLandChange(LandChangeEvent event) {
 
 ### Configs
 
-Now there's a high chance server owners might want to use your registered values in their configs. The way these values are used in configs are a little different. They're used in `namespace:value` format where `namespace` is untouched, however `value` is converted into an all lowercase word with underscores replaced with dashes. Also since colons have special meanings in yaml, they have to use one of the string literals.
+Server owners will likely want to use your registered values in their configs. These values use a slightly different format in configs. They are written as `namespace:value`, where `namespace` remains unchanged and `value` is converted to lowercase with underscores replaced by dashes. Because colons have a special meaning in YAML, one of the string literals must be used.
 
 The config entry corresponds to the `Namespace#getConfigOptionName()` method.
 
@@ -1091,7 +1087,7 @@ public void onNexusOpen(KingdomGUIOpenEvent event) {
 
 # Reserved
 
-The location API in Kingdoms is a bit complicated. There are many classes to do the same thing with different mutability and datasets. So instead of listing them all here, there's a general formula that can be followed to get the desired class that you want, or just use `Location` class (not from Bukkit, but Kingdoms) that is accepted anywhere that other location types are accepted.
+The location API in Kingdoms is somewhat complicated. Many classes serve the same purpose but use different mutability and data sets. Instead of listing every class here, you can follow a general formula to find the class you need. You can also use the Kingdoms `Location` class, not the Bukkit class, anywhere that accepts another location type.
 
 This is going to be like writing chemical equations, where we have a carbon element that's usually in the middle and others as prefix and suffix. Our main element here is going to `Vector` or `Location`. You have to go thru this list in order:
 

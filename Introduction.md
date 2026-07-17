@@ -1,4 +1,4 @@
-Here we will learn the basic concepts of the plugin that your players will have to understand.\
+This page explains the basic plugin concepts that your players need to understand.\
 You can also watch a [Spanish tutorial video](https://www.youtube.com/watch?v=FKtmrE6yHh4) on YouTube.
 
 # Kingdom
@@ -25,27 +25,27 @@ Players may get more claims in different ways, these are controlled by [many dif
 * Max claims misc upgrade.
 * Claims given to specific kingdoms with the [/k admin maxLandModifier](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-maxlandmodifier)
 
-In order to capture another kingdom's lands, you have to [invade](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#invasion) them.
+To capture another kingdom's lands, you have to [invade](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#invasion) them.
 
 ### Pacifism & Shields
 Pacifism is a kingdom state (nations can't be pacifists) which forces a friendly relation between all other kingdoms. Meaning it cannot invade other kingdoms, nor can it be invaded. They cannot PvP and [Siege Cannons](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#siege-cannon) will not damage their lands.
 
 Kingdoms can choose to be **pacifist** or an **aggressor** (non-pacifist) when they create a kingdom. They can change this later from their nexus settings menu.\
 Kingdoms cannot go in pacifist mode after a certain amount of time after their last invasion.\
-Whether you're pacifist or not, you can also purchase shields from the nexus settings to stop kingdoms from invading you. New purchased shields will add to your kingdom time shield if any is active. Shields can also be destroyed by [Siege Cannons](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#siege-cannon)\
-Shields costs and duration can be modified from [`guis -> structures -> nexus -> resettings -> shields`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/guis/en/structures/nexus/settings/shields.yml#L9-L10)\
-It's preferred to remove the pacifism (by removing the option for the GUI) and use shields only. This will encourage and motivate player to earn more resource points to keep their kingdom safe. New kingdoms will get a free shield for few days to prepare.
+Whether or not you're pacifist, you can purchase shields from the nexus settings to stop kingdoms from invading you. Newly purchased shields add time to any shield your kingdom already has active. Shields can also be destroyed by [Siege Cannons](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#siege-cannon).\
+Shield costs and durations can be modified in [`guis -> structures -> nexus -> resettings -> shields`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/guis/en/structures/nexus/settings/shields.yml#L9-L10).\
+It's preferable to remove pacifism (by removing the option from the GUI) and use shields only. This will encourage players to earn more resource points to keep their kingdoms safe. New kingdoms will get a free shield for a few days to prepare.
 
 * [Pacifism options](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/invasions.yml#L93-L109)
 * [Shield Options](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/invasions.yml#L111-L119)
 * There are also other options in other sections that are related to pacifism and shields, specially for [Mass Wars](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#mass-wars)
 
 ### Resource Points
-Commonly abbreviated to "RP", resource points are kingdoms main currency. You can use them to buy turrets, structures, shields, ammos and upgrades.
-They can be produced from the **Resource Points Converter** in the kingdom's [Nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus). You can also open this directly using the [/k rp converter](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) command. Unlike the old Kingdoms, if you close the GUI after putting items in the GUI, it'll return the items without converting anything. It works the same way if you use the **Back** button. You have to click **Apply**.\
+Commonly abbreviated to "RP", resource points are a kingdom's main currency. You can use them to buy turrets, structures, shields, ammunition, and upgrades.
+They can be produced with the **Resource Points Converter** in the kingdom's [Nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus). You can also open it directly with the [/k rp converter](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) command. Unlike the old Kingdoms, closing the GUI after placing items inside returns them without converting anything. The **Back** button does the same. You must click **Apply** to convert the items.\
 Some items are blacklisted from converting to avoid mistakes and cheating. They're returned to the player's inventory.
 
-You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, irons and etc ([/k tradable](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tradable) for a list) give a specific amount of resource points **per item**.
+You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, and iron (see [/k tradable](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-tradable) for a list) give a specific amount of resource points **per item**.
 
 Other ways of getting resource points:
 * [/k sell](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-sell): To sell your turret/structures for resource points.
@@ -57,11 +57,11 @@ Other ways of getting resource points:
 * Mining another kingdom's nexus structure.
 * Taking resource points by invading kingdoms. (Configured in [invasions.yml](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/invasions.yml#L64-L69))
 * If you're in a nation, the nation itself might take kingdom resource points as taxes if the [option is set](https://github.com/CryptoMorin/KingdomsX/blob/2332be4c1b5ceda01cead8774eaf41d56d7ce8b8/core/src/main/resources/config.yml#L1269).
-* [Peace Treaties addon](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) allows you to claim resource points and war reparation.
+* The [Peace Treaties addon](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties) allows you to claim resource points and war reparations.
 
-All of these behaviors can be changed in `resource-points.yml` config. You can also make additional items with certain properties (name, lore and etc) to have more worth. You can also give players certain predefined items using [/k give]().
+All of these behaviors can be changed in the `resource-points.yml` config. You can also make items with certain properties, such as a name or lore, worth more. You can give players certain predefined items using [/k give]().
 
-Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/) which can be controlled using [/k bank](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-bank). Read this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#resource-points) for more information.
+In addition to resource points, kingdoms use the money economy system (if available) for kingdom/nation creation, taxes, claiming land, and other actions. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/) and can be controlled using [/k bank](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-bank). Read this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#resource-points) for more information.
 
 However you can exchange between the main currency and resource points using [/k rp withdraw/deposit](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-resourcepoints) commands.
 
@@ -76,19 +76,19 @@ Regeneration boost only works for eating regeneration, not any other regeneratio
 
 
 ### Might
-Kingdom and nation [/k top & /k nation top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) ranks are determined by their might. Might is a math equations which can be found in [`config.yml` -> `top-kingdoms` or `top-nations` -> `might`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/config.yml#L359)
+Kingdom and nation [/k top & /k nation top](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-top) ranks are determined by their might. Might is calculated using an equation found in [`config.yml` -> `top-kingdoms` or `top-nations` -> `might`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/config.yml#L359).
 
 The default equation has resource points and the member count as its main factors. It's recommended to keep this number as a sum (avoid using multiplications if possible) to keep this number as low as possible.\
 When taxes are being collected (during the daily-checks-interval), the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amounts in [`config.yml` -> `top-kingdoms` or `top-nations` -> `rewards`](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/config.yml#L370-L374)
 
 ### Nexus
 A nexus block is a [structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structure) that is the most important thing in your kingdom. These are some kind of "virtual" structures, meaning they don't have an item, they won't drop an item when broken, can be placed as many times as you want using [/k nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus-open) command and they will be removed automatically once a land is unclaimed or invaded.\
-Almost everything in your kingdom can be accessed and modified from your nexus such as ranks, upgrades, turret and structure shops, member list and etc...\
+You can access and modify almost everything in your kingdom from the nexus, including ranks, upgrades, turret and structure shops, and the member list.\
 If another non-ally kingdom mines your nexus, it'll take a certain amount of resource points from your kingdom, so it's important to cover your nexus properly.
 Nexus settings can be changed from `config.yml` -> `nexus`. There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.
 
 ## Relationships
-Relationships are a way for kingdoms/nations to define certain rules for a group of kingdoms/nations. Players can't have these relationships with each, but when we talk about that, we're talking about their kingdoms' relationship:
+Relationships allow kingdoms/nations to define certain rules for a group of kingdoms/nations. Players can't have these relationships with each other. When we refer to relationships between players, we mean the relationship between their kingdoms:
 * **Self:** You won't see this in-game. It's for config and API purposes. It's basically indicating that the target kingdom is yours.
 * **Neutral:** You have no special relationship with this kingdom, or the target land/player doesn't belong to a kingdom.
 * **Nation:** You're in the same nation with this kingdom without an individual relationship (e.g. you didn't `/k ally` them.).
@@ -101,13 +101,13 @@ If you're in the same nation as another kingdom, you can still have an individua
 
 ### Relationship Attributes
 Each relation has certain **attributes** that can change how kingdoms/nations can interact with each other. Kingdoms can also have custom relation attributes. You can manage your kingdom's relation attribute by going to your nexus settings.\
-One important thing to know is that the relationship attributes work as an "agreement" system. Depending on the attribute, both kingdoms need to have it or if one of them doesn't have it, it won't work. For example, if you have `ceasefire` attribute off for allies, but your allies have it on, your allies can still PvP you too as well. This it to prevent unavoidable situations where one side suddenly changes an attribute and the other side will be unable to fight. Or for example, if one of the kingdoms don't have `manage structures` attribute, then none of them can manage structures of each other.
+One important thing to know is that relationship attributes work as an "agreement" system. Depending on the attribute, both kingdoms need to have it enabled. If one of them doesn't, it won't work. For example, if you have the `ceasefire` attribute disabled for allies but your allies have it enabled, your allies can still PvP you. This prevents situations where one side suddenly changes an attribute and the other side is unable to fight. Similarly, if one of the kingdoms doesn't have the `manage structures` attribute, neither kingdom can manage the other's structures.
 
 ### Ranks
-Kingdom rank settings can be changed in `ranks.yml` file. These ranks are customizable by default. Each rank have its own unique **node** and **priority**, but other options such as the **name**, **color**, **symbol**, **material** and **max claims** can be the same. Nations are the same and use the same settings from `ranks.yml`
+Kingdom rank settings can be changed in the `ranks.yml` file. These ranks are customizable by default. Each rank has its own unique **node** and **priority**, but other options such as the **name**, **color**, **symbol**, **material**, and **max claims** can be the same. Nations use the same settings from `ranks.yml`.
 All these options except the material can be accessed as a [placeholder](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders) for both kingdoms and nations.\
 Other than your own kingdom, rank permissions are also used after checking a relation attribute between two kingdoms. If the relation attribute is positive, it'll check the player's permission for some cases. For example, when placing blocks in another kingdom's lands, first it'll check if the kingdom relation allows such a thing between these two specific kingdoms, then if passed, it'll check if the player can place blocks with the rank they have.
-* **Node:** The rank node is used to refer to an unique rank while managing a specific rank in-game or from the code.\
+* **Node:** The rank node is used to refer to a unique rank while managing a specific rank in-game or in code.\
 This name must be unique per kingdom, without spaces or special characters (even though it's possible)
 * **Priority:** The highest rank (called `king` by default) has a priority of **0** and the lowest rank (called `member` by default) has a priority the same as the size of the ranks minus one. Although it's possible to do this from the API, rank priorities cannot be less than 0 or higher than the member rank priority.
 * **Material:** This is only used to show the rank in the GUI.
@@ -115,9 +115,9 @@ This name must be unique per kingdom, without spaces or special characters (even
 ### Private Kingdoms
 
 > [!NOTE]
-> This feature is disabled by default as its still experimental.
+> This feature is disabled by default because it's still experimental.
 
-Private kingdoms (camps) are a way for players to quickly create a kingdom in form of "camping". In reality, camps and normal kingdoms are the same, however camps try to optimize the kingdom settings for personal uses and doesn't expect to create relations or gain members. The name of the kingdom is automatically chosen to be `PR-<playername>` and is shown in the chat. This feature is still experimental and needs work to act as true camps.
+Private kingdoms (camps) allow players to quickly create a kingdom in the form of a "camp." In reality, camps and normal kingdoms are the same. However, camps optimize kingdom settings for personal use and are not expected to create relations or gain members. The kingdom name is automatically set to `PR-<playername>` and is shown in chat. This feature is still experimental and needs more work to function as true camps.
 
 Any player can start a camp by placing down a campfire in an unclaimed land, after that the player will be asked if they want to set up a camp.
 
@@ -153,8 +153,8 @@ Benefits of joining a nation:
 
 ### Nation Zones
 Nation zones are the lands around the capital kingdom's land. The default radius is 1, meaning 3x3 chunks around each land that belongs to the capital kingdom.
-These zones are basically like Powercell structure, but they cannot be invaded, claimed or used for building by another kingdom that is not in the nation same nation as the capital kingdom.
-In order to access these lands, you have the invade all the claimed nation lands around the land (3x3). Nation zones are not shown in the map. If the capital claims a land next to a claimed land from another kingdom that is not in the nation, the claimed land will not be affected by nation zones if it's inside of the 3x3 zone range.
+These zones are similar to the Powercell structure, but they cannot be invaded, claimed, or used for building by a kingdom that is not in the same nation as the capital kingdom.
+To access these lands, you must invade all the claimed nation lands around the land (3x3). Nation zones are not shown on the map. If the capital claims land next to land claimed by another kingdom that is not in the nation, the claimed land will not be affected by nation zones even if it is within the 3x3 zone range.
 
 <br>
 
@@ -162,7 +162,7 @@ In order to access these lands, you have the invade all the claimed nation lands
 Taxes are collected every 24hrs (real life time) by default from kingdom/nation bank. This can be changed in `config.yml` -> `daily-checks-interval` You can [use resource points as kingdoms/nation tax](https://github.com/CryptoMorin/KingdomsX/blob/1ed7ea77cf2f7773f9dcad682ac95261b6a4094e/core/src/main/resources/config.yml#L806), but not for player taxes since players can't own resource points.
 New kingdoms, members and nations and also the kingdom and nation leaders and those who have the `TAX_EXCEMPT` permission for their rank are excluded from paying taxes for the first few days by default. This can be changed in `config.yml` -> `tax` -> `kingdom/nation` -> `age`
 Kingdoms and nations can also set their own tax equation from their nexus settings.\
-You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.
+You can also perform a manual daily check using the [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.
 
 Tax collection order is as follows: `Players` -> `Kingdoms` -> `Nations` -> `Server`. Each component pays taxes to its "higher ups" until the money is paid to the server (the money paid to the server essentially vanishes.)
 This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree.

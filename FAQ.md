@@ -57,15 +57,15 @@ ___
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki#premium) section.
 
 # Support for 1.8 and lower versions
-Please **DO NOT** ask me to support 1.8 ever. This version is extremely outdated, it's [click here](https://cryptomorin.github.io/Minecraft-1.8-Counter/) old.\
-Almost 40% of the plugin features will stop working on this version and it's incredibly hard to maintain.\
+Please **DO NOT** ask me to support 1.8. This version is extremely outdated. It is [click here](https://cryptomorin.github.io/Minecraft-1.8-Counter/) old.\
+Almost 40% of the plugin's features stop working on this version, and it is incredibly hard to maintain.\
 The only reason 1.9 and versions above are supported is because they're just easier to maintain. I always recommend using the latest Spigot version. The plugin doesn't guarantee that the old versions will always be supported.
 
 If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\op
-Another excuse I usually get is that, "1.8 is more stable". 1.12 is better than 1.8-1.11 in both performance and stability aspects. The only reason it uses a little more resource is because of the newly added features which is completely normal. This little increase in resource usage is extremely insignificant compared to versions above 1.12
+Another excuse I often hear is that "1.8 is more stable." Version 1.12 is better than versions 1.8-1.11 in both performance and stability. It only uses slightly more resources because of its new features, which is completely normal. This increase is extremely small compared with versions after 1.12.
 
 # Supported server versions by the plugin
-The plugin is compatible with Minecraft 1.9+ versions, up to the latest version that is mentioned on the Spigot page, but only for the latest server version of that minor update.
+The plugin is compatible with Minecraft versions from 1.9 up to the latest version listed on the Spigot page. However, it only supports the latest server version of each minor update.
 
 The latest Kingdoms version (v1.17.27+) supports the following Minecraft versions:
 | Minecraft Release | Supported Server Version(s) |
@@ -97,26 +97,20 @@ The latest Kingdoms version (v1.17.27+) supports the following Minecraft version
 
 The plugin is partly open sourced already. No, I will not give you the source code even if you offer me a million dollars, the answer is going to be no. For literally any other reasons, or offers the answer will be [**no**](https://dictionary.cambridge.org/us/dictionary/english/no). If you have any suggestions or would like to report a bug, you can do what everyone else does and report it.
 
-Now that's out of the way, I'm planning to make the plugin open source, but there is no ETA. For more information, you can also check [this post in the Discord](https://discord.com/channels/429132410748141579/706756061264085033/1092904296422588496). I cannot disclose any information about why I don't want to publish the full source code right now. It's no big deal secret, but I just don't want to argue with people about my reasoning on this specific subject that I've argued a lot about before.
+Now that is out of the way, I plan to make the plugin open source, but there is no ETA. For more information, check [this post on Discord](https://discord.com/channels/429132410748141579/706756061264085033/1092904296422588496). I cannot disclose why I do not want to publish the full source code right now. It is not a major secret. I simply do not want to argue about reasoning that I have already discussed many times.
 
 And lastly I'm sorry that this specific section of the FAQ sounds harsh. I just wanted to make it clear and concise. If you were linked to this FAQ entry, please don't take it personally. A lot of people asked for the source code before, and that's totally fine, my answer was no, but if you want to argue with me about it, that's what makes me mad >:c
 
 > [!IMPORTANT]
-> If you're a developer who really wants to help with the project or by any means get this project open sourced faster,
-> you first have to help me with several subprojects related to kingdoms first. The ultimate plan for Kingdoms is to
-> make it compatible with all Minecraft platforms. Including Spigot, Paper, Purpur, Folia, Forge, Neoforge and fabric.
-> So if you're someone who is knowledgeable in multiplatform projects, first you need to help me with the main library
-> this project depends on, being [XSeries](https://github.com/CryptoMorin/XSeries/) which is fully open source.
-> Once you can actually prove that you're able to make XSeries (only the XModule classes) compatible with all these
-> platforms, I'll start working with you and give you a few more other projects related to Forge, neoforge and fabric
-> support which is directly for Kingdoms. Once you managed to complete those as well, I'll eventually make the code
-> fully open source.
+> If you're a developer who really wants to help with the project or by any means get this project open sourced faster, you first have to help me with several subprojects related to kingdoms first. The ultimate plan for Kingdoms is to make it compatible with all Minecraft platforms. Including Spigot, Paper, Purpur, Folia, Forge, Neoforge and fabric.
+> So if you're someone who is knowledgeable in multiplatform projects, first you need to help me with the main library this project depends on, being [XSeries](https://github.com/CryptoMorin/XSeries/) which is fully open source.
+> Once you can actually prove that you're able to make XSeries (only the XModule classes) compatible with all these platforms, I'll start working with you and give you a few more other projects related to Forge, neoforge and fabric support which is directly for Kingdoms. Once you managed to complete those as well, I'll eventually make the code fully open source.
 >
 > This is obviously a very big request, but it's a fair request with logical results.
 
 # How do I change the language?
 
-Kingdoms supports a variety of translations that are entirely made by the community and can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages). However, the plugin doesn't come with any of those languages pre-installed (except English which is the default), meaning that you have to manually install them. To do so, simply use the [`/k admin languagepacks`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks) command and download your language pack.
+Kingdoms supports a variety of community translations, which can be viewed [here](https://github.com/CryptoMorin/KingdomsX/tree/master/resources/languages). However, the plugin does not include any of these languages except English, which is the default. You must install other languages manually with the [`/k admin languagepacks`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-languagepacks) command.
 Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section for more information regarding languages.
 
 Since the plugin is international by default, if it detects a player's client language that's also installed on the server, it will automatically show messages in that language. Otherwise, it will fall back to the language specified under the [`lang`](https://github.com/CryptoMorin/KingdomsX/blob/8254cb37d5e05a231f4e931a04cd8d1d7a2d4384/core/src/main/resources/config.yml#L108-L124) option in `config.yml`. Players can also manually set their language (out of the installed ones) with the [`/k language`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-language) command.
@@ -125,8 +119,8 @@ Since the plugin is international by default, if it detects a player's client la
 > Refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#forcing-the-same-language-for-all-users) FAQ section if you would also like to force the same language for all users.
 
 # Why players can't pickup turret and structure items?
-They're probably in creative mode. Players cannot do that because they'll be able to duplicate the item in creative and use it everywhere.
-If you like an admin to bypass this, give them `kingdoms.creative.pickup` permission.
+They're probably in creative mode. Players cannot pick up these items because they could duplicate them in creative mode and use them everywhere.
+To let an admin bypass this restriction, give them the `kingdoms.creative.pickup` permission.
 
 # Why aren't my turrets shooting?
 
@@ -145,7 +139,7 @@ Make sure:
 * If they all look fine, do `/k admin debug toggle` to enable debug mode. Then look at the turret that isn't working with your mouse and do `/k admin debug turret`. You'll now begin to see messages which you can send to the developers to diagnose the issue.
 
 # Regulator structures don't refill turret ammo automatically
-In order for a turret to be refilled, there are a few conditions:
+For a turret to be refilled, it must meet a few conditions:
 * If turrets reached **0 ammo**.
 * Turrets must be in the **same land** as the regulator structure.
 * The kingdom can afford the full price (resource points) for the max ammo.
@@ -156,7 +150,7 @@ Check if they have enough fuel.
 # Ranged Global Channel
 
 If you want `/k c g` global channel to be `/k c r` by default, you can easily do that by copying ranged channel configuration into the global one.\
-The ranged channel uses a special [recipient condition](https://github.com/CryptoMorin/KingdomsX/blob/791223ea68e73b994052013ee8dffc2adf4a3279/core/src/main/resources/chat.yml#L83). Global channel doesn't have any condition, anyone can see (be a recipient of) this channel. You can simply copy this condition to the [global config](https://github.com/CryptoMorin/KingdomsX/blob/791223ea68e73b994052013ee8dffc2adf4a3279/core/src/main/resources/chat.yml#L18-L34), so it'd look something like:
+The ranged channel uses a special [recipient condition](https://github.com/CryptoMorin/KingdomsX/blob/791223ea68e73b994052013ee8dffc2adf4a3279/core/src/main/resources/chat.yml#L83). The global channel has no condition, so anyone can see it. Copy this condition to the [global config](https://github.com/CryptoMorin/KingdomsX/blob/791223ea68e73b994052013ee8dffc2adf4a3279/core/src/main/resources/chat.yml#L18-L34) to make it look like this:
 
 ```yml
   global: # this is the channel's ID
@@ -174,7 +168,7 @@ Finally you should `/k reload` to apply the changes.
 
 # Essentials/CMI Nickname in chat
 
-In order to make Essentials or CMI custom nicknames work for kingdoms chat you'd have to:
+To make custom Essentials or CMI nicknames work in kingdoms chat:
 - Make sure you have [Vault](https://www.spigotmc.org/resources/vault.34315/) plugin installed.
 - In Essentials' config.yml make sure that both `change-displayname` and `add-prefix-suffix` options are enabled. Restart the server or do `/ess reload`
 - Replace all `%displayname%` with `%pure-displayname%` in Kingdoms' [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/chat.yml)
@@ -183,7 +177,7 @@ In order to make Essentials or CMI custom nicknames work for kingdoms chat you'd
 > If for some reasons this doesn't work correctly, you can try to replace all `%displayname%` placeholders with `%vault_prefix%%essentials_nickname%`
 
 # Duplicated Chat
-This either means that you have another chat plugin installed, you're getting an error in your console, or you misconfigured something in your `chat.yml` config. Kingdoms already comes with a very advanced chat system. You have to decide whether you want continue using Kingdoms chat system or use another plugin.
+This means that another chat plugin is installed, an error is appearing in your console, or something is misconfigured in `chat.yml`. Kingdoms already includes an advanced chat system. You must decide whether to continue using the Kingdoms chat system or use another plugin.
 
 If you want to continue using Kingdoms chat system, simply delete your other chat plugin, e.g. **EssentialsChat**, **HeroChat**, etc. If you're using **CMI** you have to disable the chat functionality from their config:
 * In CMI's config.yml search for `ModifyChatFormat` option and set it to `false`.
@@ -365,8 +359,7 @@ You can see this example in the [default config](https://github.com/CryptoMorin/
 # How do I set SafeZone/WarZone?
 
 > [!TIP]
-> If you're already using WorldGuard and you just want to know how to disallow claiming in regions,
-> refer to [How to disable claiming in WorldGuard regions?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-claiming-in-worldguard-regions) FAQ section instead.
+> If you're already using WorldGuard and you just want to know how to disallow claiming in regions, refer to [How to disable claiming in WorldGuard regions?](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#how-to-disable-claiming-in-worldguard-regions) FAQ section instead.
 
 SafeZones and WarZones are an old Factions concept that provide basic protection for regions around the map.
 
@@ -412,9 +405,7 @@ The plugin doesn't support any other protection plugins currently.
 
 > [!CAUTION]
 > EngineHub addon will also add [WorldEdit schematics support](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon#worldedit-schematic-building-support) automatically once it's installed.
-> This will make your buildings prettier, however if you do not wish to have this feature enabled,
-> you must make sure to disable it before the plugin is downloaded since the setup is run automatically,
-> otherwise removing the addon or disabling this feature later after a building is placed will cause data corruptions.\
+> This will make your buildings prettier, however if you do not wish to have this feature enabled, you must make sure to disable it before the plugin is downloaded since the setup is run automatically, otherwise removing the addon or disabling this feature later after a building is placed will cause data corruptions.\
 > To prevent this, make sure to set this option in your `plugins/Kingdoms/globals.yml`:
 >
 > ```yml
@@ -551,7 +542,7 @@ If you wish to use a different format for different turrets/structures, you simp
 
 # I removed some Turrets/Structures using WorldEdit but the hologram stayed?
 
-Removing any Kingdoms structures or turrets using WorldEdit is not recommended as it doesn't actually remove their data - even though they get physically removed from the map. Kingdoms, however, has an automatic system on server startup that fixes such data inconsistencies, but what it can't fix is the leftover holograms.
+Removing Kingdoms structures or turrets with WorldEdit is not recommended because it does not remove their data, even though it physically removes them from the map. Kingdoms has an automatic system that fixes these data inconsistencies during server startup, but it cannot remove the leftover holograms.
 
 You need to remove those manually by standing near a hologram and using the command `/k admin hologram <radius>`, for example: `/k admin hologram 5`. This will remove any holograms in a 5-block radius from your location.
 
@@ -699,7 +690,7 @@ There is no single option to disable ["champions"](https://github.com/CryptoMori
 
 # What are conditional variables?
 
-Conditional variables are used to display certain outputs based on whether certain conditions are met. You can find and define them in [`config.yml` -> `variables`](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L464-L479). By default, they're used to color the player's chat messages based on their permissions in [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/chat.yml#L16-L82) and also to define the kingdom/nation prefixes in chat. If a player is a member of some kingdom, they'll have a prefix in chat - otherwise, there's no prefix to display so it will be "hidden". 
+Conditional variables display different outputs depending on whether certain conditions are met. You can find and define them in [`config.yml` -> `variables`](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L464-L479). By default, they color player chat messages according to permissions in [chat.yml](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/chat.yml#L16-L82) and define kingdom/nation prefixes in chat. A player who belongs to a kingdom has a chat prefix. Otherwise, there is no prefix to display, so it remains "hidden."
 
 You can also define your own conditional variables in the config.yml. As an example, we're going to modify the default `groupColor` variable to include more permission levels:
 ```yaml
@@ -804,10 +795,7 @@ So if we wanted to recreate `/k top` for the top 5 kingdoms, we would use:
 * `&85. &2%kingdoms_kingdom_top:at pos=5, type=default, of=kingdom_name% &8- &6%kingdoms_kingdom_top:value pos=5, type=default%`
 
 > [!TIP]
-> You might see weird numbers for resource points top placeholder like `4325.450241236` you might want to eliminate the
-> long decimal part (`450241236`) or shorten it and just keep the number. You can use [the `fancy@` placeholder modifier](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#placeholder-modifiers) which is tricky for
-> these long functional placeholders. For example, to get the top resource point value of the first kingdom, you can use
-> `%kingdoms_fancy@kingdom_top:value pos=1, type=resource-points%`
+> You might see weird numbers for resource points top placeholder like `4325.450241236` you might want to eliminate the long decimal part (`450241236`) or shorten it and just keep the number. You can use [the `fancy@` placeholder modifier](https://github.com/CryptoMorin/KingdomsX/wiki/Placeholders#placeholder-modifiers) which is tricky for these long functional placeholders. For example, to get the top resource point value of the first kingdom, you can use `%kingdoms_fancy@kingdom_top:value pos=1, type=resource-points%`
 
 # How to enable ender pearls
 

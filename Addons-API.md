@@ -1,15 +1,15 @@
-[Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) are no different than normal plugins, however sometimes these isolated software are purely designed for kingdoms plugin. If you made a compatbility addon for kingdoms, you can ask me to add it too!
+[Addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) are no different from normal plugins. However, some of these isolated software components are designed specifically for the Kingdoms plugin. If you make a compatibility addon for Kingdoms, you can ask me to add it too!
 
-This page only contains information about API that is mostly not found in a normal plugin, so a lot of other information is on the [main API page](https://github.com/CryptoMorin/KingdomsX/wiki/API) instead.
+This page only covers API features that are generally not found in a normal plugin. Most other information is on the [main API page](https://github.com/CryptoMorin/KingdomsX/wiki/API).
 
 # Basics
 
-First, you'd need to implement the `Addon` class from kingdoms. This is usually done in the same class that `JavaPlugin` is extended.\
-Before going deeper in the features, there are already many open source addons like [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java) and [Outposts](https://github.com/CryptoMorin/KingdomsX/blob/master/outposts/src/main/java/org/kingdoms/outposts/OutpostAddon.java) that you can take a look at.
+First, you need to implement the Kingdoms `Addon` class. This is usually done in the same class that extends `JavaPlugin`.\
+Before going deeper into the features, you can look at the many existing open-source addons, such as [Peace Treaties](https://github.com/CryptoMorin/KingdomsX/blob/master/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java) and [Outposts](https://github.com/CryptoMorin/KingdomsX/blob/master/outposts/src/main/java/org/kingdoms/outposts/OutpostAddon.java).
 
-First of all, you need to be registering all your Namespace'd values [onLoad](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L42-L61) because you cannot register them later.
+You need to register all namespaced values during [onLoad](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L42-L61) because you cannot register them later.
 
-Another important thing is to look if the plugin was [correctly enabled](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L65-L69)
+It is also important to check whether the plugin was [enabled correctly](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L65-L69).
 
 Here's an overview of things and where they should go:
 ```java
@@ -93,8 +93,7 @@ public class MyAddonCustomCommand extends KingdomsCommand {
 ```
 
 > [!IMPORTANT]
-> Don't forget to register your custom command when both enabling your addon and reloading it. Just creating
-> an instance of the class is enough to register it.
+> Don't forget to register your custom command when both enabling your addon and reloading it. Just creating an instance of the class is enough to register it.
 > ```java
 > @Override
 > public void onEnable() {
@@ -113,9 +112,8 @@ public class MyAddonCustomCommand extends KingdomsCommand {
 Now let's see how we can register `/k custom create`
 
 > [!NOTE]
-> The execute and tab completion methods are hidden here to but they must be implemented.
-> However, for parent commands like `/k custom` you don't need to implement these methods
-> as the plugin will automatically generate help pages and tab completion for sub-commands automatically.
+> The execute and tab completion methods are hidden here, but they must be implemented.
+> However, for parent commands like `/k custom` you don't need to implement these methods as the plugin will automatically generate help pages and tab completion for sub-commands automatically.
 > But you still need to provide implementation sub-commands that are not grouping commands such as `/k custom create`
 
 ```java
@@ -133,7 +131,7 @@ public class MyAddonCustomParentCommand extends KingdomsParentCommand {
 }
 ```
 
-Now all you need to do is to `new MyAddonCustomParentCommand()` and it'll automatically register sub-commands.
+Now you only need to call `new MyAddonCustomParentCommand()`, and it will automatically register sub-commands.
 
 ### Languages
 
@@ -188,7 +186,7 @@ Now you can use them like `CustomAddonLang.CUSTOMADDON_BLAH_BLAH.sendMessage(pla
 
 The first parameter represents the English default value which is used if a translation (even the en.yml English file) doesn't have a value for this language entry.\
 The numbers at the end are grouping values for defining the path of these messages inside the language files (e.g. en.yml)\
-The numbers are refer to the position of the **nth** underscore `_` in the enum's name. 
+The numbers refer to the position of the **nth** underscore `_` in the enum's name.
 
 * If the position of an underscore is specified at the end, the next word is considered as a nested YAML entry.
 * If the position of an underscore is not specified at all, the next word is concatenated to the previous word separated by a hyphen `-`.
@@ -221,7 +219,7 @@ command:
 
 # Disabling
 
-A **very very important** thing to remember is that you need to call **signalDisable()** on your [onDisable()](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L95-L99) if you've registered namespace'd values in the plugin. If you don't do this the plugin can't correctly save data.
+A **very important** thing to remember is that you need to call **signalDisable()** in [onDisable()](https://github.com/CryptoMorin/KingdomsX/blob/5953c9719f8f920369b48e791aee04d82ed66d5a/peace-treaties/src/main/java/org/kingdoms/peacetreaties/PeaceTreatiesAddon.java#L95-L99) if you've registered namespaced values in the plugin. If you don't do this, the plugin cannot save data correctly.
 
 # Placeholders
 
@@ -229,7 +227,7 @@ If you want to register new placeholders to the plugin, you can do so like [this
 
 # Kingdom Entities
 
-A `KingdomEntity` is any entity that is spawned and managed by KingdomX plugin related mechanisms (KingdomsX plugin + addons + other plugins using Kingdoms API) which allows a set of predefined rules to be applied to a certain `Entity` that is forced by `KingdomEntityManager` class:
+A `KingdomEntity` is any entity spawned and managed by KingdomsX related mechanisms, including the KingdomsX plugin, addons, and other plugins using the Kingdoms API. This allows the `KingdomEntityManager` class to enforce a predefined set of rules for an `Entity`:
 
 - All kingdom entities have a certain target that will not change by the standard Minecraft behavior. It will only change when manually instructed to.
 - Keeps track of the amount of damage made by other entities.

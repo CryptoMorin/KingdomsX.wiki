@@ -28,8 +28,7 @@ In Kingdoms plugin specifically, the context of the placeholder can be changed b
 > ```
 
 > [!NOTE]
-> In older versions of KingdomsX (pre-1.17) this format was `%pointer_placeholder%`, and you'll be seeing
-> a lot of `%other_placeholder%` in outdated language packs.
+> In older versions of KingdomsX (pre-1.17) this format was `%pointer_placeholder%`, and you'll be seeing a lot of `%other_placeholder%` in outdated language packs.
 
 ## Technical Information
 
@@ -53,7 +52,7 @@ Placeholders are defined by plugins, their behavior is also defined by plugins.
 
 **What is PlaceholderAPI?**\
 [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) is a Minecraft plugin that allows people to register and use placeholders.\
-One of the main benefits of this plugin is that it allows you to use placeholders from other plugins in other plugins. This is where the `identifier` part is important, to avoid placeholder conflicts since there are just so many plugins out there with their own placeholders.
+One of its main benefits is the ability to use placeholders from one plugin in another plugin. The `identifier` part is important because it prevents conflicts between the many plugins that define their own placeholders.
 
 Here's a list of [placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) that you can use.
 
@@ -91,12 +90,10 @@ Placeholder modifiers are a single word used before the placeholder id.\
 Multiple modifiers are rarely used. Only single ones, for example `%fancy@kingdoms_kingdom_resource_points%`
 
 > [!NOTE]
-> Older kingdom versions used `%kingdoms_<modifier>_<placeholder>%` format which is no longer supported
-> but you might see it in some outdated language packs (pre-1.17 Kingdoms).
+> Older kingdom versions used `%kingdoms_<modifier>_<placeholder>%` format which is no longer supported but you might see it in some outdated language packs (pre-1.17 Kingdoms).
 
 > [!NOTE]
-> Due to how **PlaceholderAPI** works, you need to use a different format when working with
-> placeholder modifiers in other plugins. `%kingdoms_<modifier>@<placeholder>%`
+> Due to how **PlaceholderAPI** works, you need to use a different format when working with placeholder modifiers in other plugins. `%kingdoms_<modifier>@<placeholder>%`
 > E.g. `%kingdoms_fancy@kingdom_resource_points%`
 
 #### Short Modifier
@@ -137,7 +134,7 @@ formats:
     default: ''
 ```
 
-In order to use these you write `%brackets@kingdoms_kingdom_name%`, the same format used for any other modifier.
+To use these modifiers, write `%brackets@kingdoms_kingdom_name%`, following the same format as any other modifier.
 In above `%` is a shorthand for the current placeholder.
 
 #### Examples:
@@ -171,9 +168,9 @@ If you don't have a kingdom, all the text (string) placeholder will output an em
 ___
 ## Macros
 
-Macros are basically just custom defined placeholders that work only in Kingdoms plugin. They're defined by [variables](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L256) option in config.yml (for historical reasons) and can be used with `{$<name>}` format, where `<name>` is the name of the macro which is case-insensitive. 
+Macros are custom placeholders that work only in the Kingdoms plugin. For historical reasons, they are defined by the [variables](https://github.com/CryptoMorin/KingdomsX/blob/97116c9793d268d5c90e3fd7abcdbd268c0484ca/src/main/resources/config.yml#L256) option in config.yml. They use the `{$<name>}` format, where `<name>` is the case-insensitive macro name.
 
-These messages are also translated like normal messages, you can use colors and placeholders in them. This is mostly useful to stop repeating the same thing over and over again and allows you to change its text for multiple places faster by just changing a single option which helps by allowing you to easily follow primary/secondary [color theory](https://elementor.com/blog/color-theory-web-design/) for your messages.
+These messages are translated like normal messages, and you can use colors and placeholders in them. This helps you avoid repeating the same text and lets you update it in multiple places by changing one option. It also makes it easier to follow primary and secondary [color theory](https://elementor.com/blog/color-theory-web-design/) in your messages.
 
 Another set of macros can be defined per language. Which is under their `variables` section. Unlike the config.yml macros, these macros do not support conditional options, however both of these macro types can have other macros defined in them. So if you want a conditional macro for each language, define the condition in your config.yml then define the translatable message as separate macros in each language file and use the macro name in the the config.yml macro.
 
@@ -198,9 +195,7 @@ variables:
 
 > [!NOTE]
 > You should give macros defined in config.yml and language files different names as they will override each other.
-> You could define a language-level macro in `config.yml` as a default value and replace it in just a few languages
-> if you want, but if it's something that must be defined as a language-level macro, it means it's translatable and
-> should be replaced in all languages.
+> You could define a language-level macro in `config.yml` as a default value and replace it in just a few languages if you want, but if it's something that must be defined as a language-level macro, it means it's translatable and should be replaced in all languages.
 
 ### Language Entry Macros
 
@@ -219,10 +214,9 @@ buildings:
 ```
 
 > [!TIP]
-> In this example in particular, you see there are other weird symbols used around that line such as `&progress1` those are called [YAML anchors](https://support.atlassian.com/bitbucket-cloud/docs/yaml-anchors/)
-> which are another useful tool similar to macros, but they work in all .yml config files. 
+> In this example in particular, you see there are other weird symbols used around that line such as `&progress1` those are called [YAML anchors](https://support.atlassian.com/bitbucket-cloud/docs/yaml-anchors/) which are another useful tool similar to macros, but they work in all .yml config files.
 
-Why do we define these variables as macros if we could simply just copy paste the text right there to be accessible? Because by using language-level macros, you're allowing the hologram text to be translatable. Since kingdoms spawns individual holograms for each player separately, it allows them to see translated holograms different from other players.
+Why define these variables as macros instead of copying and pasting the text directly? Language-level macros make hologram text translatable. Because Kingdoms spawns a separate hologram for each player, different players can see the hologram in different languages.
 
 ___
 ## Color Back Reference
@@ -271,7 +265,7 @@ This format might look very weird at first, but it's really easy to understand, 
 So the general format for placeholder functions is: `%kingdoms_<placeholder>:<function> [parameters]%`\
 Where parameters are zero or more `<parameter name>=<parameter value>` separated by commas.
 
-Additionally instead of explicitly writing the parameter name, you can separate their values in the position they appear without commas. You can also omit the function name only if the placeholder has one function.\
+Instead of writing each parameter name, you can list the values in parameter order without commas. You can omit the function name only if the placeholder has one function.\
 **Format:** `%kingdoms_<placeholder> <parameters>%`
 **<parameter>** = zero or more `<parameter value>` separated by commas.
 E.g. `%kingdoms_structures powercell%` - `%kingdoms_top 1 max_members%`
@@ -424,7 +418,7 @@ You can also use these placeholders for `%kingdoms_lands:info name=<placeholder>
 
 ___
 ### Server-wide Placeholders
-These placeholders can be used with no context. They don't require a player, kingdom, nation and etc.
+These placeholders can be used without context. They do not require a player, kingdom, nation, or another object.
 
 |                                      Placeholder                                      | Description |
 |------|---|

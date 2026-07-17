@@ -37,8 +37,7 @@ hello-world:
 ```
 
 > [!NOTE]
-> Usually a good way to know how many levels a certain option has, is to look at the spaces before the option. Kingdoms uses two spaces 
-> for each level of config options, (but not all configs are like this in general, but 2 is a pretty standard number.)\
+> Usually a good way to know how many levels a certain option has, is to look at the spaces before the option. Kingdoms uses two spaces for each level of config options, (but not all configs are like this in general, but 2 is a pretty standard number.)\
 > So if we look at our previous example:
 > ```yml
 > one:
@@ -179,7 +178,7 @@ list2:
 
 ### Extra Exclusive Features
 
-Kingdoms configs aren't 100% YAML compliant. Features such as explicit tags, directives, explicit document start and ends, and a few others. 99% of the time, people don't even bother which these features when dealing with configuration files, so there's no issue.
+Kingdoms configs aren't 100% YAML compliant. They do not support features such as explicit tags, directives, explicit document starts and ends, and a few others. Most people do not use these features in configuration files, so this is not usually an issue.
 
 Kingdoms adds support for **sequence merging**. We discussed **mapping merging** above, however the standard YAML doesn't allow you to do the following while Kingdoms does:
 ```yml
@@ -203,7 +202,7 @@ As for practical use cases, this would be useful for adding multiple lines to lo
 
 # YAML Functions
 
-Kingdoms also adds a special syntax called **alias functions**. It's a more advanced form of aliases which allows you to build your own options.\
+Kingdoms also adds a special syntax called **alias functions**. This is a more advanced form of aliases that allows you to build your own options.\
 A great practical example can be found in the default [misc-upgrades GUI](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/guis/en/structures/nexus/misc-upgrades.yml#L5-L39). Again to be clear the name `[fn-misc]` isn't important at all, but this format is chosen to avoid conflict. However the name `fn-misc` is important since all yaml functions should start with `fn-` prefix. This option takes 3 arguments of any type which can later be used inside the returned value. It's kinda similar to how [Haskell](https://www.haskell.org/) works. The only important note here is that list parameters can be used inside of lists here without needing to do the `- <: *argument` thing. They automatically expand the list (Note that this only works with list-like lores, not when using the `|` format lores).
 
 You can see how the function is [called](https://github.com/CryptoMorin/KingdomsX/blob/163b20244ed10bb14a509821ec6bbcebaaaa873d/core/src/main/resources/guis/en/structures/nexus/misc-upgrades.yml#L44-L47) here. Just like section merging but with a normal yaml list after it.
@@ -222,14 +221,14 @@ option:
     Is everything alright?
 ```
 
-As you can see, this style of calling functions is cleaner when there are two many arguments as it supports named parameters and lets you use all YAML
+As you can see, this style of calling functions is cleaner when there are too many arguments, as it supports named parameters and lets you use all YAML
 features for each parameter in a compliant way such as using string literals.\
 The plugin is mostly distancing itself from the first format and starting to use the second format more often, because the most important thing about them is being YAML compliant which helps with external services like [Crowdin](https://crowdin.com/project/kingdomsx).
 
 # YAML Modules
 
-Kingdoms adds a new system to config files called modules. This basically allows you to link two `.yml` files together
-which in turn allows you to use [YAML anchors and aliases](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#variables) from different config files. It also allows you to "extend"
+Kingdoms adds a system called modules to config files. Modules allow you to link two `.yml` files together,
+which lets you use [YAML anchors and aliases](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#variables) from different config files. They also allow you to "extend"
 other `.yml` files by copying all or some of their options.
 
 Here's a basic relationship between a parent that child module:
@@ -299,10 +298,7 @@ The `(parameters)` is a list of values that the parent module accepts from child
 The parameter name can be literally anything and it will get replaced in all of the options in the child module.
 
 > [!NOTE]
-> It's recommended to surround your parameter names with special characters like `<parameter>` or `@parameter@`
-> because if you simply use the word itself (e.g. `material` and `amount`) then even the English words that are
-> not meant to be replaced as arguments will also get replaced, however you can use any text you want for the
-> parameter name.
+> It's recommended to surround your parameter names with special characters like `<parameter>` or `@parameter@` because if you simply use the word itself (e.g. `material` and `amount`) then even the English words that are not meant to be replaced as arguments will also get replaced, however you can use any text you want for the parameter name.
 >
 > ```yml
 > (module):

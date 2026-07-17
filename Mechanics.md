@@ -3,11 +3,11 @@ These are the special Kingdom mechanics other than the simple claiming stuff.
 # Invasion
 Invading a kingdom is the only way to capture a land that belongs to another kingdom which can be initiated by executing [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) while standing on the [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that you would like to invade.
 
-The main point of invading a kingdom is to loot chests and occupy their buildings. The main component of invasions is your [champion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#champion) which is the main defender of your kingdom. Defeat this champion to occupy the land. There are also extra bonuses for invading the nexus chunk, such as extra **resource points** and **money** rewards that are stolen from the kingdom.
+The main purpose of invading a kingdom is to loot its chests and occupy its buildings. The central part of an invasion is your [champion](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#champion), which is your kingdom's main defender. Defeat this champion to occupy the land. Invading the nexus chunk also provides extra bonuses, such as **resource points** and **money** stolen from the kingdom.
 
 Alternatively you can use **/k ransack** to invade a land to steal a certain amount of their resource points and money without occupying the land which works on all lands other than the nexus.
 
-The attacker/invader (player who used `/k invade`) is the main opposing foe of the champion. If this person dies, the attackers will lose. There are [many other ways invasions can end](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#ways-to-end-invasion) as well.
+The attacker/invader, meaning the player who used `/k invade`, is the champion's main opponent. If this player dies, the attackers lose. There are also [many other ways invasions can end](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#ways-to-end-invasion).
 
 > [!TIP]
 > If you felt overwhelmed during an invasion you can **/k surrender** to stop fighting with a penalty.
@@ -15,7 +15,7 @@ The attacker/invader (player who used `/k invade`) is the main opposing foe of t
 > [!TIP]
 > All defenders of the kingdom can use **/k teleport** to teleport to the invader in order to fight back and help the champion prevail.
 
-There are many many factors that can prevent you from invading a land. This includes:
+Many factors can prevent you from invading land. These include:
 * [Newbie kingdom protection](https://github.com/CryptoMorin/KingdomsX/blob/37401048e8b102e34044bb98731f7201d8ce01d5/core/src/main/resources/config.yml#L946)
 * [Shields & Pacifism](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#pacifism--shields)
 * **Strength Comparison:** This mostly depend on how many members, lands, structures and turrets you have. If you're significantly stronger, you'll not be able to invade weaker kingdoms, but weaker kingdoms can invade stronger kingdoms.
@@ -31,20 +31,19 @@ There are many many factors that can prevent you from invading a land. This incl
 
 
 > [!TIP]
-> If you use a plugin like [Minepacks](https://www.spigotmc.org/resources/19286/) with unlimited storage,
-> it'll destroy the whole purpose of the invasion mechanics. So make sure to limit these functionalities.
+> If you use a plugin like [Minepacks](https://www.spigotmc.org/resources/19286/) with unlimited storage, it'll destroy the whole purpose of the invasion mechanics. So make sure to limit these functionalities.
 
-There are various settings that controls different aspects of invasions in `invasions.yml` config.
+Various settings in the `invasions.yml` config control different aspects of invasions.
 
 ## Preparing
 
-Preparing yourself against invaders is easy if you're familiar with turrets and structures. They play a huge role on protecting your kingdom. A base is another factor, but actually a cliche problem as well. Most people build obsidian walls from 0 to 255th block for a single chunk. The only way to invade these lands are to build a flying machine using redstone around 250th block to invade the land.
+Preparing for invaders is easy if you're familiar with turrets and structures. They play a major role in protecting your kingdom. Your base is another factor, but it also presents a common, clichéd problem. Many people build obsidian walls from block 0 to the 255th block around a single chunk. The only way to invade these lands is to build a redstone flying machine near the 250th block.
 
-Your nexus chunk, is the most important thing in your kingdom, and it has to have the most security around it. People can mine the nexus to get resource points for every time they break the block.\
+Your nexus chunk is the most important part of your kingdom, so it needs the strongest security. Players can gain resource points each time they mine the nexus block.\
 Powercell structures are specially made for invasions. They're extremely useful when used around the nexus land.
 
 ## Champion
-The champion is your kingdom main guardian. By default it's a zombie that can be upgraded in the nexus. This mob will spawn when someone tries to invade you. People getting 13 blocks close to the champion, will have the champion's health and time limit bossbars displayed for them.\
+The champion is your kingdom's main guardian. By default, it is a zombie that can be upgraded in the nexus. This mob spawns when someone tries to invade you. Players who come within 13 blocks of the champion see bossbars for its health and time limit.\
 You can successfully capture a land after you kill the champion. Note that multiple people can invade a single land, so whoever kills the champion faster will get the land. Champions cannot teleport through any portals. Champions will only target the invader and will not change their target under any circumstances.
 
 Champions are immune to some natural occurrences such as transforming to another mob (zombie to [Drowned](https://minecraft.gamepedia.com/Drowned#Conversion)) or burning under the sun.
@@ -76,7 +75,7 @@ ___
 <br>
 
 # Guards & Soldiers
-Kingdom guards are the mobs spawned when a player enters a kingdom's land (without `CEASEFIRE` attribute) these mobs are stronger if the land is a nexus land.\
+Kingdom guards are mobs that spawn when a player enters a kingdom's land without the `CEASEFIRE` attribute. These mobs are stronger if the land is a nexus land.\
 Soldiers are mobs spawned from soldier turrets when the player is within their range.
 
 All these mob types will spawn right next to the player and will only target that specific player. They will not change their target under any circumstances.\
@@ -86,10 +85,10 @@ These mobs will disappear under specific conditions:
 * Their target teleported without using [Ender Pearls](https://minecraft.gamepedia.com/Ender_Pearl) and [Chorus Fruit](https://minecraft.gamepedia.com/Chorus_Fruit)
 * If they couldn't kill their target within a certain amount of time.
 
-Note that unlike soldiers, kingdom guards will not spawn if even a single guard from the same kingdom is still targeting them. Doesn't matter if their a nexus guard or a normal land mob. In order for the guards to spawn again, all the guards from that kingdom that are targeting the player must disappear.
+Unlike soldiers, kingdom guards will not spawn if even one guard from the same kingdom is still targeting the player. It does not matter whether it is a nexus guard or a normal land mob. For guards to spawn again, all guards from that kingdom that are targeting the player must disappear.
 
 # Structures
-Structures are stationary blocks that provide different functions in kingdoms.\
+Structures are stationary blocks that provide different functions for kingdoms.\
 Previously each land could only have a single structure, but now you can have multiple. Note that a single land still cannot contain both kingdom and nation nexus.
 
 * [**Nexus:**](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nexus) The most important thing in your kingdom that must be protected. Unlike other structures, nexus structures don't drop an item when they're broken. They'll be also removed automatically once the land is invaded. You can manage your nexus using [/k nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus) command. Related config settings for nexus can be found in `config.yml` -> `nexus`
@@ -103,11 +102,11 @@ Previously each land could only have a single structure, but now you can have mu
 ### Warp Pad
 Teleport to all the different structures in your kingdom. Each Warp Pad also has a name that appears inside the GUI for teleporting to other Warp Pads and above the hologram. They require `fuel` to teleport players around. You can refill a Warp Pad by throwing `coals` at it. Each coal gives you `30` fuel.
 
-The amount of fuel required to teleport to another structure depends on its distance from the Warp Pad (it's half of the amount of blocks between the two structure). So for example, teleporting to a structure right next to the Warp Pad doesn't cost that much, but teleporting to a structure hundreds of chunks away can be quite expensive.\
+The amount of fuel required to teleport to another structure depends on its distance from the Warp Pad. It costs half the number of blocks between the two structures. For example, teleporting to a nearby structure costs little fuel, while teleporting to a structure hundreds of chunks away can be expensive.\
 Structures in other worlds are given a special price of `300` fuel.
 
 ### Regulator
-Manage various things in your land. These are divided into several sections. One common misunderstanding with regulators is that they're **kingdom-wide**, but they only affect the current [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) that they're placed in. This means that for example disabling mob spawning, will only disable mob spawning in the land that the regulator was placed in. Mobs can still summon from surrounding lands and come to the regulator land.
+Regulators manage various things in your land through several sections. A common misunderstanding is that regulators are **kingdom-wide**, but they only affect the [land](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#land) where they are placed. For example, disabling mob spawning only disables it in the Regulator's land. Mobs can still spawn in surrounding lands and enter the Regulator's land.
 
 **Rules:**
 * Disable Mob Spawning: Disables mob spawning in certain situations (only natural spawns, lightnings and silverfishes), therefore this does not disable plugin-spawned mobs such as Kingdoms' guards, soldiers and champions.
@@ -122,7 +121,7 @@ Allows certain players outside of your kingdom to manage things inside this land
 **Interactions:**
 Allows certain players outside of your kingdom to interact with certain blocks in this land regardless of relationship attributes.
 
-### Siege Cannon 
+### Siege Cannon
 Cannons that can break kingdom shields and other blocks once a kingdom's shield has been destroyed. These cannons require ammo that are loaded by putting a special item in the structure's GUI. Players must sit on the cannon from the GUI and then they are able to shoot by adjusting the cannon's tube and left-clicking.
 You can also right-click anywhere while sitting on a cannon to open the structure's GUI for convenience.\
 The cannon will tell you about the situation of the land that it hit. Hitting anywhere in a land that belongs to a kingdom will reduce that kingdom's shield. Cannons have a `20-10seconds` shooting cooldown depending on the cannon's level.\
@@ -151,7 +150,7 @@ The shield damage, player damage and knockback depends on the type of ammo you u
     * Durability Damage: 70
     * Paralyze: 10s
 
-Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade. However, these cannons cannot break `powercells` and `nexus` structures, and are also intentionally effective for friendly lands — meaning that you could destroy your own land. 
+Once a kingdom's shield has been destroyed, shooting the land of that kingdom can destroy its turrets and structures even with anti-explosion misc-upgrade. However, these cannons cannot break `powercells` and `nexus` structures. They are also intentionally effective in friendly lands, meaning that you could destroy your own land.
 
 ### Adding new levels to turrets and structures
 
@@ -222,16 +221,13 @@ the `&height` anchor option.
 
 > [!TIP]
 > If you want to add more levels to all your turrets or structures, doing it this way is not feasible.
-> You should learn the more advanced [YAML Modules](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#yaml-modules) system to automatic this process, otherwise
-> you'd have to repeat this process in every file.
+> You should learn the more advanced [YAML Modules](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#yaml-modules) system to automatic this process, otherwise you'd have to repeat this process in every file.
 
 ### Making custom turrets and structures
 
 > [!NOTE]
-> Before proceeding. This section of the wiki assumes that you want to make a new structure/turret
-> using an already existing built-in system. For example, an extractor but with different generation times.
-> If you want to really create a new structure/turret system, you can't just pull it out of thin air, you must
-> create it yourself using the [API](https://github.com/CryptoMorin/KingdomsX/wiki/API#turrets--structures).
+> Before proceeding. This section of the wiki assumes that you want to make a new structure/turret using an already existing built-in system. For example, an extractor but with different generation times.
+> If you want to really create a new structure/turret system, you can't just pull it out of thin air, you must create it yourself using the [API](https://github.com/CryptoMorin/KingdomsX/wiki/API#turrets--structures).
 
 This section of the wiki focuses on creating a custom structure specifically, however the process of creating a custom turret is the same.
 
@@ -241,8 +237,7 @@ You can make custom buildings by going to your [Structures](https://github.com/C
 > The file name is important. This is your building's ID. It's how the plugin stores data and GUIs find the correct building.
 > In this example, we copied `extractor.yml` and named the file `super-extractor.yml`.
 > 
-> This means that you cannot change this name once it's placed down, or at least all buildings with this style are removed from
-> all worlds, otherwise it will lead to **data corruption**.
+> This means that you cannot change this name once it's placed down, or at least all buildings with this style are removed from all worlds, otherwise it will lead to **data corruption**.
 > If you ever encountered a situation where you want to rename the style, keep the ID itself but change the displaynames.\
 > Do not use any characters other than basic alphanumericals (ABC, 123, -, _) in your file name or it might cause issues.
 
@@ -299,7 +294,7 @@ ___
 # Turrets
 Turrets are stationary blocks that shoot mobs or heal allies inside and outside of the land within a specific range. They're custom and you can make your own turrets with your own settings and levels in the `Turrets` folder.\
 They can only be placed on specific blocks. Namely fences and wall blocks. Although you can technically place them on these blocks and break them again and the turret will continue to function properly. They're cosmetic, it's not intended to be a restrictive measure for turrets, it'd cause lag in some situations.\
-Turrets are known to be laggy in Kingdoms, so try to keep the usage low. They need ammo to be able to shoot. You can purchase ammo by right-clicking on the turret. They can also be upgraded to increase their range, damage and etc.
+Turrets are known to cause lag in Kingdoms, so try to limit their use. They need ammo to shoot, which you can purchase by right-clicking the turret. You can also upgrade them to increase their range, damage, and other attributes.
 
 ### Making custom turrets
 
@@ -323,13 +318,13 @@ posy: 2
 ```
 But note that the slot positions are important. You need to look at the turret GUI layout to see which slots are empty to put your turret.
 
-One last thing that you need to do is to make the GUI for the turret itself. The GUI that opens when you right-click them. To do this, go to [turrets GUI folder](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/guis/en/turrets) copy one of the files, rename it to the same name as your turret's file name, here `singularity.yml` again. Usually you don't need to change much with this file. Just change the turret names in the descriptions. Now restart the server and you're good to go.
+Finally, create the GUI that opens when you right-click the turret. Go to the [turrets GUI folder](https://github.com/CryptoMorin/KingdomsX/tree/master/core/src/main/resources/guis/en/turrets), copy one of the files, and rename it to match your turret's file name, which is `singularity.yml` in this example. You usually do not need to change much in this file. Just update the turret names in the descriptions, then restart the server.
 
 
 I also recommend checking out [Battle Drones](https://www.spigotmc.org/resources/81850/) a really cool plugin similar to turrets, but they fly around like your pet.
 
 ### Custom turret example
-**Here's an example of a custom turret we created:** It's going to be called the `Wizard` turret, so in the `Turrets` folder we'll create a fille named `wizard.yml`.\
+**Here's an example of a custom turret we created:** It will be called the `Wizard` turret, so in the `Turrets` folder we'll create a file named `wizard.yml`.\
 The name of this file is symbolic, but it makes the most sense to be called the same as the turret. We're also going to be using the name of this file later.
 
 The goal of this turret will be to give buffs to nearby kingdom members and allies, and the only turret type that can do such thing is `healing`. That's why we're going to copy the contents of the `healing.yml` turret into our `wizard.yml` and use it as a template for our new turret.
@@ -610,12 +605,11 @@ ___
 # Plunders
 
 > [!TIP]
-> If this game style doesn't match your specific requirements,
-> you can check the [Outposts add-on](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts) as well which is similar to plunders.
+> If this game style doesn't match your specific requirements, you can check the [Outposts add-on](https://github.com/CryptoMorin/KingdomsX/wiki/Outposts) as well which is similar to plunders.
 
 An alternative to the champion invasion system. This method of invading doesn't involve champions <ins>at all</ins>.\
 Just like before, to invade a kingdom, a player has to do [/k invade](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-invade) to begin the invasion.\
-In plunder invasions, both the attacker and the defender kingdoms will have to kill each other until one side loses all its lives and lose. If attackers fail to kill enough defenders after a certain amount of time, defenders will win.\
+In plunder invasions, the attacking and defending kingdoms must fight until one side loses all its lives and the invasion. If the attackers fail to kill enough defenders within a certain time, the defenders win.\
 **Note:** It doesn't matter how the players die in this fight, they could die from their opponent, mobs and even natural causes, and it will still count as a score for the other side, meaning that allies can participate in these invasions.
 
 If there are more attackers <ins>in the invaded land</ins> than defenders after a certain amount of time, attackers will win. This is called **capture progress**, but if there are <ins>the same or more</ins> defenders in the invaded land than attackers, capture progress will <ins>not</ins> advance. A similar concept to _KoTH_ and the _Outpost event_.\
@@ -641,7 +635,7 @@ ___
 
 # Others
 ### Nether Portal Protection
-When using the nether portals to teleport, if the destination location is owned by a kingdom that doesn't have **casefire** _or_ **turret ceasefire** attributes, the teleportation will be canceled.
+When using nether portals to teleport, if the destination land is owned by a kingdom that doesn't have the **ceasefire** or **turret ceasefire** attributes, the teleportation will be canceled.
 
 ### Beacons
 When beacons are placed in a claimed land, only players with **ceasefire** attribute will be affected by the beacon.

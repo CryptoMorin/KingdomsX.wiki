@@ -1,17 +1,17 @@
-Installing the plugin is quite easy. It's the same as any other plugin. Simply just put the downloaded file inside your `plugins` folder. Your plugins folder should be in the same folder where your server JAR file and other files like `eula.txt`, `ops.json`, `bukkit.yml`, `logs` and etc are. If you don't see the folder or any of those files, run the server once and it should generate the files.
+Installing the plugin is quite easy. It's the same as installing any other plugin. Put the downloaded file in your `plugins` folder. Your plugins folder should be in the same folder as your server JAR and other files such as `eula.txt`, `ops.json`, `bukkit.yml`, and `logs`. If you don't see the folder or any of those files, run the server once to generate them.
 
 > [!NOTE]
 > If you put the plugin's file while the server is running, you need to restart the server for it to become enabled. Force enabling the plugin with PlugMan or any other plugin loader will cause issues.
 
 ### System Requirements
 
-While the plugin doesn't have any dependencies that you need to download manually, it does need internet connection for the first time you run the plugin. It also needs internet connection for additional optional content.
-- **Java** - 1.8 or above.
-- **Minecraft Edition:** This plugin is only compatible with [Minecraft Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition) the plugin will/can't make no attempt to support other editions that are linked by other softwares.
-- **Server Version** - The plugin is compatible with 1.9+ up to the latest version that is supported is on the Spigot page, but only for the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` or `1.14.3`. It only supports `1.14.4`, which is the latest (patch) version of **1.14** minor version. You'll get **all** the plugin features only on the **latest Minecraft version** that the plugin supports.
-- **Software** - Your server must be a **Spigot or Paper** server. The plugin will not work on Bukkit, however it *should* work on [Paper](https://papermc.io/) or any other Spigot forks. If it doesn't, it's a bug with that fork, not the plugin. Note that it might not function properly (or most likely not function at all) on **Forge+Bukkit**, **Java+Bedrock** server softwares or any other kind of software that adds cross-platform support like these (specially [Magma](https://github.com/magmafoundation/Magma), [Mohist](https://mohistmc.com/) and [GeyserMC](https://geysermc.org/) which are extremely incompatible.)
+While the plugin doesn't have any dependencies that you need to download manually, it does need an internet connection the first time you run it. It also needs an internet connection for additional optional content.
+- **Java:** 1.8 or above.
+- **Minecraft Edition:** This plugin is only compatible with [Minecraft Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition). The plugin does not attempt to support other editions linked by other software.
+- **Server Version:** The plugin supports versions from 1.9 up to the latest version listed on the Spigot page, but only the latest server version of each minor update. For example, it doesn't support `1.14`, `1.14.1`, `1.14.2`, or `1.14.3`. It only supports `1.14.4`, which is the latest patch of the **1.14** minor version. **All** plugin features are only available on the **latest Minecraft version** supported by the plugin.
+- **Software:** Your server must use **Spigot or Paper**. The plugin does not work on Bukkit, but it *should* work on [Paper](https://papermc.io/) and other Spigot forks. If it does not, the issue is with that fork rather than the plugin. It might not function correctly, and most likely will not function at all, on **Forge+Bukkit**, **Java+Bedrock** server software, or other software that adds similar cross-platform support. This is especially true for [Magma](https://github.com/magmafoundation/Magma), [Mohist](https://mohistmc.com/), and [GeyserMC](https://geysermc.org/), which are extremely incompatible.
 - **Hardware:**
-  - **Memory:** Kingdoms tend to sacrifice memory for performance, in a modern practical small-sized server, you need at least __3GB__ to have a smooth experience.
+  - **Memory:** Kingdoms tends to sacrifice more memory to improve performance. On a modern, small server, you need at least __3GB__ for a smooth experience.
   - **CPU:** The only resource-intense system that kingdoms has is turrets. The plugin tries its best to make turrets as fast as possible, however due to the single-threaded nature of Minecraft Java edition, it has its own limitations for old/low-budget CPUs. In a modern small-sized server, you should be fine with AMD Ryzen 5 or Intel 5.
   - **Network:** The plugin requires internet to download external libraries. This only happens once when you start the server with kingdoms for the first time. However, if you delete kingdoms folders or enable features that require additional libraries, the plugin will require internet connection again. Other than that, the plugin rarely uses the network. It might use it for update checks and for external content such as `/k admin addons` and `/k admin languagepacks` However, unlike other plugins, Kingdoms establishes direct communication with Mojang servers to properly fetch skin textures that can make this work both on offline and online mode servers. You don't need a particularly high speed internet for this, but latency matters for the best UX. So kingdoms will also use internet whenever a skull in a GUI is required to have external data fetched.
     * [**Libraries**](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#libraries)
@@ -19,7 +19,7 @@ While the plugin doesn't have any dependencies that you need to download manuall
     * [**Addons**](https://github.com/CryptoMorin/KingdomsX/wiki/Addons)
     * [**bStats Metrics**](https://bstats.org/plugin/bukkit/KingdomsX/7903)
     * [**Skull Textures**](https://github.com/CryptoMorin/KingdomsX/wiki/Config#skin-textures)
-- **Clients:** The plugin is supposed to work with all modded clients, but if for some reason, somehow, the plugin didn't work on modded clients, but it did work on the official non-modded client, you'll have to report this issue to the client devs.
+- **Clients:** The plugin should work with all modded clients. If it works with the official non-modded client but not with a modded client, you'll need to report the issue to the client developers.
 
 > [!NOTE]
 > The hardware requirements are estimates of a raw modern Paper server with only kingdoms installed. Your needs might vary heavily based on the specific plugins and Minecraft versions you use. And obviously the biggest factor, your player count.
@@ -27,50 +27,50 @@ While the plugin doesn't have any dependencies that you need to download manuall
 ___
 
 ### Setup
-Kingdoms default settings are designed in a way that most owners would prefer. All the needed permissions are given by default that you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) as well.\
-The plugin is pretty much just Plug and Play for the latest Minecraft version. It might need a few tweaks for older versions as not all features are available in older versions. Not doing so can even result in errors.\
-Each config option is explained in its file, join the discord server if you have any questions.
+The default Kingdoms settings are designed to suit most server owners. All required permissions are granted by default, and you can [remove](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#removing-default-permissions) them if needed.\
+The plugin is generally Plug and Play on the latest Minecraft version. Older versions might require a few changes because not all features are available for them. Failing to make these changes can result in errors.\
+Each config option is explained in its file. Join the Discord server if you have any questions.
 
 Note that Kingdoms does not have any dependencies. All core features of the plugin are included in the main JAR. It does support a few other plugins, but these are merely for compatibility and don't directly make any new features available for Kingdoms plugin itself.\
 The plugin, however, has a few official addons which add extra features to it. Refer to the [Addons page](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) for more info.
 
-It is important to disable certain features that you want to disable before publishing your server since disabling them after the plugin started to save players data can cause errors or even data corruptions.\
-One example is that you can't disable a structure/turret type (or more technically referred to as a "style") since they're already placed and removing them doesn't remove the block or hologram from the world and the plugin will start yelling at you because it doesn't know how to handle them.
+It is important to disable unwanted features before publishing your server. Disabling them after the plugin has started saving player data can cause errors or even data corruption.\
+For example, you can't disable a structure/turret type, more technically called a "style," after one has already been placed. Removing the style does not remove its blocks or holograms from the world, so the plugin will start yelling at you because it does not know how to handle them.
 
 ### Libraries
 
-The files in the plugin's `libs` folder, some of these libraries are required for the plugin to function and others are optional.
-To avoid Spigot's file upload limit, they're not included with the plugin. Also, it helps by not downloading 
-useless content that are not required by certain configurations
+The plugin's `libs` folder contains libraries. Some are required for the plugin to function, while others are optional.
+They are not included with the plugin because of Spigot's file upload limit. This also avoids downloading
+content that is not required by certain configurations.
 
 You can delete the files, but if you're going to do that, delete all of them. The plugin will download them all back again.
 
-You can move these files when you're moving kingdoms folder, they'll continue to work correctly.
+You can move these files when moving the Kingdoms folder, and they will continue to work correctly.
 
 ### Reloading
 
 > [!CAUTION]
 > <ins>**NEVER use /reload command or PlugMan**</ins> with KingdomsX installed.
 
-For 90% of the changes in the configs, you do not need to do anything. Yes, you heard that right. The plugin will automatically reload the specific file that you made changes too.\
-However some complicated changes might need a plugin reload ([/k reload](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-reload)) or even a server restart.\
+For 90% of config changes, you do not need to do anything. The plugin will automatically reload the specific file that you changed.\
+However, some complicated changes might require a plugin reload ([/k reload](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-reload)) or even a server restart.\
 Almost 99% of the features can be reloaded properly using **/k reload** command.\
 Please note that the automatic reload performance is much better than the command as the command reloads everything. There is no reason to use the command unless the changes aren't applied.\
 These automatic reloads can take up to **5 seconds** until it detects the changes.\
-If an option requires a restart to change, it's commented above them.
+If an option requires a restart, it is noted in a comment above the option.
 
 > [!IMPORTANT]
 > For the reasons above, kingdoms will disable **/reload** and any **PlugMan** command that tries to interfere with kingdoms plugin permanently and you cannot disable this restriction.
 
 > [!NOTE]
 > Note that automatic updates are generally unreliable on Linux machines due to how Java implemented it. I cannot fix this, but you can disable this feature in the config if you're experiencing abnormal behaviors, but it should work properly on Windows. 
-On Linux its behavior can range from double reloads, no reloads or even infinite reloads.\
+On Linux, its behavior can range from double reloads to no reloads or even infinite reloads.\
 Also, this behavior is affected by your text editor, whether you're on Windows or Linux. For example, Vim and Sublime are known to cause duplicate, saves, but the plugin tries to ignore these duplicates.
 
 ### Updating
 If you're upgrading Minecraft versions, that's totally fine, however you can't downgrade Minecraft versions, it'll corrupt your world.
 Updating plugin versions should be fine as well. If anything breaks, you can still use the backups provided.\
-New language options will be added automatically to your language file, for other configs, you can also use the [auto config updater](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater) feature or you update your config manually by checking the [version history of configs](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources) or you could also use a file difference checker tool such as [diffchecker](https://www.diffchecker.com/) to compare your config to the latest version. There are plans to automate this process.
+New language options are added to your language file automatically. For other configs, you can use the [auto config updater](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater), update them manually by checking the [version history of configs](https://github.com/CryptoMorin/KingdomsX/tree/master/src/main/resources), or use a file comparison tool such as [diffchecker](https://www.diffchecker.com/) to compare your config with the latest version. There are plans to automate this process.
 
 Updating isn't always easy if you changed a lot of settings in your configs. It can be as simple as just swapping the JAR files or an annoying nightmare. One of this plugin's main principles is that it doesn't sacrifice performance and improvements (even very simple ones that can have breaking changes) for the backwards compatibility of configs. Even with the auto config update system, the format of some options might change and there's no way for the auto config updater to "update" these settings because it might override your own preferences.\
 However, the second main principle of this plugin is to never have breaking changes that requires data resets, unless you're using a [BETA](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#stability) version.\
@@ -151,7 +151,7 @@ When kingdoms releases a [beta version](https://en.wikipedia.org/wiki/Software_r
 However, there's one major drawback to using Kingdom's stable version. You might not receive support for specific errors since kingdom's internal structure usually goes through a major change during its beta stages and I won't be able to pinpoint certain issues due to their outdated errors/bugs. It's possible that some bugs that you've reported have already been fixed in the latest version. I cannot maintain two separate stable and unstable versions of the plugin because I'm simply not a company, I cannot do something that needs too much time and resources like this, therefore I prefer to focus on the latest version rather than stable versions.
 
 > [!CAUTION]
-> If you decided to use a beta version, you should do so in a test server, in a server where you're okay with <ins>resetting</ins> things. If not, make sure to always take backups during beta stage yourself. Although the plugin already takes backups, you should **take backup** of other things in the server, such as your world since Kingdoms affects that. If you're using this in a production server, you should check [bug reports](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting) regularly to see if there are any exploits.
+> If you decide to use a beta version, do so on a test server where you're comfortable <ins>resetting</ins> things. Otherwise, always create your own backups during the beta stage. Although the plugin already creates backups, you should also **back up** other parts of the server, such as your world, because Kingdoms affects them. If you're using a beta version on a production server, check [bug reports](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting) regularly for possible exploits.
 
 I do my best to test new changes during beta stages, but I cannot test every possible situation. This is simply not possible for a single human being to do this. Kingdoms relies on server owners who are willing to take the risk of testing beta versions. That means if no one uses the new versions = no bugs reported = the plugin will remain unstable, but this situation never happened until now.
 

@@ -1,6 +1,6 @@
 # Not Frequently Asked Questions
 
-But we're here to answer them anyways.
+But we're here to answer them anyway.
 
 ### Table of Contents
 * [Creating custom turrets](#creating-custom-turrets)
@@ -19,18 +19,18 @@ Kingdoms comes with several powerful turrets by default, but also allows server 
 
 **The basic workflow for creating a new turret is as follows:**
 1. Begin by creating a new YML file for your turret in the `Turrets` folder.
-2. Copy the configuration of one of the existing turrets (from `arrow.yml` for example) and paste it into your new one.
+2. Copy the configuration of an existing turret, such as `arrow.yml`, and paste it into your new file.
 3. Modify the settings to make your new turret unique.
-4. Make your turret available for purchase in the Nexus by adding it to the GUI in `guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`. Simply copy one of the purchase buttons for other turrets and use it for your new one. Make sure that the button is named the same as in step 1 (without the .yml part; see example for [arrow](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/turrets.yml#L6) turret), and don't forget to change the `posx` and `posy` so it doesn't overlap existing items.
-5. In `guis` -> `<lang>` -> `turrets` create a new YML file that is named exactly the same as in step 1. This will be the GUI shown when you right-click the turret after it's been placed, containing upgrade, ammo and buttons for other options.
-6. Copy one of the guis of existing turret (eg. `arrow.yml`) and paste it into your new file. Configure it to your liking.
+4. Make your turret available for purchase in the Nexus by adding it to the GUI in `guis` -> `<lang>` -> `structures` -> `nexus` -> `turrets.yml`. Copy one of the purchase buttons for another turret and use it for your new one. Make sure the button has the same name as in step 1, without the .yml extension. See the [arrow](https://github.com/CryptoMorin/KingdomsX/blob/250e64c359d580e76916aad3a5482c27e8ad7470/core/src/main/resources/guis/en/structures/nexus/turrets.yml#L6) turret for an example. Don't forget to change `posx` and `posy` so the button does not overlap existing items.
+5. In `guis` -> `<lang>` -> `turrets`, create a new YML file with exactly the same name as in step 1. This file defines the GUI shown when you right-click a placed turret, including its upgrade, ammo, and other option buttons.
+6. Copy the GUI of an existing turret, such as `arrow.yml`, and paste it into your new file. Configure it to your liking.
 
 > [!NOTE]
 > Please refer to [this](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#making-custom-turrets) section for a more detailed explanation and an example custom turret that you can use for your server.
 
 # Making custom misc upgrades
 
-We're going to be making a custom misc upgrade that adds permission for players. Thankfully [LuckPerms Contextual Permissions](https://luckperms.net/wiki/Context) make this easier.
+We're going to make a custom misc upgrade that grants players a permission. Thankfully, [LuckPerms Contextual Permissions](https://luckperms.net/wiki/Context) make this easier.
 
 1. In [misc-upgrades.yml](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/misc-upgrades.yml) we're going to add a new entry.
 
@@ -66,17 +66,17 @@ Here we chose `kingdoms.misc.custom.x`, but really, it could be any permission! 
 We only added 3 of them, because the max level is 3. If you want more levels, go back to step 1 and change the `max-level` option.
 
 6. Make the default group inherit our newly created group: `/lp group default parent add kingdoms`\
-This will allow all permissions to automatically use this group no matter what. Now, you might be asking, doesn't this give them the permissions right away whether they have the upgrade or not, or even in a kingdom at all? No, it doesn't because we used contextual permissions which is basically a way of saying "you only have this permission if a certain condition is met" and those conditions being our contexts, i.e. `customMiscUpgrade=x`
+This allows all permissions to use this group automatically. You might wonder whether this grants the permissions immediately, even if players do not have the upgrade or are not in a kingdom. It does not, because we used contextual permissions. These permissions only apply when a certain condition is met, and those conditions are represented by our contexts, such as `customMiscUpgrade=x`.
 
-If your higher groups (donator ranks, mod, admin, etc) don't inherit the `default` group for some reasons, you also have to add them to these groups too.
+If your higher groups, such as donator ranks, moderators, or admins, do not inherit the `default` group, you also need to add the new parent group to them.
 
 ![image](https://github.com/CryptoMorin/KingdomsX/assets/25098093/7986f745-e140-4f37-ba4c-4a81b90585bb)
 
 7. Finally we can verify that it works: `/lp user <player> permission check kingdoms.misc.custom.1`
 
-We can also check what's the current context of the player using `/lp user <player> info`
+We can also check the player's current context with `/lp user <player> info`.
 
-Note that contextual permissions are not that perfect. If you for whatever reason needed to check these permission for a player that's offline, it won't work correctly due to performance issues from LuckPerms side.
+Note that contextual permissions are not perfect. If you need to check these permissions for an offline player, they will not work correctly because of performance limitations in LuckPerms.
 
 8. Add it to the GUI so players can actually upgrade it.
 Just adding it to the `misc-upgrade.yml` is not enough, we need to manually open a slot for it inside [misc-upgrades.yml GUI](https://github.com/CryptoMorin/KingdomsX/blob/master/core/src/main/resources/guis/structures/nexus/misc-upgrades.yml)
@@ -180,14 +180,11 @@ This means that you had an error in your previous restarts that you didn't pay a
 
 > [!NOTE]
 > After you fixed the error, you need to run `mysqladmin flush-hosts` like the error says.
-> Otherwise this error will continue to happen. If you don't have direct SSH access to the
-> database server, you can manually run the `FLUSH HOSTS` SQL statement instead.
+> Otherwise this error will continue to happen. If you don't have direct SSH access to the database server, you can manually run the `FLUSH HOSTS` SQL statement instead.
 > Make sure all of this is done when your server is not running.
 
 > [!TIP]
-> If you're unable to find the first error, you can also flush hosts which lets you see the actual error
-> the next time you restart. However, in rare cases the error might be hidden and require you to directly check
-> your database logs for more information (for example, using the `SET GLOBAL log_warnings = 2` SQL statement.)
+> If you're unable to find the first error, you can also flush hosts which lets you see the actual error the next time you restart. However, in rare cases the error might be hidden and require you to directly check your database logs for more information (for example, using the `SET GLOBAL log_warnings = 2` SQL statement.)
 
 Number of interrupted connect requests allowed is determined by the value of the `max_connect_errors` system variable. After `max_connect_errors` number of  failed requests, mysqld assumes that something is wrong (for example, that someone is trying to break in), and blocks the host from further connections.
 
@@ -259,7 +256,7 @@ These all do one thing. They basically download and load external libraries. Thi
 * What libraries does the plugin download? Mostly utility classes which most of them are open sourced. Such as [XSeries](https://github.com/CryptoMorin/XSeries), [database drivers](https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc) and Java utilities such as [caffeine](https://github.com/ben-manes/caffeine) that help with performance.
 * Where are the libraries downloaded from? [Maven](https://central.sonatype.com/). While any malware can easily be uploaded to Maven, the plugin only uses the known libraries which are mostly open source. You can check these downloaded libraries in the `Kingdoms/libs` folder.
 
-If you run the same scan using PluginScan but for **LuckPerms**, you'll receive a similar detection. Kingdoms pretty much uses the same thing for loading libraries as LuckPerms. The reason why it isn't being fully detected is because LuckPerms jar itself is nested. It's basically a .jar in another .jar file and anti-viruses cant property detect these:
+If you run the same scan using PluginScan for **LuckPerms**, you'll receive a similar detection. Kingdoms uses almost the same method as LuckPerms to load libraries. LuckPerms is not fully detected because its JAR is nested. It is a `.jar` file inside another `.jar` file, and antivirus software cannot properly detect these files:
 
 ![Image showing PluginScan's report of LuckPerms with 2 threats](https://github.com/user-attachments/assets/7af10b83-fe60-4f67-9f2b-61d77d2c57c6) ![Image showing LuckPerms JAR archive content](https://github.com/user-attachments/assets/2906cc22-0735-4eee-ac09-cd2a58c3d2da)
 
@@ -300,11 +297,9 @@ If your server was hosted by another provider (you didn't self-host it on your c
 If the issue persists, contact the KingdomsX developers and they will help you further.
 
 > [!WARNING]
-> There have been reported cases in which the server JAR itself was infected. This is highly unlikely because usually you're not able to change
-> a JAR that's already in use by Java class loaders, unless you were tricked to use custom JVM flags to use Java Agents or Java Instruments.
+> There have been reported cases in which the server JAR itself was infected. This is highly unlikely because usually you're not able to change a JAR that's already in use by Java class loaders, unless you were tricked to use custom JVM flags to use Java Agents or Java Instruments.
 >
-> If you deleted all your plugins and kingdoms still fails to load for the same reason, try deleting your server JAR and
-> download it from [trusted sources](https://papermc.io/downloads/paper) or choose it again from your hosting provider's panel.
+> If you deleted all your plugins and kingdoms still fails to load for the same reason, try deleting your server JAR and download it from [trusted sources](https://papermc.io/downloads/paper) or choose it again from your hosting provider's panel.
 
 
 # How to disable the nexus?
@@ -320,9 +315,7 @@ If the issue persists, contact the KingdomsX developers and they will help you f
 * You should disable placing the nexus on `/k create` in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/c4b0475b0dc10c573690d230ab9899691d02062b/core/src/main/resources/config.yml#L1446-L1447)
 
 > [!TIP]
-> If you simply do not like the building itself, you can still
-> leave [/k nexus open](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus) and give players permission to use that command (they can't use it by default) however this won't
-> let them upgrade the kingdom itself as it requires a nexus to be placed.
+> If you simply do not like the building itself, you can still leave [/k nexus open](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus) and give players permission to use that command (they can't use it by default) however this won't let them upgrade the kingdom itself as it requires a nexus to be placed.
 
 # Advanced PvP Settings
 

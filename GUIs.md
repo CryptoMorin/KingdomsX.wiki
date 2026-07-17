@@ -1,9 +1,9 @@
-Each GUI uses an entire YAML file to parse its settings from the `guis -> <lang>` folder.\
-Unlike language files, they don't automatically add new options since they're 100% customizable.
+Each GUI reads its settings from a separate YAML file in the `guis -> <lang>` folder.\
+Unlike language files, GUI files do not add new options automatically because they are 100% customizable.
 
 ### Synchronizing GUIs
 
-Since GUIs are edited individually for each language, syncing them after changing an option manually might be hard, you can take a look at this [experimental option](https://github.com/CryptoMorin/KingdomsX/blob/8a0e375cdde0486e8a45fa56a2c0898d992269f0/core/src/main/resources/config.yml#L80-L100) to sync GUIs.
+Because GUIs are edited separately for each language, synchronizing them after changing an option manually can be difficult. You can use this [experimental option](https://github.com/CryptoMorin/KingdomsX/blob/8a0e375cdde0486e8a45fa56a2c0898d992269f0/core/src/main/resources/config.yml#L80-L100) to synchronize GUIs.
 
 [How to read this documentation?](https://github.com/CryptoMorin/XSeries/wiki/YA-WORD)
 
@@ -26,9 +26,9 @@ open-conditions:
 ```
 
 #### Item Options
-These options are used under the item names which are under `options` entry of GUIs. Option names are really important for some GUIs. They define what an option does from the code. If an option name doesn't have any actions attached to it, it'll not do anything when clicked on. This is where conditional GUIs come to use.\
+These options are placed under the item names in the GUI's `options` entry. Option names are important for some GUIs because the code uses them to determine what an option does. If an option name has no action attached to it, clicking it does nothing. This is where conditional GUIs are useful.\
 All the text options in items support color codes and placeholders.\
-Some people might find the following information hard to understand. If you have a question for any options below, ask me.
+Some people might find the following information difficult to understand. If you have a question about any option below, ask me.
 
 **For the general options used to create items which is even used outside of GUIs, refer to [this](https://github.com/CryptoMorin/XSeries/wiki/XItemStack/) documentation.**
 
@@ -91,7 +91,7 @@ If you're looking for something similar, but for math equations, you should sear
 
 ### Custom UI
 
-If you simply want to change a single item to another item with a custom icon of another plugin, you can use the `item-model` (introduced in v1.21) or the legacy `custom-model-data` (introduced in v1.14) It depends on what name or data your custom plugin that defines these items uses.
+If you only want to replace one item with an item that has a custom icon from another plugin, use `item-model` (introduced in v1.21) or the legacy `custom-model-data` (introduced in v1.14). The correct option depends on the name or data used by the plugin that defines the custom item.
 
 ```yml
 my-item:
@@ -113,10 +113,10 @@ For chest-based GUIs, an offset of `-8` is sufficient. Just use `&f%img_offset_-
 
 # Bedrock Forms
 
-This section is dedicated to servers that use [Geyser server software](https://geysermc.org/) along with [Floodgate](https://geysermc.org/wiki/floodgate/). Minecraft's bedrock edition, allows additional GUI features that the Java edition doesn't have. The main GUI framework in Bedrock edition is called [forms](https://geysermc.org/wiki/geyser/forms/), while this type of GUI is more visually appealing, it does have some restrictions that the normal inventory GUI doesn't have.
+This section is for servers that use [Geyser server software](https://geysermc.org/) with [Floodgate](https://geysermc.org/wiki/floodgate/). Minecraft Bedrock Edition supports additional GUI features that Java Edition does not have. The main GUI framework in Bedrock Edition is called [forms](https://geysermc.org/wiki/geyser/forms/). Forms are more visually appealing, but they have some restrictions that normal inventory GUIs do not have.
 
 > [!IMPORTANT]
-> Note that **Geyser** server software is __not officially__ supported. So any issues that occurs while using this server software that doesn't occur when using other officially supported server software (e.g. Spigot, Paper, etc) will most likely not be fixed. The forms GUI support is just an exception.
+> Note that **Geyser** server software is __not officially__ supported. Issues that occur with Geyser but not with officially supported server software, such as Spigot or Paper, will most likely not be fixed. Forms GUI support is an exception.
 
 You can configure forms in the same GUI config file as previously explained. All form-related configurations are separate from the inventory options
 defined in the same file. All form options are configured below `forms` section of the config.
@@ -148,7 +148,7 @@ forms:
 
 ### Modal Forms
 
-This button is the same as simple forms, but for some reasons it only works if it has exactly 2 buttons. And these buttons cannot have images.
+This form is similar to a simple form, but it only works with exactly 2 buttons. These buttons cannot have images.
 
 ```yml
 forms:

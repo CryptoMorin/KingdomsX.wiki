@@ -7,7 +7,7 @@ All the kingdoms commands are accessed from a main command **/kingdoms**\
 
 The main name and its aliases can be changed in [config.yml](https://github.com/CryptoMorin/KingdomsX/blob/ba67389957e53635613cb8d0080f93390eacd99e/core/src/main/resources/config.yml#L397-L400).
 
-All the command names and aliases are customizable inside language files. With their entries being `commands.[groups].name` and `commands.[groups].description` and `commands.[groups].aliases` (Aliases are separated by space.) Difference between `name` and `aliases` is that the `name` is the primary command name that is shown in most places, (for example in `/k help`) but the aliases are only used when actually running the command or tab-completing. Make sure to restart the server after changing these options.
+All command names and aliases can be customized in the language files through the `commands.[groups].name`, `commands.[groups].description`, and `commands.[groups].aliases` entries. Aliases are separated by spaces. The difference between `name` and `aliases` is that `name` is the primary command name shown in most places, such as `/k help`. Aliases are only used when running the command or using tab completion. Make sure to restart the server after changing these options.
 
 For example, if you look at `/k create` in [en.yml here](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/resources/languages/en/en.yml#L1468-L1487) you see that there's an [aliases option](https://github.com/CryptoMorin/KingdomsX/blob/956bcc647e200ff8245b2aef9ab6c16842b82295/resources/languages/en/en.yml#L1487), but no `name` option. That's just because all translations use the internal name of the command (in this case "create") by default. If you want to use a different name, just add the `name` option yourself. (make sure to use the correct amount of spaces before the option)
 
@@ -37,15 +37,15 @@ Also, it's possible to disable commands per WorldGuard region, for example if yo
 You can read about command permissions on the [Permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) page.\
 Command options (arguments) are either in **<>** or **[]**
 **Options:**
-* `<required>` - You **must** to use this argument in the command.
+* `<required>` - You **must** use this argument in the command.
 * `[optional]` - This argument **can** be used in the command.
 The parameter names that are possible to be used in that specific parameter, are separated with **/** (e.g. `<first/second/third/...>`)\
 All these rules mostly follow the [official Minecraft command syntax](https://minecraft.fandom.com/wiki/Commands#Command_guide).
 
-Nation commands are not mentioned here since their purpose are quite similar to the kingdoms' commands.
+Nation commands are not mentioned here because their purposes are quite similar to those of kingdom commands.
 
 ## Tab Completion
-When you're writing a command such as `/k cla` you'll notice that the plugin will suggest a few commands with a small box above your chat box. To use one of the suggested commands, you can use the [Tab key](https://en.wikipedia.org/wiki/Tab_key) to navigate through this list and select one of the suggestions without writing the full command yourself. The plugin takes advantage of the new Minecraft command system and provides a very smart tab completion system. Unlike other plugins, this plugin will go through multiple analysis of your message and suggest the best matches that it can find. This robust system saves your players from going through the help page one by one just to find a command.
+When you're writing a command such as `/k cla`, you'll notice that the plugin will suggest a few commands in a small box above your chat box. To use one of the suggested commands, you can use the [Tab key](https://en.wikipedia.org/wiki/Tab_key) to navigate through this list and select one of the suggestions without writing the full command yourself. The plugin takes advantage of the new Minecraft command system and provides a very smart tab completion system. Unlike other plugins, this plugin will perform multiple analyses of your message and suggest the best matches that it can find. This robust system saves your players from going through the help page one by one just to find a command.
 
 This system also works with translated commands and removes any duplicated suggestions.
 
@@ -53,10 +53,10 @@ Certain commands have arguments that aren't names of other players, kingdoms or 
 
 ### Selectors
 
-Command selectors are words use to help some commands pick exact values when there are more than one possibilities. The concept is similar to Minecraft's [target selectors](https://minecraft.fandom.com/wiki/Target_selectors) for commands.
+Command selectors are words used to help some commands choose exact values when there is more than one possibility. The concept is similar to Minecraft's [target selectors](https://minecraft.fandom.com/wiki/Target_selectors) for commands.
 
 #### General Selectors
-For example, when using [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show) command, you could just write `/k show <name>`, most people would assume that **<name>** refers to a kingdom name since you're requesting information of a kingdom, but other times it's more convenient to write the player name instead and let the plugin check the kingdom they're in, so the plugin accepts both, but this causes an ambiguity issue. If a player have the same name as a kingdom, the plugin will prioritize the kingdom name, but sometimes you just want to be more precise if you don't want to memorize the ordering rules (or more importantly fore admins, you don't want a fail-safe behavior and execute certain important commands for the wrong kingdom)
+For example, when using the [/k show](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-show) command, you could write `/k show <name>`. Most people would assume that **<name>** refers to a kingdom name because you're requesting information about a kingdom. At other times, it is more convenient to write the player's name and let the plugin check the kingdom they are in. The plugin accepts both, but this causes ambiguity. If a player has the same name as a kingdom, the plugin prioritizes the kingdom name. Sometimes you may want to be more precise if you do not want to memorize the ordering rules. More importantly, admins should avoid fail-safe behavior that might execute important commands for the wrong kingdom.
 
 For these reasons, general selectors are defined as follows:
 `#NATION`: The specified name is for a nation.
@@ -118,7 +118,7 @@ The following commands don't instantly claim the chunks, but adds them to a clip
 Claims a square with an area of radius*radius chunks.
 
 ##### /k claim corner < pos1 | pos2 >
-This is simply just a WorldEdit `//wand` version of claiming. You go to a location and set `/k claim corner pos1` then go to another location and `/k claim corner pos2` and the plugin will get all the chunks between these two set corners as a rectangle.
+This is the claiming equivalent of using the WorldEdit `//wand`. Go to one location and run `/k claim corner pos1`, then go to another location and run `/k claim corner pos2`. The plugin selects all chunks within the rectangle formed by these two corners.
 
 ##### /k claim line <chunks>
 Claims x chunks in a straight line where the player is facing.
@@ -271,12 +271,12 @@ What this command does is only allow you to PvP these players that you normally 
 If you don't have a kingdom, it'll only have effect when a kingdom set their PvP relation attribute for Naturals to false.
 
 > [!NOTE]
-> Both players need to have this enabled for it work. That basically means you can PvP anyone that has this enabled.\
+> Both players need to have this enabled for it to work. This means you can PvP anyone who has it enabled.\
 > This does not allow PvP if another plugin prevents it. For example, it does not work if WorldGuard's PvP flag is denied.
 
 ___
 #### `/k top`
-View the top ranking kingdoms with the highest mights.
+View the top-ranking kingdoms with the highest might.
 
 ___
 #### `/k teleport`
@@ -373,7 +373,7 @@ ___
 **Syntax:** `/k language [language]`\
 Sets the language of each individual player. For more information see [languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
 **Options:**
-* `[langauge]` If it's not specified, the plugin will open a GUI instead.
+* `[language]` If it is not specified, the plugin will open a GUI instead.
 
 ___
 #### `/k invade`
@@ -381,7 +381,7 @@ Invade another kingdom's land. You need to have `INVADE` kingdom permission to u
 
 ___
 #### `/k ransack`
-Same as **/k invade** with the difference that after a successful invasion, the lands are not transferred to the winner, however extra bonuses are gained from invading the kingdom. These include more money and resource points.
+This works like **/k invade**, except the lands are not transferred to the winner after a successful invasion. Instead, the winner gains extra bonuses, including more money and resource points.
 
 ___
 #### `/k kick <member>`
@@ -690,7 +690,7 @@ ___
 #### `/k admin command`
 The [/k help](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-help) command has something similar, but designed for players specifically.
 **Syntax:** `/k admin command <command>`\
-Used to display all available information for a kingdom command. Such as it's main name, parent, aliases, permission and etc.\
+Displays all available information for a kingdom command, such as its main name, parent, aliases, and permission.\
 This command also allows you to copy the permission name.
 **Options:**
 * `<command>` The command name without slash or /k. Command parents are also separated by spaces, but no _argument_ should be passed to them. This parameter support the command aliases.
@@ -770,7 +770,7 @@ This deletes all kingdoms data (without affecting configs). It'll kick all playe
 ___
 #### `/k admin languagepacks`
 Install, uninstall or update a language pack. For more information check the [languages](https://github.com/CryptoMorin/KingdomsX/wiki/Languages) section.
-When there are updates available, the language options will display a summary, you can also middle-click them to see a complete list of updated files in a format of [tree](https://en.wikipedia.org/wiki/Tree_(command)) command structure.
+When updates are available, the language options display a summary. You can also middle-click them to see a complete list of updated files in a format similar to the [tree](https://en.wikipedia.org/wiki/Tree_(command)) command's output.
 
 If you're having internet connection issues with installing language packs, check this [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#network-issues-with-language-packs--addons)
 
@@ -791,10 +791,8 @@ ___
 Please read [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) section of troubleshooting wiki. The name of this command originated from Linux's [fsck](https://en.wikipedia.org/wiki/Fsck) which stands for _file system consistency check_, and Windows' [CHKDSK](https://en.wikipedia.org/wiki/CHKDSK) which stands for _check disk_. They are also magical commands that fix your hard drive issues. While it cannot fix all your issues, it certainly can fix a lot of them.
 
 > [!CAUTION]
-> In an ideal situation, you should never have to run this command. This command is simply a temporary fix and if you see your server
-> in a situation where you have to run this command every month, then it means you're doing something wrong in the first place.
-> Please read the [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) for more info
-> as to why this might be happening in the first place and how you can prevent it.
+> In an ideal situation, you should never have to run this command. This command is simply a temporary fix and if you see your server in a situation where you have to run this command every month, then it means you're doing something wrong in the first place.
+> Please read the [Data Corruption](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) for more info as to why this might be happening in the first place and how you can prevent it.
 
 > [!NOTE] 
 > Note that the argument can be mixed: `/k admin FSCK chunkOperations fix`
@@ -807,7 +805,7 @@ This command first loads all your data. Including all nation, kingdom, land, pla
 Some [addons](https://github.com/CryptoMorin/KingdomsX/wiki/Addons) may add their own checks to fix possible issues with their own data. If you're a developer and want to do this, check [Addons API](https://github.com/CryptoMorin/KingdomsX/wiki/Addons-API#fsck-checkup-handlers) page.
 
 > [!NOTE]  
-> If the server got stuck performing certain operations (in which you'll receive a console warning) and there has been no update messages regarding any operations finishing, you should stop the server normally with **/stop** these are usually harmless issues. If this ever happens, make sure to report it. You might have to upload your data as well.
+> If the server gets stuck performing certain operations, you'll receive a console warning. If there are no further messages saying that an operation finished, stop the server normally with **/stop**. These issues are usually harmless. If this happens, make sure to report it. You might also need to upload your data.
 
 > [!NOTE]
 >  It's recommended to do the command multiple times until all issues are fixed, since fixing some issues can cause other issues in rare cases (which is normal), but can be fixed by repeating the command. Usually if you have a lot of errors, you'd have to do the commands 2 times, however there are times you'd have to do it 3 times. 4 times is not normal and you should report the situation (with the message of all the errors you previously received with the command) to get this checked.
@@ -846,7 +844,7 @@ Examples:
 /k admin forEach contextType=playersInKingdom context=%kingdoms_kingdom_name% command="/minecraft:execute in minecraft:overworld run minecraft:teleport %player% 200 200 200"
 ```
 > [!NOTE]
-> This command is a little more complicated. Because the vanilla `/teleport` command is used and that command for some reasons only supports the current world. So in order to teleport the player to a specific world, `/execute` command is used. Note that the `/minecraft:execute` and `minecraft:teleport` are prefixed with **minecraft:** namespace, this is just a simple way to make sure that this is the Vanilla Minecraft command being used not another possible command from another plugin that could possibly register a custom `/teleport` command (which is quite common in plugins like similar to EssentialsX.)
+> This command is a little more complicated because the vanilla `/teleport` command only supports the current world for this purpose. The `/execute` command is used to teleport a player to a specific world. Note that `/minecraft:execute` and `minecraft:teleport` use the **minecraft:** namespace. This ensures that the Vanilla Minecraft commands are used instead of a custom `/teleport` command registered by another plugin, which is common with plugins similar to EssentialsX.
 * Give 10 resource points to all kingdoms in a nation if the kingdom has more than 10 members:
 ```haskell
 /k admin forEach contextType=kingdomsInNation context=%kingdoms_nation_name% command="CONSOLE:k admin rp %kingdoms_kingdom_name% add 10" condition="kingdoms_members > 10"

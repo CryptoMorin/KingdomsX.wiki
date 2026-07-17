@@ -6,12 +6,12 @@ For information specific to language files, refer to [Languages](https://github.
 > [!TIP]
 > All the configs including language files except GUIs, support [auto config updates](https://github.com/CryptoMorin/KingdomsX/wiki/Features#auto-config-updater). However this feature is disabled by default. When the auto updater is disabled, the plugin tries to use the default value.
 
-Most of the config options are explained in their config, however here we'll take a look at some basic and advanced features that Kingdoms plugin allows you to use for the config options.
+Most config options are explained in their own config files. This page covers some basic and advanced features that the Kingdoms plugin supports in config options.
 * Most numeric options can be disabled by setting their value to 0 (or lower) unless specified otherwise. This disables any side effects that the option might have (such as sending messages)
 * You can use `\n` line break to break lines for messages.
 * All the Minecraft materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 * Potion effects are defined using the `<potion>, <duration>, <level> [%chance]` where **<potion>** is one of [these](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) and the **duration** is in seconds. Also the level doesn't start from 0 unlike the standards. The **chance** (the percent sign is required before it, but notice there's no comma) is from 0 to 100
-* Sounds are parsed using the `[~][category@]<sound>, [volume], [pitch], [seed]` format. All the Minecraft sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volumes start from `0.0` to `1.0` Any number higher than that will just increase the radius the player can hear the sound from, normal is `1.0`. Pitch starts from `0.5` to `2.0` normal is `1.0` You can also test this by using the [/k admin sound](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-sound) command. Where `~` is also an optional prefix to play the sound at the player's location rather than to the player only so other nearby players can hear it too. The `<sound>` can also be from a resource pack. They typically look something like `rpname:my.custom.sound`.
+* Sounds use the `[~][category@]<sound>, [volume], [pitch], [seed]` format. All Minecraft sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Minecraft volume ranges from `0.0` to `1.0`, with `1.0` as the normal value. Any higher number only increases the radius in which players can hear the sound. Pitch ranges from `0.5` to `2.0`, with `1.0` as the normal value. You can test sounds with the [/k admin sound](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-sound) command. The optional `~` prefix plays the sound at the player's location instead of only for that player, allowing nearby players to hear it too. The `<sound>` can also come from a resource pack and usually looks like `rpname:my.custom.sound`.
 * Options that you can specify commands for always take one or multiple commands.
   * Singular like `commands: "k admin rp %kingdoms_name% add 100"` **or** `commands: [ "k admin rp %kingdoms_name% add 100" ]`
   * Multiple like `commands: [ "give %player% diamond 10", "give %player% grass 4" ]`
@@ -62,8 +62,7 @@ Supports all the mathematical operators such as `+`, `-`, `/`, `*`, `%`, `()`, `
 
 > [!NOTE]
 > Sometimes you might encounter an error regarding the symbols that you used in a math equation being unknown.
-> These issues mostly happen when you're editing the config on a phone (for some reasons...) which can sometimes make
-> you confuse symbols. For example, on iPhone, there is a symbol `−` technically named minus sign ([U+2212](https://www.compart.com/en/unicode/U+2212)), but on PC or android, the symbol is `-` named hyphen-minus ([U+002D](https://www.compart.com/en/unicode/U+002D)).
+> These issues mostly happen when you're editing the config on a phone (for some reasons...) which can sometimes make you confuse symbols. For example, on iPhone, there is a symbol `−` technically named minus sign ([U+2212](https://www.compart.com/en/unicode/U+2212)), but on PC or android, the symbol is `-` named hyphen-minus ([U+002D](https://www.compart.com/en/unicode/U+002D)).
 > While both are correct, there may be other symbols that look similar and may cause math compiler issues.
 
 They support [Order of operations (Operator Precedence)](https://en.wikipedia.org/wiki/Order_of_operations). Bitwise operator precedence are the same as Java's. E.g. `2 + 2 * 100` is `2 + 200` and **not** `4 * 100`
@@ -347,8 +346,7 @@ There are several methods that you can choose for acquiring the same skin textur
 > <img width="805" height="238" alt="An image showing custom-heads.com page for one of the heads called 'missing texture'" src="https://github.com/user-attachments/assets/05e4126a-b93a-432c-b332-343748d6535f" />
 
 > [!TIP]
-> You can use [`/k admin skull`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-skull) command to create items and blocks with various values
-> and also get the texture data of specific heads placed in your world.
+> You can use [`/k admin skull`](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-skull) command to create items and blocks with various values and also get the texture data of specific heads placed in your world.
 
 > [!WARNING]
 > **Reasons that can cause textures to not work:**

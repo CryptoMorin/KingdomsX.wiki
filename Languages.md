@@ -19,8 +19,7 @@ If you're looking to change the main kingdom's command from `/k` to for example 
 
 > [!NOTE]
 > After changing the alias of `/k` to something else, you'll still notice that the plugin continues using `/k` for some messages.
-> For example, messages in `/k help` will continue to show `/k`, that's because these messages are hardcoded to use that command
-> and you'd need to change them in the [language file](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L1049-L1052) manually yourself.
+> For example, messages in `/k help` will continue to show `/k`, that's because these messages are hardcoded to use that command and you'd need to change them in the [language file](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L1049-L1052) manually yourself.
 > There's currently [an experimental macro](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/core/src/main/resources/config.yml#L427-L431) beginning to emerge that can make this much easier, however it's not fully functional right now.
 
 ### Changing sub-command names and aliases
@@ -31,8 +30,7 @@ The [language entry](https://github.com/CryptoMorin/KingdomsX/wiki/YAML#what-is-
 For example, let's say you want to translate `/k create` to `/k erstellen`. You have to find the config entry for the command first in your language file. [languages/en.yml](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/resources/languages/en/en.yml#L1804) (You should find the correct file instead of `en.yml` for your language)
 
 > [!NOTE]
-> Be careful when searching for the command's config path, because you might accidentally mistake `/k create` for [`/k nation create`]() path instead,
-> so always look at the surrounding messages to make sure that it's the right one.
+> Be careful when searching for the command's config path, because you might accidentally mistake `/k create` for [`/k nation create`]() path instead, so always look at the surrounding messages to make sure that it's the right one.
 
 If you look at the default language file, you can see that it already has both [`aliases` and `name`](https://github.com/CryptoMorin/KingdomsX/blob/d9001c8ab0a78c1836af32cde4315ec581ce6a09/resources/languages/en/en.yml#L1876-L1877) options. Now what do you do if you can't find these under a command
 you want to edit? You simply add them yourself.
@@ -51,11 +49,9 @@ Commands with multiple parents (e.g. `/k rp withdraw`) also follow the same rule
 First you have to find the correct section using the previously explained rules, which is [here](https://github.com/CryptoMorin/KingdomsX/blob/beea0efd3c97f78fb0d16de4249c96438d02179c/resources/languages/en/en.yml#L2314-L2321)
 
 > [!TIP]
-> If you're stuck on finding a certain language entry, or it's hard to do so every time,
-> you can search for other related things about that command that might help you in finding it.
+> If you're stuck on finding a certain language entry, or it's hard to do so every time, you can search for other related things about that command that might help you in finding it.
 > The most common message that all commands should have is the description, which is under the `description` option of each command section.
-> Let's say you want to find `/k rp withdraw`, simply run `/k admin command /k rp withdraw` this will give you the description text
-> depending on your selected language (`/k lang`) now all you have to do is to search the description text in the language file!
+> Let's say you want to find `/k rp withdraw`, simply run `/k admin command /k rp withdraw` this will give you the description text depending on your selected language (`/k lang`) now all you have to do is to search the description text in the language file!
 
 As you can see this section has no `name` or `alias` option, so have to add it ourselves. To change it from `/k rp withdraw` to `/k rp retirer`:
 ```yml
@@ -85,7 +81,7 @@ Note: In YAML in general, quoted "\~", '\~', 'null', "null" are interpreted as l
   
 </details>
 
-Plugin supports Complex Messages, Hover Messages, or [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format) messages are messages that use modern Minecraft messaging features which allows you to do different things when hovering on a text in a message. In addition to hover features, complex messages have a few more useful functions that we will talk about in a moment.\
+The plugin supports Complex Messages, Hover Messages, and [Raw JSON Text](https://minecraft.gamepedia.com/Raw_JSON_text_format). These messages use modern Minecraft messaging features to perform different actions when you hover over text. Complex messages also provide a few more useful functions that are explained below.\
 This feature doesn't work on Bukkit servers. It only works on Spigot and forks of Spigot such as Paper.
 
 You can now use `hover:{}` anywhere in the message.
@@ -128,7 +124,7 @@ message-entry:
 ___
 ## Translations
 
-All community translations are welcomed. You can also improve existing translations.
+All community translations are welcome. You can also improve existing translations.
 
 **What can I translate?**
   * ✅ The language file located in `plugins/Kingdoms/languages/en.yml`.
@@ -154,16 +150,15 @@ These rules apply to GUI translations as well.
 * You can add explanations anywhere in the file if you want.
 
 > [!TIP]
-> All config files are automatically reloaded without the need to restart or even **/k reload** so you can
-> see all your translation updates live.
+> All config files are automatically reloaded without the need to restart or even **/k reload** so you can see all your translation updates live.
 
 ### After Translating
 
 Since you directly edited the English language files, everything should work without further changes.
 
-**Optional Step - Packaging into a separate language pack**
+**Optional Step: Packaging into a separate language pack**
 
-This section is for translators who want to have their language pack published for everyone else to also use, you can contact `cryptomorin` on Discord. But before that make sure to do the following:
+This section is for translators who want their language pack published for everyone to use. You can contact `cryptomorin` on Discord, but first complete the following steps:
 
 Make sure to include this header in the main language file (i.e. `en.yml`) on the first lines:
 ```yml
@@ -180,14 +175,14 @@ Make sure to include this header in the main language file (i.e. `en.yml`) on th
   used-software: [ Gemini Pro, Google Translate, ChatGPT, ... ]
 ```
 
-There's a specific format used for language file name (i.e. `en.yml`) and the GUI folder (i.e. `en`).\
-Standard way of naming this is to follow IETF language tags from [IETF](https://en.wikipedia.org/wiki/IETF_language_tag) use [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you can't find it, or don't feel like it, don't bother.\
+Language file names, such as `en.yml`, and GUI folders, such as `en`, use a specific format.\
+The standard naming method follows [IETF language tags](https://en.wikipedia.org/wiki/IETF_language_tag) and uses [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) codes. If you cannot find the right code or do not want to use it, don't worry about it.\
 If you translated the plugin, you can contact me and I'll add it to the plugin.
 
 > [!TIP]
 > The plugin also has a [Crowdin](https://crowdin.com/project/kingdomsx) page if you prefer to translate the plugin from there, however currently Crowdin
-lacks some features that makes translating a little hard.
-> It's also rarely used so it's recommended to just edit the files locally.
+lacks some features that make translation a little difficult.
+> It is also rarely used, so editing the files locally is recommended.
 
 _**All the language files are translated by the community. They're not guaranteed to be 100% accurate or complete. Outdated translations might even cause errors during validation. Developers and translators are not responsible to update the language files.**_
 
@@ -196,15 +191,15 @@ _**All the language files are translated by the community. They're not guarantee
 It's perfectly fine if you use AI to help you translate the plugin, but you have to configure some rules for it and give it some context on what this plugin is about. All bad AI translations in games is because the AI is not properly made aware of the context around what it's translating. For example, in English the word "chunk" has a pretty generic meaning, but it has a more strict meaning when it comes to Minecraft. It will give you relatively good translations if you configure the rules properly. You'd just have to check the translation to see if it makes sense, minor issues can be fixed later.\
 People would rather have an AI-translated plugin than no translation at all.
 
+<!--
 > [!NOTE]
-> **Grok 3** seems to be more efficient than **ChatGPT** in this specific field. ChatGPT has issues with keeping all YAML comments and needs
-> to have some rules repeated in order for it to understand. It doesn't really understand the concept of file lines correctly
-> and will stall randomly.
+> **Grok 3** seems to be more efficient than **ChatGPT** in this specific field. ChatGPT has issues with keeping all YAML comments and needs to have some rules repeated in order for it to understand. It doesn't really understand the concept of file lines correctly and will stall randomly.
 > AIs in general seem to struggle with the concept of file line numbers, but it's less severe for Grok 3.
+-->
 
 Here, we will review some rules that can help assist the AI in understanding how to translate the plugin properly. Depending on the AI you're going to use,
 you might just be able to copy paste the list below and it'll process the rules correctly:
-* This is an English language message file for a Minecraft plugin, it should be translated into **???**.
+* This is an English language message file for a Minecraft plugin, it should be translated into **\<your language>**.
 * This is a YAML file, and mapping node keys should not be translated, only scalar text values.
 * The format of the YAML nodes should not be changed and the translated values must retain their node flow style if possible.
 * The following words have special meanings: `chunk`, `land`, `kingdom`, `nation`, `turret`, `structure` and `resource points` (you'll have to tell the AI explicitly on what word to use for the translation based on your language.)
@@ -228,9 +223,7 @@ you might just be able to copy paste the list below and it'll process the rules 
 > * Don't translate any keys that their value exactly matches `"true"` or `"false"` (For example `"glow"` or `"unbreakable"`)
 
 > [!TIP]
-> Some AIs will _forget_ certain rules and you should tell the AI to just translate 100 lines for you to check before it
-> translates the full file, because it can take even an hour for the main language file. (Most AIs will already do this for you
-> and pause the translation after a few lines and wait for your confirmation.)
+> Some AIs will _forget_ certain rules and you should tell the AI to just translate 100 lines for you to check before it translates the full file, because it can take even an hour for the main language file. (Most AIs will already do this for you and pause the translation after a few lines and wait for your confirmation.)
 > You should remind the AI of the rules they forgot and emphasize them.
 >
 > If your AI is struggling to understand certain rules, make sure to start a new session with the **Think/Expert** option if the AI you use has such feature.

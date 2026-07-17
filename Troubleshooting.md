@@ -1,38 +1,38 @@
-This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubleshooting) guide designed specifically for this plugin, although most of it involves basics of troubleshooting for any software.
+This is a comprehensive [troubleshooting](https://en.wikipedia.org/wiki/Troubleshooting) guide designed specifically for this plugin, although much of it covers basic troubleshooting for any software.
 
 You don't need to read and do all the steps below, but reading it definitely adds to your "general knowledge" as a server owner and can be extremely useful.
 
-You can report bugs in the [Spigot's Discussions](https://www.spigotmc.org/threads/435368/), by joining the [Discord](https://discord.gg/cKsSwtt) server, or opening an issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues). Out of all these places, the Discord server is the most active of them all.
+You can report bugs in [Spigot's Discussions](https://www.spigotmc.org/threads/435368/), on the [Discord](https://discord.gg/cKsSwtt) server, or by opening an issue on [GitHub](https://github.com/CryptoMorin/KingdomsX/issues). The Discord server is the most active of these options.
 
 ### Before Reporting
-Before reporting bugs, let's make sure about a few things.
+Before reporting a bug, check the following points.
 * You're using Java 8 or 11 (16 for Minecraft 1.17+). Any Java version above Java 8 should work, but not necessarily.
 * Make sure you're not in [Admin Mode](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions#admin-mode) or have [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) (or op) that can bypass specific limits.
-* You're using the latest server version of that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2` and `1.14.3` It only supports `1.14.4` which is the latest (patch) version of **1.14** minor version.
+* You're using the latest server version for that minor update. For example, the plugin doesn't support `1.14`, `1.14.1`, `1.14.2`, or `1.14.3`. It only supports `1.14.4`, which is the latest patch of the **1.14** minor version.
 * Make sure you're using the latest dev-build which is accessible in the discord server. The version on the Spigot is also the latest dev-build most of the times. This might cause other [instability](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#stability) issues.
 * You're using Spigot or Paper. Other forks might cause issues.
-* Check if other plugins are causing this issue (plugin conflicts). Read [compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility) section for info on what's supported and what isn't. Specially if you're using server mods, which are not supported.
+* Check whether other plugins are causing the issue. Read the [compatibility](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#compatibility) section for information about what is and is not supported, especially if you're using server mods, which are not supported.
 * Check if your issue is related to a broken/outdated config file.
 * Some [corrupted data](https://github.com/CryptoMorin/KingdomsX/wiki/Troubleshooting#data-corruption) errors automatically fix themselves after occurring once. They usually come with a message before the error. These issues can only be caused by manually modifying data files, force stopping the server or server crashes.
-* Due to the nature of [compilers](https://github.com/CryptoMorin/KingdomsX/wiki/Features#compilers) design system, some plugin errors are actually made for server owners to understand them. Make sure to actually read the error message first. The useful messages are *typically* the first 2 messages in the whole error.
+* Due to the design of the [compilers](https://github.com/CryptoMorin/KingdomsX/wiki/Features#compilers) system, some plugin errors are written for server owners to understand. Read the error message first. The useful information is *typically* in the first 2 messages of the full error.
 * Check the [FAQ](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ) to see if your issue has been answered there.
 
 ### Reporting
-* Explain your issue, don't just leave the error unless you're sure that it's self-explanatory (which you cannot tell unless you're a Java developer.)
+* Explain your issue. Do not provide only the error unless you're sure that it is self-explanatory, which you cannot determine unless you're a Java developer.
 * Make sure to include the whole error, DO NOT cut the error. Some errors also have a message before them, make sure to include those as well when reporting. If you're not 100% sure, just paste the whole log file.
 * When sending errors use [Pastebin](https://pastebin.com/) (or any other pasting service). Don't send screenshots or files (unless you're sending the whole log) or other pasting websites. (It's always better to post errors as plain text inside Discord, since Discord will automatically capture huge texts as a file format, and Discord also has a file viewer which is much better in terms of accessibility than using Pastebin.)
 * Specify your server version and build. In most cases this is already in the error. It's not really necessary. (You can get that in [/ver](https://bukkit.fandom.com/wiki/CraftBukkit_Commands#Bukkit_Commands_and_Permissions) command)
-* If something is not working without a console error, the reproduction steps from scratch are needed, not when it happens all of the sudden. I cannot help you if you don't provide reproduction steps.
+* If something stops working without a console error, provide reproduction steps that begin from scratch, not only what happened immediately before the issue. I cannot help you without reproduction steps.
 
 ### Plugin Conflict
 
-A plugin conflict means that two or more plugins are defining a set of behaviors that is not compatible with each other and this incompatibility can lead to different issues. In simpler words, it's when a plugin does something that breaks something else in another plugin.
+A plugin conflict occurs when two or more plugins define behaviors that are incompatible with each other. This incompatibility can cause different issues. Put simply, one plugin does something that breaks a feature in another plugin.
 
-**Software conflicts** are a general issue and can happen between different types of softwares. This conflict can happen between plugin-plugin, mod-mod and even plugin-mod (which is a highly probable conflict.) Most of the time this is not a bug and simply an incompatibility between the two plugins that the developers can choose to add support for.
+**Software conflicts** are a general issue and can occur between different types of software. They can occur between two plugins, two mods, or a plugin and a mod, which is especially likely. Most of the time, this is not a bug. It is simply an incompatibility that the developers may choose to support.
 
-Here are some examples regarding to kingdoms plugin specifically:
+Here are some examples specific to the Kingdoms plugin:
 * Installing both kingdoms and another faction plugin will not work because kingdoms will not know which chunks are considered to be claimed by the other plugin and vice versa (the faction plugin doesn't know which lands are claimed by kingdoms) to prevent them from being claimed again.
-* Installing a mob limiter/anti-lag plugin it's possible that it'll prevent kingdom guards/soldiers from spawning.
+* A mob limiter/anti-lag plugin might prevent kingdom guards/soldiers from spawning.
 * Installing a chat plugin while having kingdoms global chat formatting enabled can result in duplicate chats.
 * Mods and plugins inherently use different systems and they're bound to conflict at some point.
 
@@ -41,7 +41,7 @@ Here are some examples regarding to kingdoms plugin specifically:
 1. Remove all plugins except kingdoms to confirm that it's a plugin conflict.
 2. Remove 50% of the plugins (except kingdoms of course)
     * If the issue is solved that means the problematic plugin is in that removed 50% so remove all plugins and put those 50% of the plugins that you removed then repeat _step 2_.
-    * If the issue not solved, that means the problematic plugin is in the remaining 50% so repeat _step 2_ again.
+    * If the issue is not solved, the problematic plugin is in the remaining 50%, so repeat _step 2_ again.
 
 ### Timings
 
@@ -50,10 +50,10 @@ If you're experiencing lag in your server, you need to get a timings report usin
 > [!IMPORTANT]
 > Spigot and Paper timings are no longer accepted. Please use **spark** instead.
 
-Now, to start timings, you have to turn it on by using [/spark profiler start --thread *](https://spark.lucko.me/docs/Command-Usage#spark-profiler) command, then you'll have to wait **at least 30 minutes** for it to gather accurate information. Once the 30 minutes is done, get a report using `/spark profiler open` command. Now you'll get a link. Report that link to the developer.
+Start the profiler with the [/spark profiler start --thread *](https://spark.lucko.me/docs/Command-Usage#spark-profiler) command, then wait **at least 30 minutes** for it to gather accurate information. After 30 minutes, create a report with `/spark profiler open`. This gives you a link that you can send to the developer.
 
 > [!NOTE]
-> When getting timings report it's important to specify the `--thread *` option. This makes the profiler to monitor all of the server threads for potential issues in threads other than the main one, since KingdomsX takes advantage of [Multithreading](https://en.wikipedia.org/wiki/Multithreading_(computer_architecture)) to improve the server's performance. While this itself will take more resources and increase the file size, it will give more information that can be used.
+> When creating a timings report, it is important to specify the `--thread *` option. This makes the profiler monitor all server threads for potential issues outside the main thread because KingdomsX uses [Multithreading](https://en.wikipedia.org/wiki/Multithreading_(computer_architecture)) to improve server performance. This takes more resources and increases the file size, but it provides more useful information.
 
 During the time you wait for timings to gather information, the best thing you can do and you should do is to continue doing what you might suspect to be the source of the lag. For example, if you're experiencing server lag when someone breaks a structure block, then keep placing and breaking structure blocks during that time.
 
@@ -63,7 +63,7 @@ Also, FPS drops or high pings are not related to most plugins (at least not this
 <img lazy align="right" alt="Chunk Whole View" src="https://github.com/CryptoMorin/KingdomsX/assets/25098093/19cf3bec-2466-4906-9d71-3421e3149845">
 
 > [!TIP]
-> **Lag Spikes:** This is a term that is used when your MSPT [95%ile](https://en.wikipedia.org/wiki/Percentile) is around an acceptable value (under **50ms**), but your **max MSTP** is significantly higher (e.g. 100+ even as high as 3000) these are lags that occur from time to time that last for a short amount of time; hence the word spike; which is still noticeable to players, but for a very short amount of time. To track these kinds of spikes, you only need to monitor tasks that take longer than average. You can configure spark to do this by using [/spark tickmonitor --threshold-tick \<milliseconds\>](https://spark.lucko.me/docs/Command-Usage#spark-tickmonitor) command where **<milliseconds>** should be set to a value higher than 100.
+> **Lag Spikes:** This term applies when your MSPT [95%ile](https://en.wikipedia.org/wiki/Percentile) is acceptable (under **50ms**) but your **max MSTP** is significantly higher, such as 100 or even 3000. These periods of lag occur occasionally and last only a short time, which is why they are called spikes. Players can still notice them. To track these spikes, you only need to monitor tasks that take longer than average. Configure spark to do this with the [/spark tickmonitor --threshold-tick \<milliseconds\>](https://spark.lucko.me/docs/Command-Usage#spark-tickmonitor) command, where **<milliseconds>** should be higher than 100.
 
 > [!TIP]
 > [flags.sh](https://flags.sh/) website has nothing to do with all this, but it's a nice Aikar's flags generator.
@@ -72,11 +72,11 @@ Also, FPS drops or high pings are not related to most plugins (at least not this
 
 <img align="right" width="621" height="564" alt="heapdump besting compression settings" src="https://github.com/user-attachments/assets/7c333ec9-8bcd-4466-bddc-6729e0d255c7" />
 
-A heap dump is a great way to analyze memory leaks that can be caused by the plugin. However, the significant downside of them is the extremely big file size that it produces. You can get a full heap dump by using [**/spark heapdump**](https://spark.lucko.me/docs/Command-Usage#spark-heapdump) (make sure to choose no compression)
+A heap dump is a great way to analyze memory leaks that might be caused by the plugin. However, heap dumps produce extremely large files. You can create a full heap dump with [**/spark heapdump**](https://spark.lucko.me/docs/Command-Usage#spark-heapdump). Make sure to choose no compression.
 
 Thankfully there are ways to significantly compress heap dumps. If you want to get a general idea of what your memory is being used on, you can use [**/spark heapsummary**](https://spark.lucko.me/docs/Command-Usage#spark-heapsummary), but this is not useful in most cases.\
 The best zipping program that's currently known to compress them is the free [7zip](https://www.7-zip.org/) program. You should compress your heap dumps with the settings highlighted in red as shown in the screenshot.\
-When done correctly, this can for example compress a `8GB` -> `800MB`.
+When done correctly, this can, for example, compress an `8GB` file to `800MB`.
 
 ### Reproduction Steps
 Most errors are straight-forward for many developers, but sometimes there might be no errors at all or you might be asked to provide **reproduction steps** in order for a developer to help you. No, this doesn't mean that they want you to show them a step by step guide on how to fuck them. What this term means is that the developer of the plugin cannot make the error happen (reproduce) on their machine (usually a clean paper server installation with the latest version of the plugin and server software with no other plugin installed, unless specifically related to the error), so you have to give them **reproduction steps** which is short way of saying, "What do I (the developer) need to do to make this error happen?". [Without this it's almost impossible for me to fix certain errors](https://softwareengineering.stackexchange.com/questions/429425), because it can depend on various things such as your server software, version, conflicting plugins, configs, data and even OS.
@@ -135,4 +135,4 @@ Some of these issues include:
 > [!IMPORTANT]
 > While the plugin attempts to fix _some_ of these issues automatically as it encounters them, it's better to fix them manually as soon as possible as they can cause other issues later on.
 
-In order to fix these issues, a magical command was added called [/k admin fsck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-fsck).
+To fix these issues, a magical command called [/k admin fsck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-fsck) was added.
