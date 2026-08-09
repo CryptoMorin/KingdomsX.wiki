@@ -117,7 +117,7 @@ message-entry:
     stay: 15
     fade-out: 30
 
-  message: "I'm a complex message, but notice how I don't need the @ anymore to be counted as one"
+  message: "I'm a complex message with a sound, actionbar and title being played/shown when I get sent"
 ```
 
 
