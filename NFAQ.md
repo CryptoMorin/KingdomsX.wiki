@@ -283,7 +283,7 @@ When this happens, it means that **all your plugins are infected as well**, so y
 But do not worry. These viruses are usually easy to fix. You have to follow these steps:
 
 * Stop the server
-* Delete **all** the plugins inside the plugins folder.
+* Delete **all** the plugins inside the plugins folder. (You don't need to delete the config folders.)
 * Delete the entire `plugins/.paper-remapped` folder (if you have one).
 * Re-download kingdoms plugin again and put it inside the plugins folder. (Do not put any other plugins in the server)
 * Start the server.
