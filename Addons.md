@@ -10,7 +10,8 @@ Available Addons:
 * [**Peace Treaties**](https://github.com/CryptoMorin/KingdomsX/wiki/Peace-Treaties)
 * [**EngineHub**](https://github.com/CryptoMorin/KingdomsX/wiki/EngineHub-Addon)
 * [**Admin Tools**](https://github.com/CryptoMorin/KingdomsX/wiki/Admin-Tools)
-* [**UltimaAddons**](https://github.com/Leomelonseeds/UltimaAddons): An unofficial addon by Discord user **leomelonseeds (327608730831028224)** that contains a variety of other features. This addon is <ins>not intended for public use</ins>, so you might want to [recompile](https://en.wikipedia.org/wiki/Compiler) it yourself with the necessary changes. One purpose of this addon was to implement a [suggested feature regarding outpost disconnected lands](https://discord.com/channels/429132410748141579/1137775944069820617) faster.
+* [**UltimaAddons (UNOFFICIAL)**](https://github.com/Leomelonseeds/UltimaAddons): An unofficial addon by Discord user **leomelonseeds (327608730831028224)** that contains a variety of other features. This addon is <ins>not intended for public use</ins>, so you might want to [recompile](https://en.wikipedia.org/wiki/Compiler) it yourself with the necessary changes. One purpose of this addon was to implement a [suggested feature regarding outpost disconnected lands](https://discord.com/channels/429132410748141579/1137775944069820617) faster.
+* [**KINGDOM-ECONOMY (UNOFFICIAL)**](https://modrinth.com/plugin/kingdomeconomy): A medieval economy extension for functional economic societies with treasuries, banking, profession villagers, protected land markets, and kingdom-controlled civilization mechanics.
 
 Related FAQ: [Network issues with addons](https://github.com/CryptoMorin/KingdomsX/wiki/FAQ#network-issues-with-language-packs--addons)
 
