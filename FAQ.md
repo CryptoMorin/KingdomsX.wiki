@@ -61,7 +61,7 @@ Please **DO NOT** ask me to support 1.8. This version is extremely outdated. It 
 Almost 40% of the plugin's features stop working on this version, and it is incredibly hard to maintain.\
 The only reason 1.9 and versions above are supported is because they're just easier to maintain. I always recommend using the latest Spigot version. The plugin doesn't guarantee that the old versions will always be supported.
 
-If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).\op
+If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics](https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/).
 Another excuse I often hear is that "1.8 is more stable." Version 1.12 is better than versions 1.8-1.11 in both performance and stability. It only uses slightly more resources because of its new features, which is completely normal. This increase is extremely small compared with versions after 1.12.
 
 # Supported server versions by the plugin
