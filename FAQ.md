@@ -65,9 +65,9 @@ If your reason for not using 1.9+ is the PvP mechanics, use [OldCombatMechanics]
 Another excuse I often hear is that "1.8 is more stable." Version 1.12 is better than versions 1.8-1.11 in both performance and stability. It only uses slightly more resources because of its new features, which is completely normal. This increase is extremely small compared with versions after 1.12.
 
 # Supported server versions by the plugin
-The plugin is compatible with Minecraft versions from 1.9 up to the latest version listed on the Spigot page. However, it only supports the latest server version of each minor update.
+The plugin is compatible with Minecraft versions from 1.9 up to the latest version listed on the Spigot page. However, it only supports the latest server version of each minor update (Minecraft release).
 
-The latest Kingdoms version (v1.17.27+) supports the following Minecraft versions:
+The latest Kingdoms version (v1.17.27.3+) supports the following Minecraft versions:
 | Minecraft Release | Supported Server Version(s) |
 |:---:|:---:|
 | 26.4 | *TBA* |
@@ -90,7 +90,7 @@ The latest Kingdoms version (v1.17.27+) supports the following Minecraft version
 | 1.8 | ❌ Not supported |
 
 > [!NOTE]
-> Support is only provided for the latest plugin version, as we can't continue to provide support for outdated versions. Please update your Kingdoms plugin on a regular basis.
+> Support is only provided for the latest plugin version, as we can't continue to provide support for outdated versions. **Please regularly update your Kingdoms plugin!**
 
 > [!WARNING] 
 > Some plugin features might only work on the latest released Minecraft version. Refer to the [System Requirements](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#system-requirements) section for more plugin installation information.
