@@ -67,11 +67,11 @@ Another excuse I often hear is that "1.8 is more stable." Version 1.12 is better
 # Supported server versions by the plugin
 The plugin is compatible with Minecraft versions from 1.9 up to the latest version listed on the Spigot page. However, it only supports the latest server version of each minor update (Minecraft release).
 
-The latest Kingdoms version (v1.17.27.3+) supports the following Minecraft versions:
+The latest Kingdoms version (v1.17.28+) supports the following Minecraft versions:
 | Minecraft Release | Supported Server Version(s) |
 |:---:|:---:|
 | 26.4 | *TBA* |
-| 26.3 | *Work in progress* |
+| 26.3 | 26.3 |
 | 26.2 | 26.2 |
 | 26.1 | 26.1, 26.1.1, 26.1.2 |
 | 1.21 | 1.21-1.21.11 |
