@@ -1,3 +1,8 @@
+<!-- github-only:start -->
+# 🚨 [**New Wiki**](https://kingdoms.wiki) 🚨
+</br>
+<!-- github-only:end -->
+
 * 🏠 [Home](https://github.com/CryptoMorin/KingdomsX/wiki)
 * 🔰 [Features](https://github.com/CryptoMorin/KingdomsX/wiki/Features)
 * 📥 [Installation](https://github.com/CryptoMorin/KingdomsX/wiki/Installation)
