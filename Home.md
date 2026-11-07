@@ -1,4 +1,11 @@
-Welcome to the KingdomsX wiki! All the [features](https://github.com/CryptoMorin/KingdomsX/wiki/Features) and explanations here apply only to the latest version of the plugin on [SpigotMC](https://www.spigotmc.org/resources/77670/). Some explanations here are not intended for players, so you might want to change them slightly if you're making a server tutorial.\
+<!-- github-only:start -->
+# Visit the official new wiki at [https://kingdoms.wiki](https://kingdoms.wiki)
+<!-- github-only:end -->
+
+Welcome to the KingdomsX wiki! All the [features](https://github.com/CryptoMorin/KingdomsX/wiki/Features) and explanations here apply only to the latest version of the plugin on [SpigotMC](https://www.spigotmc.org/resources/77670/). Some explanations here are not intended for players, so you might want to change them slightly if you're making a server tutorial.
+
+The official KingdomsX website can be found at [kingdomsx.com](https://kingdomsx.com).
+
 Note that all the mechanics explained here are the **default behavior** and can be changed.\
 There's currently no comprehensive video tutorial available for Kingdoms.
 
